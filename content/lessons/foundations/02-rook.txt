@@ -1,0 +1,53 @@
+title.en: The rook
+title.fr: La tour
+title.ar: الرخ
+goal.en: Move the rook in straight lines and clear a path for it.
+goal.fr: Déplacer la tour en ligne droite et lui ouvrir un chemin.
+goal.ar: أن تحرك الرخ في خطوط مستقيمة وتفتح له الطريق.
+skill: board_vision
+minutes: 4
+
+[text]
+fen: 8/8/8/8/3R4/8/8/8 w - - 0 1
+arrows: g:d4d8 g:d4d1 g:d4a4 g:d4h4
+en: The rook moves in straight lines: forwards, backwards and sideways, as far as it likes. From **d4** it controls the whole **d-file** and the whole **fourth rank**.
+fr: La tour se déplace en ligne droite : en avant, en arrière et sur les côtés, aussi loin qu'elle veut. De **d4**, elle contrôle toute la **colonne d** et toute la **quatrième rangée**.
+ar: يتحرك الرخ في خطوط مستقيمة: إلى الأمام والخلف والجانبين، إلى أي مسافة. من **d4** يسيطر على **العمود d** كله وعلى **الصف الرابع** كله.
+
+[collect]
+fen: 8/8/8/8/8/8/8/R7 w - - 0 1
+piece: a1
+targets: a6 f6 f2
+en: Collect the three stars with as few moves as you can.
+fr: Ramassez les trois étoiles en jouant le moins de coups possible.
+ar: اجمع النجوم الثلاث بأقل عدد من النقلات.
+
+[text]
+fen: 8/8/3p4/8/1P1R3p/8/8/8 w - - 0 1
+arrows: r:d4d6 r:d4h4 g:d4d1 g:d4c4
+en: The rook cannot jump. Its own pawn on **b4** stops it on **c4**. It may capture the enemy pawns on **d6** and **h4**: it lands on their square and they leave the board.
+fr: La tour ne saute pas. Son propre pion en **b4** l'arrête en **c4**. Elle peut prendre les pions adverses en **d6** et **h4** : elle se pose sur leur case et ils quittent l'échiquier.
+ar: لا يقفز الرخ. بيدقه في **b4** يوقفه عند **c4**. ويمكنه أخذ بيدقي الخصم في **d6** و**h4**: يحل في مربعهما فيغادران الرقعة.
+
+[squares]
+fen: 8/2p5/8/8/2R2P2/8/8/8 w - - 0 1
+answer: @moves c4
+en: Tap every square the rook can go to, captures included.
+fr: Touchez toutes les cases où la tour peut aller, prises comprises.
+ar: المس كل المربعات التي يمكن للرخ أن يذهب إليها، بما فيها الأخذ.
+why.en: The pawn on f4 is its own, so the rook stops at e4. The enemy pawn on c7 can be taken, but c8 stays out of reach.
+why.fr: Le pion f4 est le sien : la tour s'arrête en e4. Le pion adverse c7 peut être pris, mais c8 reste hors d'atteinte.
+why.ar: البيدق في f4 من قطعه فيتوقف الرخ عند e4. ويمكن أخذ بيدق الخصم في c7، أما c8 فلا يصل إليه.
+
+[move]
+fen: 4k3/8/8/r7/8/8/R7/4K3 w - - 0 1
+solution: Rxa5
+en: Black has left a rook without protection. Take it.
+fr: Les Noirs ont laissé une tour sans protection. Prenez-la.
+ar: ترك الأسود رخه بلا حماية. خذه.
+hint.en: Both rooks stand on the same file.
+hint.fr: Les deux tours sont sur la même colonne.
+hint.ar: الرخان على العمود نفسه.
+success.en: Right. A rook is strongest on an open file, where nothing blocks its view.
+success.fr: Oui. Une tour est la plus forte sur une colonne ouverte, où rien ne gêne sa vue.
+success.ar: صحيح. الرخ أقوى ما يكون على عمود مفتوح لا يحجب مداه شيء.

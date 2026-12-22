@@ -1,9 +1,11 @@
 //! Command-line builder for the data that ships with Firzan.
 //! See `tools/forge/README.md` for the full recipe.
 
+mod content;
 mod games;
 mod lc0;
 mod puzzles;
+mod source;
 
 use std::{env, fs, process::exit};
 
@@ -62,6 +64,30 @@ fn main() {
         ["openings", output, inputs @ ..] => {
             let text: String = inputs.iter().map(|p| read(p)).collect();
             write(output, puzzles::openings(&text).as_bytes());
+        }
+        ["content", input, output, only @ ..] => {
+            let built = content::build(std::path::Path::new(input), only);
+            for w in &built.report.warnings {
+                eprintln!("warning: {w}");
+            }
+            for e in &built.report.errors {
+                eprintln!("error: {e}");
+            }
+            if !built.report.errors.is_empty() {
+                fail(&format!("{} errors in the content", built.report.errors.len()));
+            }
+            // Starts afresh, so that renamed lessons leave nothing behind.
+            let _ = fs::remove_dir_all(format!("{output}/lessons"));
+            let mut bytes = 0;
+            for (name, value) in &built.files {
+                let path = std::path::Path::new(output).join(name);
+                let json = value.to_string();
+                bytes += json.len();
+                fs::create_dir_all(path.parent().expect("parent"))
+                    .and_then(|()| fs::write(&path, json))
+                    .unwrap_or_else(|e| fail(&format!("{}: {e}", path.display())));
+            }
+            println!("{} files, {} KB, {} warnings", built.files.len(), bytes / 1024, built.report.warnings.len());
         }
         _ => fail("unknown command; see tools/forge/README.md"),
     }

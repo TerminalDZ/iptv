@@ -29,6 +29,11 @@ pub fn theme_bit(name: &str) -> Option<u64> {
     THEMES.iter().position(|t| *t == name).map(|i| 1 << i)
 }
 
+/// Whether puzzles are labelled with this theme.
+pub fn is_theme(name: &str) -> bool {
+    THEMES.contains(&name)
+}
+
 fn theme_names(mask: u64) -> Vec<&'static str> {
     (0..64).filter(|i| mask >> i & 1 == 1).map(|i| THEMES[i]).collect()
 }
