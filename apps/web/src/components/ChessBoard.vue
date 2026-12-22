@@ -211,8 +211,10 @@ watch(
 watch(shapes, (s) => api.value?.setAutoShapes(s))
 </script>
 
+<!-- The library remembers where the board is. When text above it grows, the board
+     moves without a scroll or a resize, and a tap would count for another square. -->
 <template>
-  <div ref="box" class="board-box" :class="{ still: !movable && !pickSquares }">
+  <div ref="box" class="board-box" :class="{ still: !movable && !pickSquares }" @pointerdown.capture="api?.state.dom.bounds.clear()">
     <div ref="el" class="cg-wrap" role="img" :aria-label="label ?? t('board.label', { fen })" />
     <div v-if="promoting" class="promo" role="dialog" :aria-label="t('board.promotion')" @click.self="cancelPromotion" @keydown.esc="cancelPromotion">
       <button v-for="(c, i) in choices" :key="c.role" :style="c.style" :autofocus="i === 0" :aria-label="t(`piece.${c.role}` as 'piece.q')" @click="done(promoting.from + promoting.to + c.role)">

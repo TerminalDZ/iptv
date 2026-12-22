@@ -63,3 +63,15 @@ test('moves are followed without seeing them', async ({ app, page }) => {
   await page.locator('aside .btn.primary').click()
   await expect(page.locator('.ask')).toBeVisible()
 })
+
+test('a tap counts for the right square after the board has moved', async ({ app, page }) => {
+  await settle(app)
+  await app.open('/analysis')
+  await app.turn()
+  await app.move('e2e4')
+  await expect.poll(() => app.fen()).toContain('4P3')
+  // Text above the board grows: no scroll, no resize, but every square lies lower.
+  await page.locator('.board-box').first().evaluate((e) => void (e.style.marginTop = '70px'))
+  await app.move('e7e5')
+  await expect.poll(() => app.fen()).toContain('4p3/4P3')
+})
