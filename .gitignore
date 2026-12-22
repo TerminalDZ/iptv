@@ -1,9 +1,6 @@
-node_modules
-.artifacts
-.secrets
-.actrc
+target/
+node_modules/
+dist/
+*.log
 .DS_Store
-.gh-pages
-.api
-.env
-/temp
+apps/web/src/wasm/

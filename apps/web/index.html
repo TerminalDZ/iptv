@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Firzan · Chess academy</title>
+    <meta name="description" content="Learn chess from the first move to mastery: lessons, puzzles, game review, openings and human-like opponents. Free, private and offline, in English, French and Arabic." />
+    <meta name="theme-color" content="#0b1a1c" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Firzan" />
+    <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <script>
+      // Applied before the first paint so that neither theme nor direction flashes.
+      try {
+        const s = JSON.parse(localStorage.getItem('firzan:boot') || '{}')
+        const lang = s.locale || (navigator.languages || []).map((l) => l.slice(0, 2)).find((l) => ['en', 'fr', 'ar'].includes(l)) || 'en'
+        const theme = s.theme === 'light' || (s.theme === 'system' && matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark'
+        document.documentElement.lang = lang
+        document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr'
+        document.documentElement.dataset.theme = theme
+      } catch {}
+    </script>
+    <style>
+      html { background: #0b1a1c; }
+      html[data-theme='light'] { background: #f3f6f4; }
+      #boot { position: fixed; inset: 0; display: grid; place-items: center; }
+      #boot svg { width: 72px; animation: boot 1.2s ease-in-out infinite alternate; }
+      @keyframes boot { from { opacity: 0.35; } to { opacity: 1; } }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div id="boot" role="status" aria-label="Firzan">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="15" r="11" fill="#ff8552"/><path d="M22 90C24 52 36 31 60 31s36 21 38 59Z" fill="#3ec6b8"/><path d="M17 86h86q6 0 6 6v4H11v-4q0-6 6-6Z" fill="#ff8552"/><path d="M8 97h104q4 0 4 5v5q0 7-7 7H11q-7 0-7-7v-5q0-5 4-5Z" fill="#3ec6b8"/></svg>
+      </div>
+    </div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
