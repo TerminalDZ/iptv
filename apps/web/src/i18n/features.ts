@@ -52,6 +52,7 @@ export const features = {
   'speed.blitz': ['Blitz', 'Blitz', 'خاطفة'],
   'speed.rapid': ['Rapid', 'Rapide', 'سريعة'],
   'speed.classical': ['Classical', 'Classique', 'كلاسيكية'],
+  'speed.casual': ['No clock', 'Sans pendule', 'بلا ساعة'],
   'speed.daily': ['Daily', 'Par correspondance', 'بالمراسلة'],
   'status.checkmate': ['Checkmate', 'Échec et mat', 'كش ملك، مات'],
   'status.stalemate': ['Stalemate: draw', 'Pat : partie nulle', 'جمود: تعادل'],
