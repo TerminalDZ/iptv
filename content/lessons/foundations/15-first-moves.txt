@@ -72,7 +72,7 @@ ar: لعب كل طرف أربع نقلات. ماذا نسي الأسود؟
 ? Two lonely pawns attack nothing without pieces behind them. | Deux pions tout seuls n'attaquent rien sans pièces derrière eux. | بيدقان وحيدان لا يهاجمان شيئًا من دون قطع خلفهما.
 
 [move]
-fen: rn2kbnr/pp3ppp/2p1q3/8/8/2NP1N2/PPP2PPP/R1BQ1RK1 w kq - 0 9
+fen: rnb1kbnr/pp3ppp/2p1q3/8/8/2NP1N2/PPP2PPP/R1BQ1RK1 w kq - 0 9
 solution: Re1
 en: You have castled. Black has moved the queen around and left the king in the middle. One quiet move wins the queen.
 fr: Vous avez roqué. Les Noirs ont promené leur dame et laissé leur roi au centre. Un coup tranquille gagne la dame.
