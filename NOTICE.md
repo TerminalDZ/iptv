@@ -20,6 +20,9 @@ later. It includes or was built from the following works.
 | Pieces “rhosgfx” by RhosGFX, shown as “Clay” | Piece set | CC0-1.0 |
 | [Kufam](https://github.com/originaltype/kufam), [Readex Pro](https://github.com/ThomasJockin/readexpro) | Typefaces | OFL-1.1 |
 | [Lucide](https://lucide.dev) | Icons | ISC |
+| [Vue](https://vuejs.org), Vue Router, Pinia | User interface | MIT |
+| [Anime.js](https://animejs.com) by Julian Garnier | Animation | MIT |
+| [Tauri](https://tauri.app) | Desktop apps | MIT or Apache-2.0 |
 
 `data/book-masters.bin` holds opening statistics aggregated from the Lichess
 broadcast dataset and is available under CC BY-SA 4.0.
