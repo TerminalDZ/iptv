@@ -1,0 +1,108 @@
+title.en: The exchange sacrifice
+title.fr: Le sacrifice de qualité
+title.ar: التضحية بالجودة
+goal.en: Give a rook for a minor piece when squares, pawn structure or initiative are worth more.
+goal.fr: Donner une tour pour une pièce mineure quand cases, structure ou initiative valent davantage.
+goal.ar: أن تعطي رخًا مقابل قطعة خفيفة حين تكون المربعات أو البنية أو المبادرة أثمن.
+skill: strategy
+minutes: 14
+
+[demo]
+fen: 2rq1rk1/pp1bppb1/3p1np1/4n2p/3NP2P/1BN1BP2/PPPQ2P1/2KR3R w - - 0 13
+en: A sharp Sicilian Dragon. White wants to exchange the bishop on g7 and then attack along the h-file. Watch how Black answers.
+fr: Une variante aiguë du Dragon sicilien. Les Blancs veulent échanger le fou g7, puis attaquer sur la colonne h. Regardez la réponse des Noirs.
+ar: وضعية حادة من دفاع التنين الصقلي. يريد الأبيض مبادلة الفيل في g7 ثم الهجوم على العمود h. انظر كيف يرد الأسود.
+> Bh6 Bxh6 Qxh6 {r:c8c3} | The white queen has gone to the edge, and the knight on c3 is left with the b-pawn as its only support. | La dame blanche est partie au bord, et le cavalier c3 n'a plus que le pion b pour soutien. | ذهب الوزير الأبيض إلى الطرف، ولم يبق للحصان في c3 سند إلا بيدق b.
+> Rxc3! bxc3 Qa5 {g:a5c3 g:f8c8} | A rook for a knight. The c-pawns are broken, the white king has lost its cover, and the second rook comes to c8. | Une tour pour un cavalier. Les pions c sont brisés, le roi blanc a perdu son abri et l'autre tour arrive en c8. | رخ مقابل حصان. تمزقت بيادق c، وفقد الملك الأبيض غطاءه، والرخ الثاني قادم إلى c8.
+> Kb2 Rc8 | The game is about level although Black is the exchange down. The rooks of White have nothing to do for the moment, and every black piece plays. | La partie est à peu près égale, bien que les Noirs aient une qualité de moins. Les tours blanches n'ont rien à faire pour l'instant, et toutes les pièces noires jouent. | المباراة متكافئة تقريبًا مع أن الأسود أقل بالجودة. ليس لرخي الأبيض عمل الآن، بينما تشارك كل قطع الأسود.
+
+[text]
+fen: r2q1rk1/pp2ppbp/4b1p1/n7/3PP3/3BBP2/P3N1PP/R2Q1RK1 w - - 1 14
+arrows: r:g7a1 g:d4d5
+squares: f6 g7 h6
+en: A rook needs open files. A minor piece needs a strong square. The exchange sacrifice is right when the board suits the minor piece better. // In this Grünfeld, White can play [[d5]] and let Black take on **a1**: the bishop that guards the dark squares around the black king then disappears.
+fr: Une tour a besoin de colonnes ouvertes, une pièce mineure d'une case forte. Le sacrifice de qualité est juste quand l'échiquier convient mieux à la pièce mineure. // Dans cette Grünfeld, les Blancs peuvent jouer [[d5]] et laisser prendre en **a1** : le fou qui garde les cases noires autour du roi disparaît alors.
+ar: يحتاج الرخ إلى أعمدة مفتوحة، وتحتاج القطعة الخفيفة إلى مربع قوي. تصح التضحية بالجودة حين تناسب الرقعة القطعة الخفيفة أكثر. // في وضعية غرونفيلد هذه يستطيع الأبيض أن يلعب [[d5]] ويترك الأسود يأخذ في **a1**: فيختفي الفيل الذي يحرس المربعات الداكنة حول الملك الأسود.
+
+[quiz]
+fen: r2q1rk1/pp2pp1p/4b1p1/n2P4/4P3/3BBP2/P3N1PP/Q4RK1 b - - 0 15
+en: The rook was taken and White recaptured with the queen. What does White have for the exchange?
+fr: La tour a été prise et la dame a repris. Qu'ont les Blancs pour la qualité ?
+ar: أُخذ الرخ واستعاد الوزير الأبيض. ماذا لدى الأبيض مقابل الجودة؟
+- Two extra pawns | Deux pions de plus | بيدقان إضافيان
+? Count again: six pawns each. White has given material and received none back. | Recomptez : six pions de chaque côté. Les Blancs ont donné du matériel sans rien reprendre. | عُدّ من جديد: ستة بيادق لكل طرف. أعطى الأبيض مادة ولم يسترد منها شيئًا.
++ The dark squares and a strong centre | Les cases noires et un centre fort | المربعات الداكنة ومركز قوي
+? Yes. The queen looks down the long diagonal, the other bishop can go to h6 and the centre takes space. Black must answer with [[f6]], and the chances are roughly equal. | Oui. La dame regarde la grande diagonale, l'autre fou peut aller en h6 et le centre prend de l'espace. Les Noirs doivent répondre [[f6]], et les chances sont à peu près égales. | نعم. ينظر الوزير على القطر الطويل، ويستطيع الفيل الآخر الذهاب إلى h6، والمركز يأخذ المساحة. على الأسود أن يرد بـ [[f6]]، والفرص متكافئة تقريبًا.
+- A forced win against the king | Un gain forcé contre le roi | فوز إجباري ضد الملك
+? No. A positional sacrifice does not promise mate. It promises better pieces for a long time. | Non. Un sacrifice positionnel ne promet pas le mat. Il promet de meilleures pièces pour longtemps. | لا. التضحية الموضعية لا تعد بالمات، بل تعد بقطع أفضل لمدة طويلة.
+
+[move]
+fen: 2r5/p2k1pp1/n3pn2/q2pB2p/2rP4/P1NQ1P2/1PP3PP/2KRR3 b - - 1 1
+solution: Rxc3 bxc3 Rxc3
+en: The black rooks have done everything they can on the c-file. Break the wall in front of the king.
+fr: Les tours noires ont fait tout ce qu'elles pouvaient sur la colonne c. Brisez le mur devant le roi.
+ar: فعل الرخان الأسودان كل ما يمكنهما على العمود c. حطّم الجدار أمام الملك.
+hint.en: The piece on c3 holds the white position together.
+hint.fr: La pièce en c3 tient toute la position blanche.
+hint.ar: القطعة في c3 هي التي تمسك وضعية الأبيض كلها.
+success.en: After the recapture the second rook enters and hits the queen, while a3 hangs as well. The shape is always the same: a knight on c3, a pawn on b2 and a rook on the c-file.
+success.fr: Après la reprise, la deuxième tour entre et attaque la dame, tandis que a3 est aussi en prise. Le schéma est toujours le même : cavalier en c3, pion en b2, tour sur la colonne c.
+success.ar: بعد الأخذ المقابل يدخل الرخ الثاني ويهاجم الوزير، وبيدق a3 مهدد أيضًا. الشكل واحد دائمًا: حصان في c3 وبيدق في b2 ورخ على العمود c.
+
+[move]
+fen: 2kr3r/1b1n1pp1/p2Rp2p/1pp1P3/3nNP2/6P1/PP4BP/1RB3K1 w - - 1 2
+solution: Rxd4 cxd4 Nd6+
+en: The white rook stands well on d6, but another piece would stand even better there. Which black piece makes that impossible today?
+fr: La tour blanche est bien en d6, mais une autre pièce y serait encore mieux. Quelle pièce noire l'empêche aujourd'hui ?
+ar: يقف الرخ الأبيض جيدًا في d6، لكن قطعة أخرى ستقف هناك أفضل منه. أي قطعة سوداء تمنع ذلك اليوم؟
+hint.en: The knight on e4 loves the square d6.
+hint.fr: Le cavalier e4 adore la case d6.
+hint.ar: الحصان في e4 يعشق المربع d6.
+success.en: The rook removes Black's best piece and clears d6 with one move. The knight arrives with check and the bishop on b7 falls. Ask which piece deserves the best square; it is often not the rook.
+success.fr: En un coup, la tour élimine la meilleure pièce noire et libère d6. Le cavalier arrive avec échec et le fou b7 tombe. Demandez-vous quelle pièce mérite la meilleure case : souvent, ce n'est pas la tour.
+success.ar: بنقلة واحدة يزيل الرخ أفضل قطعة سوداء ويخلي d6. يصل الحصان مع كش ويسقط الفيل في b7. اسأل أي قطعة تستحق أفضل مربع، فكثيرًا ما لا تكون الرخ.
+
+[move]
+fen: r3q1k1/pp3ppp/1bp5/3nBQ2/6P1/5N1P/PP3PK1/3R4 w - - 1 2
+solution: Rxd5 cxd5 Ng5
+en: You would like to bring the knight to g5, but Black can still answer with the g-pawn. Which defender makes that answer possible?
+fr: Vous aimeriez amener le cavalier en g5, mais les Noirs peuvent encore répondre avec le pion g. Quel défenseur rend cette réponse possible ?
+ar: تود أن تنقل الحصان إلى g5، لكن الأسود ما زال يستطيع الرد ببيدق g. أي مدافع يجعل هذا الرد ممكنًا؟
+hint.en: Who guards the square f6?
+hint.fr: Qui garde la case f6 ?
+hint.ar: من يحرس المربع f6؟
+success.en: The knight on d5 was the guard of f6. Without it, moving the g-pawn lets the queen in on f6 with a mate threat on g7. The rook on d1 was only watching, the knight on d5 held the whole defence.
+success.fr: Le cavalier d5 gardait f6. Sans lui, avancer le pion g laisse entrer la dame en f6, avec une menace de mat en g7. La tour d1 ne faisait que regarder, le cavalier d5 tenait toute la défense.
+success.ar: كان الحصان في d5 يحرس f6. من دونه يسمح تحريك بيدق g بدخول الوزير إلى f6 مع تهديد بالمات في g7. كان الرخ في d1 متفرجًا فقط، أما الحصان في d5 فكان يحمل الدفاع كله.
+
+[quiz]
+en: When should you keep your rook and refuse the idea of an exchange sacrifice?
+fr: Quand faut-il garder sa tour et renoncer au sacrifice de qualité ?
+ar: متى يجب أن تحتفظ برخك وتصرف النظر عن التضحية بالجودة؟
+- The enemy king has lost its pawn cover | Le roi adverse a perdu son abri de pions | فقد ملك الخصم غطاء بيادقه
+? This speaks for the sacrifice: the initiative weighs a lot when a king is open. | Cela parle pour le sacrifice : l'initiative pèse lourd quand un roi est découvert. | هذا يدعو إلى التضحية: للمبادرة وزن كبير حين يكون الملك مكشوفًا.
+- The pawns are blocked and no file is open | Les pions sont bloqués, aucune colonne n'est ouverte | البيادق مسدودة ولا عمود مفتوح
+? In a closed position rooks sleep, so giving one costs little. | Dans une position fermée, les tours dorment ; en donner une coûte peu. | في الوضعية المغلقة تنام الرخاخ، فإعطاء أحدها لا يكلف كثيرًا.
++ Files are open and your minor piece has no secure square | Des colonnes sont ouvertes et votre pièce mineure n'a pas de case sûre | الأعمدة مفتوحة وليس لقطعتك الخفيفة مربع آمن
+? Right. Then the enemy rooks get work at once, and the minor piece has nothing to show for it. | Oui. Les tours adverses trouvent alors aussitôt du travail, et la pièce mineure n'a rien à y opposer. | صحيح. عندها تجد رخاخ الخصم عملًا فورًا، ولا تملك القطعة الخفيفة ما تقدمه في المقابل.
+
+[move]
+fen: 2r1r1k1/1p2qppp/p4b2/3P1R2/3pP3/3Q4/1B4PP/5RK1 w - - 1 2
+solution: Rxf6 gxf6 Qg3+ Kf8 Ba3
+en: A harder one. The black bishop holds the king's position together. Remove it and find the move that follows the check.
+fr: Plus difficile. Le fou noir tient la position du roi. Éliminez-le et trouvez le coup qui suit l'échec.
+ar: هذه أصعب. الفيل الأسود يحمي موقع الملك. أزله واعثر على النقلة التي تلي الكش.
+hint.en: After the check the king goes to f8. Which diagonal leads there?
+hint.fr: Après l'échec, le roi va en f8. Quelle diagonale y mène ?
+hint.ar: بعد الكش يذهب الملك إلى f8. أي قطر يؤدي إلى هناك؟
+success.en: The queen on e7 is pinned to its king and the attack goes on. After a sacrifice, first count the checks and threats, and only then the material.
+success.fr: La dame e7 est clouée sur son roi et l'attaque continue. Comptez d'abord les échecs et les menaces après le sacrifice, ensuite seulement le matériel.
+success.ar: الوزير في e7 مسمّر أمام ملكه والهجوم مستمر. احسب أولًا الكشات والتهديدات بعد التضحية ثم احسب المادة.
+
+[practice]
+themes: sacrifice clearance capturingDefender
+rating: 1850
+count: 5
+en: Five sacrifices from real games, not only of the exchange. Name what you get before you give.
+fr: Cinq sacrifices tirés de vraies parties, pas seulement de qualité. Dites ce que vous obtenez avant de donner.
+ar: خمس تضحيات من مباريات حقيقية، ليست كلها بالجودة. سمّ ما ستحصل عليه قبل أن تعطي.

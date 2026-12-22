@@ -63,7 +63,7 @@ en: Another diagonal leads from c1 to h6. Tap its six squares, both ends include
 fr: Une autre diagonale mène de c1 à h6. Touchez ses six cases, extrémités comprises.
 ar: قطر آخر يمتد من c1 إلى h6. المس مربعاته الستة، بما فيها الطرفان.
 why.en: One file to the right, one rank up, again and again: c1, d2, e3, f4, g5, h6. All six are dark.
-why.fr: Une colonne vers la droite, une rangée vers le haut, et ainsi de suite : c1, d2, e3, f4, g5, h6. Toutes les six sont foncées.
+why.fr: Une colonne vers la droite, une rangée vers le haut, et ainsi de suite : c1, d2, e3, f4, g5, h6. Les six sont foncées.
 why.ar: عمود إلى اليمين وصف إلى الأعلى في كل خطوة: c1 ثم d2 ثم e3 ثم f4 ثم g5 ثم h6. وكلها داكنة.
 
 [quiz]
@@ -73,7 +73,7 @@ ar: تضع رقعة حقيقية على الطاولة وتجلس في جهة ا
 + Light | Claire | فاتح
 ? That square is h1. Remember: light on the right. It is true for Black too, whose right-hand corner is a8. | Cette case est h1. Retenez : case claire à droite. C'est vrai aussi pour les Noirs, dont le coin droit est a8. | هذا المربع هو h1. تذكّر: الفاتح إلى اليمين. وينطبق ذلك على الأسود أيضًا، فزاويته اليمنى هي a8.
 - Dark | Foncée | داكن
-? Then the board is turned by a quarter. Give it a quarter turn before you set up the pieces. | L'échiquier est alors tourné d'un quart. Redressez-le avant de placer les pièces. | عندئذ تكون الرقعة مدارة ربع دورة. عدّلها قبل أن ترتّب القطع.
+? Then the board is lying sideways. Give it a quarter turn before you set up the pieces. | L'échiquier est alors tourné d'un quart de tour. Remettez-le droit avant de placer les pièces. | عندئذ تكون الرقعة مدارة ربع دورة. عدّلها قبل أن ترتّب القطع.
 
 [text]
 fen: start
@@ -106,8 +106,8 @@ fen: start
 flip: yes
 answer: f6 b3
 en: Now you sit behind the black pieces. The board looks different, but the squares keep their names. Tap f6 and b3.
-fr: Vous êtes maintenant assis derrière les pièces noires. L'échiquier paraît différent, mais les cases gardent leur nom. Touchez f6 et b3.
+fr: Vous voici maintenant derrière les pièces noires. L'échiquier paraît différent, mais les cases gardent leur nom. Touchez f6 et b3.
 ar: أنت تجلس الآن خلف القطع السوداء. تبدو الرقعة مختلفة، لكن أسماء المربعات لا تتغير. المس f6 وb3.
 why.en: From Black's side a1 is at the top right and h8 at the bottom left. The letters now run from h to a, and the numbers grow downwards.
-why.fr: Vue du côté noir, a1 est en haut à droite et h8 en bas à gauche. Les lettres vont alors de h à a, et les numéros augmentent vers le bas.
+why.fr: Vue du côté noir, la case a1 est en haut à droite et h8 en bas à gauche. Les lettres vont alors de h à a, et les numéros augmentent vers le bas.
 why.ar: من جهة الأسود يكون a1 في أعلى اليمين وh8 في أسفل اليسار. فتسير الحروف من h إلى a، وتزداد الأرقام نزولًا.

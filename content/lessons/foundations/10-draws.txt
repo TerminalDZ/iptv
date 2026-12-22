@@ -1,0 +1,94 @@
+title.en: Draws and stalemate
+title.fr: La partie nulle et le pat
+title.ar: التعادل والجمود
+goal.en: Know the five ways a game ends in a draw, and never give stalemate by accident.
+goal.fr: Connaître les cinq façons de faire nulle et ne jamais mettre l'adversaire pat par accident.
+goal.ar: أن تعرف طرق التعادل الخمس، وألا توقع خصمك في الجمود دون قصد.
+skill: endgames
+minutes: 8
+
+[text]
+fen: 7k/5Q2/6K1/8/8/8/8/8 b - - 0 1
+squares: g8 g7 h7
+en: Black is to move, but the king has no safe square and it is **not in check**. This is **stalemate**, and the game is a draw. White has an extra queen and still gets only half a point.
+fr: C'est aux Noirs de jouer, mais leur roi n'a aucune case sûre et il **n'est pas en échec**. C'est le **pat**, et la partie est nulle. Les Blancs ont une dame de plus et n'obtiennent qu'un demi-point.
+ar: الدور للأسود، لكن ملكه بلا مربع آمن وهو **ليس في كش**. هذا هو **الجمود**، والنتيجة تعادل. للأبيض وزير زائد ومع ذلك لا ينال إلا نصف نقطة.
+
+[quiz]
+fen: 4k3/4P3/4K3/8/8/8/8/8 b - - 0 1
+en: Black to move. What is the result?
+fr: Aux Noirs de jouer. Quel est le résultat ?
+ar: الدور للأسود. ما النتيجة؟
++ Stalemate, a draw | Pat, partie nulle | جمود، أي تعادل
+? The pawn guards d8 and f8, the white king guards d7, f7 and its pawn. No move, no check: stalemate. | Le pion garde d8 et f8, le roi blanc garde d7, f7 et son pion. Aucun coup, pas d'échec : pat. | البيدق يحرس d8 وf8، والملك الأبيض يحرس d7 وf7 وبيدقه. لا نقلة ولا كش، إذن هو جمود.
+- Checkmate, White wins | Mat, les Blancs gagnent | كش ملك وفوز الأبيض
+? For checkmate the king must be attacked. A pawn attacks diagonally, not straight ahead. | Pour un mat, le roi doit être attaqué. Or un pion attaque en diagonale, pas tout droit. | في كش ملك يجب أن يكون الملك مهاجَمًا. والبيدق يهاجم قطريًا لا إلى الأمام.
+- Black passes, White plays again | Les Noirs passent, les Blancs rejouent | يمرر الأسود دوره ويلعب الأبيض
+? Nobody may skip a turn in chess. | Aux échecs, on ne peut pas passer son tour. | لا يجوز لأحد أن يمرر دوره في الشطرنج.
+
+[move]
+fen: 7k/8/6K1/8/8/8/8/5Q2 w - - 0 1
+solution: Qf8#
+en: You are winning. One queen move gives checkmate, another gives stalemate. Find the mate.
+fr: Vous avez une position gagnante. Un coup de dame donne mat, un autre donne pat. Trouvez le mat.
+ar: أنت في وضع رابح. نقلة للوزير تعطي كش ملك وأخرى تعطي جمودًا. ابحث عن المات.
+success.en: Mate, because the king is in check. On f7 the queen would have taken all its squares without a check. When you are far ahead, prefer moves that give check or leave the king a square.
+success.fr: Mat, car le roi est en échec. En f7, la dame lui aurait pris toutes ses cases sans échec. Avec un gros avantage, donnez échec ou laissez une case au roi.
+success.ar: مات، لأن الملك في كش. أما في f7 فكان الوزير سيسلبه كل مربعاته دون كش. حين تكون متقدمًا بفارق كبير فأعطِ كشًا أو اترك للملك مربعًا.
+
+[quiz]
+fen: k7/3Q4/2K5/8/8/8/8/8 w - - 0 1
+en: White to move is winning easily. Which of these moves throws the win away?
+fr: Les Blancs jouent et gagnent facilement. Lequel de ces coups gâche la victoire ?
+ar: الدور للأبيض وهو يفوز بسهولة. أي هذه النقلات تضيّع الفوز؟
++ The move [[Qc7]] | Le coup [[Qc7]] | النقلة [[Qc7]]
+? From c7 the queen covers a7, b7 and b8 and gives no check. Stalemate. | De c7, la dame contrôle a7, b7 et b8 sans donner échec. C'est pat. | من c7 يسيطر الوزير على a7 وb7 وb8 دون أن يعطي كشًا. هذا جمود.
+- The move [[Qb7#]] | Le coup [[Qb7#]] | النقلة [[Qb7#]]
+? This is checkmate: the king on c6 protects the queen. | C'est mat : le roi c6 protège la dame. | هذا كش ملك: الملك في c6 يحمي الوزير.
+- The move [[Qe7]] | Le coup [[Qe7]] | النقلة [[Qe7]]
+? The black king still has b8, and mate follows on the next move. | Le roi noir a encore b8, et le mat suit au coup suivant. | ما زال للملك الأسود b8، والمات يأتي في النقلة التالية.
+
+[text]
+fen: 8/8/4k3/8/8/3BK3/8/8 w - - 0 1
+en: The game is also a draw when nobody has enough pieces left to give mate. That is **insufficient material**: king against king, king and bishop against king, or king and knight against king.
+fr: La partie est nulle aussi quand personne n'a assez de pièces pour mater. C'est le **matériel insuffisant** : roi contre roi, roi et fou contre roi, ou roi et cavalier contre roi.
+ar: تنتهي المباراة بالتعادل أيضًا حين لا يبقى لأحد ما يكفي من القطع للمات. هذا هو **عدم كفاية القطع**: ملك ضد ملك، أو ملك وفيل ضد ملك، أو ملك وحصان ضد ملك.
+
+[quiz]
+en: The enemy king is alone. With which single piece can you and your king still force checkmate?
+fr: Le roi adverse est seul. Avec quelle pièce, aidée de votre roi, pouvez-vous encore forcer le mat ?
+ar: ملك الخصم وحيد. بأي قطعة واحدة مع ملكك يمكنك أن تفرض كش ملك؟
++ A rook | Une tour | رخ
+? King and rook can always do it, and so can king and queen. A pawn helps as well, because it can become a queen. | Roi et tour y arrivent, roi et dame aussi. Un pion est utile également, car il peut devenir une dame. | الملك والرخ يستطيعان ذلك، وكذلك الملك والوزير. والبيدق مفيد أيضًا لأنه قد يصبح وزيرًا.
+- A bishop | Un fou | فيل
+? A bishop covers only one colour, so the king always slips away on the other. | Un fou ne contrôle qu'une couleur : le roi s'échappe toujours sur l'autre. | الفيل يسيطر على لون واحد فقط، فيفلت الملك دائمًا على اللون الآخر.
+- A knight | Un cavalier | حصان
+? King and knight cannot even build a mating position against a lone king. | Roi et cavalier ne peuvent même pas construire une position de mat contre un roi seul. | الملك والحصان لا يستطيعان حتى تكوين وضعية مات ضد ملك وحيد.
+
+[demo]
+fen: 6k1/6p1/8/7Q/8/8/rq3PP1/6K1 w - - 0 1
+en: White is a rook down and should lose. But White has checks.
+fr: Les Blancs ont une tour de moins et devraient perdre. Mais ils ont des échecs.
+ar: الأبيض متأخر برخ، ومن المتوقع أن يخسر. لكن لديه كشات.
+> Qe8+ Kh7 | The king has only one square. | Le roi n'a qu'une case. | ليس للملك سوى مربع واحد.
+> Qh5+ Kg8 | Now the position is the same as at the beginning. That makes two times. | La position est la même qu'au début. Cela fait deux fois. | عادت الوضعية كما كانت في البداية. هذه هي المرة الثانية.
+> Qe8+ Kh7 Qh5+ Kg8 | The third time. When the same position appears **three times** with the same side to move, a player may claim a draw. Endless checks like these are called perpetual check. | Troisième fois. Quand la même position apparaît **trois fois** avec le même camp au trait, un joueur peut réclamer la nulle. Des échecs sans fin comme ceux-ci s'appellent l'échec perpétuel. | المرة الثالثة. إذا تكررت الوضعية نفسها **ثلاث مرات** والدور للطرف نفسه جاز للاعب أن يطالب بالتعادل. وتسمى هذه الكشات التي لا تنتهي الكش الدائم.
+
+[move]
+fen: 8/5pkp/8/8/8/1p6/rq1Q1PP1/6K1 w - - 0 1
+solution: Qg5+ Kf8 Qd8+ Kg7 Qg5+
+en: You are far behind. Save the draw: give checks that never end.
+fr: Vous avez beaucoup moins de matériel. Sauvez la nulle : donnez des échecs sans fin.
+ar: أنت متأخر بفارق كبير. أنقذ التعادل: أعطِ كشات لا تنتهي.
+hint.en: The queen needs only two squares, one on the g-file and one on the last rank.
+hint.fr: La dame n'a besoin que de deux cases, une sur la colonne g et une sur la dernière rangée.
+hint.ar: يكفي الوزير مربعان: واحد على العمود g وآخر على الصف الأخير.
+success.en: The king cannot escape from the checks, so the game is a draw. When you are losing, look for a perpetual check before you give up.
+success.fr: Le roi ne peut pas échapper aux échecs : la partie est nulle. Quand vous perdez, cherchez un échec perpétuel avant d'abandonner.
+success.ar: لا يستطيع الملك أن يفلت من الكشات، فالنتيجة تعادل. حين تكون خاسرًا ابحث عن كش دائم قبل أن تستسلم.
+
+[text]
+fen: 8/8/8/3k4/8/8/4K2R/8 w - - 0 1
+en: Two ways remain. **Fifty moves**: if both sides make fifty moves without a capture and without a pawn move, a player may claim a draw. So with king and rook against king, do not wander about. **Agreement**: one player offers a draw and the other accepts.
+fr: Il reste deux façons. Les **cinquante coups** : si chaque camp joue cinquante coups sans prise ni coup de pion, un joueur peut réclamer la nulle. Avec roi et tour contre roi, ne traînez donc pas. L'**accord** : un joueur propose la nulle et l'autre accepte.
+ar: بقيت طريقتان. **قاعدة الخمسين نقلة**: إذا لعب كل طرف خمسين نقلة دون أخذ ودون تحريك بيدق جاز للاعب أن يطالب بالتعادل. فلا تضيّع الوقت حين يكون معك ملك ورخ ضد ملك. **الاتفاق**: يعرض لاعب التعادل فيقبله الآخر.

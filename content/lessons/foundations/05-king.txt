@@ -2,7 +2,7 @@ title.en: The king
 title.fr: Le roi
 title.ar: الملك
 goal.en: Move the king one step at a time and keep it off attacked squares.
-goal.fr: Déplacer le roi d'un pas à la fois et l'éloigner des cases attaquées.
+goal.fr: Déplacer le roi d'un pas à la fois et le tenir loin des cases attaquées.
 goal.ar: أن تحرك الملك خطوة واحدة في كل مرة وتبعده عن المربعات المهاجَمة.
 skill: board_vision
 minutes: 5
@@ -19,7 +19,7 @@ fen: 8/8/8/8/8/8/1K6/8 w - - 0 1
 piece: b2
 targets: c4 e5 f3
 en: The king is slow, so the shortest road matters. Collect the three stars.
-fr: Le roi est lent, le plus court chemin compte. Ramassez les trois étoiles.
+fr: Le roi est lent : le plus court chemin compte. Ramassez les trois étoiles.
 ar: الملك بطيء، لذلك يهمنا أقصر طريق. اجمع النجوم الثلاث.
 
 [text]
@@ -62,7 +62,7 @@ fen: 6k1/5pp1/8/8/7p/6r1/PPP1bK2/R7 w - - 0 1
 solution: Kxe2
 en: Two black pieces stand right beside your king. The king may capture too, but only what nobody protects.
 fr: Deux pièces noires sont juste à côté de votre roi. Le roi peut prendre lui aussi, mais seulement ce que personne ne protège.
-ar: قطعتان سوداوان بجوار ملكك تمامًا. يمكن للملك أن يأخذ أيضًا، لكن ما لا يحميه أحد فقط.
+ar: قطعتان سوداوان بجوار ملكك تمامًا. يمكن للملك أن يأخذ أيضًا، لكنه لا يأخذ إلا ما لا يحميه أحد.
 hint.en: The pawn on h4 protects one of them.
 hint.fr: Le pion h4 protège l'une d'elles.
 hint.ar: البيدق في h4 يحمي إحداهما.
@@ -78,4 +78,4 @@ ar: في بداية المباراة يختبئ الملك خلف بيادقه. 
 + Walk to the centre and help | Marcher vers le centre et aider | أن يتقدم إلى المركز ويساعد
 ? With so few pieces nobody can hunt it. In the endgame the king is a fighter. | Avec si peu de pièces, personne ne peut le pourchasser. En finale, le roi est un combattant. | مع هذه القطع القليلة لا أحد يطارده. في النهايات يصبح الملك مقاتلًا.
 - Stay hidden until the end | Rester caché jusqu'au bout | أن يبقى مختبئًا حتى الآخر
-? That was right while queens and rooks were on the board. Now you would be playing without one of your pieces. | C'était juste tant qu'il y avait des dames et des tours. Maintenant, vous joueriez avec une pièce de moins. | كان هذا صحيحًا حين كانت الوزراء والرخاخ على الرقعة. أما الآن فستلعب ناقصًا قطعة.
+? That was right while queens and rooks were on the board. Now you would be playing without one of your pieces. | C'était juste tant qu'il y avait des dames et des tours. Maintenant, vous joueriez avec une pièce de moins. | كان هذا صحيحًا حين كانت الوزراء والرخاخ على الرقعة. أما الآن فكأنك تلعب بقطعة أقل.

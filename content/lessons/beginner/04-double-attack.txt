@@ -10,7 +10,7 @@ minutes: 10
 [demo]
 fen: start
 en: Knights are not the only pieces that fork. Here is a trap that catches many players in the first five moves.
-fr: Le cavalier n'est pas le seul à faire des fourchettes. Voici un piège où beaucoup de joueurs tombent dès le cinquième coup.
+fr: Le cavalier n'est pas le seul à faire des fourchettes. Voici un piège où tombent beaucoup de joueurs, dans les cinq premiers coups.
 ar: الحصان ليس وحده من يشوك. هذا فخ يقع فيه كثير من اللاعبين في أول خمس نقلات.
 > e4 c5 d4 cxd4 Nf3 e5 | Black offers the pawn on e5. | Les Noirs offrent le pion e5. | يعرض الأسود البيدق في e5.
 > Nxe5?? Qa5+ {r:a5e1 r:a5e5} | The queen gives check along the diagonal and attacks the knight along the rank. White must answer the check. | La dame donne échec sur la diagonale et attaque le cavalier sur la rangée. Les Blancs doivent parer l'échec. | الوزير يعطي كشًا على القطر ويهاجم الحصان على الصف، وعلى الأبيض أن يرد على الكش.

@@ -1,0 +1,107 @@
+title.en: The weak square f7
+title.fr: La case faible f7
+title.ar: المربع الضعيف f7
+goal.en: Attack f7 and f2 in the opening, and defend them in good time.
+goal.fr: Attaquer f7 et f2 dans l'ouverture, et les défendre à temps.
+goal.ar: أن تهاجم f7 وf2 في الافتتاح وتدافع عنهما في الوقت المناسب.
+skill: openings
+minutes: 13
+
+[squares]
+fen: start
+answer: f7
+en: One square in Black's camp is protected by nobody but the king. Tap it.
+fr: Une case du camp noir n'est protégée que par le roi. Touchez-la.
+ar: في معسكر الأسود مربع لا يحميه إلا الملك. المسه.
+why.en: Every other pawn is guarded by some other piece, but f7 has only the king. That is why so many early attacks aim at f7, and at f2 when Black attacks.
+why.fr: Tous les autres pions sont gardés par une autre pièce, mais f7 n'a que le roi. Voilà pourquoi tant d'attaques précoces visent f7, ou f2 quand ce sont les Noirs qui attaquent.
+why.ar: كل بيدق آخر تحرسه قطعة غير الملك، أما f7 فليس له إلا الملك. لذلك تستهدف هجمات مبكرة كثيرة f7، أو f2 حين يهاجم الأسود.
+
+[demo]
+fen: start
+en: Two attackers against one king: this is the idea of the **fried liver attack**.
+fr: Deux attaquants contre un roi seul : c'est l'idée de l'attaque **fegatello**.
+ar: مهاجمان ضد ملك وحيد: هذه فكرة **هجوم الكبد المقلي**.
+> e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 {g:g5f7 g:c4f7} | Bishop and knight both look at f7. | Le fou et le cavalier visent tous deux f7. | الفيل والحصان ينظران كلاهما إلى f7.
+> d5 exd5 Nxd5? | The natural recapture, but it is risky. Strong players prefer [[Na5]] here, attacking the bishop. | La reprise naturelle, mais elle est risquée. Les forts joueurs préfèrent ici [[Na5]], qui attaque le fou. | الاستعادة الطبيعية، لكنها خطرة. يفضّل اللاعبون الأقوياء هنا [[Na5]] التي تهاجم الفيل.
+> Nxf7! Kxf7 Qf3+ {g:f3f7 g:f3d5} | A double attack: check to the king and a second attacker on the knight d5. | Une attaque double : échec au roi et second attaquant sur le cavalier d5. | هجوم مزدوج: كش للملك ومهاجم ثانٍ على الحصان في d5.
+> Ke6 Nc3 | To keep the knight, the king has to walk into the open. White has given a piece for a strong attack. This is what a weak f7 can cost. | Pour garder le cavalier, le roi doit sortir à découvert. Les Blancs ont donné une pièce pour une forte attaque. Voilà ce que peut coûter la faiblesse de f7. | للاحتفاظ بالحصان على الملك أن يخرج إلى العراء. أعطى الأبيض قطعة مقابل هجوم قوي. هذا ما قد يكلفه ضعف f7.
+
+[quiz]
+fen: r1bqkb1r/pppp1ppp/2n2n2/4p1N1/2B1P3/8/PPPP1PPP/RNBQK2R b KQkq - 5 4
+flip: yes
+en: You are Black. White attacks f7 with bishop and knight. What is the best defence?
+fr: Vous avez les Noirs. Les Blancs attaquent f7 avec le fou et le cavalier. Quelle est la meilleure défense ?
+ar: أنت تلعب بالأسود. يهاجم الأبيض f7 بالفيل والحصان. ما أفضل دفاع؟
+- [[h6]], to chase the knight | [[h6]], pour chasser le cavalier | [[h6]] لطرد الحصان
+? Too slow. After [[Nxf7]] the knight forks the queen and the rook. | Trop lent. Après [[Nxf7]], le cavalier attaque la dame et la tour. | بطيئة جدًا. بعد [[Nxf7]] يشوك الحصان الوزير والرخ.
+- [[Qe7]], to protect f7 | [[Qe7]], pour protéger f7 | [[Qe7]] لحماية f7
+? The bishop takes on f7 with check all the same, and the king must go to d8. | Le fou prend quand même en f7 avec échec, et le roi doit aller en d8. | يأخذ الفيل في f7 مع كش على أي حال، وعلى الملك أن يذهب إلى d8.
++ [[d5]], to block the bishop | [[d5]], pour bloquer le fou | [[d5]] لسد طريق الفيل
+? The pawn cuts the diagonal and opens lines for your pieces. Closing a line is often better than adding a defender. | Le pion coupe la diagonale et ouvre des lignes à vos pièces. Fermer une ligne vaut souvent mieux qu'ajouter un défenseur. | يقطع البيدق القطر ويفتح الخطوط لقطعك. إغلاق الخط أفضل غالبًا من إضافة مدافع.
+
+[move]
+fen: r1bqkb1r/np2pppp/p7/2nB4/8/2P2N2/PP3PPP/RNBQK2R w KQkq - 1 2
+solution: Bxf7+ Kxf7 Qxd8
+en: The queens face each other, but your bishop stands in between. Move it so that Black has no time to breathe.
+fr: Les dames se font face, mais votre fou est au milieu. Déplacez-le de façon à ne laisser aucun répit aux Noirs.
+ar: الوزيران متقابلان وفيلك بينهما. حرّكه بطريقة لا تترك للأسود وقتًا.
+hint.en: Only the king protects the queen on d8.
+hint.fr: Seul le roi protège la dame en d8.
+hint.ar: الملك وحده يحمي الوزير في d8.
+success.en: The check on f7 dragged the king away from his queen. While the king stands on e8, the capture on f7 is always worth a look.
+success.fr: L'échec en f7 a éloigné le roi de sa dame. Tant que le roi est en e8, la prise en f7 mérite toujours un regard.
+success.ar: أبعد الكش في f7 الملك عن وزيره. ما دام الملك في e8 فالأخذ في f7 يستحق النظر دائمًا.
+
+[demo]
+fen: start
+en: An old trap, called **Légal's mate**. Black believes that the knight on f3 is pinned.
+fr: Un vieux piège, le **mat de Légal**. Les Noirs croient que le cavalier en f3 est cloué.
+ar: فخ قديم يسمى **مات ليغال**. يظن الأسود أن الحصان في f3 مسمّر.
+> e4 e5 Nf3 d6 Bc4 Bg4 Nc3 g6? | A slow move while f7 is weak. | Un coup lent, alors que f7 est faible. | نقلة بطيئة بينما f7 ضعيف.
+> Nxe5! {r:e5g4 r:e5f7} | The pin is not absolute: behind the knight stands the queen, not the king. If Black takes on e5, White takes on g4 and has won a pawn. | Le clouage n'est pas absolu : derrière le cavalier se trouve la dame, pas le roi. Si les Noirs prennent en e5, les Blancs prennent en g4 et ont gagné un pion. | التسمير ليس مطلقًا: خلف الحصان يقف الوزير لا الملك. إذا أخذ الأسود في e5 أخذ الأبيض في g4 وكسب بيدقًا.
+> Bxd1? Bxf7+ Ke7 Nd5# | Greed is punished. Two knights and a bishop are enough when the king is stuck behind his own pieces. | La gourmandise est punie. Deux cavaliers et un fou suffisent quand le roi est coincé derrière ses propres pièces. | هكذا يعاقَب الطمع. حصانان وفيل يكفيان حين يعلق الملك بين قطعه.
+
+[move]
+fen: r2qkb1r/ppp2pp1/3p3p/4N3/2BnP3/2NP4/PPP2P2/R1Bb1R1K w kq - 0 2
+solution: Bxf7+ Ke7 Nd5#
+en: A game of today, and Black has just taken the queen on d1. Do you recognise the picture?
+fr: Une partie d'aujourd'hui : les Noirs viennent de prendre la dame en d1. Reconnaissez-vous l'image ?
+ar: مباراة من أيامنا، وقد أخذ الأسود للتو الوزير في d1. هل تعرفت على الصورة؟
+success.en: Légal's idea is more than 250 years old and still works. As the defender, look twice before you accept a queen.
+success.fr: L'idée de Légal a plus de 250 ans et marche toujours. Si vous défendez, regardez à deux fois avant d'accepter une dame.
+success.ar: عمر فكرة ليغال أكثر من 250 سنة وما زالت تنجح. وإن كنت مدافعًا فانظر مرتين قبل أن تقبل وزيرًا.
+
+[move]
+fen: r2q1rk1/pppb1ppp/3p4/8/4PPBb/2N5/PPP2B1P/R2QK2R b KQ - 1 1
+solution: Bxf2+ Kxf2 Qh4+
+en: For White the weak square is f2. Black to move wins a piece.
+fr: Pour les Blancs, la case faible est f2. Les Noirs jouent et gagnent une pièce.
+ar: المربع الضعيف عند الأبيض هو f2. الدور للأسود ليكسب قطعة.
+hint.en: The bishop on g4 is protected only by the queen, and it is attacked by the bishop on d7. Add a check.
+hint.fr: Le fou en g4 n'est protégé que par la dame, et il est attaqué par le fou en d7. Ajoutez un échec.
+hint.ar: الفيل في g4 يحميه الوزير وحده، ويهاجمه الفيل في d7. أضف كشًا.
+success.en: The queen attacks the king and the bishop on g4 together. White cannot save both, because two black pieces now attack g4.
+success.fr: La dame attaque à la fois le roi et le fou en g4. Les Blancs ne peuvent pas tout sauver, car deux pièces noires attaquent maintenant g4.
+success.ar: يهاجم الوزير الملك والفيل في g4 معًا. لا يستطيع الأبيض إنقاذ الاثنين لأن قطعتين سوداوين تهاجمان g4 الآن.
+
+[move]
+fen: r1b1k3/ppqnbpr1/2p2n2/4p1N1/2B1P3/1QP4P/PP1N1PP1/R4RK1 w q - 1 2
+solution: Bxf7+ Kf8 Ne6+ Kxf7 Nxc7+
+en: A longer one. Black protects f7 with the rook on g7. Start there anyway and calculate to the end.
+fr: Un exercice plus long. Les Noirs protègent f7 avec la tour en g7. Commencez là malgré tout et calculez jusqu'au bout.
+ar: تمرين أطول. يحمي الأسود f7 بالرخ في g7. ابدأ من هناك رغم ذلك واحسب حتى النهاية.
+hint.en: After the king has moved, find a fork for the knight on g5.
+hint.fr: Quand le roi a bougé, cherchez une fourchette pour le cavalier en g5.
+hint.ar: بعد أن يتحرك الملك ابحث عن شوكة للحصان في g5.
+success.en: The bishop was given to bring the king into a fork, and the queen on c7 fell with check. Attacks on f7 often end in a fork.
+success.fr: Le fou a été donné pour placer le roi dans une fourchette, et la dame en c7 est tombée avec échec. Les attaques sur f7 se terminent souvent par une fourchette.
+success.ar: أُعطي الفيل ليقع الملك في شوكة، فسقط الوزير في c7 مع كش. كثيرًا ما تنتهي الهجمات على f7 بشوكة.
+
+[practice]
+themes: attackingF2F7
+rating: 1150
+count: 5
+en: Attacks on f7 and f2 from real games. The rule for defenders: develop, castle, and block the bishop's diagonal.
+fr: Des attaques sur f7 et f2 tirées de vraies parties. La règle du défenseur : développer, roquer et fermer la diagonale du fou.
+ar: هجمات على f7 وf2 من مباريات حقيقية. قاعدة المدافع: أخرج قطعك وبيّت وأغلق قطر الفيل.

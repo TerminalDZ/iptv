@@ -1,0 +1,90 @@
+title.en: Discovered and double check
+title.fr: Échec à la découverte et échec double
+title.ar: الكش بالكشف والكش المزدوج
+goal.en: Use the strongest checks in chess: one move, two attackers.
+goal.fr: Utiliser les échecs les plus forts du jeu : un coup, deux attaquants.
+goal.ar: أن تستعمل أقوى الكشات في الشطرنج: نقلة واحدة ومهاجمان.
+skill: tactics
+minutes: 9
+
+[demo]
+fen: start
+en: Black copies White's moves and falls into a famous trap.
+fr: Les Noirs copient les coups des Blancs et tombent dans un piège célèbre.
+ar: يقلّد الأسود نقلات الأبيض فيقع في فخ مشهور.
+> e4 e5 Nf3 Nf6 Nxe5 Nxe4 Qe2 {b:e2e8} | White attacks the knight on e4. Behind it, on the same file, the black king is waiting. | Les Blancs attaquent le cavalier en e4. Derrière lui, sur la même colonne, attend le roi noir. | يهاجم الأبيض الحصان في e4. وخلفه على العمود نفسه ينتظر الملك الأسود.
+> Nf6?? Nc6+ {r:e2e8 r:c6d8} | The knight leaves the e-file and the queen gives check. Meanwhile the knight attacks the black queen. This is a **discovered check**. | Le cavalier quitte la colonne e et la dame donne échec. Pendant ce temps, le cavalier attaque la dame noire. C'est un **échec à la découverte**. | يغادر الحصان العمود e فيعطي الوزير كشًا، وفي الوقت نفسه يهاجم الحصان وزير الأسود. هذا **كش بالكشف**.
+> Qe7 Nxe7 | The queen is lost whatever Black plays. In a discovered check the moving piece may go almost anywhere, because the opponent is busy with the check. | La dame est perdue quoi que jouent les Noirs. Dans un échec à la découverte, la pièce qui bouge peut aller presque partout, car l'adversaire est occupé par l'échec. | الوزير ضائع مهما لعب الأسود. في الكش بالكشف تستطيع القطعة المتحركة أن تذهب إلى أي مكان تقريبًا، لأن الخصم مشغول بالكش.
+
+[move]
+fen: 1r4k1/r1b5/P4p1p/1PpPp1p1/1pB1P3/5P1P/6P1/R4K2 w - - 0 2
+solution: d6+ Kg7 dxc7
+en: Your bishop on c4 looks at the king, but your own pawn is in the way. Move it to a useful square.
+fr: Votre fou en c4 regarde le roi, mais votre propre pion le gêne. Jouez-le sur une case utile.
+ar: فيلك في c4 ينظر إلى الملك لكن بيدقك يعترض طريقه. حركه إلى مربع مفيد.
+success.en: The bishop gave the check, the pawn made the real threat. First ask what the piece behind will attack, then choose the most annoying square for the piece in front.
+success.fr: Le fou a donné l'échec, le pion a créé la vraie menace. Demandez-vous d'abord ce qu'attaquera la pièce de derrière, puis choisissez la case la plus gênante pour celle de devant.
+success.ar: الفيل أعطى الكش والبيدق صنع التهديد الحقيقي. اسأل أولًا ماذا ستهاجم القطعة الخلفية، ثم اختر للقطعة الأمامية أكثر المربعات إزعاجًا.
+
+[quiz]
+fen: rnbqkbnr/1pp2ppp/p7/1B6/8/8/PPP2PPP/RNBQR1K1 b kq - 0 1
+en: The bishop on b5 and the rook on e1 give check together: a **double check**. Black could take the bishop with the pawn. Does that help?
+fr: Le fou en b5 et la tour en e1 donnent échec ensemble : un **échec double**. Les Noirs pourraient prendre le fou avec le pion. Est-ce que cela aide ?
+ar: الفيل في b5 والرخ في e1 يعطيان الكش معًا: **كش مزدوج**. يستطيع الأسود أخذ الفيل بالبيدق. هل ينفعه ذلك؟
++ No, this is checkmate | Non, c'est échec et mat | لا، هذا كش ملك
+? If the pawn takes the bishop, the rook still gives check. Only a **king move** can answer a double check, and here the king has no safe square. | Si le pion prend le fou, la tour donne toujours échec. Seul un **coup de roi** répond à un échec double, et ici le roi n'a aucune case sûre. | إذا أخذ البيدق الفيل بقي كش الرخ. لا يرد على الكش المزدوج إلا **تحريك الملك**، وهنا ليس للملك مربع آمن.
+- Yes, taking the bishop saves Black | Oui, prendre le fou sauve les Noirs | نعم، أخذ الفيل ينقذ الأسود
+? It stops one check, not two. The rook on e1 still attacks the king. | Cela arrête un échec, pas deux. La tour en e1 attaque toujours le roi. | هذا يوقف كشًا واحدًا لا اثنين. الرخ في e1 ما زال يهاجم الملك.
+- No, but a piece on e7 does | Non, mais une pièce en e7 aide | لا، لكن وضع قطعة في e7 ينفع
+? That blocks the rook only. The bishop on b5 still gives check. | Cela ne bloque que la tour. Le fou en b5 donne toujours échec. | هذا يسد طريق الرخ فقط، ويبقى كش الفيل في b5.
+
+[move]
+fen: 8/1p3r2/p3N1k1/7p/P1P2p2/2P5/4R1KP/8 b - - 0 1
+solution: f3+ Kf1 fxe2+
+en: You have Black. A small pawn does great things here.
+fr: Vous avez les Noirs. Un petit pion fait ici de grandes choses.
+ar: أنت تلعب بالأسود. بيدق صغير يصنع هنا أشياء كبيرة.
+hint.en: Which pawn move attacks the king and the rook together?
+hint.fr: Quel coup de pion attaque à la fois le roi et la tour ?
+hint.ar: أي نقلة بيدق تهاجم الملك والرخ معًا؟
+success.en: First a fork, then a double check: the pawn on e2 and the rook on f7 both attack the king. White has lost a rook for a little pawn.
+success.fr: D'abord une fourchette, puis un échec double : le pion en e2 et la tour en f7 attaquent tous deux le roi. Les Blancs ont perdu une tour pour un petit pion.
+success.ar: شوكة أولًا ثم كش مزدوج: البيدق في e2 والرخ في f7 يهاجمان الملك معًا. خسر الأبيض رخًا مقابل بيدق صغير.
+
+[move]
+fen: 1n1q1r1k/r4Pp1/7p/p1ppNB2/8/3b4/PP3PPP/R4RK1 w - - 0 2
+solution: Ng6+ Kh7 Nxf8+
+en: Your knight, bishop and pawn stand close to the king. Start with a check that takes something next.
+fr: Votre cavalier, votre fou et votre pion sont tout près du roi. Commencez par un échec qui prépare une prise.
+ar: حصانك وفيلك وبيدقك قريبون من الملك. ابدأ بكش يمهد للأخذ.
+success.en: On f8 the knight gave check itself and opened the bishop's diagonal to h7. Two attackers at once, so the queen had no time to take back on f8.
+success.fr: En f8, le cavalier a donné échec lui-même et ouvert la diagonale du fou vers h7. Deux attaquants à la fois : la dame n'avait pas le temps de reprendre en f8.
+success.ar: في f8 أعطى الحصان الكش بنفسه وفتح قطر الفيل نحو h7. مهاجمان في وقت واحد، فلم يجد الوزير وقتًا ليسترد في f8.
+
+[move]
+fen: 3n3k/5p2/p3rPrB/1pppP3/3P3R/P7/1P4PP/6K1 w - - 1 2
+solution: Bg7+ Kg8 Rh8#
+en: Mate in two. Which piece should leave the h-file?
+fr: Mat en deux coups. Quelle pièce doit quitter la colonne h ?
+ar: كش ملك في نقلتين. أي قطعة يجب أن تترك العمود h؟
+success.en: Two checks at once, one free square for the king, and the rook finished the game with the help of the bishop. A double check forces the king to walk, often straight into mate.
+success.fr: Deux échecs à la fois, une seule case libre pour le roi, et la tour a conclu avec l'aide du fou. L'échec double force le roi à marcher, souvent droit vers le mat.
+success.ar: كشان معًا ومربع واحد متاح للملك، ثم أنهى الرخ المباراة بمساعدة الفيل. الكش المزدوج يجبر الملك على المشي، وكثيرًا ما يقوده ذلك إلى كش الملك مباشرة.
+
+[move]
+fen: 5r1k/6p1/p3N2p/1p6/1P1Pp2q/PQ2P2n/2R3P1/2R4K b - - 1 1
+solution: Nf2+ Kg1 Qh1#
+en: You have Black. Your knight blocks your own queen. Mate in two.
+fr: Vous avez les Noirs. Votre cavalier bouche la vue de votre dame. Mat en deux coups.
+ar: أنت تلعب بالأسود. حصانك يحجب وزيرك. كش ملك في نقلتين.
+success.en: Knight and queen gave check together, and then the knight protected the queen on h1. Whenever your knight stands in front of your queen near the enemy king, look for this.
+success.fr: Le cavalier et la dame ont donné échec ensemble, puis le cavalier a protégé la dame en h1. Dès que votre cavalier se trouve devant votre dame près du roi adverse, pensez-y.
+success.ar: أعطى الحصان والوزير الكش معًا، ثم حمى الحصان الوزير في h1. كلما وقف حصانك أمام وزيرك قرب ملك الخصم ففكر في هذا.
+
+[practice]
+themes: doubleCheck discoveredCheck
+rating: 850
+count: 5
+en: Every position hides a discovered check, often a double one.
+fr: Chaque position cache un échec à la découverte, souvent double.
+ar: كل وضعية تخفي كشًا بالكشف، وكثيرًا ما يكون مزدوجًا.

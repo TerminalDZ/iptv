@@ -1,0 +1,106 @@
+title.en: Carlsbad: the minority attack
+title.fr: Carlsbad : l'attaque de minorité
+title.ar: كارلسباد: هجوم الأقلية
+goal.en: Attack three pawns with two, create a weakness on c6, and know how Black fights back.
+goal.fr: Attaquer trois pions avec deux, créer une faiblesse en c6 et connaître la réplique des Noirs.
+goal.ar: أن تهاجم ثلاثة بيادق ببيدقين وتخلق ضعفًا في c6 وتعرف كيف يرد الأسود.
+skill: strategy
+minutes: 13
+
+[demo]
+fen: r1bqrnk1/pp2bppp/2p2n2/3p2B1/3P4/2NBPN2/PPQ2PPP/1R3RK1 b - - 9 11
+arrows: g:b2b4 g:b4b5 r:c6d5
+en: The Carlsbad structure, from the Queen's Gambit with an exchange on d5. On the queenside White has two pawns against three. White attacks with the smaller number: the b-pawn runs to b5.
+fr: La structure Carlsbad, née du gambit dame avec échange en d5. À l'aile dame, les Blancs ont deux pions contre trois. Ils attaquent pourtant avec le plus petit nombre : le pion b court vers b5.
+ar: بنية كارلسباد الناشئة من مناورة الوزير مع التبادل في d5. في جناح الوزير لدى الأبيض بيدقان ضد ثلاثة. ومع ذلك يهاجم بالعدد الأقل: يندفع بيدق b نحو b5.
+> Ng6 b4 a6 a4 {g:b4b5} | Black delays the advance with the a-pawn, White prepares it with the other a-pawn. The rook already stands behind on **b1**. | Les Noirs retardent l'avance avec leur pion a, les Blancs la préparent avec le leur. La tour est déjà derrière, en **b1**. | يؤخر الأسود التقدم ببيدق a، ويحضّره الأبيض ببيدق a الآخر. والرخ واقف خلفه أصلًا في **b1**.
+> Bd6 b5 axb5 axb5 {r:b5c6} | Whatever Black does with this pawn, something stays weak: c6 after an exchange there, or d5 if Black takes on b5. | Quoi que fassent les Noirs avec ce pion, il reste une faiblesse : c6 après un échange sur cette case, ou d5 si les Noirs prennent en b5. | مهما فعل الأسود بهذا البيدق يبقى شيء ضعيف: c6 بعد التبادل هناك، أو d5 إن أخذ الأسود في b5.
+> h6 Bxf6 Qxf6 bxc6 bxc6 {r:c2c6} | The aim is reached: the pawn on **c6** is backward on an open file. Black has active pieces on the other wing in return, so the chances are balanced. White will play for c6, Black for the king. | Le but est atteint : le pion **c6** est arriéré sur une colonne ouverte. En échange, les Noirs ont des pièces actives sur l'autre aile : les chances sont égales. Les Blancs joueront contre c6, les Noirs contre le roi. | تحقق الهدف: البيدق في **c6** متخلف على عمود مفتوح. وللأسود في المقابل قطع نشطة في الجناح الآخر، فالفرص متكافئة. سيلعب الأبيض ضد c6 والأسود ضد الملك.
+
+[squares]
+fen: 1r2r1k1/5pp1/2p2n1p/3p4/3P4/2N1P3/5PPP/1RQ2RK1 w - - 0 1
+en: The minority attack is over. Tap the weak black pawn and the square just in front of it, the one White would love to occupy.
+fr: L'attaque de minorité est terminée. Touchez le pion noir faible et la case juste devant lui, celle que les Blancs aimeraient occuper.
+ar: انتهى هجوم الأقلية. المس البيدق الأسود الضعيف والمربع الذي أمامه مباشرة، وهو ما يود الأبيض احتلاله.
+answer: c6 c5
+why.en: No pawn can protect c6 any more and no pawn can chase a white piece from c5. A weak pawn and the square in front of it always go together.
+why.fr: Aucun pion ne peut plus protéger c6, et aucun ne peut chasser une pièce blanche de c5. Un pion faible et la case devant lui vont toujours ensemble.
+why.ar: لا يستطيع أي بيدق بعد الآن حماية c6، ولا طرد قطعة بيضاء من c5. البيدق الضعيف والمربع الذي أمامه يسيران معًا دائمًا.
+
+[move]
+fen: 1k1r4/p1q3b1/2p4p/1PNpP1p1/Q2P4/4nr2/P6K/1R4R1 w - - 1 2
+solution: Na6+ Kc8 Nxc7
+en: White has reached the ideal set-up: knight on c5, pawn on b5, rook behind it. Black's king went to the wrong side. Finish the job.
+fr: Les Blancs ont la position rêvée : cavalier en c5, pion en b5, tour derrière. Le roi noir est allé du mauvais côté. Terminez le travail.
+ar: بلغ الأبيض الترتيب المثالي: حصان في c5 وبيدق في b5 ورخ خلفه. وذهب الملك الأسود إلى الجانب الخطأ. أنهِ المهمة.
+hint.en: The knight can give a check that also touches the queen.
+hint.fr: Le cavalier peut donner un échec qui touche aussi la dame.
+hint.ar: يستطيع الحصان أن يعطي كشًا يصيب الوزير أيضًا.
+success.en: The knight could not be chased from c5, and from there it jumped with decisive effect. In the Carlsbad, a knight on c5 is worth more than a won pawn.
+success.fr: Le cavalier ne pouvait pas être chassé de c5, et de là il a bondi de façon décisive. Dans la Carlsbad, un cavalier en c5 vaut plus qu'un pion gagné.
+success.ar: لم يكن ممكنًا طرد الحصان من c5، ومن هناك قفز قفزة حاسمة. في بنية كارلسباد حصان في c5 أثمن من بيدق مكسوب.
+
+[quiz]
+fen: r1bqrnk1/pp2bppp/2p2n2/3p2B1/1P1P4/2NBPN2/P1Q2PPP/1R3RK1 b - - 0 11
+flip: yes
+en: You have Black, and the white b-pawn is on its way. What should be the main idea of your play?
+fr: Vous avez les Noirs, et le pion b blanc est en route. Quelle doit être l'idée principale de votre jeu ?
+ar: تلعب بالأسود، وبيدق b الأبيض في طريقه إليك. ما الفكرة الرئيسية للعبك؟
+- Exchange as many pieces as possible | Échanger le plus de pièces possible | مبادلة أكبر عدد ممكن من القطع
+? The fewer pieces remain, the more a weak pawn on c6 hurts, because nothing distracts White from it. | Moins il reste de pièces, plus un pion faible en c6 fait mal : plus rien n'en détourne les Blancs. | كلما قلّت القطع زاد أذى البيدق الضعيف في c6، إذ لا يبقى ما يشغل الأبيض عنه.
++ Use e4 and the kingside while White is busy | Utiliser e4 et l'aile roi pendant que les Blancs sont occupés | استغلال e4 وجناح الملك ما دام الأبيض مشغولًا
+? Yes. White's pieces and time go to the queenside. Knights on e4 and g6, a bishop on d6 and the queen on f6 give Black real play against the king. | Oui. Pièces et temps blancs partent à l'aile dame. Des cavaliers en e4 et g6, un fou en d6 et la dame en f6 donnent aux Noirs un vrai jeu contre le roi. | نعم. تذهب قطع الأبيض ووقته إلى جناح الوزير. حصانان في e4 وg6 وفيل في d6 ووزير في f6 تعطي الأسود لعبًا حقيقيًا ضد الملك.
+- Place both rooks on a8 and b8 and wait | Placer les deux tours en a8 et b8 et attendre | وضع الرخين في a8 وb8 والانتظار
+? Waiting does not stop the pawn. The rooks would only watch the weakness appear. | Attendre n'arrête pas le pion. Les tours ne feraient que regarder naître la faiblesse. | الانتظار لا يوقف البيدق. لن يفعل الرخان سوى مشاهدة الضعف وهو ينشأ.
+
+[squares]
+fen: r1bqr1k1/3nbppp/p1p2n2/1p1p2B1/3P4/2NBPN2/PPQ2PPP/1R3RK1 w - - 0 12
+flip: yes
+en: Black can also stop the attack with a pawn on b5. The pawn on c6 becomes backward, but a black knight now dreams of one square that hides it from the c-file. Tap that square.
+fr: Les Noirs peuvent aussi arrêter l'attaque avec un pion en b5. Le pion c6 devient arriéré, mais un cavalier noir rêve d'une case qui le cache sur la colonne c. Touchez-la.
+ar: يستطيع الأسود أيضًا أن يوقف الهجوم ببيدق في b5. يصبح بيدق c6 متخلفًا، لكن حصانًا أسود يحلم بمربع يخفيه عن العمود c. المس هذا المربع.
+answer: c4
+why.en: From d7 the knight travels over b6 to c4. There it closes the c-file and presses on b2 and e3. A weakness that cannot be attacked is hardly a weakness.
+why.fr: De d7, le cavalier passe par b6 et arrive en c4. Il y ferme la colonne c et presse b2 et e3. Une faiblesse qu'on ne peut pas attaquer n'en est presque plus une.
+why.ar: من d7 يمر الحصان عبر b6 إلى c4. هناك يغلق العمود c ويضغط على b2 وe3. الضعف الذي لا يمكن مهاجمته يكاد لا يكون ضعفًا.
+
+[move]
+fen: r1b2rk1/pp2q1pp/2pb4/3p4/3PnN2/1Q2PBP1/PP1B3P/R4RK1 w - - 1 2
+solution: Nxd5 cxd5 Qxd5+ Be6 Qxe4
+en: The black pawns on c6 and d5 look solid. Check who really protects d5, and which black piece stands on the edge of a cliff.
+fr: Les pions noirs c6 et d5 ont l'air solides. Vérifiez qui protège vraiment d5, et quelle pièce noire est au bord du précipice.
+ar: يبدو البيدقان الأسودان في c6 وd5 متينين. تحقق ممن يحمي d5 حقًا، وأي قطعة سوداء تقف على حافة الهاوية.
+hint.en: The knight on e4 has only one defender.
+hint.fr: Le cavalier e4 n'a qu'un seul défenseur.
+hint.ar: ليس للحصان في e4 إلا مدافع واحد.
+success.en: The pawn on d5 also held the knight on e4. Once it is gone, the queen checks and collects the knight. The pawn chain c6 and d5 carries a lot of weight, so test it with every tactic.
+success.fr: Le pion d5 tenait aussi le cavalier e4. Une fois ce pion parti, la dame donne échec et prend le cavalier. La chaîne c6 et d5 porte beaucoup de poids : testez-la à chaque tactique.
+success.ar: كان بيدق d5 يحمي أيضًا الحصان في e4. فلما زال أعطى الوزير كشًا وأخذ الحصان. تحمل السلسلة c6 وd5 ثقلًا كبيرًا، فاختبرها بكل تكتيك.
+
+[text]
+fen: 2rq1rk1/pp2bppp/4pn2/3p4/3P1B2/2PB1N2/PP3PPP/R2Q1RK1 b - - 0 12
+arrows: g:b7b5 g:b5b4 r:c8c3
+en: The same idea exists with colours reversed. After an exchange in the Caro-Kann, White holds pawns on c3 and d4 and Black has the half-open c-file. Now it is Black who pushes the b-pawn to **b4** to weaken **c3**. // Recognise the structure, not the colour.
+fr: La même idée existe avec les couleurs inversées. Après un échange dans la Caro-Kann, les Blancs ont des pions en c3 et d4, et les Noirs la colonne c semi-ouverte. Ce sont alors les Noirs qui poussent le pion b en **b4** pour affaiblir **c3**. // Reconnaissez la structure, pas la couleur.
+ar: الفكرة نفسها موجودة بالألوان المعكوسة. بعد التبادل في دفاع كارو كان يملك الأبيض بيدقين في c3 وd4 وللأسود العمود c نصف المفتوح. عندها يدفع الأسود بيدق b إلى **b4** ليضعف **c3**. // تعرّف على البنية لا على اللون.
+
+[move]
+fen: 1r4k1/2r2pnp/4p1p1/1B1pNnq1/pP1P4/P1P5/2R1QPPP/2R3K1 b - - 1 1
+solution: Nxd4 cxd4 Qxc1+ Rxc1 Rxc1+
+en: Black has pressed on the c-file for a long time, and c3 is firmly guarded. Use the pressure in another way.
+fr: Les Noirs pressent depuis longtemps sur la colonne c, et c3 est bien gardé. Utilisez cette pression autrement.
+ar: ضغط الأسود طويلًا على العمود c، وc3 محمي جيدًا. استعمل هذا الضغط بطريقة أخرى.
+hint.en: Two white rooks stand on the c-file. Your queen and rooks look at the same file.
+hint.fr: Deux tours blanches sont sur la colonne c. Votre dame et vos tours visent la même colonne.
+hint.ar: على العمود c رخان أبيضان. وزيرك ورخاك ينظران إلى العمود نفسه.
+success.en: Once the c-pawn is lured away, both rooks fall for the queen and Black stays a piece ahead. Pressure on a weak pawn often wins somewhere else on the same file.
+success.fr: Une fois le pion c attiré ailleurs, les deux tours tombent contre la dame et il reste une pièce de plus aux Noirs. La pression sur un pion faible gagne souvent ailleurs sur la même colonne.
+success.ar: حين يُستدرج بيدق c يسقط الرخان مقابل الوزير. كثيرًا ما يكسب الضغط على بيدق ضعيف في مكان آخر من العمود نفسه.
+
+[practice]
+themes: xRayAttack pin capturingDefender
+rating: 1850
+count: 4
+en: Four positions where pressure on a file, a diagonal or a defender turns into material.
+fr: Quatre positions où la pression sur une colonne, une diagonale ou un défenseur devient du matériel.
+ar: أربع وضعيات يتحول فيها الضغط على عمود أو قطر أو مدافع إلى مكسب مادي.

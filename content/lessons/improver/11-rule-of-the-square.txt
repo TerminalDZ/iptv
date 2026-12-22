@@ -1,0 +1,89 @@
+title.en: The rule of the square
+title.fr: La règle du carré
+title.ar: قاعدة المربع
+goal.en: See at a glance whether a king can catch a passed pawn.
+goal.fr: Voir d'un coup d'œil si un roi peut rattraper un pion passé.
+goal.ar: أن ترى بلمحة هل يستطيع الملك اللحاق ببيدق حر.
+skill: endgames
+minutes: 12
+
+[text]
+fen: 8/8/7k/1P6/8/8/8/K7 w - - 0 1
+squares: b5 b6 b7 b8 c8 d8 e8 e7 e6 e5 d5 c5
+arrows: y:b5e8
+en: Do not count moves, draw a **square**. One side runs from the pawn to its promotion square, the other is just as wide. If the defending king can step into the square, it catches the pawn. Here the king on h6 is far outside.
+fr: Ne comptez pas les coups, dessinez un **carré**. Un côté va du pion à sa case de promotion, l'autre a la même longueur. Si le roi qui défend peut entrer dans le carré, il rattrape le pion. Ici, le roi en h6 en est bien loin.
+ar: لا تعدّ النقلات، بل ارسم **مربعًا**. ضلعه الأول من البيدق إلى مربع الترقية، والثاني بالطول نفسه. إذا استطاع الملك المدافع دخول المربع لحق بالبيدق. الملك هنا في h6 بعيد خارجه.
+
+[squares]
+fen: 8/8/8/2P5/8/8/8/K6k b - - 0 1
+answer: c5 c8 f5 f8
+en: White has a pawn on c5. Tap the four corners of its square, towards the kingside.
+fr: Les Blancs ont un pion en c5. Touchez les quatre coins de son carré, du côté de l'aile roi.
+ar: للأبيض بيدق في c5. المس الزوايا الأربع لمربعه من جهة جناح الملك.
+why.en: Three steps up to c8, three steps across to f5 and f8. A quick way: follow the diagonal from the pawn to the last rank, c5 to f8.
+why.fr: Trois pas jusqu'à c8, trois pas de côté jusqu'à f5 et f8. Astuce : suivez la diagonale du pion jusqu'à la dernière rangée, de c5 à f8.
+why.ar: ثلاث خطوات إلى c8 وثلاث إلى الجانب حتى f5 وf8. طريقة سريعة: اتبع القطر من البيدق إلى الصف الأخير، من c5 إلى f8.
+
+[quiz]
+fen: 8/8/8/1P4k1/8/8/8/K7 b - - 0 1
+en: The square of the pawn on b5 ends at the e-file. It is Black's turn. Does the king catch the pawn?
+fr: Le carré du pion b5 s'arrête à la colonne e. C'est aux Noirs. Le roi rattrape-t-il le pion ?
+ar: ينتهي مربع البيدق b5 عند العمود e. الدور للأسود. هل يلحق الملك بالبيدق؟
+- Yes, the king is close enough | Oui, le roi est assez près | نعم، الملك قريب بما يكفي
+? After one step the king is on the f-file, still one file outside the square. | Après un pas, le roi est sur la colonne f, encore une colonne hors du carré. | بعد خطوة واحدة يكون الملك على العمود f، أي خارج المربع بعمود واحد.
++ No, it is one step too late | Non, il lui manque un pas | لا، تنقصه خطوة واحدة
+? From f6 it cannot enter in time: the pawn moves, and its square shrinks with every step. The defender must be able to step in **on his move**. | De f6, il arrive trop tard : le pion avance et son carré rétrécit à chaque pas. Le défenseur doit pouvoir entrer **à son tour de jouer**. | من f6 لا يصل في الوقت المناسب: يتقدم البيدق ويصغر مربعه مع كل خطوة. على المدافع أن يستطيع الدخول **في دوره**.
+
+[move]
+fen: 8/6k1/7p/8/8/7K/P7/8 w - - 0 2
+solution: a4 Kf7 a5 Ke6 a6 Kd5 a7
+en: White wins this race. Careful with a pawn on its starting square: it may jump.
+fr: Les Blancs gagnent cette course. Attention au pion sur sa case de départ : il peut avancer de deux cases.
+ar: يفوز الأبيض بهذا السباق. انتبه إلى البيدق في مربعه الأول: يستطيع أن يقفز مربعين.
+hint.en: After the double step, the square reaches from a4 to e8.
+hint.fr: Après le double pas, le carré va de a4 à e8.
+hint.ar: بعد الخطوة المزدوجة يمتد المربع من a4 إلى e8.
+success.en: From g7 the black king could not enter the square in one move. A pawn on the second rank counts as if it stood on the third. A single step to a3 would have given the win away.
+success.fr: De g7, le roi noir ne pouvait pas entrer dans le carré en un coup. Un pion en deuxième rangée compte comme s'il était en troisième. Un seul pas en a3 aurait gâché le gain.
+success.ar: من g7 لم يستطع ملك الأسود دخول المربع في نقلة واحدة. البيدق في الصف الثاني يُحسب كأنه في الثالث. ولو تقدم خطوة واحدة إلى a3 لضاع الفوز.
+
+[move]
+fen: 8/8/1p6/5K2/2k5/8/6P1/8 w - - 1 2
+solution: g4 b5 g5 b4 g6 b3 g7 b2 g8=Q+
+en: Both pawns run. Count who queens first, and look at what the first queen does. White to move.
+fr: Les deux pions courent. Comptez qui fait dame le premier, et regardez ce que fait cette dame. Les Blancs jouent.
+ar: كلا البيدقين يجري. احسب من يترقى أولًا، وانظر ماذا يفعل الوزير الأول. الدور للأبيض.
+success.en: White queened first, and with check, so Black had no time to queen. In every race ask two questions: who arrives first, and does the new queen give check?
+success.fr: Les Blancs ont fait dame les premiers, et avec échec : les Noirs n'ont pas eu le temps d'en faire une. Dans toute course, deux questions : qui arrive le premier, et la nouvelle dame donne-t-elle échec ?
+success.ar: ترقى الأبيض أولًا ومع كش، فلم يجد الأسود وقتًا للترقية. في كل سباق سؤالان: من يصل أولًا؟ وهل يعطي الوزير الجديد كشًا؟
+
+[move]
+fen: 8/8/8/8/2P2ppk/8/6K1/8 w - - 0 2
+solution: c5 f3+ Kf2 Kg5 c6
+en: Black has two pawns, White has only one. Look at the distance between the black king and the c-pawn.
+fr: Les Noirs ont deux pions, les Blancs un seul. Regardez la distance entre le roi noir et le pion c.
+ar: للأسود بيدقان وللأبيض بيدق واحد. انظر إلى المسافة بين ملك الأسود والبيدق c.
+hint.en: Your king alone can hold the two pawns for a while. The c-pawn needs no help.
+hint.fr: Votre roi peut contenir seul les deux pions un moment. Le pion c n'a pas besoin d'aide.
+hint.ar: يستطيع ملكك وحده أن يوقف البيدقين لبعض الوقت. والبيدق c لا يحتاج إلى مساعدة.
+success.en: The black king stood outside the square, so the lone pawn beat two. In a race it is not the number of pawns that counts, but who can still be caught.
+success.fr: Le roi noir était hors du carré : un pion seul en a battu deux. Dans une course, ce n'est pas le nombre de pions qui compte, mais lequel peut encore être rattrapé.
+success.ar: كان ملك الأسود خارج المربع فتغلب بيدق وحيد على اثنين. في السباق لا يهم عدد البيادق، بل أيها ما زال يمكن اللحاق به.
+
+[demo]
+fen: 7K/8/k1P5/7p/8/8/8/8 w - - 0 1
+en: A famous study by Richard Réti, 1921. The white king is two moves too slow to enter the square of the h-pawn, and his own pawn seems lost. Yet White draws.
+fr: Une célèbre étude de Richard Réti, 1921. Il manque deux coups au roi blanc pour entrer dans le carré du pion h, et son propre pion semble perdu. Pourtant, les Blancs annulent.
+ar: دراسة شهيرة لريتشارد ريتي من عام 1921. تنقص ملك الأبيض نقلتان ليدخل مربع البيدق h، ويبدو بيدقه ضائعًا. ومع ذلك يتعادل الأبيض.
+> Kg7! h4 Kf6! {g:f6g5 g:f6e7} | Walking on the diagonal, the king does two things at once: it runs after the h-pawn and it comes closer to its own pawn. | En marchant sur la diagonale, le roi fait deux choses à la fois : il court après le pion h et se rapproche du sien. | بالمشي على القطر يفعل الملك شيئين معًا: يلاحق البيدق h ويقترب من بيدقه.
+> Kb6 Ke5! {g:e5f4 g:e5d6} | If Black takes on c6, [[Kf4]] steps into the square. So Black must push. | Si les Noirs prennent en c6, [[Kf4]] entre dans le carré. Les Noirs doivent donc avancer. | إذا أخذ الأسود في c6 دخلت [[Kf4]] إلى المربع. لذلك على الأسود أن يدفع بيدقه.
+> h3 Kd6 h2 c7 Kb7 Kd7 h1=Q c8=Q+ | Both sides have a queen: draw. A king that walks on a diagonal can chase two goals. | Chaque camp a une dame : nulle. Un roi qui marche en diagonale peut poursuivre deux buts. | لكل طرف وزير: تعادل. الملك الذي يمشي على القطر يستطيع ملاحقة هدفين.
+
+[practice]
+themes: advancedPawn promotion
+rating: 1100
+count: 5
+en: Pawns close to promotion, from real games. Before you calculate, ask whether anyone can still catch the pawn.
+fr: Des pions proches de la promotion, tirés de vraies parties. Avant de calculer, demandez-vous si quelqu'un peut encore rattraper le pion.
+ar: بيادق قريبة من الترقية من مباريات حقيقية. قبل أن تحسب اسأل: هل يستطيع أحد اللحاق بالبيدق بعد؟

@@ -38,8 +38,8 @@ en: The rook attacks along the first rank. The king has no safe square and nobod
 fr: La tour attaque sur la première rangée. Le roi n'a aucune case sûre et personne ne peut prendre la tour. Que reste-t-il ?
 ar: الرخ يهاجم على الصف الأول. ليس للملك مربع آمن، ولا أحد يستطيع أخذ الرخ. ماذا بقي؟
 success.en: The knight steps into the line, and the king protects it there. Blocking works against rooks, bishops and queens that attack from a distance.
-success.fr: Le cavalier s'interpose, et le roi l'y protège. Bloquer marche contre les tours, les fous et les dames qui attaquent de loin.
-success.ar: دخل الحصان في الخط، والملك يحميه هناك. سد الطريق ينفع ضد الرخ والفيل والوزير حين يهاجمون من بعيد.
+success.fr: Le cavalier s'interpose, et le roi l'y protège. Bloquer fonctionne contre les tours, les fous et les dames qui attaquent de loin.
+success.ar: دخل الحصان في الخط، والملك يحميه هناك. سد الطريق ينفع ضد الرخ والفيل والوزير حين يأتي الهجوم من بعيد.
 
 [quiz]
 fen: 6k1/8/8/8/8/R4n2/8/6K1 w - - 0 1

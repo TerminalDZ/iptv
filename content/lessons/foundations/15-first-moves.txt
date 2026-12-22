@@ -1,0 +1,91 @@
+title.en: The first moves
+title.fr: Les premiers coups
+title.ar: النقلات الأولى
+goal.en: Start every game with a plan: centre, development, early castling.
+goal.fr: Commencer chaque partie avec un plan : centre, développement, roque rapide.
+goal.ar: أن تبدأ كل مباراة بخطة: المركز وإخراج القطع والتبييت المبكر.
+skill: openings
+minutes: 8
+
+[squares]
+fen: start
+answer: d4 e4 d5 e5
+en: Every opening is about the centre. Tap the four squares in the exact middle of the board.
+fr: Toute ouverture tourne autour du centre. Touchez les quatre cases au milieu exact de l'échiquier.
+ar: كل افتتاح يدور حول المركز. المس المربعات الأربعة في منتصف الرقعة تمامًا.
+why.en: From d4, e4, d5 and e5 pieces reach both sides of the board quickly. Whoever controls them has more freedom.
+why.fr: De d4, e4, d5 et e5, les pièces rejoignent vite les deux côtés de l'échiquier. Qui les contrôle a plus de liberté.
+why.ar: من d4 وe4 وd5 وe5 تصل القطع بسرعة إلى جانبي الرقعة. ومن يسيطر عليها يملك حرية أكبر.
+
+[quiz]
+fen: start
+arrows: g:e2e4 y:h2h4 r:f2f3
+en: Which first move helps White most?
+fr: Quel premier coup aide le plus les Blancs ?
+ar: أي نقلة أولى تفيد الأبيض أكثر؟
++ The move [[e4]] | Le coup [[e4]] | النقلة [[e4]]
+? The pawn takes a place in the centre and opens the way for the bishop and the queen. The d-pawn does a similar job. | Le pion prend place au centre et ouvre la voie au fou et à la dame. Le pion d fait un travail semblable. | يأخذ البيدق مكانًا في المركز ويفتح الطريق للفيل والوزير. وبيدق العمود d يؤدي عملًا مشابهًا.
+- The move [[h4]] | Le coup [[h4]] | النقلة [[h4]]
+? A pawn at the edge does nothing for the centre and helps no piece except the rook in the corner. | Un pion au bord n'apporte rien au centre et n'aide aucune pièce, sauf la tour du coin. | بيدق الحافة لا يفيد المركز ولا يساعد أي قطعة سوى الرخ في الزاوية.
+- The move [[f3]] | Le coup [[f3]] | النقلة [[f3]]
+? It weakens the king and takes away the knight's best square. | Il affaiblit le roi et prend la meilleure case du cavalier. | تضعف الملك وتأخذ من الحصان أفضل مربع له.
+
+[text]
+fen: r1bq1rk1/ppp2ppp/2np1n2/2b1p3/2B1P3/2NP1N2/PPP2PPP/R1BQ1RK1 w - - 2 7
+squares: e4 f3 c4 g1
+en: This is what a good start looks like. **One**: a pawn in the centre. **Two**: knights and bishops come out, each piece once. **Three**: the king castles. Both players have done it here, and only now does the real fight begin.
+fr: Voici à quoi ressemble un bon début. **Un** : un pion au centre. **Deux** : cavaliers et fous sortent, chaque pièce une seule fois. **Trois** : le roi roque. Ici, les deux joueurs l'ont fait, et le vrai combat ne commence que maintenant.
+ar: هكذا تبدو البداية الجيدة. **أولًا**: بيدق في المركز. **ثانيًا**: تخرج الأحصنة والأفيال، كل قطعة مرة واحدة. **ثالثًا**: يبيّت الملك. فعل اللاعبان ذلك هنا، والآن فقط تبدأ المعركة الحقيقية.
+
+[move]
+fen: start
+solution: e4 e5 Nf3 Nc6 Bc4 Bc5 d3 Nf6 O-O
+told: yes
+en: Now you. King's pawn two squares to e4, knight to f3, bishop to c4, pawn to d3, then castle.
+fr: À vous. Le pion du roi de deux cases en e4, cavalier en f3, fou en c4, pion en d3, puis roquez.
+ar: دورك الآن. بيدق الملك مربعين إلى e4، الحصان إلى f3، الفيل إلى c4، البيدق إلى d3، ثم بيّت.
+success.en: Five moves, and your king is already safe. This is the Italian Game, more than four hundred years old and still played by masters.
+success.fr: Cinq coups, et votre roi est déjà à l'abri. C'est la partie italienne, vieille de plus de quatre cents ans et toujours jouée par les maîtres.
+success.ar: خمس نقلات وملكك في أمان. هذا هو الافتتاح الإيطالي، عمره أكثر من أربعمئة سنة وما زال الأساتذة يلعبونه.
+
+[squares]
+fen: rnbqkbnr/pp1ppppp/8/8/3QP3/8/PPP2PPP/RNB1KBNR b KQkq - 0 3
+flip: yes
+answer: c6
+en: You have Black. White's queen came to the centre very early. Which square lets a knight come out and attack her at the same time? Tap it.
+fr: Vous avez les Noirs. La dame blanche est venue très tôt au centre. Quelle case permet à un cavalier de sortir et de l'attaquer en même temps ? Touchez-la.
+ar: أنت تلعب بالأسود. جاء الوزير الأبيض إلى المركز مبكرًا جدًا. أي مربع يخرج إليه حصان ويهاجمه في الوقت نفسه؟ المسه.
+why.en: From c6 the knight attacks the queen. She must move again, and Black has gained a move. This is why the queen waits a little.
+why.fr: De c6, le cavalier attaque la dame. Elle doit rejouer, et les Noirs ont gagné un coup. Voilà pourquoi la dame attend un peu.
+why.ar: من c6 يهاجم الحصان الوزير، فيضطر إلى التحرك مرة أخرى ويكسب الأسود نقلة. لهذا ينتظر الوزير قليلًا.
+
+[quiz]
+fen: rnbqkbnr/1pppppp1/8/8/p1B1P2p/5N2/PPPP1PPP/RNBQ1RK1 w kq - 0 5
+en: Both players have made four moves. What did Black forget?
+fr: Chaque joueur a joué quatre coups. Qu'est-ce que les Noirs ont oublié ?
+ar: لعب كل طرف أربع نقلات. ماذا نسي الأسود؟
++ The centre and the pieces | Le centre et les pièces | المركز والقطع
+? Four moves with the edge pawns, and not one piece is out. White has a centre pawn, a knight, a bishop and a safe king. | Quatre coups avec les pions du bord, et pas une pièce sortie. Les Blancs ont un pion au centre, un cavalier, un fou et un roi à l'abri. | أربع نقلات ببيادق الحافة ولم تخرج قطعة واحدة. أما الأبيض فله بيدق في المركز وحصان وفيل وملك آمن.
+- To bring out the queen | De sortir la dame | إخراج الوزير
+? She would only be chased around. Knights and bishops come first. | Elle ne ferait que se faire chasser. Cavaliers et fous d'abord. | سيُطارَد فحسب. الأحصنة والأفيال أولًا.
+- Nothing, the pawns attack on both sides | Rien, les pions attaquent des deux côtés | لا شيء، فالبيادق تهاجم من الجانبين
+? Two lonely pawns attack nothing without pieces behind them. | Deux pions tout seuls n'attaquent rien sans pièces derrière eux. | بيدقان وحيدان لا يهاجمان شيئًا من دون قطع خلفهما.
+
+[move]
+fen: rn2kbnr/pp3ppp/2p1q3/8/8/2NP1N2/PPP2PPP/R1BQ1RK1 w kq - 0 9
+solution: Re1
+en: You have castled. Black has moved the queen around and left the king in the middle. One quiet move wins the queen.
+fr: Vous avez roqué. Les Noirs ont promené leur dame et laissé leur roi au centre. Un coup tranquille gagne la dame.
+ar: ملكك في أمان بعد التبييت. أما الأسود فتجوّل بوزيره وترك ملكه في الوسط. نقلة هادئة واحدة تكسب الوزير.
+hint.en: The queen on e6 and the king on e8 stand on the same open file.
+hint.fr: La dame e6 et le roi e8 sont sur la même colonne ouverte.
+hint.ar: الوزير في e6 والملك في e8 على العمود المفتوح نفسه.
+success.en: The queen may not leave the e-file, because the king stands behind her. At best Black gets a rook for her. A king in the centre invites such accidents, so castle early.
+success.fr: La dame ne peut pas quitter la colonne e, car le roi est derrière elle. Au mieux, les Noirs obtiennent une tour en échange. Un roi au centre attire ces accidents : roquez tôt.
+success.ar: لا يجوز للوزير أن يغادر العمود e لأن الملك خلفه، وأفضل ما يناله الأسود مقابله رخ. الملك في الوسط يجلب مثل هذه الحوادث، فبيّت مبكرًا.
+
+[text]
+fen: r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4
+en: Keep three questions for your first ten moves. Do I have a pawn in the centre? Which knight or bishop is still at home? Can I castle now? If you answer them in every game, you will reach a good position without learning anything by heart.
+fr: Gardez trois questions pour vos dix premiers coups. Ai-je un pion au centre ? Quel cavalier ou quel fou est encore à la maison ? Puis-je roquer maintenant ? Avec elles, vous obtiendrez de bonnes positions sans rien apprendre par cœur.
+ar: احتفظ بثلاثة أسئلة لنقلاتك العشر الأولى. هل لي بيدق في المركز؟ أي حصان أو فيل ما زال في مكانه؟ هل يمكنني التبييت الآن؟ إذا أجبت عنها في كل مباراة وصلت إلى وضعية جيدة دون أن تحفظ شيئًا.

@@ -42,7 +42,7 @@ fr: Cette dame est gênée par ses propres pions. Touchez toutes les cases où e
 ar: هذا الوزير تضيّق عليه بيادقه. المس كل المربعات التي ما زال يستطيع الذهاب إليها، بما فيها الأخذ.
 why.en: Eight squares are left. The best road is the long diagonal, where she can even take the pawn on d5.
 why.fr: Il reste huit cases. La meilleure route est la grande diagonale, où elle peut même prendre le pion d5.
-why.ar: بقيت ثمانية مربعات. وأفضل طريق هو القطر الطويل، ففيه يمكنه حتى أخذ البيدق في d5.
+why.ar: بقيت ثمانية مربعات. وأفضل طريق هو القطر الطويل، فعليه يستطيع حتى أن يأخذ البيدق في d5.
 
 [collect]
 fen: 8/8/8/3P4/8/2P5/PP6/Q7 w - - 0 1

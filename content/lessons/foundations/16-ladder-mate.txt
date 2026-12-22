@@ -1,0 +1,78 @@
+title.en: The ladder mate
+title.fr: Le mat de l'escalier
+title.ar: مات السلّم
+goal.en: Mate a lone king with two rooks, step by step, in any position.
+goal.fr: Mater un roi seul avec deux tours, marche par marche, dans toute position.
+goal.ar: أن تميت ملكًا وحيدًا برخين، درجة بعد درجة، في أي وضعية.
+skill: checkmates
+minutes: 8
+
+[text]
+fen: 8/8/8/4k3/R7/8/8/6K1 b - - 0 1
+arrows: r:a4h4
+en: A rook controls a whole rank, like a wall across the board. The black king cannot cross the fourth rank. With one rook as the wall, the other can push the king back, one rank at a time.
+fr: Une tour contrôle toute une rangée, comme un mur en travers de l'échiquier. Le roi noir ne peut pas franchir la quatrième rangée. Une tour fait le mur, l'autre repousse le roi, une rangée à la fois.
+ar: يسيطر الرخ على صف كامل كأنه جدار يقطع الرقعة. لا يستطيع الملك الأسود أن يعبر الصف الرابع. رخ يكون الجدار، والآخر يدفع الملك إلى الخلف، صفًا بعد صف.
+
+[squares]
+fen: 8/8/8/5k2/1R6/8/8/6K1 b - - 0 1
+answer: e5 g5 e6 f6 g6
+en: Black to move. Tap every square the black king can go to.
+fr: Aux Noirs de jouer. Touchez toutes les cases où le roi noir peut aller.
+ar: الدور للأسود. المس كل المربعات التي يمكن للملك الأسود أن يذهب إليها.
+why.en: The squares e4, f4 and g4 belong to the rook. The king can only go sideways or back.
+why.fr: Les cases e4, f4 et g4 appartiennent à la tour. Le roi ne peut aller que sur le côté ou en arrière.
+why.ar: المربعات e4 وf4 وg4 تحت سيطرة الرخ. فلا يستطيع الملك إلا أن يتحرك جانبًا أو إلى الخلف.
+
+[demo]
+fen: 8/8/8/4k3/R7/1R6/8/6K1 w - - 0 1
+en: Two rooks on neighbouring files climb like feet on a ladder. One holds the wall, the other gives check.
+fr: Deux tours sur des colonnes voisines montent comme deux pieds dans un escalier. L'une tient le mur, l'autre donne échec.
+ar: رخان على عمودين متجاورين يصعدان كقدمين على سلّم. أحدهما يحفظ الجدار والآخر يعطي الكش.
+> Rb5+ Ke6 | Check on the fifth rank. The fourth is closed, so the king must go back. | Échec sur la cinquième rangée. La quatrième est fermée : le roi doit reculer. | كش على الصف الخامس. والصف الرابع مغلق، فعلى الملك أن يتراجع.
+> Ra6+ Kf7 | The other rook steps over the first one. Now the fifth rank is the wall. | L'autre tour passe par-dessus la première. La cinquième rangée devient le mur. | الرخ الآخر يتخطى الأول. والجدار الآن هو الصف الخامس.
+> Rb7+ Kg8 | The next step, the same idea. | Marche suivante, même idée. | الدرجة التالية والفكرة نفسها.
+> Ra8# | The last rank. The seventh is closed and there is nothing behind the king. The white king did not have to help. | La dernière rangée. La septième est fermée et il n'y a plus rien derrière le roi. Le roi blanc n'a pas eu besoin d'aider. | الصف الأخير. السابع مغلق ولا شيء خلف الملك. ولم يحتج الأمر إلى مساعدة الملك الأبيض.
+
+[move]
+fen: 3k4/7R/8/8/8/8/8/K5R1 w - - 0 1
+solution: Rg8#
+en: The wall is standing. Give the last check.
+fr: Le mur est en place. Donnez le dernier échec.
+ar: الجدار قائم. أعطِ الكش الأخير.
+success.en: One rook closes the seventh rank, the other mates on the eighth.
+success.fr: Une tour ferme la septième rangée, l'autre mate sur la huitième.
+success.ar: رخ يغلق الصف السابع، والآخر يعطي المات على الصف الثامن.
+
+[move]
+fen: 8/8/8/6k1/8/8/K3R3/5R2 w - - 0 1
+solution: Rg2+ Kh5 Rh1#
+en: The ladder can also lie on its side. Drive the king to the h-file and mate in two moves.
+fr: L'escalier marche aussi de côté. Poussez le roi vers la colonne h et matez en deux coups.
+ar: يمكن للسلّم أن يكون أفقيًا أيضًا. ادفع الملك إلى العمود h وأعطِ المات في نقلتين.
+hint.en: The rook on f1 is the wall. It must stay where it is for one more move.
+hint.fr: La tour f1 est le mur. Elle doit rester en place encore un coup.
+hint.ar: الرخ في f1 هو الجدار، وعليه أن يبقى مكانه نقلة أخرى.
+success.en: The wall moved from the f-file to the g-file, then came the mate on the h-file. Any edge of the board will do.
+success.fr: Le mur est passé de la colonne f à la colonne g, puis le mat est venu sur la colonne h. N'importe quel bord convient.
+success.ar: انتقل الجدار من العمود f إلى العمود g، ثم جاء المات على العمود h. أي حافة من حواف الرقعة تصلح.
+
+[quiz]
+fen: 8/8/1k6/R7/2R5/8/8/6K1 w - - 0 1
+arrows: r:b6a5
+en: The king has come close and attacks the rook on a5. What is the calm answer?
+fr: Le roi s'est approché et attaque la tour a5. Quelle est la réponse calme ?
+ar: اقترب الملك ويهاجم الرخ في a5. ما الرد الهادئ؟
++ The move [[Rh5]] | Le coup [[Rh5]] | النقلة [[Rh5]]
+? The rook slides far away along the same rank. The wall stays, the king is left with nothing to attack, and the ladder goes on. | La tour glisse loin sur la même rangée. Le mur reste, le roi n'a plus rien à attaquer et l'escalier continue. | ينزلق الرخ بعيدًا على الصف نفسه. يبقى الجدار ولا يجد الملك ما يهاجمه، ويستمر السلّم.
+- The move [[Rc6+]] | Le coup [[Rc6+]] | النقلة [[Rc6+]]
+? The king simply takes this rook. It stands next to him without protection. | Le roi prend tout simplement cette tour, posée à côté de lui sans protection. | يأخذ الملك هذا الرخ ببساطة، فهو بجواره بلا حماية.
+- The move [[Rb5+]] | Le coup [[Rb5+]] | النقلة [[Rb5+]]
+? The king takes on b5. Rooks fight a king from a distance. | Le roi prend en b5. Une tour combat le roi de loin. | يأخذ الملك في b5. الرخ يقاتل الملك من بعيد.
+
+[play]
+fen: 8/8/8/3k4/8/8/8/R3K2R w - - 0 1
+goal: mate
+en: Now alone. First build the wall, then climb the ladder. If the king comes near a rook, slide it to the far side along the same line.
+fr: À vous maintenant, sans aide. Construisez d'abord le mur, puis montez l'escalier. Si le roi s'approche d'une tour, faites-la glisser au loin sur la même ligne.
+ar: الآن وحدك. ابنِ الجدار أولًا ثم اصعد السلّم. وإذا اقترب الملك من رخ فأبعده على الخط نفسه إلى الجهة الأخرى.

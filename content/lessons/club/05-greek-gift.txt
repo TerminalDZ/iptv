@@ -1,0 +1,96 @@
+title.en: The Greek gift
+title.fr: Le cadeau grec
+title.ar: الهدية اليونانية
+goal.en: Sacrifice the bishop on h7 when it works, and know when to leave it at home.
+goal.fr: Sacrifier le fou en h7 quand cela marche, et savoir quand s'en abstenir.
+goal.ar: أن تضحي بالفيل في h7 حين تنجح التضحية وأن تعرف متى تمتنع عنها.
+skill: tactics
+minutes: 16
+
+[demo]
+fen: rnbq1rk1/pppn1ppp/4p3/3pP3/1b1P4/2NB1N2/PPP2PPP/R1BQK2R w KQ - 0 7
+en: No black piece guards **h7** and the pawn on **e5** has driven the knight from f6. White gives a bishop to pull the king out.
+fr: Aucune pièce noire ne garde **h7**, et le pion **e5** a chassé le cavalier de f6. Les Blancs donnent un fou pour attirer le roi dehors.
+ar: لا تحرس **h7** أي قطعة سوداء، وبيدق **e5** طرد الحصان من f6. يعطي الأبيض فيلًا ليستدرج الملك إلى الخارج.
+> Bxh7+ Kxh7 Ng5+ {g:d1h5 g:g5f7} | Bishop, knight, queen: always in this order. The queen is ready to jump to **h5**. | Fou, cavalier, dame : toujours dans cet ordre. La dame est prête à bondir en **h5**. | الفيل ثم الحصان ثم الوزير: دائمًا بهذا الترتيب. الوزير جاهز للقفز إلى **h5**.
+> Kg8 Qh5 {r:h5h7} | Mate on **h7** is threatened. Black's best is now [[Qxg5]], giving the queen for two pieces. Watch what happens if he tries to run. | Le mat en **h7** menace. Le mieux pour les Noirs est maintenant [[Qxg5]], la dame contre deux pièces. Voyez ce qui arrive s'ils essaient de fuir. | المات في **h7** مهدد. أفضل ما لدى الأسود الآن [[Qxg5]]، أي الوزير مقابل قطعتين. انظر ماذا يحدث إن حاول الهرب.
+> Re8 Qxf7+ Kh8 Qh5+ | First the pawn on **f7**, then back to h5. This small detour takes an important square from the king. | D'abord le pion **f7**, puis retour en h5. Ce petit détour prive le roi d'une case importante. | بيدق **f7** أولًا ثم العودة إلى h5. هذا الالتفاف الصغير يحرم الملك من مربع مهم.
+> Kg8 Qh7+ Kf8 Qh8+ Ke7 Qxg7# | Mate. Learn this line by heart, it comes back all your life. | Mat. Apprenez cette suite par cœur, vous la retrouverez toute votre vie. | مات. احفظ هذا التسلسل عن ظهر قلب، فسيعود إليك طوال حياتك.
+
+[squares]
+fen: rnbq1rk1/ppp2ppp/5n2/3p4/1b1P4/2NB1N2/PPP2PPP/R1BQK2R w KQ - 0 7
+answer: f6
+en: The same picture, but here the sacrifice on h7 only loses a bishop. Tap the black piece that spoils it.
+fr: La même image, mais ici le sacrifice en h7 ne fait que perdre un fou. Touchez la pièce noire qui gâche tout.
+ar: الصورة نفسها، لكن التضحية في h7 هنا تخسر فيلًا لا أكثر. المس القطعة السوداء التي تفسدها.
+why.en: The knight on f6 takes on h7 and nothing is left of the attack. That is why the white pawn on e5 matters so much: it keeps the knight away.
+why.fr: Le cavalier f6 prend en h7 et il ne reste rien de l'attaque. Voilà pourquoi le pion blanc e5 compte tant : il tient le cavalier à l'écart.
+why.ar: الحصان في f6 يأخذ في h7 فلا يبقى من الهجوم شيء. لهذا يهم البيدق الأبيض في e5 كثيرًا: إنه يبقي الحصان بعيدًا.
+
+[quiz]
+fen: r1bq1rk1/ppp2ppp/1nn5/3pP3/1b1P4/2NB1N2/PPP2PPP/R1BQK2R w KQ - 0 8
+en: Now there is no knight on f6. White calculates [[Bxh7+]] [[Kxh7]] [[Ng5+]] [[Kg8]] [[Qh5]]. What should he see?
+fr: Cette fois, pas de cavalier en f6. Les Blancs calculent [[Bxh7+]] [[Kxh7]] [[Ng5+]] [[Kg8]] [[Qh5]]. Que doivent-ils voir ?
+ar: لا حصان في f6 هذه المرة. يحسب الأبيض [[Bxh7+]] [[Kxh7]] [[Ng5+]] [[Kg8]] [[Qh5]]. ماذا يجب أن يرى؟
+- Mate cannot be stopped | Le mat est imparable | لا يمكن إيقاف المات
+? Count the black pieces that can reach the diagonal from b1 to h7 in one move. | Comptez les pièces noires qui atteignent la diagonale b1 h7 en un coup. | عدّ القطع السوداء التي تصل إلى القطر بين b1 وh7 في نقلة واحدة.
++ The defence [[Bf5]] guards h7 | La défense [[Bf5]] garde h7 | الدفاع [[Bf5]] يحرس h7
+? There is no pawn on e6 to shut the bishop in. It covers h7 in time and White is just a piece down. Better to castle and play on. | Aucun pion en e6 n'enferme le fou. Il couvre h7 à temps et les Blancs ont simplement une pièce de moins. Mieux vaut roquer et continuer. | لا بيدق في e6 يحبس الفيل، فيغطي h7 في الوقت المناسب ويبقى الأبيض متأخرًا بقطعة. الأفضل أن يبيّت ويواصل اللعب.
+- Black must give his queen | Les Noirs doivent donner la dame | على الأسود أن يعطي وزيره
+? Only if nothing else protects h7. Here a minor piece does the job. | Seulement si rien d'autre ne protège h7. Ici, une pièce légère s'en charge. | فقط إن لم يحمِ h7 شيء آخر. هنا تقوم قطعة خفيفة بالمهمة.
+
+[text]
+fen: rnbq1rk1/pppn1ppp/4p3/3pP3/1b1P4/2NB1N2/PPP2PPP/R1BQK2R w KQ - 0 7
+arrows: g:d3h7 g:f3g5 g:d1h5 b:c1g5
+squares: e5 h7
+en: Before you give the bishop, check three things. **One**: can the knight reach g5 with check and stay there? **Two**: is the way of the queen to h5 or g4 free? **Three**: can Black still guard h7 in time, with a knight on f6 or f8 or with a piece on the diagonal from b1? Yes, yes, no: then calculate.
+fr: Avant de donner le fou, vérifiez trois choses. **Un** : le cavalier va-t-il en g5 avec échec et peut-il y rester ? **Deux** : la dame a-t-elle la voie libre vers h5 ou g4 ? **Trois** : les Noirs peuvent-ils encore garder h7 à temps, par un cavalier en f6 ou f8 ou par une pièce sur la diagonale de b1 ? Oui, oui, non : alors calculez.
+ar: قبل أن تعطي الفيل تحقق من ثلاثة أمور. **الأول**: هل يصل الحصان إلى g5 مع كش ويبقى هناك؟ **الثاني**: هل طريق الوزير إلى h5 أو g4 مفتوح؟ **الثالث**: هل ما زال الأسود قادرًا على حراسة h7 في الوقت المناسب، بحصان في f6 أو f8 أو بقطعة على القطر الآتي من b1؟ نعم، نعم، لا: عندها احسب.
+
+[move]
+fen: rnbq1rk1/pp3ppp/4p3/2b5/3pB3/5N2/PPP3PP/R1BQ1R1K w - - 1 2
+solution: Bxh7+ Kxh7 Ng5+ Kg8 Qh5
+en: From a real game. Go through the three questions, then play the attack up to the threat of mate.
+fr: Tiré d'une vraie partie. Posez les trois questions, puis jouez l'attaque jusqu'à la menace de mat.
+ar: من مباراة حقيقية. اطرح الأسئلة الثلاثة ثم العب الهجوم حتى التهديد بالمات.
+success.en: The bishop on c1 protects g5, the queen had a free road, and e6 locks in the bishop on c8. Black must give his queen to survive.
+success.fr: Le fou c1 protège g5, la dame avait la voie libre et le pion e6 enferme le fou c8. Les Noirs doivent donner la dame pour survivre.
+success.ar: الفيل في c1 يحمي g5، وطريق الوزير كان مفتوحًا، وبيدق e6 يحبس الفيل في c8. على الأسود أن يعطي وزيره لينجو.
+
+[move]
+fen: rnbq1r2/pppn1pp1/4p1k1/3pP1N1/1b1P4/2N5/PPP2PPP/R1BQK2R w KQ - 2 9
+solution: h4
+en: Black refuses to go back and hides his king on g6. Chasing it with the queen is tempting. What is stronger?
+fr: Les Noirs refusent de reculer et cachent leur roi en g6. Le poursuivre avec la dame est tentant. Qu'y a-t-il de plus fort ?
+ar: يرفض الأسود التراجع ويخبئ ملكه في g6. مطاردته بالوزير مغرية. ما الأقوى منها؟
+hint.en: Protect the knight and prepare a check with a pawn.
+hint.fr: Protégez le cavalier et préparez un échec de pion.
+hint.ar: احمِ الحصان وحضّر كشًا ببيدق.
+success.en: The threat is [[h5+]], and on [[Kh6]] a knight move uncovers the bishop on c1 and hits the queen on d8. The rook on h1 joins without moving.
+success.fr: La menace est [[h5+]], et sur [[Kh6]] un départ du cavalier démasque le fou c1 et touche la dame d8. La tour h1 participe sans bouger.
+success.ar: التهديد هو [[h5+]]، وبعد [[Kh6]] يكشف ابتعاد الحصان عن الفيل في c1 ويصيب الوزير في d8. ويشارك الرخ في h1 دون أن يتحرك.
+
+[move]
+fen: r3r1k1/pp3qpp/2p1Np2/4b3/4B3/1Q6/P1PP1PPP/4R1K1 w - - 1 2
+solution: Bxh7+ Kxh7 Ng5+ fxg5 Qxf7
+en: The same first moves can serve another purpose. What stands on the diagonal of the white queen?
+fr: Les mêmes premiers coups peuvent servir un autre but. Qu'y a-t-il sur la diagonale de la dame blanche ?
+ar: النقلات الأولى نفسها قد تخدم هدفًا آخر. ماذا يقف على قطر الوزير الأبيض؟
+success.en: The knight check uncovers the queen on b3, and the black queen on f7 is lost. A sacrifice on h7 does not always aim at mate.
+success.fr: L'échec du cavalier démasque la dame b3, et la dame noire f7 est perdue. Un sacrifice en h7 ne vise pas toujours le mat.
+success.ar: كش الحصان يكشف الوزير في b3 فيضيع الوزير الأسود في f7. التضحية في h7 لا تهدف دائمًا إلى المات.
+
+[play]
+fen: rnbq1r2/pppn1pp1/4p2k/3pP1N1/1b1P4/2N5/PPP2PPP/R1BQK2R w KQ - 2 9
+goal: win
+en: This time the king has walked to h6, in line with your bishop on c1. Choose your way: win the queen with a knight move or hunt the king. Then win the game.
+fr: Cette fois, le roi est allé en h6, face à votre fou c1. À vous de choisir : gagnez la dame par un coup de cavalier ou chassez le roi. Puis gagnez la partie.
+ar: هذه المرة ذهب الملك إلى h6 على خط فيلك في c1. اختر طريقك: اكسب الوزير بنقلة حصان أو طارد الملك، ثم اربح المباراة.
+
+[practice]
+themes: kingsideAttack
+rating: 1550
+count: 5
+en: Five attacks on the castled king. Not every one of them starts on h7.
+fr: Cinq attaques contre le roi roqué. Toutes ne commencent pas en h7.
+ar: خمس هجمات على الملك المبيّت. لا تبدأ كلها في h7.

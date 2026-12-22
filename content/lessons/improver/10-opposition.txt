@@ -1,0 +1,115 @@
+title.en: The opposition
+title.fr: L'opposition
+title.ar: التقابل
+goal.en: Win or draw king and pawn against king by knowing who has the opposition.
+goal.fr: Gagner ou annuler la finale roi et pion contre roi en sachant qui a l'opposition.
+goal.ar: أن تفوز أو تتعادل في نهاية ملك وبيدق ضد ملك بمعرفة صاحب التقابل.
+skill: endgames
+minutes: 15
+
+[demo]
+fen: 8/4k3/8/4K3/4P3/8/8/8 b - - 0 1
+arrows: y:e5e7
+squares: e6
+en: The kings face each other with one square between them. This is the **opposition**. The side that has to move must step aside. Here it is Black's turn.
+fr: Les rois se font face avec une case entre eux. C'est l'**opposition**. Le camp qui doit jouer est obligé de céder le passage. Ici, c'est aux Noirs.
+ar: الملكان متواجهان وبينهما مربع واحد. هذا هو **التقابل**. من عليه الدور يضطر إلى التنحي. وهنا الدور للأسود.
+> Kd7 Kf6 | Black goes one way, so White goes forward on the other side. The king always walks **ahead** of his pawn. | Les Noirs vont d'un côté, les Blancs avancent de l'autre. Le roi marche toujours **devant** son pion. | يتنحى الأسود إلى جهة فيتقدم الأبيض من الجهة الأخرى. الملك يمشي دائمًا **أمام** بيدقه.
+> Ke8 Ke6 | The opposition again, one rank further up. | De nouveau l'opposition, une rangée plus haut. | التقابل من جديد، وقد تقدمنا صفًا.
+> Kd8 Kf7 Kd7 e5 | Now the king guards e6, e7 and e8. Only here does the pawn begin to run. | Le roi garde maintenant e6, e7 et e8. C'est seulement là que le pion se met en route. | يحرس الملك الآن e6 وe7 وe8. هنا فقط يبدأ البيدق بالسير.
+> Kd8 e6 Kc7 e7 {g:e7e8} | Nobody can stop the promotion. King first, pawn later: that is the whole secret. | Plus personne ne peut empêcher la promotion. Le roi d'abord, le pion ensuite : voilà tout le secret. | لا أحد يستطيع منع الترقية. الملك أولًا والبيدق بعده: هذا هو السر كله.
+
+[quiz]
+fen: 8/4k3/8/4K3/4P3/8/8/8 w - - 0 1
+en: The same position, but now it is **White's** turn. What is the result with good play?
+fr: La même position, mais c'est aux **Blancs** de jouer. Quel est le résultat si tout le monde joue bien ?
+ar: الوضعية نفسها، لكن الدور الآن **للأبيض**. ما النتيجة إذا أحسن الطرفان اللعب؟
+- White still wins | Les Blancs gagnent quand même | يفوز الأبيض رغم ذلك
+? White must step aside, for example to d5, and Black answers [[Kd7]] and faces him again. | Les Blancs doivent s'écarter, par exemple en d5, et les Noirs répondent [[Kd7]] en se remettant en face. | على الأبيض أن يتنحى، إلى d5 مثلًا، فيرد الأسود بـ[[Kd7]] ويقف في وجهه من جديد.
++ A draw | La partie est nulle | تعادل
+? Black has the opposition and keeps it. One and the same position can be won or drawn: ask **whose turn** it is. | Les Noirs ont l'opposition et la gardent. La même position peut être gagnée ou nulle : demandez-vous **à qui est le trait**. | للأسود التقابل وهو يحتفظ به. قد تكون الوضعية نفسها فوزًا أو تعادلًا: اسأل **لمن الدور**.
+- Black wins | Les Noirs gagnent | يفوز الأسود
+? Black has no pawn, so a draw is the most he can hope for. | Les Noirs n'ont pas de pion : la nulle est leur meilleur espoir. | ليس للأسود بيدق، فالتعادل أقصى ما يأمل فيه.
+
+[squares]
+fen: 8/8/8/8/4P3/8/8/8 w - - 0 1
+answer: d6 e6 f6
+en: A pawn on e4 has three **key squares**. If White's king reaches one of them, White wins, whoever is to move. They lie two ranks ahead of the pawn, side by side. Tap them.
+fr: Un pion en e4 a trois **cases clés**. Si le roi blanc en atteint une, les Blancs gagnent, quel que soit le trait. Elles sont côte à côte, deux rangées devant le pion. Touchez-les.
+ar: للبيدق في e4 ثلاثة **مربعات مفتاحية**. إذا بلغ ملك الأبيض أحدها فاز الأبيض أيًا كان صاحب الدور. تقع متجاورة على بعد صفين أمام البيدق. المسها.
+why.en: Your aim is a square, not a check. The opposition is only the tool that lets your king get to a key square, or keeps the enemy king from it.
+why.fr: Votre but est une case, pas un échec. L'opposition n'est que l'outil qui amène votre roi sur une case clé, ou qui en écarte le roi adverse.
+why.ar: هدفك مربع لا كش. التقابل مجرد أداة توصل ملكك إلى مربع مفتاحي، أو تمنع ملك الخصم من بلوغه.
+
+[move]
+fen: 8/8/8/3k4/8/8/3PK3/8 w - - 0 1
+solution: Kd3
+en: Only one move wins here. Everything else is a draw.
+fr: Un seul coup gagne ici. Tous les autres mènent à la nulle.
+ar: نقلة واحدة فقط تفوز هنا. كل ما عداها تعادل.
+hint.en: Put your king in front of the pawn, with one square between the two kings.
+hint.fr: Placez votre roi devant le pion, avec une case entre les deux rois.
+hint.ar: ضع ملكك أمام البيدق وبين الملكين مربع واحد.
+success.en: The kings face each other on the d-file and Black is to move, so he has to let you pass to c4 or e4. Moving the pawn first would have thrown the win away.
+success.fr: Les rois se font face sur la colonne d et c'est aux Noirs : ils doivent vous laisser passer en c4 ou en e4. Avancer d'abord le pion aurait gâché le gain.
+success.ar: الملكان متقابلان على العمود d والدور للأسود، فعليه أن يفسح لك الطريق إلى c4 أو e4. ولو حركت البيدق أولًا لضاع الفوز.
+
+[move]
+fen: 8/4k3/4P3/4K3/8/8/8/8 b - - 0 1
+solution: Ke8
+en: Now you defend with Black and must go back. One square holds the draw, two lose.
+fr: Vous défendez avec les Noirs et devez reculer. Une case tient la nulle, les deux autres perdent.
+ar: أنت الآن تدافع بالأسود وعليك التراجع. مربع واحد يحفظ التعادل واثنان يخسران.
+hint.en: White's king will go to d6 or f6. Where must you stand to be able to face him then?
+hint.fr: Le roi blanc ira en d6 ou en f6. Où devez-vous être pour pouvoir alors lui faire face ?
+hint.ar: سيذهب ملك الأبيض إلى d6 أو f6. أين يجب أن تكون لتستطيع مواجهته عندئذ؟
+success.en: Straight back is the rule. After [[Kd6]] you play [[Kd8]], after [[Kf6]] you play [[Kf8]], and the pawn gets nowhere.
+success.fr: On recule tout droit, c'est la règle. Après [[Kd6]] vous jouez [[Kd8]], après [[Kf6]] vous jouez [[Kf8]], et le pion n'avance pas.
+success.ar: القاعدة هي التراجع إلى الخلف مباشرة. بعد [[Kd6]] تلعب [[Kd8]]، وبعد [[Kf6]] تلعب [[Kf8]]، فلا يصل البيدق إلى شيء.
+
+[quiz]
+fen: 4k3/8/3KP3/8/8/8/8/8 w - - 0 1
+en: White to move. The pawn can go to e7. What happens?
+fr: Les Blancs jouent. Le pion peut aller en e7. Que se passe-t-il ?
+ar: الدور للأبيض. يستطيع البيدق الذهاب إلى e7. ماذا يحدث؟
++ White wins, because the pawn arrives without check | Les Blancs gagnent, car le pion arrive sans échec | يفوز الأبيض لأن البيدق يصل بلا كش
+? Black must play [[Kf7]], and [[Kd7]] escorts the pawn home. The rule: a pawn that reaches the seventh rank **without** check wins, **with** check it only draws. | Les Noirs doivent jouer [[Kf7]], et [[Kd7]] escorte le pion. La règle : un pion qui arrive en septième **sans** échec gagne, **avec** échec il n'obtient que la nulle. | على الأسود أن يلعب [[Kf7]] فترافق [[Kd7]] البيدق. القاعدة: البيدق الذي يبلغ الصف السابع **بلا** كش يفوز، و**مع** كش لا ينال إلا التعادل.
+- Stalemate | Pat | جمود
+? That would happen after a pawn move with check, when White's king has to follow to e6. Here Black still has [[Kf7]]. | Ce serait le cas après un coup de pion avec échec, suivi du roi blanc en e6. Ici, les Noirs ont encore [[Kf7]]. | يحدث ذلك لو جاء البيدق مع كش ثم لحقه ملك الأبيض إلى e6. أما هنا فما زال للأسود [[Kf7]].
+- Black wins the pawn | Les Noirs gagnent le pion | يكسب الأسود البيدق
+? The king on d6 protects e7. | Le roi en d6 protège e7. | الملك في d6 يحمي e7.
+
+[move]
+fen: 8/5K2/8/2k1p3/4P3/8/8/8 w - - 1 2
+solution: Ke6 Kd4 Kf5
+en: From a real game. The two pawns block each other, and each king wants to win the other's pawn. Two exact moves.
+fr: D'une vraie partie. Les deux pions se bloquent et chaque roi veut gagner le pion de l'autre. Deux coups exacts.
+ar: من مباراة حقيقية. البيدقان يسد أحدهما الآخر، وكل ملك يريد كسب بيدق خصمه. نقلتان دقيقتان.
+hint.en: First keep the black king away from d6.
+hint.fr: Empêchez d'abord le roi noir d'atteindre d6.
+hint.ar: امنع أولًا ملك الأسود من بلوغ d6.
+success.en: On f5 your king attacks e5 and protects e4. Black has to move and must give up his pawn. When having to move is a misfortune, we call it **zugzwang**.
+success.fr: En f5, votre roi attaque e5 et protège e4. Les Noirs doivent jouer et abandonner leur pion. Quand l'obligation de jouer est un malheur, on parle de **zugzwang**.
+success.ar: في f5 يهاجم ملكك e5 ويحمي e4. على الأسود أن يلعب فيتخلى عن بيدقه. حين يصبح الاضطرار إلى اللعب مصيبة نسمي ذلك **زوغزوانغ**.
+
+[practice]
+themes: pawnEndgame
+rating: 1050
+count: 4
+en: Four pawn endings from real games. Look at the kings first, at the pawns second.
+fr: Quatre finales de pions tirées de vraies parties. Regardez d'abord les rois, ensuite les pions.
+ar: أربع نهايات بيادق من مباريات حقيقية. انظر إلى الملكين أولًا ثم إلى البيادق.
+
+[play]
+fen: 8/8/2k5/8/8/3K4/3P4/8 w - - 0 1
+goal: win
+en: Win this ending against the engine. Bring the king well ahead of the pawn, take the opposition when you can, and push the pawn only when you need a waiting move or when the way is free.
+fr: Gagnez cette finale contre le moteur. Amenez le roi loin devant le pion, prenez l'opposition quand c'est possible, et n'avancez le pion que pour perdre un temps ou quand la voie est libre.
+ar: افز بهذه النهاية أمام المحرك. قدّم الملك كثيرًا أمام البيدق، وخذ التقابل حين تستطيع، ولا تدفع البيدق إلا إذا احتجت إلى نقلة انتظار أو صار الطريق خاليًا.
+
+[play]
+fen: 4k3/8/8/3KP3/8/8/8/8 b - - 0 1
+goal: draw
+en: Now hold the draw with Black. Stay in front of the pawn, go straight back when you must, and face the white king as soon as he steps forward.
+fr: Tenez maintenant la nulle avec les Noirs. Restez devant le pion, reculez tout droit s'il le faut, et faites face au roi blanc dès qu'il avance.
+ar: والآن احفظ التعادل بالأسود. ابقَ أمام البيدق، وتراجع إلى الخلف مباشرة عند الضرورة، وواجه ملك الأبيض حالما يتقدم.

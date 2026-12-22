@@ -1,0 +1,99 @@
+title.en: Promotion and en passant
+title.fr: Promotion et prise en passant
+title.ar: الترقية والأخذ بالتجاوز
+goal.en: Turn a pawn into a queen and use the special pawn capture.
+goal.fr: Transformer un pion en dame et utiliser la prise spéciale du pion.
+goal.ar: أن تحوّل البيدق إلى وزير وتستعمل أخذ البيدق الخاص.
+skill: board_vision
+minutes: 9
+
+[move]
+fen: 8/1P3k2/8/8/8/8/5K2/8 w - - 0 1
+solution: b8=Q
+told: yes
+en: A pawn that reaches the last rank must change into a queen, a rook, a bishop or a knight. This is **promotion**. Advance the pawn and choose the queen.
+fr: Un pion qui atteint la dernière rangée doit se transformer en dame, en tour, en fou ou en cavalier. C'est la **promotion**. Avancez le pion et choisissez la dame.
+ar: البيدق الذي يصل إلى الصف الأخير يجب أن يتحول إلى وزير أو رخ أو فيل أو حصان. هذه هي **الترقية**. تقدم بالبيدق واختر الوزير.
+success.en: One small pawn has become the strongest piece on the board. That is why a pawn close to the last rank is worth so much.
+success.fr: Un petit pion est devenu la pièce la plus forte de l'échiquier. Voilà pourquoi un pion proche de la dernière rangée vaut si cher.
+success.ar: صار البيدق الصغير أقوى قطعة على الرقعة. لهذا ترتفع قيمة البيدق كلما اقترب من الصف الأخير.
+
+[quiz]
+fen: 8/3P2k1/8/8/8/8/3Q1PPP/6K1 w - - 0 1
+en: White still has a queen. May the pawn on d7 become a second one?
+fr: Les Blancs ont encore leur dame. Le pion d7 peut-il en devenir une deuxième ?
+ar: ما زال للأبيض وزيره. هل يجوز أن يصبح البيدق في d7 وزيرًا ثانيًا؟
++ Yes | Oui | نعم
+? You may choose any of the four pieces, whatever is still on the board. In theory you could own nine queens. | Vous choisissez librement parmi les quatre pièces, quoi qu'il reste sur l'échiquier. En théorie, vous pourriez avoir neuf dames. | تختار بحرية بين القطع الأربع مهما بقي على الرقعة. نظريًا يمكن أن يكون لك تسعة وزراء.
+- No, only pieces already lost | Non, seulement une pièce déjà perdue | لا، بل قطعة ضاعت من قبل فقط
+? Many people believe this, but the rules say nothing of the kind. | Beaucoup de gens le croient, mais la règle ne dit rien de tel. | كثيرون يظنون ذلك، لكن القواعد لا تقول هذا.
+
+[move]
+fen: 8/3q1P1k/8/8/8/8/6PP/6K1 w - - 0 1
+solution: f8=N+ Kg8 Nxd7
+en: The queen is not always the best choice. Promote the pawn so that you win Black's queen.
+fr: La dame n'est pas toujours le meilleur choix. Faites la promotion qui gagne la dame noire.
+ar: ليس الوزير أفضل خيار دائمًا. رقِّ البيدق بحيث تكسب وزير الأسود.
+hint.en: Which piece on f8 would attack both the king on h7 and the queen on d7?
+hint.fr: Quelle pièce en f8 attaquerait à la fois le roi en h7 et la dame en d7 ?
+hint.ar: أي قطعة في f8 تهاجم الملك في h7 والوزير في d7 معًا؟
+success.en: The new knight gave check and attacked the queen. Take a queen almost always, but glance at the knight first.
+success.fr: Le nouveau cavalier a donné échec et attaqué la dame. Prenez presque toujours une dame, mais pensez d'abord au cavalier.
+success.ar: أعطى الحصان الجديد كشًا وهاجم الوزير. اختر الوزير في الغالب، لكن فكّر في الحصان أولًا.
+
+[demo]
+fen: start
+en: Now a special capture that only pawns have. It is called **en passant**, which is French for "in passing".
+fr: Voici maintenant une prise spéciale, réservée aux pions : la prise **en passant**.
+ar: والآن أخذ خاص لا تملكه إلا البيادق، ويسمى **الأخذ بالتجاوز**.
+> e4 e6
+> e5 d5 {y:d7d5 r:e5d6} | The black pawn jumps two squares and passes **d6**, where the white pawn could have captured it. | Le pion noir avance de deux cases et dépasse **d6**, où le pion blanc aurait pu le prendre. | قفز البيدق الأسود مربعين وتجاوز **d6**، حيث كان البيدق الأبيض يستطيع أخذه.
+> exd6 | White may capture it all the same, as if it had moved only one square. The white pawn lands on d6, and the black pawn leaves d5. | Les Blancs peuvent le prendre quand même, comme s'il n'avait avancé que d'une case. Le pion blanc arrive en d6, et le pion noir quitte d5. | يجوز للأبيض أن يأخذه مع ذلك، كأنه تقدم مربعًا واحدًا فقط. يصل البيدق الأبيض إلى d6 ويخرج البيدق الأسود من d5.
+> Bxd6 | Black takes back with the bishop. Remember the picture: two pawns **side by side**, and one of them has just jumped two squares. | Les Noirs reprennent avec le fou. Retenez l'image : deux pions **côte à côte**, et l'un d'eux vient d'avancer de deux cases. | يستعيد الأسود بالفيل. احفظ الصورة: بيدقان **متجاوران**، وأحدهما قفز للتو مربعين.
+
+[squares]
+fen: rnbqkbnr/ppp1p1pp/8/3pPp2/8/8/PPPP1PPP/RNBQKBNR w KQkq f6 0 3
+answer: f6
+en: Black has just moved a pawn from f7 to f5. The pawn on d5 has been there longer. Tap the square your e5 pawn lands on when it captures en passant.
+fr: Les Noirs viennent de jouer un pion de f7 à f5. Le pion d5 était là avant. Touchez la case où arrive votre pion e5 s'il prend en passant.
+ar: حرّك الأسود للتو بيدقًا من f7 إلى f5. أما البيدق في d5 فكان هناك من قبل. المس المربع الذي يصل إليه بيدقك في e5 حين يأخذ بالتجاوز.
+why.en: The pawn lands on f6, the square that was jumped over. The pawn on d5 is safe, because it moved earlier.
+why.fr: Le pion arrive en f6, la case qui a été sautée. Le pion d5 ne risque rien, car il a bougé plus tôt.
+why.ar: يصل البيدق إلى f6، وهو المربع الذي قُفز فوقه. أما بيدق d5 فلا يمكن أخذه، لأنه تحرك في وقت سابق.
+
+[move]
+fen: rnbqkbnr/pppp1ppp/8/8/2PpP3/8/PP3PPP/RNBQKBNR b KQkq c3 0 3
+solution: dxc3
+told: yes
+en: You have Black. White has just played a pawn from c2 to c4, right beside yours. Capture it en passant.
+fr: Vous avez les Noirs. Les Blancs viennent de jouer un pion de c2 à c4, juste à côté du vôtre. Prenez-le en passant.
+ar: أنت تلعب بالأسود. حرّك الأبيض للتو بيدقًا من c2 إلى c4، بجوار بيدقك تمامًا. خذه بالتجاوز.
+success.en: Your pawn went to c3 and the white pawn on c4 disappeared. Black captures en passant from the fourth rank, White from the fifth.
+success.fr: Votre pion est allé en c3 et le pion blanc c4 a disparu. Les Noirs prennent en passant depuis la quatrième rangée, les Blancs depuis la cinquième.
+success.ar: وصل بيدقك إلى c3 واختفى البيدق الأبيض من c4. يأخذ الأسود بالتجاوز من الصف الرابع، والأبيض من الصف الخامس.
+
+[quiz]
+en: Your opponent's pawn has just jumped two squares and stands beside your pawn. You play another move first. May you capture en passant next time?
+fr: Le pion adverse vient d'avancer de deux cases et se trouve à côté du vôtre. Vous jouez d'abord un autre coup. Pourrez-vous prendre en passant au coup suivant ?
+ar: قفز بيدق خصمك للتو مربعين ووقف بجوار بيدقك. لعبت أنت نقلة أخرى أولًا. هل يجوز لك أن تأخذه بالتجاوز في النقلة التالية؟
++ No, the chance is gone | Non, l'occasion est passée | لا، ضاعت الفرصة
+? En passant is only allowed at once, in the very next move. You are free to refuse, but then the right is lost. | La prise en passant n'est permise que tout de suite, au coup qui suit. Vous pouvez y renoncer, mais le droit est alors perdu. | الأخذ بالتجاوز مسموح فورًا فقط، في النقلة التالية مباشرة. يمكنك ألا تأخذ، لكن الحق يسقط بعدها.
+- Yes, while the pawns stand side by side | Oui, tant que les pions sont côte à côte | نعم، ما دام البيدقان متجاورين
+
+[move]
+fen: 8/8/8/K1P5/1pk5/8/8/8 w - - 1 2
+solution: c6 b3 c7 b2 c8=Q+
+en: A race. Both sides have a pawn that wants to become a queen. Count the steps, then run.
+fr: Une course. Chaque camp a un pion qui veut devenir dame. Comptez les pas, puis foncez.
+ar: سباق. لكل طرف بيدق يريد أن يصبح وزيرًا. عُدّ الخطوات ثم انطلق.
+success.en: You arrived first and even with check, so Black has no time to finish. In a race, count the moves of both pawns before you start.
+success.fr: Vous arrivez en premier, et même avec échec : les Noirs n'ont pas le temps de finir. Dans une course, comptez d'abord les coups des deux pions.
+success.ar: وصلت أولًا، بل ومع كش، فلم يبق للأسود وقت ليصل. في السباق عُدّ نقلات البيدقين قبل أن تبدأ.
+
+[practice]
+themes: promotion
+rating: 600
+count: 3
+en: Three positions from real games in which a pawn wants to be promoted.
+fr: Trois positions tirées de vraies parties où un pion veut être promu.
+ar: ثلاث وضعيات من مباريات حقيقية فيها بيدق يسعى إلى الترقية.

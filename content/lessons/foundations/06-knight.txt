@@ -47,7 +47,7 @@ fr: Au centre, un cavalier atteint huit cases. Combien en atteint-il depuis le c
 ar: يصل الحصان من المركز إلى ثمانية مربعات. فإلى كم مربع يصل من الزاوية؟ المسها.
 why.en: Only f2 and g3. A knight in the corner is a quarter of a knight, so bring yours towards the centre.
 why.fr: Seulement f2 et g3. Un cavalier dans le coin ne vaut qu'un quart de cavalier : amenez les vôtres vers le centre.
-why.ar: f2 وg3 فقط. الحصان في الزاوية ربع حصان، فقرّب حصانيك من المركز.
+why.ar: إلى مربعين فقط: f2 وg3. الحصان في الزاوية ربع حصان، فقرّب حصانيك من المركز.
 
 [collect]
 fen: 8/8/8/8/4N3/8/8/8 w - - 0 1
