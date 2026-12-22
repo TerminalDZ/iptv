@@ -7,7 +7,7 @@ import { t } from '@/i18n'
 import { dayKey, dayNumber } from '@/lib/days'
 import { usePuzzle } from '@/lib/usePuzzle'
 import { useProfile } from '@/stores/profile'
-import ChessBoard from './ChessBoard.vue'
+import PuzzleBoard from './PuzzleBoard.vue'
 
 const profile = useProfile()
 const solved = ref(false)
@@ -45,10 +45,7 @@ const status = computed(() => {
       <h2>{{ t('home.daily') }}</h2>
       <span v-if="solved" class="chip on"><Check :size="16" />{{ t('puzzle.solved') }}</span>
     </header>
-    <ChessBoard
-      :fen="s.fen || '8/8/8/8/8/8/8/8 w - - 0 1'" :orientation="s.orientation" :last-move="s.last"
-      :movable="s.phase === 'solve' ? run.solver.value : null" :marks="run.marks.value" :arrows="run.arrows.value" @move="run.move"
-    />
+    <PuzzleBoard :run="run" />
     <footer class="row between">
       <p :class="{ ok: s.phase === 'solved', bad: s.phase === 'wrong' }" aria-live="polite">{{ status }}</p>
       <button v-if="s.phase === 'solve'" class="icon-btn" :aria-label="t('hint')" :title="t('hint')" @click="run.hint"><Lightbulb /></button>

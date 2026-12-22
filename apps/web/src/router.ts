@@ -6,6 +6,10 @@ const routes: RouteRecordRaw[] = [
   { path: '/games', component: () => import('./views/GamesView.vue'), meta: { title: 'nav.games' } },
   { path: '/games/:id', component: () => import('./views/ReviewView.vue'), meta: { title: 'nav.games' } },
   { path: '/analysis', component: () => import('./views/AnalysisView.vue'), meta: { title: 'nav.analysis' } },
+  { path: '/puzzles', component: () => import('./views/PuzzlesView.vue'), meta: { title: 'nav.puzzles' } },
+  { path: '/puzzles/train', component: () => import('./views/PuzzleTrainView.vue'), meta: { title: 'nav.puzzles' } },
+  { path: '/puzzles/review', component: () => import('./views/PuzzleTrainView.vue'), props: { review: true }, meta: { title: 'nav.puzzles' } },
+  { path: '/puzzles/rush', component: () => import('./views/PuzzleRushView.vue'), meta: { title: 'nav.puzzles' } },
   { path: '/settings', component: () => import('./views/SettingsView.vue'), meta: { title: 'nav.settings' } },
   { path: '/:rest(.*)*', name: 'missing', component: () => import('./views/MissingView.vue') },
 ]
