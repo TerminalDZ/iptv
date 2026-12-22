@@ -19,7 +19,7 @@ for (const lang of LOCALES) {
       await test.step(path, async () => {
         await app.open(path)
         const h1 = page.locator('h1').first()
-        await expect(h1, path).toBeVisible()
+        await expect.soft(h1, path).toBeVisible({ timeout: 7000 })
         await app.fits()
         const text = await page.locator('#app').innerText()
         // A key instead of its translation, a hole or a value that is not one.

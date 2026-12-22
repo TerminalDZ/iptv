@@ -18,7 +18,7 @@ hint.fr: La pièce la plus forte n'est pas toujours la meilleure promotion.
 hint.ar: أقوى قطعة ليست دائمًا أفضل ترقية.
 success.en: The queen lured the king to g7, where a knight on e8 gives check and attacks the queen on d6. White stays a piece up.
 success.fr: La dame a attiré le roi en g7, où un cavalier en e8 fait échec et attaque la dame d6. Les Blancs gardent une pièce de plus.
-success.ar: استدرج الوزير الملك إلى g7، حيث يعطي حصان في e8 كشًا ويهاجم الوزير في d6. يبقى للأبيض قطعة زائدة.
+success.ar: استدرج الوزير الملك إلى g7، حيث يعطي حصان في e8 كشًا ويهاجم الوزير في d6. تبقى للأبيض قطعة زائدة.
 
 [move]
 fen: 8/5p1p/p4kp1/4p3/PP1q4/2Q4P/6P1/6K1 w - - 1 2

@@ -4,7 +4,7 @@ import {
   Library, Medal, Microscope, Mountain, Rocket, ScanSearch, Scroll, Shield, Sparkles, Star, Swords, Target, Trophy,
 } from '@lucide/vue'
 import type { Component } from 'vue'
-import { t, tn } from '@/i18n'
+import { list, t, tn } from '@/i18n'
 import { useGames } from '@/stores/games'
 import { useProfile } from '@/stores/profile'
 import { useStudy } from '@/stores/study'
@@ -90,10 +90,9 @@ export function useAwards() {
       },
       (fresh) => {
         if (!fresh.length) return
-        for (const a of fresh) {
-          profile.achievements[a.id] = Date.now()
-          toast(t('me.awardNew', { name: t(`award.${a.id}` as 'award.placed') }))
-        }
+        for (const a of fresh) profile.achievements[a.id] = Date.now()
+        // One message, however many come at once.
+        toast(t('me.awardNew', { name: list(fresh.map((a) => t(`award.${a.id}` as 'award.placed'))) }))
         profile.save()
         sound('fanfare')
         celebrate()

@@ -37,7 +37,7 @@ hint.fr: Première étape : le roi en b7. Quels échecs de dame l'empêchent de 
 hint.ar: المحطة الأولى: الملك في b7. أي كشات للوزير تمنعه من العودة إلى بيته؟
 success.en: At the end the bishop joins in and the king is caught in the open. In long lines, only checks and captures come first; the quiet pieces decide when the storm has cleared the way.
 success.fr: À la fin, le fou intervient et le roi est pris à découvert. Dans les longues suites, les échecs et les prises viennent d'abord ; les autres pièces décident quand la voie est libre.
-success.ar: في النهاية يتدخل الفيل ويقع الملك في العراء. في السلاسل الطويلة تأتي الكشات والأخذات أولًا، ثم تحسم بقية القطع حين يخلو الطريق.
+success.ar: في النهاية يتدخل الفيل ويقع الملك في العراء. في السلاسل الطويلة تأتي الكشات وعمليات الأخذ أولًا، ثم تحسم بقية القطع حين يخلو الطريق.
 
 [move]
 fen: 8/4k3/5pp1/4P2p/4KP1P/8/8/8 w - - 1 2
@@ -48,9 +48,9 @@ ar: نهايات البيادق أفضل صالة تدريب. سيحصل الأ�
 hint.en: First force matters, then ask whether your king is still in the square of the h-pawn.
 hint.fr: Forcez d'abord les choses, puis demandez-vous si votre roi est encore dans le carré du pion h.
 hint.ar: أجبر الخصم أولًا، ثم اسأل هل ما زال ملكك داخل مربع بيدق h.
-success.en: The king went forward, came back in time and White keeps two pawns against none. You had to see one fact at move five: the square of the pawn on h4.
-success.fr: Le roi est parti en avant, revenu à temps, et les Blancs gardent deux pions contre zéro. Il fallait voir un seul fait au cinquième coup : le carré du pion h4.
-success.ar: تقدم الملك ثم عاد في الوقت المناسب، وبقي للأبيض بيدقان مقابل لا شيء. كان عليك أن ترى حقيقة واحدة عند النقلة الخامسة: مربع البيدق في h4.
+success.en: The king went forward, came back in time and White keeps two pawns against none. You had to see one fact at move four: the square of the pawn on h4.
+success.fr: Le roi est parti en avant, revenu à temps, et les Blancs gardent deux pions contre zéro. Il fallait voir un seul fait au quatrième coup : le carré du pion h4.
+success.ar: تقدم الملك ثم عاد في الوقت المناسب، وبقي للأبيض بيدقان مقابل لا شيء. كان عليك أن ترى حقيقة واحدة عند النقلة الرابعة: مربع البيدق في h4.
 
 [quiz]
 fen: r4r2/k2p1p2/b7/1q1Q4/4P3/2P4P/BP1K2P1/R5R1 b - - 0 1

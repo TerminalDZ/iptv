@@ -49,7 +49,7 @@ fen: 8/8/4k3/1r6/3PP3/3K4/R7/8 w - - 2 2
 goal: win
 en: Sparring: two connected pawns with rooks on the board. Win it against the engine. Keep king and pawns together, and do not let checks separate them.
 fr: Match d'entraînement : deux pions liés, avec les tours. Gagnez contre le moteur. Gardez le roi et les pions ensemble, sans laisser les échecs les séparer.
-ar: مباراة تدريب: بيدقان متصلان مع وجود الرخين. افز على المحرك. أبقِ الملك والبيدقين معًا ولا تدع الكشات تفرقهم.
+ar: مباراة تدريب: بيدقان متصلان مع وجود الرخين. افز على المحرك. أبقِ الملك والبيدقين معًا ولا تدع الكشات تفرّق بينها.
 
 [move]
 fen: 8/5k2/1p5P/r7/5PK1/8/p7/R7 b - - 0 1
@@ -87,7 +87,7 @@ hint.fr: Ne poursuivez pas. Quel coup de roi libère la voie de votre propre pio
 hint.ar: لا تطارده. أي نقلة ملك تخلي الطريق لبيدقك؟
 success.en: Black queened first and still lost: the e-pawn cannot be stopped. Chess rewards patient work in the same way. Rule to take along: small, regular, honest, and never finished.
 success.fr: Les Noirs ont fait dame les premiers et perdent quand même : le pion e ne peut être arrêté. Les échecs récompensent ainsi le travail patient : petit, régulier, honnête, et jamais fini.
-success.ar: رقّى الأسود أولًا وخسر مع ذلك: لا يمكن إيقاف بيدق e. هكذا يكافئ الشطرنج العمل الصبور: قليل ومنتظم وصادق ولا ينتهي أبدًا.
+success.ar: رقّى الأسود أولًا وخسر مع ذلك: لا يمكن إيقاف بيدق e. هكذا يكافئ الشطرنج العمل المثابر: قليل ومنتظم وصادق ولا ينتهي أبدًا.
 
 [practice]
 themes: rookEndgame

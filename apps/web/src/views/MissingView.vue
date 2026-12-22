@@ -5,6 +5,7 @@ import { t } from '@/i18n'
 
 <template>
   <div class="page stack" style="max-width: 560px">
+    <h1 class="sr">{{ t('notFound') }}</h1>
     <CoachSays mood="worried" :text="t('notFound')" />
     <RouterLink to="/" class="btn primary">{{ t('toHome') }}</RouterLink>
   </div>

@@ -12,10 +12,10 @@ fen: rnb1kb1r/1p3ppp/p2ppn2/6B1/3NPP2/q1N5/P1PQ2PP/1R2KB1R w Kkq - 2 10
 en: The "poisoned pawn" Najdorf: Black's queen has taken on b2 while the other pieces sleep. What does the position ask of White?
 fr: La Najdorf du « pion empoisonné » : la dame noire a pris en b2 pendant que les autres pièces dorment. Que demande la position aux Blancs ?
 ar: نجدورف "البيدق المسموم": أخذ الوزير الأسود في b2 بينما بقية القطع نائمة. ماذا تطلب الوضعية من الأبيض؟
-+ To open the centre soon, with f5 or e5 | Ouvrir vite le centre par f5 ou e5 | أن يفتح الوسط سريعًا بـ f5 أو e5
-? White paid a pawn for a lead in development. That is time, and time runs out. Those two pawn moves have been the main tries for decades. | Les Blancs ont payé un pion pour une avance de développement. C'est du temps, et le temps s'épuise. Ces deux coups sont les essais principaux depuis des décennies. | دفع الأبيض بيدقًا مقابل تقدم في التطوير. هذا زمن، والزمن ينفد. هاتان النقلتان هما المحاولتان الرئيسيتان منذ عقود.
-- To finish development calmly and castle | Finir tranquillement le développement et roquer | أن يكمل التطوير بهدوء ثم يبيّت
-? Then Black does the same and is simply a pawn up. | Alors les Noirs font de même et ont simplement un pion de plus. | عندها يفعل الأسود الشيء نفسه ويبقى له بيدق زيادة ببساطة.
++ To open the centre soon, with f5 or e5 | Ouvrir vite le centre par f5 ou e5 | أن يفتح المركز سريعًا بـ f5 أو e5
+? White paid a pawn for a lead in development. That is time, and time runs out. Those two pawn moves have been the main tries for decades. | Les Blancs ont payé un pion pour une avance de développement. C'est du temps, et le temps s'épuise. Ces deux coups sont les essais principaux depuis des décennies. | دفع الأبيض بيدقًا مقابل تقدم في إخراج القطع. هذا زمن، والزمن ينفد. هاتان النقلتان هما المحاولتان الرئيسيتان منذ عقود.
+- To finish development calmly and castle | Finir tranquillement le développement et roquer | أن يكمل إخراج القطع بهدوء ثم يبيّت
+? Then Black does the same and is simply a pawn up. | Alors les Noirs font de même et ont simplement un pion de plus. | عندها يفعل الأسود الشيء نفسه ويبقى له بيدق زائد ببساطة.
 - To win the pawn back at any price | Regagner le pion à tout prix | أن يستعيد البيدق بأي ثمن
 ? Hunting a pawn gives the time back. The initiative was the price of that pawn. | Courir après un pion, c'est rendre le temps gagné. L'initiative était le prix de ce pion. | مطاردة البيدق تعيد الزمن إلى الخصم. المبادرة كانت ثمن ذلك البيدق.
 
@@ -81,7 +81,7 @@ success.ar: كان تهديد المات في h7 أثمن من الفيل. لم 
 fen: R7/5pkp/4p1p1/3pNq2/3P3Q/7P/1rr2PP1/4R1K1 b - - 1 1
 solution: Rxf2 Qg3 Qc2 Kh1 Rxg2
 en: Two black rooks on the second rank. White dreams of counterplay with [[Qd8]]. Keep the tempo on every move.
-fr: Deux tours noires en deuxième rangée. Les Blancs rêvent de contre-jeu par [[Qd8]]. Gardez le tempo à chaque coup.
+fr: Deux tours noires en deuxième rangée. Les Blancs rêvent de contre-jeu par [[Qd8]]. Gardez l'initiative à chaque coup.
 ar: رخان أسودان على الصف الثاني. يحلم الأبيض بلعب مضاد عبر [[Qd8]]. حافظ على الزمن في كل نقلة.
 hint.en: First open the second rank, then bring the queen onto it.
 hint.fr: Ouvrez d'abord la deuxième rangée, puis amenez-y la dame.

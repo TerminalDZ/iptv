@@ -22,7 +22,7 @@ fen: r4rk1/4bp1p/2p1p1pQ/4P3/p3N3/6RP/PPq2PP1/6K1 w - - 0 2
 solution: Nf6+ Bxf6 exf6
 en: The queen already stands on h6. Occupy the second dark square in the right way.
 fr: La dame est déjà en h6. Occupez la seconde case noire de la bonne façon.
-ar: الوزير في h6 من قبل. احتل المربع الداكن الثاني بالطريقة الصحيحة.
+ar: الوزير موجود في h6 أصلًا. احتل المربع الداكن الثاني بالطريقة الصحيحة.
 hint.en: The square f6 is worth a knight.
 hint.fr: La case f6 vaut un cavalier.
 hint.ar: المربع f6 يستحق حصانًا.
@@ -59,7 +59,7 @@ hint.en: The knight on e6 controls g7. After it is gone, a square becomes free f
 hint.fr: Le cavalier e6 contrôle g7. Une fois disparu, une case se libère pour la dame.
 hint.ar: الحصان في e6 يسيطر على g7. بعد زواله يخلو مربع للوزير.
 success.en: The queen on f6 threatens mate on g7, and Black attacks your pieces in vain. When a colour is yours, you may pay material for the last defender of it.
-success.fr: La dame en f6 menace mat en g7, et les Noirs attaquent vos pièces en vain. Quand une couleur vous appartient, vous pouvez payer du matériel pour son dernier défenseur.
+success.fr: La dame en f6 menace mat en g7, et les Noirs attaquent vos pièces en vain. Quand une couleur vous appartient, vous pouvez payer du matériel pour en éliminer le dernier défenseur.
 success.ar: الوزير في f6 يهدد بالمات في g7، ومهاجمة الأسود لقطعك لا تفيد. حين يصبح لون كامل ملكك يجوز أن تدفع مادة ثمنًا لآخر مدافع عنه.
 
 [squares]

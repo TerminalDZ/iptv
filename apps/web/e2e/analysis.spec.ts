@@ -9,14 +9,13 @@ test('a game is loaded, explored, commented and copied out', async ({ app, page,
   await page.locator('dialog textarea').fill(TAKE)
   await app.button('analysis.open').click()
   await expect(page.locator('dialog')).toHaveCount(0)
-  await expect(page.locator('aside h1')).toContainText(/Ruy|Spanish|King's Pawn|Lopez/)
   await expect(page.locator('aside')).toContainText("the King's Gambit")
 
   // The engine writes at least one line with a value.
   await expect(page.locator('aside .card').first()).toContainText(/[+−-]?\d[.,]\d/, { timeout: 30_000 })
 
-  await page.keyboard.press('End')
   await page.keyboard.press('ArrowDown')
+  await expect(page.locator('aside h1')).toContainText(/Ruy Lopez|spanish|الإسبانية/i)
   await app.move(await app.best(10))
   await app.button('analysis.comment').click()
   await page.locator('dialog textarea').fill('my note')

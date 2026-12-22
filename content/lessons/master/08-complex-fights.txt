@@ -27,7 +27,7 @@ hint.en: The bishop on b7 and the queen on g6 dream of the same square.
 hint.fr: Le fou b7 et la dame g6 rêvent de la même case.
 hint.ar: الفيل في b7 والوزير في g6 يحلمان بالمربع نفسه.
 success.en: The knight attacked the queen and opened the long diagonal: mate on g2 was threatened too. In a melee, the bigger threat wins. Always compare what each side is threatening.
-success.fr: Le cavalier attaquait la dame et ouvrait la grande diagonale : le mat en g2 menaçait aussi. Dans la mêlée, c'est la plus grosse menace qui gagne. Comparez toujours les menaces des deux camps.
+success.fr: Le cavalier attaquait la dame et ouvrait la grande diagonale : le mat en g2 menaçait aussi. Dans la mêlée, c'est la plus grande menace qui gagne. Comparez toujours les menaces des deux camps.
 success.ar: هاجم الحصان الوزير وفتح القطر الطويل، فصار المات في g2 تهديدًا أيضًا. في الاشتباك يفوز التهديد الأكبر. قارن دائمًا بين تهديدات الطرفين.
 
 [move]
@@ -41,7 +41,7 @@ hint.fr: Regardez f2. Qui le défend, et comment écarter ce défenseur en gagna
 hint.ar: انظر إلى f2. ما الذي يحميه الآن، وكيف تبعد المدافع وتكسب نقلة؟
 success.en: A knight for open lines. White's king cannot leave the centre and the rook on f8 joins in. Time counts more than material as long as the king stands in the middle.
 success.fr: Un cavalier contre des lignes ouvertes. Le roi blanc ne peut quitter le centre et la tour f8 intervient. Tant que le roi reste au milieu, le temps compte plus que le matériel.
-success.ar: حصان مقابل خطوط مفتوحة. لا يستطيع الملك الأبيض مغادرة المركز ويدخل الرخ في f8 المعركة. ما دام الملك في الوسط فالزمن أهم من القطع.
+success.ar: حصان مقابل خطوط مفتوحة. لا يستطيع الملك الأبيض مغادرة المركز ويدخل الرخ في f8 المعركة. ما دام الملك في المركز فالزمن أهم من القطع.
 
 [quiz]
 fen: r1b2rk1/5ppp/p1pb4/1p1n4/3P4/1BP3Pq/PP3P1P/RNBQR1K1 w - - 1 15
@@ -58,7 +58,7 @@ ar: هجوم مارشال. للأبيض بيدق زائد والمحركات ت�
 [move]
 fen: 3r3k/6rp/p3pR2/2Npn2q/1P1Q4/2P5/P2R2PP/7K b - - 1 1
 solution: Ng4 h3 e5 Qd3 Nxf6
-en: Both kings are drafty and several pieces hang in the air. Black to move. Which move carries the most threats?
+en: Both kings are exposed and several pieces hang in the air. Black to move. Which move carries the most threats?
 fr: Les deux rois sont exposés et plusieurs pièces sont en l'air. Trait aux Noirs. Quel coup porte le plus de menaces ?
 ar: كلا الملكين مكشوف وقطع عدة بلا حماية. الدور للأسود. أي نقلة تحمل أكبر عدد من التهديدات؟
 hint.en: From which square does the knight attack h2 and f6 at once? Then think about the line of White's queen.

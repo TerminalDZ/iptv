@@ -80,7 +80,7 @@ fr: Les Noirs ont un pion passé et une seule faiblesse, f7. Avez-vous le temps 
 ar: لدى الأسود بيدق حر وضعف واحد هو f7. هل لديك وقت للذهاب إليه؟ قارن سرعة الطرفين.
 hint.en: Your bishop already guards the path of the d-pawn.
 hint.fr: Votre fou garde déjà le chemin du pion d.
-hint.ar: فيلك يحرس طريق بيدق d من قبل.
+hint.ar: فيلك يحرس طريق بيدق d أصلًا.
 success.en: The bishop stops the passed pawn alone, while your king creates a second front. A king that works as an attacker is worth more than an extra pawn in these endings.
 success.fr: Le fou arrête seul le pion passé, pendant que votre roi ouvre un second front. Dans ces finales, un roi qui attaque vaut plus qu'un pion de plus.
 success.ar: يوقف الفيل البيدق الحر وحده بينما يفتح ملكك جبهة ثانية. في هذه النهايات الملك المهاجم أثمن من بيدق زائد.

@@ -7,6 +7,18 @@ intro.fr: Sans ces mats, une partie gagnée reste inachevée. Apprenez le plan d
 intro.ar: من دون هذه الماتات تبقى المباراة الرابحة ناقصة. تعلّم خطة كل واحد منها حتى تلعبه دون تفكير.
 
 [drill]
+id: mate-two-rooks
+rating: 500
+fen: 8/8/8/3k4/8/8/8/R3K2R w - - 0 1
+goal: mate
+name.en: Two rooks
+name.fr: Deux tours
+name.ar: رخّان
+en: One rook closes a rank, the other gives check on the next one, and the king has to step back. Then they swap roles, like feet on a staircase, until the last rank. If the king attacks a rook, swing it to the far end of the same rank. Your own king is not needed.
+fr: Une tour ferme une rangée, l'autre donne échec sur la suivante, et le roi doit reculer. Puis elles échangent leurs rôles, comme les pieds dans un escalier, jusqu'à la dernière rangée. Si le roi attaque une tour, envoyez-la à l'autre bout de la même rangée. L'aide de votre roi n'est pas nécessaire.
+ar: رخ يغلق صفًا، والآخر يعطي كشًا على الصف التالي، فيضطر الملك إلى التراجع. ثم يتبادلان الأدوار كقدمين على درج حتى الصف الأخير. إذا هاجم الملك أحد الرخين فانقله إلى الطرف البعيد من الصف نفسه. لا حاجة هنا إلى مساعدة ملكك.
+
+[drill]
 id: mate-queen
 rating: 500
 fen: 8/8/8/3k4/8/8/8/Q3K3 w - - 0 1
@@ -17,3 +29,54 @@ name.ar: الملك والوزير
 en: Put the queen a knight's move away from the king and follow him: he is pushed to the edge without a single check. Stop when he has two squares left, bring your king and give mate. Always leave him a square, or it is stalemate.
 fr: Placez la dame à un saut de cavalier du roi et suivez-le : il est poussé vers le bord sans un seul échec. Arrêtez-vous quand il n'a plus que deux cases, approchez votre roi et matez. Laissez-lui toujours une case, sinon c'est pat.
 ar: ضع الوزير على بعد قفزة حصان من الملك واتبعه، فيُدفع إلى الحافة دون كش واحد. توقف حين لا يبقى له سوى مربعين، ثم قرّب ملكك ونفّذ المات. اترك له دائمًا مربعًا، وإلا كان جمودًا.
+
+[drill]
+id: mate-rook
+rating: 800
+fen: 8/8/8/4k3/8/8/8/R3K3 w - - 0 1
+goal: mate
+name.en: King and rook
+name.fr: Roi et tour
+name.ar: الملك والرخ
+en: The rook builds a fence, the king does the pushing. Bring your king up until the two kings face each other with one square between them: now a check from the side drives him back one rank. If it is your move and they do not face each other yet, slide the rook quietly along the fence and wait.
+fr: La tour dresse une barrière, le roi pousse. Approchez votre roi jusqu'à ce que les deux rois se fassent face, à une case d'intervalle : un échec de côté fait alors reculer l'adversaire d'une rangée. Si c'est à vous de jouer et qu'ils ne se font pas encore face, glissez la tour le long de la barrière et attendez.
+ar: الرخ يبني سياجًا والملك هو الذي يدفع. قرّب ملكك حتى يتواجه الملكان وبينهما مربع واحد، عندها يدفعه كش من الجانب صفًا إلى الوراء. وإذا كان الدور لك ولم يتواجها بعد، فحرّك الرخ بهدوء على امتداد السياج وانتظر.
+
+[drill]
+id: queen-vs-pawn
+rating: 1200
+fen: Q7/8/8/8/8/8/3pk3/7K w - - 0 1
+goal: win
+squares: d1
+name.en: Queen against a central pawn
+name.fr: Dame contre pion central
+name.ar: الوزير ضد بيدق مركزي
+en: The pawn on d2 needs only one more move. Come closer with checks and pins until the black king has to step onto d1, in front of his own pawn. Now the pawn is blocked and you have time for one king move. Repeat this until your king helps to win the pawn, then give mate with king and queen.
+fr: Il ne manque qu'un coup au pion d2. Approchez la dame par des échecs et des clouages jusqu'à ce que le roi noir doive se mettre en d1, devant son propre pion. Le pion est alors bloqué et vous avez le temps de jouer un coup de roi. Recommencez jusqu'à gagner le pion avec l'aide du roi, puis matez.
+ar: لا ينقص بيدق d2 سوى نقلة واحدة. اقترب بالوزير بالكش والتسمير حتى يضطر الملك الأسود إلى الوقوف على d1 أمام بيدقه. عندها يتوقف البيدق ويصبح لديك وقت لنقلة بملكك. كرّر ذلك حتى يساعدك ملكك على كسب البيدق، ثم نفّذ المات بالملك والوزير.
+
+[drill]
+id: mate-two-bishops
+rating: 1500
+fen: 8/8/3k4/8/3KB3/4B3/8/8 w - - 0 1
+goal: mate
+name.en: Two bishops
+name.fr: Deux fous
+name.ar: الفيلان
+en: Side by side, the two bishops form a wall of diagonals that the king cannot cross. Keep your king close to them, as here in the centre, and move the wall forward step by step: first to the edge, then into a corner, where the mate waits. Before every quiet move check that he still has a square.
+fr: Côte à côte, les deux fous forment un mur de diagonales que le roi ne peut pas franchir. Gardez votre roi près d'eux, comme ici au centre, et avancez le mur pas à pas : d'abord vers le bord, puis vers un coin, où le mat vous attend. Avant chaque coup tranquille, vérifiez qu'il lui reste une case.
+ar: يشكّل الفيلان جنبًا إلى جنب جدارًا من الأقطار لا يستطيع الملك عبوره. أبقِ ملكك قريبًا منهما، كما هو هنا في المركز، وادفع الجدار خطوة خطوة: نحو الحافة أولًا، ثم إلى زاوية ينتظره فيها المات. وقبل كل نقلة هادئة تأكد من أن له مربعًا يذهب إليه.
+
+[drill]
+id: mate-bishop-knight
+rating: 2000
+fen: 4k3/5N1B/5K2/8/8/8/8/8 w - - 0 1
+goal: mate
+squares: a8 h1
+arrows: g:f7e5 g:e5d7
+name.en: Bishop and knight
+name.fr: Fou et cavalier
+name.ar: الفيل والحصان
+en: You can force mate only in a corner of your bishop's colour, here a8 or h1. Black wants to stay near h8, so walk him along the edge towards a8. The bishop on h7 closes g8, the knight goes from f7 over e5 to d7, your king follows on the sixth rank. When he breaks out over c7, the knight on d7 and the bishop on d3 close the net.
+fr: Le mat ne se force que dans un coin de la couleur de votre fou, ici a8 ou h1. Le roi noir veut rester près de h8 : menez-le le long du bord vers a8. Le fou en h7 ferme g8, le cavalier va de f7 en d7 par e5, votre roi suit sur la sixième rangée. S'il s'échappe par c7, le cavalier en d7 et le fou en d3 referment le filet.
+ar: لا يمكن فرض المات إلا في زاوية من لون فيلك، وهي هنا a8 أو h1. يريد الملك الأسود البقاء قرب h8، فسُقه على امتداد الحافة نحو a8. الفيل على h7 يغلق g8، والحصان ينتقل من f7 عبر e5 إلى d7، وملكك يرافقهما على الصف السادس. وإذا هرب عبر c7، أغلق الحصان على d7 والفيل على d3 الشبكة.

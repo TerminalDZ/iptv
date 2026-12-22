@@ -20,7 +20,7 @@ en: Before you give a pawn for activity, which question matters most?
 fr: Avant de donner un pion pour l'activité, quelle question compte le plus ?
 ar: قبل أن تعطي بيدقًا من أجل النشاط، ما السؤال الأهم؟
 - Can I win the pawn back at once? | Puis-je regagner le pion tout de suite ? | هل أستطيع استرداد البيدق فورًا؟
-? If you can, it was no sacrifice. The interesting cases are the ones where you cannot. | Si oui, ce n'était pas un sacrifice. Les cas intéressants sont ceux où vous ne pouvez pas. | إن استطعت فلم تكن تضحية. الحالات المهمة هي التي لا تستطيع فيها ذلك.
+? If you can, it was no sacrifice. The interesting cases are the ones where you cannot. | Si oui, ce n'était pas un sacrifice. Les cas intéressants sont ceux où vous ne le pouvez pas. | إن استطعت فلم تكن تضحية. الحالات المهمة هي التي لا تستطيع فيها ذلك.
 + Will my advantage still be there in ten moves? | Mon avantage existera-t-il encore dans dix coups ? | هل ستبقى أفضليتي بعد عشر نقلات؟
 ? Yes. A strong square or a weak king lasts. A few tempi disappear quickly, so they must be used at once. | Oui. Une case forte ou un roi faible durent. Quelques temps d'avance disparaissent vite : il faut les utiliser aussitôt. | نعم. المربع القوي أو الملك الضعيف يدومان. أما النقلات القليلة فتتبخر سريعًا ويجب استغلالها فورًا.
 - Will the opponent be surprised? | L'adversaire sera-t-il surpris ? | هل سيُفاجأ الخصم؟
@@ -75,7 +75,7 @@ success.ar: بيدق c6 مسمّر على العمود c ولا يستطيع ا�
 [quiz]
 en: You have accepted a gambit and are a pawn up, but your opponent is very active. What is usually the best reaction?
 fr: Vous avez accepté un gambit et avez un pion de plus, mais l'adversaire est très actif. Quelle est en général la meilleure réaction ?
-ar: قبلت غامبيت ولديك بيدق زائد، لكن خصمك نشط جدًا. ما أفضل رد عادةً؟
+ar: قبلت الغامبيت ولديك بيدق زائد، لكن خصمك نشط جدًا. ما أفضل رد عادةً؟
 - Keep the pawn at any price | Garder le pion à tout prix | الاحتفاظ بالبيدق مهما كان الثمن
 ? This is what the gambit player hopes for. Your pieces would stay passive to protect one pawn. | C'est ce qu'espère le joueur de gambit. Vos pièces resteraient passives pour protéger un pion. | هذا ما يتمناه لاعب الغامبيت. ستبقى قطعك سلبية لتحمي بيدقًا واحدًا.
 + Give it back at the right moment to finish development | Le rendre au bon moment pour finir le développement | إعادته في اللحظة المناسبة لإكمال التطوير

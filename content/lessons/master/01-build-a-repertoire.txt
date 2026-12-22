@@ -14,7 +14,7 @@ fr: Un répertoire n'est pas une liste de coups, mais un petit ensemble de **str
 ar: المخزون الافتتاحي ليس قائمة نقلات، بل مجموعة صغيرة من **البنيات** التي تفهمها أفضل من خصومك. انظر كيف يحدد قرار واحد طابع المباراة كلها.
 > d4 Nf6 c4 e6 Nc3 d5 | White has a choice of characters here: keep the tension or fix the structure. | Les Blancs choisissent ici le caractère de la partie : garder la tension ou fixer la structure. | هنا يختار الأبيض طابع المباراة: إبقاء التوتر أو تثبيت البنية.
 > cxd5! exd5 {g:b2b4 g:b4b5} | Fixed: the Carlsbad structure. From now on both sides know their plans, whatever the exact move order. | C'est fixé : la structure de Carlsbad. Désormais, chaque camp connaît ses plans, quel que soit l'ordre des coups. | ثبتت البنية: بنية كارلسباد. من الآن يعرف كل طرف خططه مهما كان ترتيب النقلات.
-> Bg5 Be7 e3 O-O Bd3 Nbd7 Nf3 Re8 O-O c6 Qc2 Nf8 {g:a1b1 r:e7g5} | Eleven moves, but only one thing to remember: White plays on the queenside with b4 and b5, Black looks for activity on the kingside. Write that sentence into your file, not only the moves. | Onze coups, mais une seule chose à retenir : les Blancs jouent à l'aile dame par b4 et b5, les Noirs cherchent l'activité à l'aile roi. Notez cette phrase dans votre fichier, pas seulement les coups. | إحدى عشرة نقلة، لكن شيء واحد يستحق الحفظ: يلعب الأبيض في جناح الوزير بـ b4 ثم b5، ويبحث الأسود عن النشاط في جناح الملك. اكتب هذه الجملة في ملفك، لا النقلات وحدها.
+> Bg5 Be7 e3 O-O Bd3 Nbd7 Nf3 Re8 O-O c6 Qc2 Nf8 {g:a1b1 r:e7g5} | Ten moves, but only one thing to remember: White plays on the queenside with b4 and b5, Black looks for activity on the kingside. Write that sentence into your file, not only the moves. | Dix coups, mais une seule chose à retenir : les Blancs jouent à l'aile dame par b4 et b5, les Noirs cherchent l'activité à l'aile roi. Notez cette phrase dans votre fichier, pas seulement les coups. | عشر نقلات، لكن شيء واحد يستحق الحفظ: يلعب الأبيض في جناح الوزير بـ b4 ثم b5، ويبحث الأسود عن النشاط في جناح الملك. اكتب هذه الجملة في ملفك، لا النقلات وحدها.
 
 [squares]
 fen: r1bqr1k1/1p2bp1p/2p1nnp1/3p2B1/1P1P4/2NBPN2/2Q2PPP/1R3RK1 w - - 1 15
@@ -22,9 +22,9 @@ answer: c6
 en: A few moves later in the same structure. White will push the b-pawn. Tap the black pawn that will be weak for the rest of the game.
 fr: Quelques coups plus tard, même structure. Les Blancs vont pousser le pion b. Touchez le pion noir qui sera faible jusqu'à la fin de la partie.
 ar: بعد بضع نقلات في البنية نفسها. سيدفع الأبيض بيدق b. المس البيدق الأسود الذي سيبقى ضعيفًا حتى نهاية المباراة.
-why.en: After b5 and the exchange on c6 the pawn there is backward on an open file. You learn this plan once and use it in every opening that leads to this structure.
-why.fr: Après b5 et l'échange en c6, ce pion est arriéré sur une colonne ouverte. Vous apprenez ce plan une fois et l'utilisez dans toutes les ouvertures qui mènent à cette structure.
-why.ar: بعد b5 والتبادل في c6 يصبح هذا البيدق متخلفًا على عمود مفتوح. تتعلم هذه الخطة مرة واحدة وتستعملها في كل افتتاح يقود إلى هذه البنية.
+why.en: After b5 and the exchange on c6 the pawn there is backward on a half-open file. You learn this plan once and use it in every opening that leads to this structure.
+why.fr: Après b5 et l'échange en c6, ce pion est arriéré sur une colonne semi-ouverte. Vous apprenez ce plan une fois et l'utilisez dans toutes les ouvertures qui mènent à cette structure.
+why.ar: بعد b5 والتبادل في c6 يصبح هذا البيدق متخلفًا على عمود نصف مفتوح. تتعلم هذه الخطة مرة واحدة وتستعملها في كل افتتاح يقود إلى هذه البنية.
 
 [quiz]
 fen: r1bqrnk1/pp2bppp/2p2n2/3p2B1/3P4/2NBPN2/PPQ2PPP/R4RK1 w - - 2 11
@@ -74,7 +74,7 @@ hint.fr: Plusieurs pièces noires sont mal protégées. Prenez dans le bon ordre
 hint.ar: قطع سوداء عدة ضعيفة الحماية. خذ بالترتيب الصحيح مع كش في الوسط.
 success.en: Whoever leaves the known path must be asked a concrete question. After the game, add this to your file in one line: the move, the refutation, the date.
 success.fr: À qui quitte le chemin connu, il faut poser une question concrète. Après la partie, ajoutez une ligne au fichier : le coup, la réfutation, la date.
-success.ar: من يترك الطريق المعروف يجب أن يُسأل سؤالًا ملموسًا. بعد المباراة أضف سطرًا إلى ملفك: النقلة، والدحض، والتاريخ.
+success.ar: من يترك الطريق المعروف يجب أن تطرح عليه سؤالًا ملموسًا. بعد المباراة أضف سطرًا إلى ملفك: النقلة، والدحض، والتاريخ.
 
 [quiz]
 fen: rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/5N2/PPP1BPPP/RNBQK2R b KQkq - 1 5

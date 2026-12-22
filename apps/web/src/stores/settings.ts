@@ -73,13 +73,15 @@ export const useSettings = defineStore('settings', () => {
 })
 
 const ROLES = { k: 'king', q: 'queen', r: 'rook', b: 'bishop', n: 'knight', p: 'pawn' }
-let sheet: HTMLStyleElement | undefined
+// A constructed sheet, since the desktop app's security policy refuses <style>.
+let sheet: CSSStyleSheet | undefined
+let current = ''
 
 function applyPieces(set: string) {
-  sheet ??= document.head.appendChild(document.createElement('style'))
-  if (sheet.dataset.set === set) return
-  sheet.dataset.set = set
-  sheet.textContent = Object.entries(ROLES)
+  if (current === set) return
+  current = set
+  if (!sheet) document.adoptedStyleSheets.push((sheet = new CSSStyleSheet()))
+  const rules = Object.entries(ROLES)
     .flatMap(([letter, role]) =>
       (['white', 'black'] as const).map((color) => {
         const url = pieceUrl(color[0]! + letter.toUpperCase(), set)
@@ -87,6 +89,7 @@ function applyPieces(set: string) {
       }),
     )
     .join('\n')
+  sheet.replaceSync(rules)
 }
 
 export const pieceUrl = (code: string, set: string) =>

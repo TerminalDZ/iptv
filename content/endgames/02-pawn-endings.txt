@@ -1,0 +1,187 @@
+icon: P
+title.en: Pawn endings
+title.fr: Finales de pions
+title.ar: نهايات البيادق
+intro.en: Only kings and pawns are left, and a single tempo decides between win and draw. Every other ending can turn into one of these, so they come first.
+intro.fr: Il ne reste que les rois et les pions, et un seul temps sépare le gain de la nulle. Toutes les autres finales peuvent se transformer en celles-ci : commencez donc par elles.
+intro.ar: لم يبقَ سوى الملوك والبيادق، ونقلة واحدة تفصل بين الفوز والتعادل. كل نهاية أخرى قد تتحول إلى واحدة من هذه، ولذلك نبدأ بها.
+
+[drill]
+id: square-rule
+rating: 500
+fen: 8/8/8/6k1/1P6/8/8/7K w - - 0 1
+goal: win
+squares: b5 b8 e8 e5
+name.en: The square of the pawn
+name.fr: Le carré du pion
+name.ar: مربع البيدق
+en: Can the king catch the pawn? Draw the square from the pawn to its promotion rank. Once the pawn is on b5, the square has the corners b5, b8, e8 and e5, and the black king cannot step into it with his move. So the pawn needs no help: push it now and keep pushing. A single king move, and Black is in time.
+fr: Le roi peut-il rattraper le pion ? Tracez le carré qui va du pion à la rangée de promotion. Une fois le pion en b5, ce carré a pour coins b5, b8, e8 et e5, et le roi noir ne peut pas y entrer à son tour. Le pion n'a besoin de personne : poussez-le tout de suite et sans arrêt. Un seul coup de roi, et les Noirs arrivent à temps.
+ar: هل يلحق الملك بالبيدق؟ ارسم المربع الممتد من البيدق إلى صف الترقية. حين يصل البيدق إلى b5 تكون زوايا هذا المربع b5 وb8 وe8 وe5، ولا يستطيع الملك الأسود دخوله بنقلته. إذن لا يحتاج البيدق إلى مساعدة: ادفعه الآن وواصل الدفع. نقلة واحدة بالملك تكفي ليصل الأسود في الوقت المناسب.
+
+[drill]
+id: square-catch
+rating: 550
+fen: 1k6/8/2K5/7p/8/8/8/8 w - - 0 1
+goal: draw
+squares: h5 h1 d1 d5
+name.en: Step into the square
+name.fr: Entrer dans le carré
+name.ar: ادخل المربع
+en: Now you are the one who has to run. The square of the pawn on h5 has the corners h5, h1, d1 and d5. If your king steps into it with this move, he catches the pawn, otherwise he comes too late. Then keep to the diagonal towards h1: every step brings you closer to the h-file and to the promotion square.
+fr: Cette fois, c'est vous qui courez. Le carré du pion h5 a pour coins h5, h1, d1 et d5. Si votre roi y entre dès ce coup, il rattrape le pion ; sinon, il arrive trop tard. Suivez ensuite la diagonale vers h1 : chaque pas vous rapproche à la fois de la colonne h et de la case de promotion.
+ar: الآن أنت من عليه أن يركض. زوايا مربع البيدق على h5 هي h5 وh1 وd1 وd5. إذا دخله ملكك بهذه النقلة لحق بالبيدق، وإلا وصل متأخرًا. ثم الزم القطر المؤدي إلى h1: كل خطوة عليه تقرّبك من العمود h ومن مربع الترقية معًا.
+
+[drill]
+id: opposition-win
+rating: 750
+fen: 8/4k3/8/8/4PK2/8/8/8 w - - 0 1
+goal: win
+name.en: Taking the opposition
+name.fr: Prendre l'opposition
+name.ar: أخذ التقابل
+en: When the kings face each other with one square between them, the side that does not have to move has the opposition: the other king must give way. Take it now. When Black steps aside, go forward on the other side of the pawn's file. The pawn waits until your king has reached the sixth rank.
+fr: Quand les rois se font face à une case d'intervalle, le camp qui n'a pas le trait a l'opposition : l'autre roi doit céder le passage. Prenez-la maintenant. Quand le roi noir s'écarte, avancez de l'autre côté de la colonne du pion. Le pion attend que votre roi ait atteint la sixième rangée.
+ar: حين يتواجه الملكان وبينهما مربع واحد، يملك التقابلَ من ليس عليه الدور، وعلى الملك الآخر أن يفسح الطريق. خذ التقابل الآن. وحين يتنحى الملك الأسود جانبًا، تقدّم أنت من الجهة الأخرى. أما البيدق فينتظر حتى يبلغ ملكك الصف السادس.
+
+[drill]
+id: rook-pawn-corner
+rating: 800
+fen: 8/3k4/1K6/P7/8/8/8/8 b - - 0 1
+goal: draw
+squares: a8 c7
+name.en: The corner saves the draw
+name.fr: Le coin sauve la nulle
+name.ar: الزاوية تنقذ التعادل
+en: Against a rook's pawn the defender needs only the corner. Go to c8: from there you reach a8, and nobody can drive you out of it. If the white king tries to bar the way from a7, answer on c7: now he is locked in, in front of his own pawn. Both ways it is a draw.
+fr: Contre un pion de tour, le défenseur n'a besoin que du coin. Allez en c8 : de là, vous atteignez a8, d'où personne ne peut vous chasser. Si le roi blanc barre la route depuis a7, répondez en c7 : le voilà enfermé devant son propre pion. Dans les deux cas, c'est nulle.
+ar: أمام بيدق الرخ لا يحتاج المدافع إلا إلى الزاوية. اذهب إلى c8، فمنها تصل إلى a8 حيث لا يستطيع أحد طردك. وإذا سدّ الملك الأبيض الطريق من a7 فأجبه بالوقوف على c7، فيصبح محبوسًا أمام بيدقه. وفي الحالتين النتيجة تعادل.
+
+[drill]
+id: opposition-draw
+rating: 850
+fen: 8/4k3/8/3KP3/8/8/8/8 b - - 0 1
+goal: draw
+name.en: Holding with the opposition
+name.fr: Tenir grâce à l'opposition
+name.ar: الصمود بالتقابل
+en: Stay in front of the pawn and face the white king: wherever he stands beside his pawn, step directly opposite him. If you have to go back, go straight back on the pawn's file, here to e8, never sideways. In the end the pawn stands on e7, White has to protect it from e6, and you are stalemated.
+fr: Restez devant le pion et faites face au roi blanc : quand il se place à côté de son pion, mettez-vous juste en face de lui. S'il faut reculer, reculez tout droit sur la colonne du pion, ici en e8, jamais de côté. À la fin, le pion est en e7, les Blancs doivent le protéger depuis e6 et vous êtes pat.
+ar: ابقَ أمام البيدق وواجه الملك الأبيض: حين يقف بجانب بيدقه قف مقابله مباشرة. وإذا اضطررت إلى التراجع فتراجع مستقيمًا على عمود البيدق، أي إلى e8 هنا، ولا تتراجع إلى الجانب أبدًا. في النهاية يقف البيدق على e7 ويضطر الأبيض إلى حمايته من e6، فتكون في وضع جمود.
+
+[drill]
+id: king-in-front
+rating: 950
+fen: 4k3/8/8/8/8/8/4P3/4K3 w - - 0 1
+goal: win
+squares: d4 e4 f4
+name.en: King first, pawn second
+name.fr: Le roi d'abord, le pion ensuite
+name.ar: الملك أولًا ثم البيدق
+en: The king leads, the pawn follows. The key squares of the pawn on e2 are d4, e4 and f4: once your king reaches one of them, the pawn will queen, no matter who is to move. Keep the pawn's moves in reserve, one of them may win the opposition for you. If you push to e4 at once, Black holds the draw.
+fr: Le roi ouvre la marche, le pion suit. Les cases clés du pion e2 sont d4, e4 et f4 : dès que votre roi atteint l'une d'elles, le pion ira à dame, quel que soit le camp au trait. Gardez les coups de pion en réserve, l'un d'eux peut vous donner l'opposition. Si vous poussez tout de suite en e4, les Noirs tiennent la nulle.
+ar: الملك يتقدم والبيدق يتبعه. المربعات المفتاحية لبيدق e2 هي d4 وe4 وf4: إذا بلغ ملكك أحدها ترقّى البيدق أيًا كان صاحب الدور. احتفظ بنقلات البيدق احتياطًا، فقد تمنحك إحداها التقابل. أما إذا دفعت البيدق فورًا إلى e4 فسيحافظ الأسود على التعادل.
+
+[drill]
+id: breakthrough
+rating: 1200
+fen: 6k1/ppp5/8/PPP5/8/8/8/6K1 w - - 0 1
+goal: win
+name.en: The breakthrough
+name.fr: La percée
+name.ar: الاختراق
+en: Three pawns against three, and both kings are far away. Open with the middle pawn: whichever pawn takes it, push your pawn on the opposite side. You give up two pawns and the third one queens. It has to be now: once Black plays his own pawn to b6, the chance is gone.
+fr: Trois pions contre trois, et les deux rois sont loin. Commencez par le pion du milieu : quel que soit le pion qui le prend, poussez votre pion du côté opposé. Vous donnez deux pions et le troisième va à dame. C'est maintenant ou jamais : dès que les Noirs jouent leur pion en b6, l'occasion est passée.
+ar: ثلاثة بيادق ضد ثلاثة والملكان بعيدان. ابدأ بالبيدق الأوسط: أيًا كان البيدق الذي يأخذه، ادفع بيدقك في الجهة المقابلة. تتخلى عن بيدقين ويترقى الثالث. الآن أو أبدًا: إذا نقل الأسود بيدقه إلى b6 ضاعت الفرصة.
+
+[drill]
+id: outside-passer
+rating: 1250
+fen: 8/8/6p1/3k1p1p/P2p1P1P/3K2P1/8/8 w - - 0 1
+goal: win
+arrows: b:d3d4 b:d4e5 b:e5f6
+name.en: The outside passed pawn
+name.fr: Le pion passé éloigné
+name.ar: البيدق الحر البعيد
+en: The pawns are equal in number, but your a-pawn stands far from the others: it is a decoy. Push it, and the black king has to go after it. Meanwhile yours takes the pawn on d4 and walks over e5 and f6 to the kingside pawns. Do not protect the a-pawn: when it is taken, it has done its job.
+fr: Les pions sont en nombre égal, mais votre pion a est loin des autres : c'est un appât. Poussez-le, et le roi noir doit courir après lui. Pendant ce temps, le vôtre prend le pion d4 et passe par e5 et f6 pour attaquer les pions de l'aile roi. Ne protégez pas le pion a : quand il est pris, il a rempli son rôle.
+ar: عدد البيادق متساوٍ، لكن بيدقك على العمود a بعيد عن البقية: إنه طُعم. ادفعه فيضطر الملك الأسود إلى ملاحقته. في هذه الأثناء يأخذ ملكك بيدق d4 ويمضي عبر e5 وf6 إلى بيادق جناح الملك. لا تحمِ البيدق a: حين يُؤخذ يكون قد أدى مهمته.
+
+[drill]
+id: mined-square
+rating: 1350
+fen: 8/8/8/2K1p3/4P1k1/8/8/8 w - - 0 1
+goal: win
+squares: d5 f4
+name.en: The first mined squares
+name.fr: Premières cases minées
+name.ar: أول المربعات الملغومة
+en: The two pawns block each other, and each of them is a target. The squares d5 and f4 are mined: if the kings stand on both of them, the side to move loses its pawn and the game. So do not hurry to d5. Go to d6 first, and step onto d5 only after Black has stepped onto f4. If he stays away, just take his pawn.
+fr: Les deux pions se bloquent, et chacun est une cible. Les cases d5 et f4 sont minées : si les rois occupent les deux, le camp au trait perd son pion et la partie. Ne vous précipitez donc pas en d5. Allez d'abord en d6, et n'entrez en d5 qu'une fois le roi noir en f4. S'il reste à l'écart, prenez simplement son pion.
+ar: البيدقان يسدّ كل منهما طريق الآخر، وكل منهما هدف. المربعان d5 وf4 ملغومان: إذا وقف الملكان عليهما خسر صاحب الدور بيدقه ومعه المباراة. لذلك لا تتعجل إلى d5. اذهب إلى d6 أولًا، ولا تدخل d5 إلا بعد أن يقف الأسود على f4. وإذا بقي بعيدًا فخذ بيدقه ببساطة.
+
+[drill]
+id: triangulation
+rating: 1600
+fen: 8/2k5/p1P5/P1K5/8/8/8/8 w - - 0 1
+goal: win
+squares: c4 d4 d5
+name.en: The triangle
+name.fr: La triangulation
+name.ar: المثلث
+en: If it were Black's move, he would have to let your king in at b6 or d6. But it is yours, so lose a move. Go to d5, and when Black waits on c8, step to c4 and d4 or the other way round, then return to d5. Your king has three squares for this walk, his has only two: now he stands on the wrong one.
+fr: Si c'était aux Noirs de jouer, ils devraient laisser entrer votre roi en b6 ou en d6. Mais c'est à vous : il faut perdre un temps. Allez en d5, et quand le roi noir attend en c8, passez par c4 et d4, dans un ordre ou dans l'autre, puis revenez en d5. Votre roi dispose de trois cases, le sien de deux seulement : le voilà sur la mauvaise.
+ar: لو كان الدور للأسود لاضطر إلى إدخال ملكك إلى b6 أو d6. لكن الدور لك، فعليك أن تضيّع نقلة. اذهب إلى d5، وحين ينتظر الأسود على c8 مرّ عبر c4 وd4 بأي ترتيب ثم عد إلى d5. لملكك ثلاثة مربعات لهذه الجولة ولملكه اثنان فقط، فيجد نفسه على المربع الخطأ.
+
+[drill]
+id: reti
+rating: 1700
+fen: 7K/8/k1P5/7p/8/8/8/8 w - - 0 1
+goal: draw
+squares: g7 f6 e5
+name.en: Réti's walk
+name.fr: La marche de Réti
+name.ar: مسيرة ريتي
+en: The pawn on h5 is running away and your own pawn on c6 seems lost. Do not choose one goal, walk towards both. On the diagonal g7, f6, e5 every step brings you closer to the h-pawn and to your c-pawn. Black cannot deal with both, and you reach one of them in time. Straight down the h-file you lose.
+fr: Le pion h5 s'enfuit et votre pion c6 semble perdu. Ne choisissez pas un but, marchez vers les deux. Sur la diagonale g7, f6, e5, chaque pas vous rapproche du pion h et de votre pion c. Les Noirs ne peuvent pas parer les deux, et vous atteignez l'un d'eux à temps. Tout droit sur la colonne h, vous perdez.
+ar: بيدق h5 يفرّ وبيدقك على c6 يبدو ضائعًا. لا تختر هدفًا واحدًا بل سر نحو الاثنين. على القطر g7 ثم f6 ثم e5 تقرّبك كل خطوة من البيدق h ومن بيدقك c معًا. لا يستطيع الأسود معالجة الأمرين، فتصل إلى أحدهما في الوقت المناسب. أما النزول مستقيمًا على العمود h فيخسر.
+
+[drill]
+id: distant-opposition
+rating: 1800
+fen: 5k2/8/8/8/8/8/1P6/6K1 w - - 0 1
+goal: win
+squares: a4 b4 c4
+name.en: The distant opposition
+name.fr: L'opposition éloignée
+name.ar: التقابل البعيد
+en: The opposition also works from afar: the kings stand on one file with three or five squares between them, and the other side has to move. Take it now and keep it when Black steps aside: if he goes to e7, you go to e3. You come closer step by step, until he must let you onto a4, b4 or c4, the key squares of your pawn.
+fr: L'opposition agit aussi à distance : les rois sont sur la même colonne, séparés par trois ou cinq cases, et c'est à l'autre de jouer. Prenez-la maintenant et gardez-la quand le roi noir s'écarte : s'il va en e7, allez en e3. Vous approchez pas à pas, jusqu'à ce qu'il doive vous laisser a4, b4 ou c4, les cases clés de votre pion.
+ar: يعمل التقابل من بعيد أيضًا: يقف الملكان على عمود واحد وبينهما ثلاثة مربعات أو خمسة، والدور للطرف الآخر. خذه الآن وحافظ عليه حين يتنحى الأسود: إذا ذهب إلى e7 فاذهب إلى e3. تقترب خطوة خطوة حتى يضطر إلى ترك a4 أو b4 أو c4 لك، وهي المربعات المفتاحية لبيدقك.
+
+[drill]
+id: key-squares
+rating: 1900
+fen: 8/8/4k3/8/8/1P6/8/2K5 w - - 0 1
+goal: win
+squares: a5 b5 c5
+arrows: g:c1b2 g:b2a3 g:a3a4
+name.en: The way round to the key squares
+name.fr: Le détour vers les cases clés
+name.ar: الطريق الدائري إلى المربعات المفتاحية
+en: The pawn on b3 wins as soon as your king reaches a5, b5 or c5. The way through the middle is barred: Black gets there first and faces you. So go round the outside, over b2, a3 and a4. It looks slower, but the black king cannot be in the middle and at the edge at the same time.
+fr: Le pion b3 gagne dès que votre roi atteint a5, b5 ou c5. Le chemin du centre est barré : le roi noir y arrive le premier et vous fait face. Passez donc par l'extérieur, par b2, a3 et a4. Cela paraît plus lent, mais le roi noir ne peut pas être à la fois au centre et au bord.
+ar: يفوز بيدق b3 متى بلغ ملكك a5 أو b5 أو c5. الطريق عبر الوسط مسدود: يصل الأسود إليه أولًا ويقف في مواجهتك. لذلك التفّ من الخارج عبر b2 وa3 وa4. يبدو ذلك أبطأ، لكن الملك الأسود لا يستطيع أن يكون في الوسط وعند الحافة في آن واحد.
+
+[drill]
+id: mined-squares
+rating: 2300
+fen: 2k5/8/3p4/p2P1p2/P2P1P2/8/2K5/8 w - - 0 1
+goal: win
+squares: c4 b6 c3 b7 d3 c7
+name.en: Corresponding squares
+name.fr: Les cases conjuguées
+name.ar: المربعات المتقابلة
+en: You threaten to enter at b5 and, along the third rank, at g5. Black holds only if he can answer c4 with b6, c3 with b7 and d3 with c7. In these pairs the side to move has to give way. So do not rush: approach along the second rank and step onto c3 or d3 when he cannot answer with the partner square.
+fr: Vous menacez d'entrer en b5 et, par la troisième rangée, en g5. Les Noirs ne tiennent que s'ils répondent à c4 par b6, à c3 par b7 et à d3 par c7. Dans ces paires, le camp au trait doit céder. Pas de hâte : approchez par la deuxième rangée et n'entrez en c3 ou en d3 que s'il ne peut pas répondre par la case jumelle.
+ar: تهدد بالدخول عبر b5، وكذلك على امتداد الصف الثالث نحو g5. لا يصمد الأسود إلا إذا ردّ على c4 بـ b6 وعلى c3 بـ b7 وعلى d3 بـ c7. وفي هذه الأزواج على صاحب الدور أن يتراجع. لا تتعجل إذن: اقترب على الصف الثاني، ولا تدخل c3 أو d3 إلا حين يعجز عن الرد بالمربع المقابل.

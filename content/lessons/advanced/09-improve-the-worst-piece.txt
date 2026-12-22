@@ -31,8 +31,8 @@ en: The position is calm and you have no plan. Which routine helps most?
 fr: La position est calme et vous n'avez pas de plan. Quelle routine aide le plus ?
 ar: الوضعية هادئة ولا خطة لديك. أي عادة تفيدك أكثر؟
 - Move the strongest piece once more | Jouer encore la pièce la plus forte | تحريك أقوى قطعة مرة أخرى
-? Your strongest piece is already doing its job. The reserve lies elsewhere. | Votre meilleure pièce fait déjà son travail. La réserve est ailleurs. | قطعتك الأقوى تقوم بعملها من قبل. الاحتياط في مكان آخر.
-+ Ask each piece what it does, and move the idle one | Demander à chaque pièce ce qu'elle fait, et jouer l'oisive | اسأل كل قطعة عما تفعله وحرّك العاطلة
+? Your strongest piece is already doing its job. The reserve lies elsewhere. | Votre meilleure pièce fait déjà son travail. La réserve est ailleurs. | قطعتك الأقوى تقوم بعملها أصلًا. الاحتياط في مكان آخر.
++ Ask each piece what it does, and move the idle one | Demander à chaque pièce ce qu'elle fait, et jouer celle qui ne fait rien | اسأل كل قطعة عما تفعله وحرّك العاطلة
 ? Yes. It takes less than a minute, and it almost always gives a useful move. | Oui. Cela prend moins d'une minute et donne presque toujours un coup utile. | نعم. يستغرق أقل من دقيقة ويعطي غالبًا نقلة مفيدة.
 - Push a pawn and see what happens | Pousser un pion et voir ce qui arrive | دفع بيدق وانتظار ما يحدث
 ? Pawns cannot go back. In a calm position, try pieces first and pawns last. | Les pions ne reculent pas. Dans une position calme, essayez d'abord les pièces, les pions en dernier. | البيادق لا تعود. في وضعية هادئة جرّب القطع أولًا والبيادق أخيرًا.
@@ -58,7 +58,7 @@ fr: La dame noire en h3 semble effrayante. Deux de vos pièces sont mal placées
 ar: يبدو الوزير الأسود في h3 مخيفًا. قطعتان من قطعك في مكان سيئ: الرخ في f1 والفيل في e2. أعد ترتيبهما.
 hint.en: One piece makes room for the other. The bishop has a dream square.
 hint.fr: L'une fait de la place à l'autre. Le fou a une case de rêve.
-hint.ar: إحداهما تفسح المكان للأخرى. للفيل مربع أحلام.
+hint.ar: إحداهما تفسح المكان للأخرى. للفيل مربع مثالي.
 success.en: The rook leaves f1, the bishop takes its place, and the attacker becomes the victim. A calm regrouping is often the strongest defence and the strongest attack in one.
 success.fr: La tour quitte f1, le fou prend sa place, et l'attaquante devient la victime. Un regroupement calme est souvent à la fois la meilleure défense et la meilleure attaque.
 success.ar: يغادر الرخ f1 ويأخذ الفيل مكانه فيصبح المهاجم ضحية. إعادة الترتيب الهادئة هي غالبًا أقوى دفاع وأقوى هجوم في آن واحد.

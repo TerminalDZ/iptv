@@ -87,7 +87,7 @@ test('games come in from Chess.com and Lichess', async ({ app, page }) => {
   await page.locator('form .btn.primary').click()
   await expect(rows).toHaveCount(2)
   await expect(page.locator('.list')).toContainText('Lichess')
-  await expect(page.locator('.list')).toContainText(t('loss'))
+  await expect(page.locator('.list .win')).toHaveCount(2)
   // The diagnosis reads them once they have been reviewed.
   await app.open('/insights')
   await page.locator('main .btn').first().click()

@@ -111,7 +111,7 @@ title.fr: Dame en g4 et fourchette du cavalier
 title.ar: الوزير إلى g4 وشوكة الحصان
 > e4 e5 Nc3 Nc6
 > Bc4 Bc5 | A natural copy, but it leaves **g7** alone. | Une copie naturelle, mais elle abandonne **g7**. | تقليد طبيعي لكنه يترك **g7** وحيدًا.
-> Qg4 Qf6? | Black protects **g7** and attacks **f2** a second time. The quiet [[g6]] was better. | Les Noirs protègent **g7** et attaquent **f2** une deuxième fois. Le tranquille [[g6]] valait mieux. | يحمي الأسود **g7** ويهاجم **f2** مرة ثانية. كانت النقلة الهادئة [[g6]] أفضل.
+> Qg4 Qf6?! | Black protects **g7** and attacks **f2** a second time. The quiet [[g6]] was better. | Les Noirs protègent **g7** et attaquent **f2** une deuxième fois. Le tranquille [[g6]] valait mieux. | يحمي الأسود **g7** ويهاجم **f2** مرة ثانية. كانت النقلة الهادئة [[g6]] أفضل.
 > Nd5! Qxf2+ | Attack before you defend: the knight hits the queen and **c7**. | Attaquez avant de défendre : le cavalier frappe la dame et **c7**. | هاجم قبل أن تدافع: الحصان يضرب الوزير و**c7**.
 > Kd1 d6? | Your king is quite safe here. Black opens the bishop against your queen but forgets **g7**. | Votre roi est bien ici. Les Noirs ouvrent leur fou contre votre dame, mais oublient **g7**. | ملكك آمن هنا. فتح الأسود فيله على وزيرك لكنه نسي **g7**.
 > Qxg7 | You attack the rook on **h8**, and [[Nxc7+]] comes as well. If Black gives check on **g4**, simply take the bishop with the queen. | Vous attaquez la tour **h8**, et [[Nxc7+]] suit. Si les Noirs donnent échec en **g4**, prenez simplement le fou avec la dame. | تهاجم الرخ في **h8**، وتتبعها [[Nxc7+]]. وإذا أعطى الأسود كشًا في **g4** فخذ الفيل بالوزير ببساطة.

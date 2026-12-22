@@ -20,6 +20,12 @@ export async function copyText(text: string): Promise<boolean> {
     await navigator.clipboard.writeText(text)
     return true
   } catch {
-    return false
+    // Some web views refuse the clipboard but still honour the old command.
+    const box = document.body.appendChild(document.createElement('textarea'))
+    box.value = text
+    box.select()
+    const copied = document.execCommand('copy')
+    box.remove()
+    return copied
   }
 }

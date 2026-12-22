@@ -213,7 +213,7 @@ watch(step, () => scrollTo({ top: 0 }))
         <form class="card stack site" @submit.prevent="link">
           <p>{{ t('hi.account') }}</p>
           <div class="segmented" role="group"><button type="button" :aria-pressed="site === 'chesscom'" @click="site = 'chesscom'">Chess.com</button><button type="button" :aria-pressed="site === 'lichess'" @click="site = 'lichess'">Lichess</button></div>
-          <div class="row"><input v-model="settings[site]" class="input" dir="ltr" autocapitalize="off" autocomplete="off" spellcheck="false" :aria-label="t('import.username', { site: site === 'chesscom' ? 'Chess.com' : 'Lichess' })" :placeholder="t('import.username', { site: site === 'chesscom' ? 'Chess.com' : 'Lichess' })" /><button class="btn" :disabled="busy || !settings[site].trim()">{{ t('hi.continue') }}</button></div>
+          <div class="row"><input v-model="settings[site]" class="input" :dir="settings[site] ? 'ltr' : undefined" autocapitalize="off" autocomplete="off" spellcheck="false" :aria-label="t('import.username', { site: site === 'chesscom' ? 'Chess.com' : 'Lichess' })" :placeholder="t('import.username', { site: site === 'chesscom' ? 'Chess.com' : 'Lichess' })" /><button class="btn" :disabled="busy || !settings[site].trim()">{{ t('hi.continue') }}</button></div>
           <p v-if="linked" class="good"><Check :size="18" :stroke-width="3" />{{ t('hi.linked', { n: linked }) }}</p>
         </form>
         <p v-if="failure" role="alert" class="bad">{{ failure }}</p>

@@ -67,6 +67,7 @@ useKeys({ Enter: () => r.phase === 'right' && next(), h: recall.tell })
 
 <template>
   <div v-if="over" class="page done">
+    <h1 class="sr">{{ t('open.review') }}</h1>
     <CoachSays :text="speech" mood="proud" />
     <div class="row wrap"><RouterLink to="/openings" class="btn primary">{{ t('open.back') }}</RouterLink><RouterLink to="/" class="btn">{{ t('puzzle.backToPlan') }}</RouterLink></div>
   </div>

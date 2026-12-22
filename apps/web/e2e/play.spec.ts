@@ -23,7 +23,7 @@ test('a game: moves, hint, take-back, resignation and review', async ({ app, pag
   await expect(page.locator('.graph, svg[role=img]').first()).toBeVisible({ timeout: 60_000 })
   await app.button('review.moves').click()
   await page.locator('aside').getByRole('button').filter({ hasText: /1|e4|d4/ }).first().click()
-  await app.link('nav.analysis').click()
+  await page.locator('aside').getByRole('link', { name: t('nav.analysis') }).click()
   await expect(page).toHaveURL(/#\/analysis\?game=/)
 })
 

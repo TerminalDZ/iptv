@@ -94,9 +94,9 @@ success.ar: زوغزوانغ. بيدقا b مسدودان، فعلى الملك 
 [move]
 fen: 5rrk/p4pb1/4p2p/4P1N1/2pP3N/2P4R/P1K2n2/7R w - - 1 2
 solution: Ng6+ fxg6 Rxh6+ Bxh6 Rxh6+ Kg7 Rh7#
-en: Almost everything of yours is attacked. Calculate to the end before you touch a piece.
-fr: Presque tout chez vous est attaqué. Calculez jusqu'au bout avant de toucher une pièce.
-ar: كل ما لديك تقريبًا تحت الهجوم. احسب حتى النهاية قبل أن تلمس قطعة.
+en: Both your rooks and a knight are attacked. Calculate to the end before you touch a piece.
+fr: Vos deux tours et un cavalier sont attaqués. Calculez jusqu'au bout avant de toucher une pièce.
+ar: رخاك وأحد حصانيك تحت الهجوم. احسب حتى النهاية قبل أن تلمس قطعة.
 success.en: The knight opens the h-file, two rooks strike one after the other, and the knight on g5 guards h7. Seven half-moves seen in advance: that is club level.
 success.fr: Le cavalier ouvre la colonne h, les deux tours frappent l'une après l'autre et le cavalier g5 garde h7. Sept demi-coups vus d'avance : voilà le niveau club.
 success.ar: يفتح الحصان العمود h، ويضرب الرخان واحدًا بعد الآخر، والحصان في g5 يحرس h7. سبع نقلات متتالية رأيتها مسبقًا: هذا هو مستوى النادي.

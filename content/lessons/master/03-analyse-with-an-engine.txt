@@ -60,7 +60,7 @@ ar: يقترح المحرك أربع نقلات للأبيض: a4 و[[Kh1]] و[[B
 fen: 4b3/8/p2kp1p1/1p1pNp1p/1P3P1P/P2KP1P1/8/8 w - - 8 6
 en: After a few seconds the engine shows a modest plus for White. After [[Kd4]] and more time it jumps to a winning score. Why?
 fr: Après quelques secondes, le moteur montre un modeste avantage blanc. Après [[Kd4]] et plus de temps, il bondit à un score gagnant. Pourquoi ?
-ar: بعد ثوانٍ يعرض المحرك أفضلية متواضعة للأبيض. وبعد [[Kd4]] ووقت أطول تقفز إلى تقييم فائز. لماذا؟
+ar: بعد ثوانٍ يعرض المحرك أفضلية متواضعة للأبيض. وبعد [[Kd4]] ووقت أطول يقفز إلى تقييم فائز. لماذا؟
 + Black is in zugzwang, which a short search does not see | Les Noirs sont en zugzwang, ce qu'une recherche courte ne voit pas | الأسود في زوغزوانغ لا يراه البحث القصير
 ? Long, quiet consequences lie beyond a short search. Ask the human question: what if it were simply the opponent's move? | Les conséquences lointaines et calmes dépassent une recherche courte. Posez la question humaine : et si c'était simplement à l'adversaire de jouer ? | العواقب البعيدة والهادئة تقع خارج البحث القصير. اطرح السؤال البشري: ماذا لو كان الدور للخصم ببساطة؟
 - The engine had an error | Le moteur a fait une erreur | أخطأ المحرك
@@ -84,9 +84,9 @@ success.ar: تهديد بدلًا من تبادل روتيني، ويُستعا�
 [move]
 fen: 1k1r1r2/p3p3/2R3R1/2Np4/1q1P2Q1/4b2P/PP4PK/8 b - - 1 1
 solution: Qe1 Qg3+ Bf4 Qxf4+ Rxf4
-en: Queens face each other and pieces hang. Try to find the move that an engine shows at once and people overlook.
-fr: Les dames se font face et des pièces sont en prise. Cherchez le coup que le moteur montre aussitôt et que les humains négligent.
-ar: الوزيران متواجهان والقطع معلقة. حاول أن تجد النقلة التي يعرضها المحرك فورًا ويغفل عنها البشر.
+en: The queens share a rank and many pieces hang. Try to find the move that an engine shows at once and people overlook.
+fr: Les dames sont sur la même rangée et bien des pièces sont en prise. Cherchez le coup que le moteur montre aussitôt et que les humains négligent.
+ar: الوزيران على صف واحد وقطع كثيرة معلقة. حاول أن تجد النقلة التي يعرضها المحرك فورًا ويغفل عنها البشر.
 hint.en: Look at the squares around White's king. Where can the queen land and threaten mate on g1?
 hint.fr: Regardez les cases autour du roi blanc. Où la dame peut-elle se poser en menaçant mat en g1 ?
 hint.ar: انظر إلى المربعات حول الملك الأبيض. أين يستطيع الوزير أن يقف مهددًا بالمات في g1؟

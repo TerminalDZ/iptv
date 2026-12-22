@@ -11,7 +11,7 @@ minutes: 17
 fen: 8/2R5/5kpp/8/8/1r4P1/3K3P/8 w - - 0 1
 en: White is a pawn down, but the rook ending is a draw. White thinks: "fewer pieces, fewer worries", and offers the exchange.
 fr: Les Blancs ont un pion de moins, mais la finale de tours est nulle. Ils pensent : « moins de pièces, moins de soucis », et proposent l'échange.
-ar: للأبيض بيدق ناقص، لكن نهاية الرخين تعادل. يقول الأبيض في نفسه: "قطع أقل، هموم أقل"، ويعرض التبادل.
+ar: ينقص الأبيض بيدق، لكن نهاية الرخين تعادل. يقول الأبيض في نفسه: "قطع أقل، هموم أقل"، ويعرض التبادل.
 > Rc3?? {g:c7c3} | This is the losing move. A pawn ending forgives nothing. | C'est le coup perdant. Une finale de pions ne pardonne rien. | هذه هي النقلة الخاسرة. نهاية البيادق لا تغفر شيئًا.
 > Rxc3 Kxc3 Kf5! | The black king runs forward while the white one is still on the other wing. | Le roi noir avance pendant que le roi blanc est encore sur l'autre aile. | يندفع الملك الأسود إلى الأمام والملك الأبيض ما زال في الجناح الآخر.
 > h3 Ke4! {r:e4f3 r:e4d4} | One king holds the other off, and the white pawns will fall. Before you offer the last pieces, calculate the pawn ending as if it stood on the board. | Un roi tient l'autre à distance, et les pions blancs vont tomber. Avant de proposer l'échange des dernières pièces, calculez la finale de pions comme si elle était sur l'échiquier. | ملك يمنع الآخر من الاقتراب، وستسقط بيادق الأبيض. قبل أن تعرض تبادل آخر القطع، احسب نهاية البيادق كأنها أمامك على الرقعة.
@@ -46,10 +46,10 @@ success.ar: يصل الملك إلى g5 وتأخذ نقلة البيدق اله�
 fen: 7k/6q1/8/8/3Q3P/7K/8/8 w - - 0 1
 en: White, a pawn up, can take on g7 and simplify. What do you decide?
 fr: Avec un pion de plus, les Blancs peuvent prendre en g7 et simplifier. Que décidez-vous ?
-ar: للأبيض بيدق زيادة ويستطيع أن يأخذ في g7 ويبسّط. ماذا تقرر؟
+ar: للأبيض بيدق زائد ويستطيع أن يأخذ في g7 ويبسّط. ماذا تقرر؟
 + Keep the queens: the pawn ending is a dead draw | Garder les dames : la finale de pions est nulle | إبقاء الوزيرين: نهاية البيادق تعادل محقق
 ? The last pawn is a rook pawn and the black king stands in front of it. With queens on the board Black still has to find accurate checks. | Le dernier pion est un pion tour et le roi noir est devant. Avec les dames, les Noirs doivent encore trouver des échecs précis. | البيدق الأخير بيدق رخ والملك الأسود يقف أمامه. مع بقاء الوزيرين يبقى على الأسود أن يجد كشات دقيقة.
-- Trade: with an extra pawn, every exchange helps | Échanger : avec un pion de plus, tout échange aide | التبادل: مع بيدق زيادة كل تبادل مفيد
+- Trade: with an extra pawn, every exchange helps | Échanger : avec un pion de plus, tout échange aide | التبادل: مع بيدق زائد كل تبادل مفيد
 ? That rule is about pieces in general. The last exchange is different, because it changes the type of ending. | Cette règle vaut en général. Le dernier échange est différent : il change la nature de la finale. | هذه قاعدة عامة. أما التبادل الأخير فمختلف لأنه يغيّر نوع النهاية.
 - Trade: the white king is closer to the pawn | Échanger : le roi blanc est plus près du pion | التبادل: الملك الأبيض أقرب إلى البيدق
 ? The white king is close, but it can never chase the black one out of the corner. | Le roi blanc est proche, mais il ne pourra jamais chasser l'autre du coin. | الملك الأبيض قريب، لكنه لن يستطيع أبدًا طرد الآخر من الركن.
@@ -85,7 +85,7 @@ fen: 8/6p1/p6p/1P2kP1P/r5P1/R4K2/1n6/8 w - - 0 2
 solution: Rxa4 Nxa4 bxa6 Nb6 a7 Na8 Ke3
 en: White is a piece down, and still there is a winning exchange. Look for it with an open mind.
 fr: Les Blancs ont une pièce de moins, et il existe pourtant un échange gagnant. Cherchez sans préjugé.
-ar: للأبيض قطعة ناقصة، ومع ذلك يوجد تبادل رابح. ابحث عنه بذهن مفتوح.
+ar: تنقص الأبيض قطعة، ومع ذلك يوجد تبادل رابح. ابحث عنه بذهن مفتوح.
 hint.en: After the exchange, which black piece can stop the a-pawn, and at what price?
 hint.fr: Après l'échange, quelle pièce noire peut arrêter le pion a, et à quel prix ?
 hint.ar: بعد التبادل، أي قطعة سوداء تستطيع إيقاف بيدق a، وبأي ثمن؟

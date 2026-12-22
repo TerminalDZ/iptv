@@ -32,7 +32,7 @@ en: First lesson for the owner: Black has developed naturally, but no piece sits
 fr: Première leçon pour le propriétaire : les Noirs se sont développés naturellement, mais aucune pièce n'occupe d5. La dame et le fou blancs visent déjà h7.
 ar: الدرس الأول لصاحب البيدق: طوّر الأسود قطعه بشكل طبيعي، لكن لا قطعة في d5. ووزير الأبيض وفيله يصوبان أصلًا نحو h7.
 > d5 {g:d4d5} | The pawn gives its life at the right moment. Behind it the d-file and the e-file come alive. | Le pion se sacrifie au bon moment. Derrière lui, les colonnes d et e se réveillent. | يضحي البيدق بنفسه في اللحظة المناسبة، فيدب النشاط في العمودين d وe خلفه.
-> exd5 Bg5 {g:g5f6 g:d3h7} | Now the defender of h7 is attacked and White threatens to take it. | Le défenseur de h7 est attaqué et les Blancs menacent de le prendre. | المدافع عن h7 يتعرض للهجوم، والأبيض يهدد بأخذه.
+> exd5? Bg5 {g:g5f6 g:d3h7} | Taking is natural but wrong. Now the defender of h7 is attacked and White threatens to remove it. | Prendre est naturel, mais c'est une erreur. Le défenseur de h7 est attaqué et les Blancs menacent de l'éliminer. | الأخذ طبيعي لكنه خطأ. الآن يتعرض المدافع عن h7 للهجوم، والأبيض يهدد بإزالته.
 > Ne4 Nxe4 dxe4 Qxe4 {g:e4h7} | The pawn is won back, and mate on h7 is in the air. | Le pion est récupéré, et le mat plane sur h7. | استعاد الأبيض البيدق، والمات في h7 يلوح في الأفق.
 > g6 Qh4 {g:h4e7} | Queen, bishops and rook attack together, and Black's king has holes at f6 and h6. White is winning. All this came from one pawn move. | Dame, fous et tour attaquent ensemble, et le roi noir a des trous en f6 et h6. Les Blancs gagnent. Tout cela vient d'un seul coup de pion. | الوزير والفيلان والرخ يهاجمون معًا، وحول الملك الأسود ثغرتان في f6 وh6. الأبيض يفوز. وكل هذا جاء من نقلة بيدق واحدة.
 

@@ -76,11 +76,11 @@ success.fr: Le coup de tour menaçait mat sur la colonne h et a gagné le temps 
 success.ar: هددت نقلة الرخ بالمات على العمود h وكسبت الزمن لـ [[Kf3]]. التحسين مع تهديد هو أفضل أنواع التحسين.
 
 [play]
-fen: 8/5b2/p2kp1p1/1pNp1p1p/1P1K1P1P/P3P1P1/8/8 w - - 4 3
+fen: 4b3/3k4/N3p1p1/1p1pKp1p/1P3P1P/P3P1P1/8/8 w - - 3 6
 goal: win
-en: Back to our endgame. The zugzwang has done its work: the knight has reached c5. Win against the engine: take the weak pawn, bring the knight back, keep your king active, and never rush.
-fr: Retour à notre finale. Le zugzwang a fait son œuvre : le cavalier est arrivé en c5. Gagnez contre le moteur : prenez le pion faible, ramenez le cavalier, gardez le roi actif et ne vous pressez jamais.
-ar: نعود إلى نهايتنا. أدى الزوغزوانغ عمله: وصل الحصان إلى c5. اكسبها أمام المحرك: خذ البيدق الضعيف، وأعد الحصان، وأبقِ ملكك نشيطًا، ولا تتعجل أبدًا.
+en: Back to our endgame, some moves later. The zugzwang has won the a-pawn and let your king in. Win against the engine: bring the knight back, keep your king active, and never rush.
+fr: Retour à notre finale, quelques coups plus tard. Le zugzwang a gagné le pion a et ouvert la porte à votre roi. Gagnez contre le moteur : ramenez le cavalier, gardez le roi actif et ne vous pressez jamais.
+ar: نعود إلى نهايتنا بعد بضع نقلات. كسب الزوغزوانغ بيدق a وفتح الباب لملكك. افز على المحرك: أعد الحصان إلى اللعب، وأبقِ ملكك نشيطًا، ولا تتعجل أبدًا.
 
 [practice]
 themes: zugzwang quietMove

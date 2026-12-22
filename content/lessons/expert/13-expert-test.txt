@@ -31,13 +31,13 @@ success.ar: كان الفيل في g5 يقف بين الوزيرين. غادر �
 fen: r3k2r/pp1bn1pp/2n1pp2/q1ppP3/P2P4/2P2N2/2PBBPPP/R2QK2R w KQkq - 0 11
 en: A French Winawer. White has the bishop pair and doubled pawns. Which plan fits?
 fr: Une Winawer française. Les Blancs ont la paire de fous et des pions doublés. Quel plan convient ?
-ar: فيناور من الدفاع الفرنسي. للأبيض زوج الفيلين وبيادق مضاعفة. أي خطة تناسبه؟
+ar: فيناور من الدفاع الفرنسي. للأبيض زوج الفيلين وبيدقان مزدوجان. أي خطة تناسبه؟
 + Open the position, for example with exf6 and c4 | Ouvrir la position, par exemple par exf6 et c4 | فتح الوضعية، مثلًا بـ exf6 ثم c4
-? Bishops need open lines, and Black has no dark-squared bishop any more. The doubled c-pawn is the ideal tool to open the game. | Les fous ont besoin de lignes ouvertes, et les Noirs n'ont plus de fou de cases noires. Le pion c doublé est l'outil idéal pour ouvrir le jeu. | يحتاج الفيلان إلى خطوط مفتوحة، ولم يعد للأسود فيل على المربعات الداكنة. بيدق c المضاعف أداة مثالية لفتح اللعب.
+? Bishops need open lines, and Black has no dark-squared bishop any more. The doubled c-pawn is the ideal tool to open the game. | Les fous ont besoin de lignes ouvertes, et les Noirs n'ont plus de fou de cases noires. Le pion c doublé est l'outil idéal pour ouvrir le jeu. | يحتاج الفيلان إلى خطوط مفتوحة، ولم يعد للأسود فيل على المربعات الداكنة. بيدق c المزدوج أداة مثالية لفتح اللعب.
 - Keep everything closed and protect the c-pawns | Tout garder fermé et protéger les pions c | إبقاء كل شيء مغلقًا وحماية بيادق c
 ? In a closed position the knights are happy and the weak pawns remain. | Dans une position fermée, les cavaliers sont contents et les faiblesses restent. | في الوضعية المغلقة يسعد الحصانان وتبقى نقاط الضعف.
 - Exchange both bishops and play the endgame | Échanger les deux fous et jouer la finale | تبادل الفيلين ولعب النهاية
-? Then White has given away the plus and kept only the doubled pawns. | Alors les Blancs ont rendu leur atout et gardé seulement les pions doublés. | عندها يكون الأبيض قد تخلى عن ميزته واحتفظ بالبيادق المضاعفة فقط.
+? Then White has given away the plus and kept only the doubled pawns. | Alors les Blancs ont rendu leur atout et gardé seulement les pions doublés. | عندها يكون الأبيض قد تخلى عن ميزته واحتفظ بالبيدقين المزدوجين فقط.
 
 [move]
 fen: 8/8/P6R/rp6/k7/8/1K6/8 w - - 1 2
@@ -47,7 +47,7 @@ fr: Le pion a6 est attaqué. Les Blancs jouent et gagnent.
 ar: البيدق في a6 مهاجَم. الأبيض يلعب ويفوز.
 success.en: White let the pawn go and won the rook with a skewer. If Black does not take, the pawn runs on. A quiet move with two threats.
 success.fr: Les Blancs ont abandonné le pion et gagné la tour par une enfilade. Si les Noirs ne prennent pas, le pion avance. Un coup tranquille à deux menaces.
-success.ar: ترك الأبيض البيدق وكسب الرخ بسيخ. وإن لم يأخذ الأسود فسيتقدم البيدق. نقلة هادئة بتهديدين.
+success.ar: ترك الأبيض البيدق وكسب الرخ بسفّود. وإن لم يأخذ الأسود فسيتقدم البيدق. نقلة هادئة بتهديدين.
 
 [move]
 fen: 2r1r2k/p2q3p/bpn1R3/3N1p2/3P1P2/4Q1P1/PP5P/2R3K1 w - - 1 2
@@ -57,7 +57,7 @@ fr: La dame d7 attaque la tour e6. Trait aux Blancs.
 ar: الوزير في d7 يهاجم الرخ في e6. الدور للأبيض.
 success.en: The knight was the only thing holding Black's game together. After the exchanges White is two pawns up with the better pieces.
 success.fr: Le cavalier était la clé de voûte des Noirs. Après les échanges, les Blancs ont deux pions de plus et de meilleures pièces.
-success.ar: كان الحصان ما يربط لعب الأسود بعضه ببعض. بعد التبادلات للأبيض بيدقان زيادة وقطع أفضل.
+success.ar: كان الحصان ما يربط لعب الأسود بعضه ببعض. بعد التبادلات للأبيض بيدقان زائدان وقطع أفضل.
 
 [move]
 fen: 8/8/p1p5/2P1k3/1P6/2K5/8/8 w - - 1 2

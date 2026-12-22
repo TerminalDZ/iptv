@@ -1,0 +1,84 @@
+icon: Q
+title.en: Queen endings
+title.fr: Finales de dames
+title.ar: نهايات الوزير
+intro.en: The queen gives check from everywhere, and so does the enemy queen. Here you learn when a single pawn holds against her, when endless checks save you, and how to escape from them yourself.
+intro.fr: La dame donne échec de partout, et celle de l'adversaire aussi. Vous apprendrez quand un seul pion lui résiste, quand des échecs sans fin vous sauvent, et comment y échapper vous-même.
+intro.ar: الوزير يعطي الكش من كل مكان، ووزير الخصم كذلك. هنا تتعلم متى يصمد أمامه بيدق وحيد، ومتى تنقذك الكشات المتواصلة، وكيف تفلت منها أنت.
+
+[drill]
+id: queen-rook-pawn
+rating: 950
+fen: 8/P7/1K6/8/4k3/8/8/6q1 w - - 0 1
+goal: draw
+squares: a8 b8 b7
+name.en: The rook's pawn holds
+name.fr: Le pion de tour résiste
+name.ar: بيدق الرخ يصمد
+en: The pawn on a7 is your lifeline. Keep your king beside it, on b7 or b8, so that it always threatens to queen. Checks may drive you into the corner a8, but there your own pawn shuts you in: if the queen stops checking, it is stalemate. So Black never finds the time to bring his king closer.
+fr: Le pion a7 est votre bouée de sauvetage. Gardez votre roi à côté de lui, en b7 ou en b8, pour qu'il menace toujours d'aller à dame. Les échecs peuvent vous pousser dans le coin a8, mais là, votre propre pion vous enferme : si la dame cesse de donner échec, c'est pat. Les Noirs n'ont donc jamais le temps d'approcher leur roi.
+ar: بيدق a7 هو طوق نجاتك. أبقِ ملكك بجانبه على b7 أو b8 ليظل يهدد بالترقية. قد تدفعك الكشات إلى الزاوية a8، لكن بيدقك نفسه يحبسك هناك: إذا توقف الوزير عن الكش وقع الجمود. لذلك لا يجد الأسود وقتًا لتقريب ملكه أبدًا.
+
+[drill]
+id: queen-bishop-pawn
+rating: 1100
+fen: 1K6/2P5/1q6/8/4k3/8/8/8 w - - 0 1
+goal: draw
+squares: a8
+name.en: The bishop's pawn and the corner
+name.fr: Le pion de fou et le coin
+name.ar: بيدق الفيل والزاوية
+en: The queen gives check from b6. Going to c8 blocks your own pawn, and the black king gains the time to come closer: you lose. Go into the corner a8 instead. If the queen takes on c7, you are stalemated, so she has to keep checking. Answer every check in the same way: b8, and back to the corner when she controls the b-file.
+fr: La dame donne échec en b6. En c8, vous bloquez votre propre pion et le roi noir gagne le temps d'approcher : c'est perdu. Allez plutôt dans le coin, en a8. Si la dame prend en c7, vous êtes pat ; elle doit donc continuer les échecs. Répondez toujours de la même façon : b8, puis retour dans le coin quand elle contrôle la colonne b.
+ar: الوزير يعطي كشًا من b6. إذا ذهبت إلى c8 سددت الطريق أمام بيدقك وكسب الملك الأسود وقتًا للاقتراب، فتخسر. اذهب إلى الزاوية a8 بدلًا من ذلك. إذا أخذ الوزير على c7 وقعت في الجمود، فعليه أن يواصل الكش. أجب دائمًا بالطريقة نفسها: b8، ثم العودة إلى الزاوية حين يسيطر على العمود b.
+
+[drill]
+id: perpetual
+rating: 1250
+fen: 6k1/6p1/7p/qp6/4Q3/7P/p5PK/8 w - - 0 1
+goal: draw
+arrows: g:e4e8 b:e8e4
+name.en: Saved by perpetual check
+name.fr: Sauvé par l'échec perpétuel
+name.ar: الكش الدائم ينقذك
+en: The pawn on a2 is one step from queening and you cannot stop it. But Black's king is open. Give check on e8, then on e4, and again. If the g-pawn moves up to block, your queen has a new check on e7. Do not allow yourself a single quiet move. When the same position appears for the third time, the game is drawn.
+fr: Le pion a2 est à un pas de la promotion et vous ne pouvez pas l'arrêter. Mais le roi noir est à découvert. Donnez échec en e8, puis en e4, et recommencez. Si le pion g avance pour parer, votre dame a un nouvel échec en e7. Ne vous permettez aucun coup tranquille. Quand la même position apparaît pour la troisième fois, la partie est nulle.
+ar: بيدق a2 على بعد خطوة من الترقية ولا تستطيع إيقافه. لكن الملك الأسود مكشوف. أعطِ كشًا على e8 ثم على e4 وكرّر. وإذا تقدم البيدق g ليسدّ الطريق، فلوزيرك كش جديد على e7. لا تسمح لنفسك بأي نقلة هادئة. وحين يتكرر الوضع نفسه للمرة الثالثة تنتهي المباراة بالتعادل.
+
+[drill]
+id: cross-check
+rating: 1650
+fen: 8/2P5/8/4q3/8/6k1/1K1Q4/8 w - - 0 1
+goal: win
+name.en: The cross-check
+name.fr: L'échec croisé
+name.ar: الكش المضاد
+en: The black queen gives check and also attacks your pawn on c7. If you move the king, she takes the pawn and the win is gone. Look for a reply that blocks the check and gives check itself. That is the strongest weapon with an extra pawn: the queens come off, and nobody can catch the pawn on the seventh rank.
+fr: La dame noire donne échec et attaque aussi votre pion c7. Si vous bougez le roi, elle prend le pion et le gain s'envole. Cherchez une réponse qui pare l'échec en donnant échec à son tour. C'est l'arme la plus forte quand on a un pion de plus : les dames disparaissent, et personne ne rattrape le pion de la septième rangée.
+ar: الوزير الأسود يعطي كشًا ويهاجم أيضًا بيدقك على c7. إذا حركت الملك أخذ البيدق وضاع الفوز. ابحث عن رد يسدّ الكش ويعطي كشًا في الوقت نفسه. هذا أقوى سلاح لمن يملك بيدقًا زائدًا: يختفي الوزيران ولا يلحق أحد بالبيدق على الصف السابع.
+
+[drill]
+id: queen-and-pawn
+rating: 2100
+fen: 1K6/1P6/q7/4Q3/8/8/k7/8 w - - 0 1
+goal: win
+squares: a7 c7
+name.en: Queen and pawn against queen
+name.fr: Dame et pion contre dame
+name.ar: الوزير والبيدق ضد الوزير
+en: Your king stands in front of its own pawn and has to come out, over a7 or c7. First bring your queen to a strong square in the centre: from there she covers the exits and can answer checks. Step out only when you can meet the next check by placing your queen in between, best with a check of your own. Then the pawn queens.
+fr: Votre roi est devant son propre pion et doit sortir, par a7 ou par c7. Amenez d'abord votre dame sur une case forte du centre : de là, elle couvre les sorties et peut répondre aux échecs. Ne sortez que si vous pouvez parer l'échec suivant en interposant la dame, si possible avec échec. Le pion ira alors à dame.
+ar: ملكك واقف أمام بيدقه وعليه أن يخرج عبر a7 أو c7. انقل وزيرك أولًا إلى مربع قوي في المركز: من هناك يغطي المخارج ويرد على الكشات. لا تخرج إلا إذا استطعت الرد على الكش التالي بوضع الوزير في الطريق، والأفضل أن يكون ذلك مع كش منك. بعدها يترقى البيدق.
+
+[drill]
+id: queen-vs-rook
+rating: 2300
+fen: 1k6/1r6/2K5/Q7/8/8/8/8 w - - 0 1
+goal: win
+arrows: g:a5e5 g:e5a1 g:a1a5
+name.en: Queen against rook
+name.fr: Dame contre tour
+name.ar: الوزير ضد الرخ
+en: Philidor's position. If it were Black's move, his rook would have to leave the king, and there it falls to a double attack. So hand the move over: check on e5, check on a1, then back to a5. Once the rook has gone, look for checks from which your queen also attacks it, on the same rank, file or diagonal.
+fr: La position de Philidor. Si c'était aux Noirs de jouer, la tour devrait quitter son roi, et elle tomberait sur une attaque double. Passez-leur donc le trait : échec en e5, échec en a1, puis retour en a5. Une fois la tour partie, cherchez les échecs qui l'attaquent en même temps, sur une rangée, une colonne ou une diagonale.
+ar: وضع فيليدور. لو كان الدور للأسود لاضطر رخه إلى الابتعاد عن الملك، وهناك يسقط بهجوم مزدوج. لذلك سلّمه الدور: كش على e5، ثم كش على a1، ثم العودة إلى a5. وحين يبتعد الرخ ابحث عن كش يهاجمه فيه وزيرك أيضًا، على صف أو عمود أو قطر.

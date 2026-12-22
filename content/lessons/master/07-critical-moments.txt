@@ -24,7 +24,7 @@ fen: r1bq1rk1/pp2bppp/2n1pn2/8/2BP4/2N2N2/PP2QPPP/R1BR2K1 w - - 3 11
 arrows: g:d4d5
 en: Three signals say **stop and think**: a decision you cannot take back, many captures at once, or a surprise that ends your plan. // Here White can break with d5. Afterwards the position will never be the same. That is a critical moment, whatever you decide.
 fr: Trois signaux disent **stop, réfléchissez** : une décision irréversible, de nombreuses prises possibles, ou une surprise qui met fin à votre plan. // Ici, les Blancs peuvent rompre par d5. Ensuite, la position ne sera plus jamais la même. C'est un moment critique, quoi que vous décidiez.
-ar: ثلاث إشارات تقول **توقف وفكر**: قرار لا رجعة فيه، أو أخذات كثيرة ممكنة معًا، أو مفاجأة تنهي خطتك. // هنا يستطيع الأبيض أن يخترق بـ d5. بعدها لن تعود الوضعية كما كانت أبدًا. هذه لحظة حرجة مهما كان قرارك.
+ar: ثلاث إشارات تقول **توقف وفكر**: قرار لا رجعة فيه، أو عمليات أخذ كثيرة ممكنة معًا، أو مفاجأة تنهي خطتك. // هنا يستطيع الأبيض أن يخترق بـ d5. بعدها لن تعود الوضعية كما كانت أبدًا. هذه لحظة حرجة مهما كان قرارك.
 
 [quiz]
 fen: r1bqkbnr/1ppp1ppp/p1B5/4p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 0 4
@@ -53,22 +53,22 @@ ar: 90 دقيقة للمباراة مع 30 ثانية لكل نقلة. تنته�
 [move]
 fen: 2r3k1/1p3p2/p3pPpp/q2pP3/P7/1P3Q2/3r2PP/1R2R2K w - - 0 2
 solution: Qe3 g5 b4 Qxa4 Qxd2
-en: A rook has just landed on d2. Surprise is a signal. Take your time and find White's best answer.
-fr: Une tour vient de surgir en d2. La surprise est un signal. Prenez votre temps et trouvez la meilleure réponse blanche.
-ar: ظهر رخ للتو في d2. المفاجأة إشارة. خذ وقتك وجد أفضل رد للأبيض.
+en: A black rook sits on d2, and g6 has just ended your plan against g7. A signal to stop. What is White's best answer?
+fr: Une tour noire est en d2, et g6 vient de mettre fin à votre plan contre g7. C'est un signal : arrêtez-vous. Quelle est la meilleure réponse blanche ?
+ar: رخ أسود يقف في d2، والنقلة g6 أنهت للتو خطتك ضد g7. هذه إشارة للتوقف. ما أفضل رد للأبيض؟
 hint.en: The pawn on f6 is a dagger next to the king. Which queen move attacks two things at once?
 hint.fr: Le pion f6 est un poignard près du roi. Quel coup de dame attaque deux choses à la fois ?
 hint.ar: البيدق في f6 خنجر بجانب الملك. أي نقلة وزير تهاجم شيئين معًا؟
 success.en: First the threat on h6 and d2 together, then b4 to drive away the defender. Such a pair of moves is worth ten minutes. The recapture on d2 is worth two seconds.
 success.fr: D'abord la double menace sur h6 et d2, puis b4 pour chasser le défenseur. Une telle paire de coups vaut dix minutes. La prise en d2 vaut deux secondes.
-success.ar: أولًا التهديد على h6 وd2 معًا، ثم b4 لطرد المدافع. مثل هاتين النقلتين تستحقان عشر دقائق. أما الأخذ في d2 فيستحق ثانيتين.
+success.ar: أولًا التهديد على h6 وd2 معًا، ثم b4 لطرد المدافع. نقلتان كهاتين تستحقان عشر دقائق. أما الأخذ في d2 فيستحق ثانيتين.
 
 [move]
 fen: 8/5ppk/5q1p/3Qp3/7N/P2n2P1/3N1nKP/5B2 b - - 0 1
 solution: Ne1+ Kg1 Qb6 h3 Ne4+ Kh2 Qf2+
 en: Second signal: many captures at once. Every piece is in contact. Black to move and calculate.
-fr: Deuxième signal : de nombreuses prises possibles. Toutes les pièces sont en contact. Les Noirs jouent et calculent.
-ar: الإشارة الثانية: أخذات كثيرة ممكنة معًا. كل القطع متلامسة. الدور للأسود، فاحسب.
+fr: Deuxième signal : de nombreuses prises possibles. Toutes les pièces sont en contact. Trait aux Noirs : calculez.
+ar: الإشارة الثانية: عمليات أخذ كثيرة ممكنة معًا. كل القطع متلامسة. الدور للأسود، فاحسب.
 hint.en: After the first check, put the queen behind your own knight.
 hint.fr: Après le premier échec, placez la dame derrière votre propre cavalier.
 hint.ar: بعد الكش الأول ضع الوزير خلف حصانك.
@@ -81,7 +81,7 @@ fen: 2r1r1k1/pp2n1p1/4N2p/3PQ3/2P5/1P3R1P/P5P1/1q5K w - - 1 2
 solution: Kh2 Qh7 d6 Nc6 Qd5
 en: White is in check and has only three legal moves. It feels automatic, but the game hangs on it. Look two moves further.
 fr: Les Blancs sont en échec et n'ont que trois coups légaux. Cela semble automatique, mais la partie en dépend. Regardez deux coups plus loin.
-ar: الأبيض في كش ولديه ثلاث نقلات قانونية فقط. تبدو آلية لكن المباراة معلقة بها. انظر نقلتين أبعد.
+ar: الأبيض في كش ولديه ثلاث نقلات قانونية فقط. تبدو آلية لكن المباراة تتوقف عليها. انظر نقلتين أبعد.
 hint.en: Keep both the queen and the rook where they attack.
 hint.fr: Gardez la dame et la tour là où elles attaquent.
 hint.ar: أبقِ الوزير والرخ حيث يهاجمان.

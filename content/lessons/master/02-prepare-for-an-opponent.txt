@@ -36,7 +36,7 @@ fen: rnbqk2r/pp4pp/2pbpn2/3p1p2/2PP4/5NP1/PP2PPBP/RNBQ1RK1 w kq - 0 7
 answer: e5
 en: Your opponent plays the Stonewall in every second game. Preparation means knowing the target. Tap the square around which White's whole plan turns.
 fr: Votre adversaire joue le Stonewall une partie sur deux. Se préparer, c'est connaître la cible. Touchez la case autour de laquelle tourne tout le plan blanc.
-ar: يلعب خصمك الجدار الحجري في كل مباراة ثانية. التحضير يعني معرفة الهدف. المس المربع الذي تدور حوله خطة الأبيض كلها.
+ar: يلعب خصمك الجدار الحجري في نصف مبارياته. التحضير يعني معرفة الهدف. المس المربع الذي تدور حوله خطة الأبيض كلها.
 why.en: No black pawn can ever attack e5 again. White exchanges the dark-squared bishops, brings a knight to e5 and plays around it. One clear aim is worth more than twenty moves of theory.
 why.fr: Plus aucun pion noir ne pourra attaquer e5. Les Blancs échangent les fous de cases noires, installent un cavalier en e5 et jouent autour. Un but clair vaut mieux que vingt coups de théorie.
 why.ar: لن يستطيع أي بيدق أسود أن يهاجم e5 بعد الآن. يبادل الأبيض فيلي المربعات الداكنة، ويضع حصانًا في e5، ويلعب حوله. هدف واضح واحد أثمن من عشرين نقلة نظرية.
@@ -55,7 +55,7 @@ success.fr: Le cavalier a ouvert la colonne e et attaque la dame d8. Se prépare
 success.ar: فتح الحصان العمود e ويهاجم الوزير في d8. التحضير لا يعني معرفة الوضعية النهائية، بل معرفة نوع الوضعيات الذي يسيء خصمك التعامل معه.
 
 [quiz]
-fen: rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/5N2/PPP1BPPP/RNBQK2R b KQkq - 1 5
+fen: r2qkbnr/pp1nppp1/2p3bp/8/3P3P/5NN1/PPP2PP1/R1BQKB1R w KQkq - 2 8
 en: Last round. You have Black, a draw wins you the prize, and your opponent must attack. The Caro-Kann is your oldest friend. What do you prepare?
 fr: Dernière ronde. Vous avez les Noirs, la nulle vous donne le prix, et l'adversaire doit attaquer. La Caro-Kann est votre plus vieille amie. Que préparez-vous ?
 ar: الجولة الأخيرة. أنت بالأسود، والتعادل يمنحك الجائزة، وخصمك مضطر إلى الهجوم. كارو كان صديقك القديم. ماذا تحضّر؟

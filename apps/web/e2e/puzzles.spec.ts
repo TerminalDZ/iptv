@@ -7,7 +7,7 @@ async function solve(app: App, right = true) {
   while (!(await over(app).isVisible())) {
     const before = await app.fen()
     await app.move(await app.best())
-    await expect.poll(async () => (await over(app).isVisible()) || ((await app.fen()) !== before && (await app.button('hint').isEnabled()))).toBe(true)
+    await expect.poll(async () => (await over(app).isVisible()) || ((await app.fen()) !== before && (await app.can('hint')))).toBe(true)
   }
 }
 
@@ -52,22 +52,23 @@ test('a rush counts points, takes hearts and keeps the record', async ({ app, pa
   await app.open('/puzzles/rush?mode=rush3')
   await app.button('start').click()
   const score = page.locator('p.score')
-  for (let done = 0; done < 3; ) {
-    const before = await app.fen()
-    await app.move(await app.best(12))
-    await expect.poll(async () => (await app.fen()) !== before).toBe(true)
-    await page.waitForTimeout(900)
-    done = Number(await score.innerText())
-  }
-  // Now lose the three hearts on purpose.
-  const { info } = await import('./kit')
-  while (await page.locator('.hearts').isVisible()) {
+  const next = async (move: (fen: string, best: string) => string | undefined) => {
+    await app.turn()
     const fen = await app.fen()
-    const best = await app.best(12)
-    const bad = Object.entries(info(fen).dests).flatMap(([a, l]) => l.map((b) => a + b)).find((m) => !best.startsWith(m) && !/[18]$/.test(m))
-    if (!bad) break
-    await app.move(bad)
-    await page.waitForTimeout(1300)
+    const uci = move(fen, await app.best(12))
+    if (!uci) return
+    await app.move(uci)
+    await expect.poll(async () => !(await page.locator('.hearts').isVisible()) || (await app.fen()) !== fen).toBe(true)
+    await page.waitForTimeout(500)
+  }
+  while (Number(await score.innerText()) < 3) await next((_, best) => best)
+  // Now lose the hearts on purpose.
+  const { info } = await import('./kit')
+  const bad = (fen: string, best: string) =>
+    Object.entries(info(fen).dests).flatMap(([a, l]) => l.map((b) => a + b)).find((m) => !best.startsWith(m) && !/[18]$/.test(m))
+  for (let i = 0; i < 8 && (await page.locator('.hearts').isVisible()); i++) {
+    await next(bad)
+    await page.waitForTimeout(700)
   }
   await expect(app.button('puzzle.again')).toBeVisible()
   await expect(app.coach).toHaveText(t('puzzle.newBest'))

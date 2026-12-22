@@ -85,7 +85,7 @@ ar: تلقيت للتو مات الصف الأخير وكانت وضعيتك ج�
 fen: r5k1/ppp2pbp/5qp1/2n1nN2/2B2Q2/2N5/PPP3PP/3R2K1 w - - 1 2
 solution: Nd5 Qxf5 Ne7+ Kh8 Nxf5
 en: The afternoon game. You are fresh again. White's knight on f5 looks in trouble. Is there a better idea than saving it?
-fr: La partie de l'après-midi. Vous êtes de nouveau frais. Le cavalier f5 semble en difficulté. Y a-t-il une meilleure idée que de le sauver ?
+fr: La partie de l'après-midi. Vous avez retrouvé votre fraîcheur. Le cavalier f5 semble en difficulté. Y a-t-il une meilleure idée que de le sauver ?
 ar: مباراة بعد الظهر. استعدت نشاطك. الحصان في f5 يبدو في مأزق. هل هناك فكرة أفضل من إنقاذه؟
 hint.en: Attack the queen and prepare a fork at the same time.
 hint.fr: Attaquez la dame et préparez une fourchette en même temps.

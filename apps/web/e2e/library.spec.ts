@@ -16,7 +16,7 @@ test('an opening line is watched, played from memory and kept for review', async
   const hint = app.button('hint')
   let slipped = false
   for (let i = 0; i < 60 && !(await over.isVisible()); i++) {
-    if (!(await hint.isVisible().catch(() => false)) || !(await hint.isEnabled())) {
+    if (!(await app.can('hint'))) {
       await page.waitForTimeout(120)
       continue
     }
@@ -70,17 +70,17 @@ test('a great game is read and guessed', async ({ app, page }) => {
   await settle(app)
   const game = data('games/opera.json') as { side: string; moves: { uci: string }[] }
   await app.open('/models/opera')
+  await expect(app.button('model.guess')).toBeVisible()
   for (let i = 0; i < 6; i++) await page.keyboard.press('ArrowRight')
   await expect.poll(() => app.fen()).not.toMatch(/^rnbqkbnr\/pppppppp/)
   await app.button('model.guess').click()
   const total = page.locator('.total')
-  const show = app.button('model.show')
   for (let i = 0; i < 60 && !(await total.isVisible()); i++) {
     if (await app.button('continue').isVisible()) {
       await app.button('continue').click()
       continue
     }
-    if ((await show.isVisible()) && (await show.isEnabled())) {
+    if (await app.can('model.show')) {
       const fen = await app.fen()
       await app.move(await expected(fen, game.moves.map((m) => m.uci)))
       await expect(app.button('continue').or(total).first()).toBeVisible({ timeout: 20_000 })

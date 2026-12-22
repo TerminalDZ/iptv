@@ -4,8 +4,11 @@ test('everything works without a network after the first visit', async ({ app, p
   test.setTimeout(150_000)
   await settle(app)
   await app.open('/settings')
-  // The service worker takes over, adds the isolation headers and fetches all files.
-  await expect.poll(() => page.evaluate(() => crossOriginIsolated).catch(() => false), { timeout: 40_000 }).toBe(true)
+  // The service worker takes over and fetches all files. From the next visit on it
+  // also adds the isolation headers, so the engine may use several threads.
+  await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller), { timeout: 40_000 }).toBe(true)
+  await page.reload()
+  await expect.poll(() => page.evaluate(() => crossOriginIsolated).catch(() => false), { timeout: 10_000 }).toBe(true)
   await expect.poll(
     () => page.evaluate(async () => {
       const keys = await (await caches.open('firzan')).keys()
@@ -27,5 +30,6 @@ test('everything works without a network after the first visit', async ({ app, p
   }
   await expect(page.locator('aside .card').first()).toContainText(/\d[.,]\d/, { timeout: 30_000 })
   await app.open('/puzzles/train')
-  await expect.poll(async () => Object.keys(info(await app.fen()).dests).length).toBeGreaterThan(0)
+  await app.turn()
+  expect(Object.keys(info(await app.fen()).dests).length).toBeGreaterThan(0)
 })

@@ -128,7 +128,7 @@ useKeys({ Enter: main, ArrowRight: () => kind.value === 'demo' && !s.value.ready
     <div class="boardroom">
       <ChessBoard v-bind="board" @move="run.move" @square="run.square" />
       <aside>
-        <p class="crumb"><span v-if="stage" class="muted">{{ pick(stage.name) }}</span><b>{{ pick(run.lesson.title) }}</b></p>
+        <header class="crumb"><span v-if="stage" class="muted">{{ pick(stage.name) }}</span><h1>{{ pick(run.lesson.title) }}</h1></header>
 
         <PlayoutPanel v-if="kind === 'play'" :playout="run.playout" :intro="run.text.value" />
         <CoachSays v-else :text="speech" :mood="mood" />
@@ -172,7 +172,7 @@ useKeys({ Enter: main, ArrowRight: () => kind.value === 'demo' && !s.value.ready
 .steps .past.no { background: color-mix(in oklab, var(--glaze), var(--panel-3) 60%); }
 .boardroom { padding-top: 14px; }
 .crumb { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
-.crumb b { font: 700 20px var(--display); }
+.crumb h1 { font: 700 20px var(--display); }
 .options { display: grid; gap: 9px; list-style: none; padding: 0; margin: 0; }
 .options button { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: start; min-height: 50px; padding: 11px 16px; border-radius: 13px; background: var(--panel); border: 1.5px solid var(--line-strong); font-size: 16.5px; }
 .options button:hover:not(:disabled) { background: var(--panel-2); border-color: var(--glaze); }
@@ -193,7 +193,7 @@ useKeys({ Enter: main, ArrowRight: () => kind.value === 'demo' && !s.value.ready
 .center { justify-content: center; }
 @media (max-width: 560px) {
   .lesson > header { padding-top: 8px; }
-  .crumb b { font-size: 17px; }
+  .crumb h1 { font-size: 17px; }
   .options { gap: 7px; }
   .options button { min-height: 46px; padding: 8px 13px; font-size: 15.5px; }
 }

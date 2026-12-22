@@ -25,12 +25,20 @@ export class App {
 
   /** Opens a page of the app; `#/` routes need no reload in between. */
   async open(path: string) {
+    const here = () => this.page.url().split('#')[1]?.split('?')[0]
+    const old = here()
+    if (old) await this.page.locator('main > :not([role=status])').first().evaluate((e) => e.setAttribute('data-old', ''), null, { timeout: 5000 }).catch(() => {})
     await this.page.goto(`./#${path}`)
+    // The next page has replaced the last one.
+    if (old && old !== here()) await expect(this.page.locator('[data-old]')).toHaveCount(0)
     await expect(this.page.locator('main, .welcome, .test').first()).toBeVisible()
   }
 
   button = (key: Parameters<typeof t>[0], params = {}) => this.page.getByRole('button', { name: t(key, params), exact: true })
   link = (key: Parameters<typeof t>[0], params = {}) => this.page.getByRole('link', { name: t(key, params), exact: true })
+  /** Whether a button is there and can be pressed right now. */
+  can = async (key: Parameters<typeof t>[0]) =>
+    this.button(key).first().isEnabled({ timeout: 300 }).catch(() => false)
   get coach() {
     return this.page.locator('.bubble').first()
   }
@@ -48,6 +56,11 @@ export class App {
   }
   async side(): Promise<'white' | 'black'> {
     return (await this.board.evaluate((e) => e.classList.contains('orientation-black'))) ? 'black' : 'white'
+  }
+
+  /** Waits until the board accepts a move. */
+  async turn() {
+    await expect(this.page.locator('.board-box:not(.still)').first()).toBeVisible()
   }
 
   async square(name: string) {

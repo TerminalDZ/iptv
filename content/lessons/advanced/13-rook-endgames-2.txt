@@ -35,7 +35,7 @@ fen: 5R2/7k/5K2/4P3/8/8/8/4r3 b - - 0 1
 solution: Rf1+ Ke7 Ra1
 en: Your king is already on the short side, but the rook stands badly. White wants to bring the pawn forward. Find the plan in two moves.
 fr: Votre roi est déjà du petit côté, mais la tour est mal placée. Les Blancs veulent pousser le pion. Trouvez le plan en deux coups.
-ar: ملكك على الجانب القصير من قبل، لكن الرخ في مكان سيئ. يريد الأبيض دفع البيدق. اعثر على الخطة في نقلتين.
+ar: ملكك على الجانب القصير أصلًا، لكن الرخ في مكان سيئ. يريد الأبيض دفع البيدق. اعثر على الخطة في نقلتين.
 hint.en: First a check that disturbs the king, then the greatest distance.
 hint.fr: D'abord un échec qui dérange le roi, ensuite la plus grande distance.
 hint.ar: كش يزعج الملك أولًا ثم أكبر مسافة ممكنة.

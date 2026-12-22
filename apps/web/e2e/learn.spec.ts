@@ -127,7 +127,7 @@ async function puzzle(app: App) {
   while (!(await over.isVisible())) {
     const before = await app.fen()
     await app.move(await app.best())
-    await expect.poll(async () => (await over.isVisible()) || ((await app.fen()) !== before && (await hint.isEnabled())), { timeout: 8000 }).toBe(true)
+    await expect.poll(async () => (await over.isVisible()) || ((await app.fen()) !== before && (await app.can('hint'))), { timeout: 8000 }).toBe(true)
   }
   if (await app.button('puzzle.next').isVisible()) await app.button('puzzle.next').click()
 }

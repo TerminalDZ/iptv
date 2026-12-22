@@ -25,7 +25,7 @@ fen: 1nkr3r/2pqbppp/p7/3pP3/3P1Bb1/2PQ1N2/P1P3PP/1R3RK1 w - - 1 2
 solution: Rxb8+ Kxb8 Qxa6 Qe6 Rb1+
 en: White to move. Material is level and both sides look developed. Compare the two kings.
 fr: Trait aux Blancs. Le matériel est égal et les deux camps semblent développés. Comparez les deux rois.
-ar: الدور للأبيض. المادة متساوية والطرفان يبدوان مطوَّرين. قارن بين الملكين.
+ar: الدور للأبيض. المادة متساوية ويبدو أن الطرفين أكملا التطوير. قارن بين الملكين.
 hint.en: Which piece is the only guard of a6?
 hint.fr: Quelle pièce est la seule à garder a6 ?
 hint.ar: أي قطعة هي الحارس الوحيد لبيدق a6؟
@@ -77,7 +77,7 @@ fen: 8/8/p3n3/2pk2Bp/3p3P/P2P1K2/2P5/8 b - - 1 1
 solution: Nxg5+ hxg5 Ke5 g6 Kf6
 en: Black to move. Knight against bishop, and the kings are close. Decide what to exchange and calculate to the end.
 fr: Trait aux Noirs. Cavalier contre fou, et les rois sont proches. Décidez de l'échange et calculez jusqu'au bout.
-ar: الدور للأسود. حصان ضد فيل والملكان قريبان. قرر ما تبادل واحسب حتى النهاية.
+ar: الدور للأسود. حصان ضد فيل والملكان قريبان. قرر ماذا تبادل واحسب حتى النهاية.
 hint.en: The pawn that recaptures will run. Can your king catch it?
 hint.fr: Le pion qui reprend va courir. Votre roi peut-il le rattraper ?
 hint.ar: البيدق الذي يسترد سيركض. هل يستطيع ملكك اللحاق به؟
@@ -121,17 +121,17 @@ hint.en: King and rook will stand on the same file.
 hint.fr: Le roi et la tour seront sur la même colonne.
 hint.ar: سيقف الملك والرخ على العمود نفسه.
 success.en: The skewer wins the rook. Your own rook had to find the first rank in good time, with a move that looked like nothing. Quiet moves decide rook endgames.
-success.fr: L'enfilade gagne la tour. La vôtre devait gagner la première rangée à temps, par un coup qui semblait anodin. Les coups calmes décident les finales de tours.
+success.fr: L'enfilade gagne la tour. La vôtre devait rejoindre la première rangée à temps, par un coup qui semblait anodin. Les coups calmes décident les finales de tours.
 success.ar: يكسب السفّود الرخ. كان على رخك أن يصل إلى الصف الأول في الوقت المناسب بنقلة بدت عادية. النقلات الهادئة تحسم نهايات الرخ.
 
 [move]
 fen: 8/8/1pp5/8/1P1Pk3/2K5/8/8 w - - 1 2
 solution: Kc4 Kf5 d5 Ke5 dxc6 Kd6 b5
 en: The last one, White to move. Two pawns each, and the kings are close to one another. Which square must your king take?
-fr: Le dernier, trait aux Blancs. Deux pions chacun, et les rois sont proches. Quelle case votre roi doit-il occuper ?
+fr: La dernière, trait aux Blancs. Deux pions chacun, et les rois sont proches. Quelle case votre roi doit-il occuper ?
 ar: الأخيرة والدور للأبيض. بيدقان لكل طرف والملكان متقاربان. أي مربع يجب أن يحتله ملكك؟
 hint.en: Protect d4 in such a way that Black has to give way.
-hint.fr: Protégez d4 de façon que les Noirs doivent céder.
+hint.fr: Protégez d4 de façon à obliger les Noirs à céder.
 hint.ar: احمِ d4 بحيث يضطر الأسود إلى التراجع.
 success.en: Black is in zugzwang and must leave the d-pawn alone. At the end the pawn on b5 protects c6, and the white king decides. If you solved seven or more of the ten, you are ready for the next stage.
 success.fr: Les Noirs sont en zugzwang et doivent lâcher le pion d. À la fin, le pion b5 protège c6, et le roi blanc décide. Si vous avez résolu sept positions ou plus, vous êtes prêt pour l'étape suivante.
