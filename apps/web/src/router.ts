@@ -3,6 +3,9 @@ import HomeView from './views/HomeView.vue'
 
 const routes: RouteRecordRaw[] = [
   { path: '/', name: 'home', component: HomeView, meta: { title: 'nav.home' } },
+  { path: '/games', component: () => import('./views/GamesView.vue'), meta: { title: 'nav.games' } },
+  { path: '/games/:id', component: () => import('./views/ReviewView.vue'), meta: { title: 'nav.games' } },
+  { path: '/analysis', component: () => import('./views/AnalysisView.vue'), meta: { title: 'nav.analysis' } },
   { path: '/settings', component: () => import('./views/SettingsView.vue'), meta: { title: 'nav.settings' } },
   { path: '/:rest(.*)*', name: 'missing', component: () => import('./views/MissingView.vue') },
 ]

@@ -7,15 +7,16 @@ export const san = (move: string) => `[[${move}]]`
 /** Turns a note from the Rust core into a sentence. */
 export function noteText(note: Note): string {
   if (!has(note.key)) return ''
-  const raw = note.params ?? {}
+  const { why, ...raw } = note.params ?? {}
   const params: Record<string, string | number> = {}
   for (const [name, value] of Object.entries(raw)) {
-    if (name === 'pieces') params[name] = list([...value].map(pieceName))
+    if (name === 'pieces') params[name] = list([...new Set(value.split(','))].map(pieceName))
     else if (name.startsWith('piece')) params[name] = pieceName(value)
     else if (name === 'n') params[name] = Number(value)
-    else if (name === 'why') params[name] = noteText({ key: value, params: { ...raw, move: raw.move ?? '' } })
     else params[name] = san(value)
   }
+  // The reason of a better move shares the parameters of its sentence.
+  if (why) params.why = noteText({ key: why, params: raw })
   return t(note.key, params)
 }
 

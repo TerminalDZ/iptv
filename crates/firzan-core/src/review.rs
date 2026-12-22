@@ -42,6 +42,9 @@ pub struct Input {
     /// Number of leading plies that follow known opening theory.
     #[serde(default)]
     pub book_plies: usize,
+    /// Ratings of White and Black, where known.
+    #[serde(default)]
+    pub ratings: [Option<f64>; 2],
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, PartialOrd, Ord, Serialize, Deserialize)]
@@ -240,6 +243,13 @@ const ACCURACY_BY_RATING: &[(f64, f64)] = &[
     (95.0, 3100.0),
 ];
 
+/// One game is a small sample: a single blunder can halve its accuracy. Where
+/// the player's rating is known it gets as much say as the game itself.
+fn single_game(played_like: u32, rating: Option<f64>) -> u32 {
+    let played_like = f64::from(played_like.clamp(300, 2900));
+    rating.map_or(played_like, |r| (played_like + r) / 2.0) as u32 / 10 * 10
+}
+
 /// The rating whose average accuracy matches this one.
 pub fn performance(accuracy: f64) -> u32 {
     let table = ACCURACY_BY_RATING;
@@ -267,6 +277,8 @@ struct Context<'a> {
     /// Winning chances after the engine's second choice.
     win_second: Option<f64>,
     opponent_erred: bool,
+    /// Takes back on the square where the opponent just captured.
+    recapture: bool,
 }
 
 fn grade(c: &Context) -> Grade {
@@ -296,7 +308,8 @@ fn grade(c: &Context) -> Grade {
             return Grade::Brilliant;
         }
         let only_move = c.win_second.is_some_and(|w| c.win_after - w >= 12.0);
-        let recapture = c.played.capture().is_some() && given >= 0 && c.opponent_erred;
+        let recapture = c.recapture
+            || (c.played.capture().is_some() && given >= 0 && c.opponent_erred);
         let obvious = c.played.capture().map_or(0, piece_value) > piece_value(c.played.role());
         if is_best && only_move && !recapture && !obvious && c.win_after >= 30.0 {
             return Grade::Great;
@@ -383,6 +396,7 @@ pub fn review(input: &Input) -> Result<Review> {
             win_after,
             win_second: centipawns(before.cp2, before.mate2).map(|cp| pov(win_percent(cp))),
             opponent_erred: previous_loss > 10.0,
+            recapture: i > 0 && played[i - 1].is_capture() && played[i - 1].to() == m.to(),
         };
         let mut g = grade(&context);
         if i < input.book_plies && loss <= 10.0 {
@@ -441,7 +455,8 @@ pub fn review(input: &Input) -> Result<Review> {
         let own: Vec<&ReviewedMove> = moves.iter().filter(|m| m.color == name).collect();
         let mut report = SideReport {
             accuracy: accuracy.unwrap_or(0.0),
-            performance: accuracy.map_or(0, performance),
+            performance: accuracy
+                .map_or(0, |a| single_game(performance(a), input.ratings[color.fold_wb(0, 1)])),
             ..Default::default()
         };
         let sign = color.fold_wb(1, -1);
@@ -524,6 +539,7 @@ mod tests {
             clocks: vec![Some(178.0), Some(179.0), Some(170.0)],
             time_control: Some((180.0, 0.0)),
             book_plies: 2,
+            ratings: [None; 2],
         };
         let r = review(&input).unwrap();
         let grades: Vec<Grade> = r.moves.iter().map(|m| m.grade).collect();
@@ -554,6 +570,7 @@ mod tests {
             clocks: vec![],
             time_control: None,
             book_plies: 0,
+            ratings: [None; 2],
         };
         let r = review(&input).unwrap();
         assert_eq!(r.moves[0].grade, Grade::Brilliant);
@@ -569,6 +586,7 @@ mod tests {
             clocks: vec![],
             time_control: None,
             book_plies: 0,
+            ratings: [None; 2],
         };
         assert_eq!(review(&input).unwrap_err().code, "review_evals");
     }

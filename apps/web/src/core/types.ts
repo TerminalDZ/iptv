@@ -75,6 +75,7 @@ export interface ReviewInput {
   clocks?: (number | null)[]
   time_control?: [number, number] | null
   book_plies?: number
+  ratings?: [number | null, number | null]
 }
 
 export interface ReviewedMove {

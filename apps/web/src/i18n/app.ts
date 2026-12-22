@@ -67,6 +67,8 @@ export const app = {
   'board.type': ['Type a move', 'Saisir un coup', 'اكتب نقلة'],
   'board.typeHint': ['Type a move: Nf3, e4, O-O…', 'Saisir un coup : Nf3, e4, O-O…', 'اكتب نقلة: Nf3 أو e4 أو O-O'],
   'board.illegal': ['That move is not legal here.', "Ce coup n'est pas légal ici.", 'هذه النقلة غير قانونية هنا.'],
+  'board.first': ['First move', 'Premier coup', 'النقلة الأولى'],
+  'board.last': ['Last move', 'Dernier coup', 'النقلة الأخيرة'],
   'board.whiteToMove': ['White to move', 'Les Blancs jouent', 'الدور للأبيض'],
   'board.blackToMove': ['Black to move', 'Les Noirs jouent', 'الدور للأسود'],
 

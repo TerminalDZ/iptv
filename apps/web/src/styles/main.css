@@ -112,7 +112,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .muted { color: var(--ink-2); }
 .faint { color: var(--ink-3); }
 .small { font-size: 14px; }
-.stack { display: grid; gap: 16px; }
+.stack { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
 .stack > *, .row > * { min-width: 0; }
 .row { display: flex; align-items: center; gap: 12px; }
 .wrap { flex-wrap: wrap; }
@@ -190,7 +190,7 @@ textarea.input { min-height: 130px; line-height: 1.5; resize: vertical; }
   padding: 20px clamp(12px, 2vw, 28px) 32px;
   grid-template-columns: minmax(0, min(calc(100dvh - 130px), 60%)) minmax(320px, 1fr);
 }
-.boardroom > aside { display: grid; gap: 14px; min-width: 0; }
+.boardroom > aside { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; min-width: 0; }
 @media (max-width: 960px) {
   .boardroom { grid-template-columns: minmax(0, 1fr); padding: 12px 12px 24px; gap: 14px; }
   .boardroom > :first-child { width: 100%; max-width: min(100%, calc(100dvh - 260px)); min-width: min(100%, 300px); margin-inline: auto; }
