@@ -1,0 +1,29 @@
+side: white
+white: Paul Morphy | Paul Morphy | بول مورفي
+black: Duke Karl and Count Isouard | Duc Karl et comte Isouard | الدوق كارل والكونت إيزوار
+place: Paris, Italian Opera | Paris, Opéra italien | باريس، الأوبرا الإيطالية
+year: 1858
+result: 1-0
+rating: 900
+title.en: The Opera Game
+title.fr: La partie de l'Opéra
+title.ar: مباراة الأوبرا
+goal.en: Development, open lines and an attack on a king that never castled: the whole art of the opening in 17 moves.
+goal.fr: Développement, lignes ouvertes et attaque contre un roi resté au centre : tout l'art de l'ouverture en 17 coups.
+goal.ar: التطوير والخطوط المفتوحة والهجوم على ملك لم يُبيّت: فن الافتتاح كله في 17 نقلة.
+
+[moves]
+> e4 e5 Nf3 d6
+> d4 Bg4?! | The pin does not hold: White wins time by taking on [[e5]]. | Le clouage ne tient pas : les Blancs gagnent du temps en prenant en [[e5]]. | التثبيت لا يصمد: يكسب الأبيض وقتًا بالأخذ في [[e5]].
+> dxe5 Bxf3 | Forced, or a pawn is lost. The bishop has moved twice to give itself up for a knight. | Forcé, sinon un pion tombe. Le fou a joué deux fois pour s'échanger contre un cavalier. | إجباري وإلا ضاع بيدق. لقد تحرك الفيل مرتين ليُبدَّل بحصان.
+> Qxf3 dxe5 Bc4 | Threatens mate on [[f7]] and develops a piece. | Menace mat en [[f7]] tout en développant une pièce. | يهدد بالمات في [[f7]] ويطوّر قطعة.
+> Nf6? Qb3 | Two targets at once: [[f7]] and [[b7]]. | Deux cibles à la fois : [[f7]] et [[b7]]. | هدفان معًا: [[f7]] و[[b7]].
+> Qe7 Nc3 | Taking on [[b7]] was good too, but Black would swap queens with a check on [[b4]]. Morphy prefers one more piece in play. | Prendre en [[b7]] était bon aussi, mais les Noirs échangeraient les dames par un échec en [[b4]]. Morphy préfère une pièce de plus en jeu. | الأخذ في [[b7]] كان جيدًا أيضًا، لكن الأسود يبدّل الوزيرين بكش في [[b4]]. يفضّل مورفي قطعة إضافية في اللعب.
+> c6 Bg5 | Every white piece has a job; Black's king's side is still asleep. | Chaque pièce blanche travaille ; l'aile roi noire dort encore. | كل قطعة بيضاء تعمل، وجناح ملك الأسود ما زال نائمًا.
+> b5? Nxb5! | The knight is given to open lines before Black can castle. | Le cavalier est donné pour ouvrir les lignes avant le roque noir. | يُضحّى بالحصان لفتح الخطوط قبل أن يبيّت الأسود.
+> cxb5 Bxb5+ Nbd7
+> O-O-O | The rook joins with castling and attacks the pinned knight. | La tour entre en jeu par le roque et attaque le cavalier cloué. | يدخل الرخ بالتبييت ويهاجم الحصان المثبّت.
+> Rd8 Rxd7! | One defender is removed and the other rook takes its place. | Un défenseur disparaît et l'autre tour prend sa place. | يزول مدافع ويأتي الرخ الآخر مكانه.
+> Rxd7 Rd1 Qe6 | Black wants to swap queens, but the king has no more time. | Les Noirs veulent échanger les dames, mais le roi n'a plus le temps. | يريد الأسود تبديل الوزيرين، لكن لا وقت لملكه.
+> Bxd7+ Nxd7 Qb8+!! | The queen drags the last guard away from [[d8]]. | La dame attire le dernier gardien loin de [[d8]]. | يجرّ الوزير آخر حارس بعيدًا عن [[d8]].
+> Nxb8 Rd8# | A rook and a bishop give mate: every other white piece was spent to open the way. | Une tour et un fou matent : tout le reste a servi à ouvrir le chemin. | رخ وفيل ينفذان المات، وكل ما عداهما أُنفق لفتح الطريق.

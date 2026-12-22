@@ -1,11 +1,14 @@
 #!/usr/bin/env node
 // Asks Stockfish whether the solutions of the lessons are right:
 //   node scripts/verify-content.mjs [folder] [filter] [depth]
+// The filter is part of a lesson, opening, game or endgame id.
 // - "move" steps: the solution must be as good as the best move, and no other
 //   move may be nearly as good unless it is listed in `alts`;
 // - "demo" steps: moves without `?` must not throw the game away;
-// - "play" steps: the goal must be within reach.
-import { readdirSync, readFileSync } from 'node:fs'
+// - "play" steps and endgame drills: the goal must be within reach;
+// - openings: like demos, but stricter for the learner's side;
+// - model games: only the marks `!` and `?` are checked.
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { availableParallelism } from 'node:os'
 import { join } from 'node:path'
 import { Engine, info, line, root, san, show, winPercent } from './lib/chess.mjs'
@@ -13,11 +16,20 @@ import { Engine, info, line, root, san, show, winPercent } from './lib/chess.mjs
 const [folder = join(root, 'apps/web/public/data/content'), filter = '', depth = '16'] = process.argv.slice(2)
 const jobs = []
 const problems = []
-const lessons = readdirSync(join(folder, 'lessons')).filter((f) => f.includes(filter))
-for (const file of lessons) {
-  const lesson = JSON.parse(readFileSync(join(folder, 'lessons', file), 'utf8'))
-  if (filter && !`${lesson.stage}/${lesson.id}`.includes(filter) && !file.includes(filter)) continue
+const read = (part) => {
+  const dir = join(folder, part)
+  return existsSync(dir) ? readdirSync(dir).map((f) => JSON.parse(readFileSync(join(dir, f), 'utf8'))) : []
+}
+const wanted = (...names) => !filter || names.some((n) => n.includes(filter))
+for (const lesson of read('lessons').filter((l) => wanted(l.id, `${l.stage}/${l.id}`))) {
   lesson.steps.forEach((step, i) => jobs.push({ name: `${lesson.stage}/${lesson.id} step ${i + 1} (${step.type})`, step }))
+}
+for (const o of read('openings').filter((o) => wanted(o.id))) {
+  o.lines.forEach((l) => jobs.push({ name: `opening ${o.id}: ${l.title.en}`, step: { ...l, type: 'demo', learner: o.side } }))
+}
+for (const g of read('games').filter((g) => wanted(g.id))) jobs.push({ name: `game ${g.id}`, step: { ...g, type: 'demo', history: true } })
+for (const g of JSON.parse(readFileSync(join(folder, 'index.json'), 'utf8')).endgames ?? []) {
+  for (const d of g.drills.filter((d) => wanted(g.id, d.id))) jobs.push({ name: `endgame ${g.id}/${d.id}`, step: { ...d, type: 'play' } })
 }
 const say = (job, text) => problems.push(`${job.name}: ${text}`)
 
@@ -59,7 +71,9 @@ async function check(engine, job) {
       const after = ply.status ? null : (await best(ply.fen))[0]
       const loss = after ? winPercent(before) - (100 - winPercent(after)) : ply.status === 'checkmate' ? 0 : winPercent(before) - 50
       const marked = (step.moves[i].mark ?? '').includes('?')
-      if (loss > 14 && !marked) say(job, `${ply.san} loses ${loss.toFixed(0)}% without a ? (best ${san(fen, before.pv.split(' ')[0])[0]} ${show(before)})`)
+      const own = step.learner === (i % 2 ? 'black' : 'white')
+      const good = /^!/.test(step.moves[i].mark ?? '')
+      if (loss > (good ? 8 : own ? 7 : 14) && !marked && !(step.history && !good)) say(job, `${ply.san} loses ${loss.toFixed(0)}% without a ? (best ${san(fen, before.pv.split(' ')[0])[0]} ${show(before)})`)
       if (loss < 5 && /^\?\??$/.test(step.moves[i].mark ?? '')) say(job, `${ply.san} is marked ${step.moves[i].mark} but loses only ${loss.toFixed(0)}%`)
       before = after
       fen = ply.fen
@@ -81,5 +95,5 @@ await Promise.all(
   }),
 )
 problems.sort().forEach((p) => console.log(p))
-console.log(`${jobs.length} steps in ${lessons.length} lessons checked, ${problems.length} problems`)
+console.log(`${jobs.length} items checked, ${problems.length} problems`)
 process.exit(problems.length ? 1 : 0)
