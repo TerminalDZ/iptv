@@ -74,8 +74,10 @@ const r = recall.state
 function drill() {
   const all = steps.value[at.value]!
   const from = all.findIndex((s) => !tested(s))
-  // Begins at the first new move; a known line is repeated from its opening position.
-  const known = all.findIndex((s) => s.index >= course.value!.moves.length)
+  // Begins at the first new move; a known line is repeated from where it leaves the opening's own moves.
+  const own = course.value!.moves
+  const leaves = replay.value!.plies.findIndex((ply, i) => ply.uci !== own[i])
+  const known = all.findIndex((s) => s.index >= leaves)
   queue = all.slice(from >= 0 ? from : Math.max(0, known))
   missed.value = 0
   mode.value = 'drill'

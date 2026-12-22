@@ -50,4 +50,4 @@ jobs:
           releaseBody: |
             Windows: the `.exe` or `.msi`. macOS: `aarch64.dmg` for Apple silicon, `x64.dmg` for Intel. Linux: `.AppImage`, `.deb` or `.rpm`.
 
-            The macOS app is not notarised by Apple: open it the first time with a right click, then Open.
+            The macOS app is not notarised by Apple. Open it once, then allow it in System Settings > Privacy & Security > Open Anyway. Windows may show SmartScreen: More info > Run anyway.
