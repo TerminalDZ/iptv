@@ -4,10 +4,15 @@ const over = (app: App) => app.button('puzzle.next')
 async function solve(app: App, right = true) {
   await expect(app.button('hint')).toBeEnabled()
   if (!right) return app.button('solution').click()
+  const tried: string[] = []
   while (!(await over(app).isVisible())) {
     const before = await app.fen()
-    await app.move(await app.best())
-    await expect.poll(async () => (await over(app).isVisible()) || ((await app.fen()) !== before && (await app.can('hint')))).toBe(true)
+    const best = await app.best(14, tried)
+    await app.move(best)
+    await expect.poll(() => app.fen()).not.toBe(before)
+    await expect.poll(async () => (await over(app).isVisible()) || (await app.can('hint'))).toBe(true)
+    if ((await app.fen()) === before) tried.push(best)
+    else tried.length = 0
   }
 }
 

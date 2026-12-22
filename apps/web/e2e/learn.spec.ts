@@ -124,10 +124,15 @@ async function puzzle(app: App) {
   const over = app.button('puzzle.next').or(next(app))
   const hint = app.button('hint')
   await expect(hint).toBeEnabled()
+  const tried: Record<string, string[]> = {}
   while (!(await over.isVisible())) {
     const before = await app.fen()
-    await app.move(await app.best())
-    await expect.poll(async () => (await over.isVisible()) || ((await app.fen()) !== before && (await app.can('hint'))), { timeout: 8000 }).toBe(true)
+    const best = await app.best(14, (tried[before] ??= []))
+    tried[before]!.push(best)
+    await app.move(best)
+    // The board answers or takes the move back; either way it asks again.
+    await expect.poll(() => app.fen()).not.toBe(before)
+    await expect.poll(async () => (await over.isVisible()) || (await app.can('hint')), { timeout: 8000 }).toBe(true)
   }
   if (await app.button('puzzle.next').isVisible()) await app.button('puzzle.next').click()
 }

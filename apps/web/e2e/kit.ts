@@ -14,7 +14,7 @@ interface Fixtures {
 }
 
 export class App {
-  private engine: { search(fen: string, o: object): Promise<{ pv: string; cp: number | null; mate: number | null }[]>; quit(): void } | undefined
+  private engine: { search(fen: string, o: { depth: number; lines?: number }): Promise<{ pv: string; cp: number | null; mate: number | null }[]>; quit(): void } | undefined
   readonly problems: string[] = []
   constructor(readonly page: Page) {
     page.on('pageerror', (e) => this.problems.push(`${e.name}: ${e.message}\n${e.stack}`))
@@ -80,11 +80,11 @@ export class App {
     if (uci[4]) await this.page.locator('.promo button').nth('qnrb'.indexOf(uci[4])).click()
   }
 
-  /** The strongest move of the position on the board. */
-  async best(depth = 14): Promise<string> {
+  /** The strongest move of the position on the board that has not been tried in vain. */
+  async best(depth = 14, tried: string[] = []): Promise<string> {
     this.engine ??= new chess.Engine()
-    const [top] = await this.engine!.search(await this.fen(), { depth })
-    return top!.pv.split(' ')[0]!
+    const found = await this.engine!.search(await this.fen(), { depth, lines: tried.length + 1 })
+    return found.map((x) => x.pv.split(' ')[0]!).find((m) => !tried.includes(m))!
   }
 
   async fits() {
