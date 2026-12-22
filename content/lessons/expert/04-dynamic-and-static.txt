@@ -45,8 +45,8 @@ fr: La même structure plus tard : toutes les pièces mineures ont été échang
 ar: البنية نفسها لاحقًا: تم تبادل كل القطع الخفيفة. من الأسعد الآن؟
 + Black: only the weakness on d4 is left | Les Noirs : il ne reste que la faiblesse d4 | الأسود: لم يبق إلا الضعف في d4
 ? White has no attack any more, but the pawn on d4 must be guarded for the rest of the game. White can still hold, but only Black has something to play for. | Les Blancs n'ont plus d'attaque, mais il faut garder le pion d4 jusqu'à la fin. Ils peuvent tenir, mais seuls les Noirs ont de quoi jouer. | لم يعد للأبيض هجوم، لكن البيدق d4 يحتاج إلى حراسة حتى نهاية المباراة. يستطيع الأبيض الصمود، لكن الأسود وحده يملك ما يلعب من أجله.
-- White: the pawn controls the centre | Les Blancs : le pion contrôle le centre | الأبيض: البيدق يسيطر على الوسط
-? A centre pawn is useful when pieces stand behind it. Here none is left to use e5 and c5. | Un pion central est utile quand des pièces en profitent. Ici, plus aucune n'utilise e5 et c5. | بيدق الوسط مفيد حين تستفيد منه القطع. هنا لم تبق قطعة خفيفة تستعمل e5 وc5.
+- White: the pawn controls the centre | Les Blancs : le pion contrôle le centre | الأبيض: البيدق يسيطر على المركز
+? A centre pawn is useful when pieces stand behind it. Here none is left to use e5 and c5. | Un pion central est utile quand des pièces en profitent. Ici, plus aucune n'utilise e5 et c5. | بيدق المركز مفيد حين تستفيد منه القطع. هنا لم تبق قطعة خفيفة تستعمل e5 وc5.
 - White: with fewer pieces the pawn runs through | Les Blancs : avec moins de pièces, le pion passe | الأبيض: مع قلة القطع سيمر البيدق
 ? It is not a passed pawn: the pawn on e6 guards d5. | Ce n'est pas un pion passé : le pion e6 garde d5. | ليس بيدقًا حرًا: البيدق في e6 يحرس d5.
 

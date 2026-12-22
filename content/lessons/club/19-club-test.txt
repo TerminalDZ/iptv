@@ -1,0 +1,109 @@
+title.en: Club test
+title.fr: Test du club
+title.ar: اختبار النادي
+goal.en: Solve mixed positions from the whole stage without being told the theme.
+goal.fr: Résoudre des positions variées de toute l'étape sans connaître le thème.
+goal.ar: أن تحل وضعيات متنوعة من المرحلة كلها دون معرفة الموضوع.
+skill: tactics
+minutes: 20
+
+[move]
+fen: r5r1/5p1k/1p4qP/8/2Q3P1/Pp2N2R/1Pb5/K5R1 b - - 1 1
+solution: Rxa3+ bxa3 Qf6+
+en: No hints and no new theory. List your candidate moves, calculate, then play. You have Black.
+fr: Ni indice ni théorie nouvelle. Listez vos coups candidats, calculez, puis jouez. Vous avez les Noirs.
+ar: لا تلميحات ولا نظرية جديدة. عدّد نقلاتك المرشحة واحسب ثم العب. أنت بالأسود.
+success.en: The rook tears open the king's cover and the queen changes to the long diagonal with check. Whatever comes in between is taken with mate.
+success.fr: La tour déchire l'abri du roi et la dame passe sur la grande diagonale avec échec. Ce qui s'interpose est pris avec mat.
+success.ar: يمزق الرخ غطاء الملك وينتقل الوزير إلى القطر الطويل مع كش. وما يأتي بينهما يُؤخذ مع المات.
+
+[quiz]
+fen: r2q1rk1/1p1nbppp/p2pbn2/4p3/4P3/1NN1B3/PPP1BPPP/R2Q1RK1 w - - 0 10
+en: The hole on d5 is White's great asset. Which black piece would he most like to exchange for his bishop on e3?
+fr: Le trou en d5 est le grand atout des Blancs. Contre quelle pièce noire aimeraient-ils le plus échanger leur fou e3 ?
+ar: الثغرة في d5 هي ثروة الأبيض الكبرى. أي قطعة سوداء يود أكثر أن يبادلها بفيله في e3؟
++ The knight on f6 | Le cavalier f6 | الحصان في f6
+? It guards d5. After [[Bg5]] and the exchange on f6 one defender less looks at the hole, as in Smyslov's game. | Il garde d5. Après [[Bg5]] et l'échange en f6, un défenseur de moins surveille le trou, comme dans la partie de Smyslov. | إنه يحرس d5. بعد [[Bg5]] والتبادل في f6 يقل حراس الثغرة واحدًا، كما في مباراة سميسلوف.
+- The bishop on e7 | Le fou e7 | الفيل في e7
+? It lives behind its own pawns and cannot guard d5. Let Black keep it. | Il vit derrière ses propres pions et ne peut garder d5. Laissez-le aux Noirs. | يعيش خلف بيادقه ولا يستطيع حراسة d5. اتركه للأسود.
+- The rook on f8 | La tour f8 | الرخ في f8
+? A bishop for a rook would be welcome, but nothing forces Black to allow it. Think of the hole on d5. | Un fou contre une tour serait bienvenu, mais rien n'y oblige les Noirs. Pensez au trou en d5. | فيل مقابل رخ أمر مرحب به، لكن لا شيء يجبر الأسود عليه. فكر في الثغرة في d5.
+
+[move]
+fen: r1bqk2r/pp1n1ppp/3Q4/4p1B1/2B1n3/8/PPP2PPP/RN2K2R w KQkq - 0 2
+solution: Bxf7+ Kxf7 Qd5+ Kg6 Bxd8
+en: Your queen and your bishop on g5 are both attacked. Black's king has not castled yet.
+fr: Votre dame et votre fou g5 sont tous deux attaqués. Le roi noir n'a pas encore roqué.
+ar: وزيرك وفيلك في g5 كلاهما تحت الهجوم. والملك الأسود لم يبيّت بعد.
+success.en: The bishop pulls the king away from its queen, the check on d5 saves yours, and then the black queen is free to take. A king in the centre pays in the end.
+success.fr: Le fou éloigne le roi de sa dame, l'échec en d5 sauve la vôtre, et la dame noire est alors à prendre. Un roi resté au centre finit par payer.
+success.ar: يبعد الفيل الملك عن وزيره، والكش في d5 ينقذ وزيرك، ثم يصبح الوزير الأسود لقمة سائغة. الملك الباقي في المركز يدفع الثمن في النهاية.
+
+[move]
+fen: 8/pp6/6P1/8/1k1K1N2/1b6/8/8 w - - 0 2
+solution: Nd5+ Bxd5 Kxd5
+en: Your pawn is two steps from promotion, but Black's bishop watches g8.
+fr: Votre pion est à deux pas de la promotion, mais le fou noir surveille g8.
+ar: بيدقك على بعد خطوتين من الترقية، لكن الفيل الأسود يراقب g8.
+success.en: The knight closes the diagonal with check. If the bishop takes it, nobody can catch the g-pawn. If it does not, the pawn runs anyway.
+success.fr: Le cavalier ferme la diagonale avec échec. Si le fou le prend, plus personne ne rattrape le pion g. S'il ne le prend pas, le pion court quand même.
+success.ar: يغلق الحصان القطر مع كش. إذا أخذه الفيل فلا أحد يلحق ببيدق g. وإن لم يأخذه ركض البيدق على أي حال.
+
+[squares]
+fen: 3r2k1/1p3ppp/p4n2/3p4/3N4/P3P3/1P3PPP/3R2K1 b - - 0 25
+answer: d4
+flip: yes
+en: You have Black and an isolated pawn. White is playing by the book. Tap the square he uses to stop your pawn.
+fr: Vous avez les Noirs et un pion isolé. Les Blancs jouent selon les règles. Touchez la case qu'ils utilisent pour arrêter votre pion.
+ar: أنت بالأسود ولديك بيدق معزول. الأبيض يلعب وفق القواعد. المس المربع الذي يستخدمه لإيقاف بيدقك.
+why.en: The knight on d4 blockades the pawn, and no black pawn can ever drive it away. An isolated pawn that cannot move is only a target.
+why.fr: Le cavalier d4 bloque le pion, et aucun pion noir ne pourra le chasser. Un pion isolé qui ne peut plus bouger n'est qu'une cible.
+why.ar: الحصان في d4 يحاصر البيدق، ولا يستطيع أي بيدق أسود طرده أبدًا. البيدق المعزول الذي لا يتحرك مجرد هدف.
+
+[move]
+fen: 2rr2k1/p4ppp/6qn/8/8/1BB2QP1/P2N1P1P/5RK1 b - - 1 1
+solution: Rd3 Qf4 Rdxc3
+en: You have Black. The white queen and both bishops stand in a row on the third rank. No check helps, so look for a quiet move.
+fr: Vous avez les Noirs. La dame blanche et les deux fous sont alignés sur la troisième rangée. Aucun échec n'aide : cherchez un coup tranquille.
+ar: أنت بالأسود. وزير الأبيض وفيلاه مصطفون على الصف الثالث. لا كش يفيد، فابحث عن نقلة هادئة.
+success.en: From d3 the rook attacks the queen and the bishop on c3 at once. The queen goes, the bishop falls. A quiet, active move that wins a piece.
+success.fr: De d3, la tour attaque la dame et le fou c3 à la fois. La dame s'en va, le fou tombe. Un coup tranquille, actif, qui gagne une pièce.
+success.ar: من d3 يهاجم الرخ الوزير والفيل في c3 معًا. يبتعد الوزير فيسقط الفيل. نقلة هادئة ونشيطة تكسب قطعة.
+
+[move]
+fen: 5k2/R7/5K2/5P2/8/8/8/1r6 b - - 0 1
+solution: Rb6+
+alts: Kg8
+en: You have Black and mate threatens on a8. Save the half point.
+fr: Vous avez les Noirs et le mat menace en a8. Sauvez le demi-point.
+ar: أنت بالأسود والمات مهدد في a8. أنقذ نصف النقطة.
+success.en: The pawn is not on the sixth rank yet, so a side check from b6 drives the king back. The other way is [[Kg8]], to the short side of the pawn. [[Ke8]], to the long side, loses.
+success.fr: Le pion n'est pas encore en sixième : un échec latéral en b6 repousse le roi. L'autre moyen est [[Kg8]], du côté court du pion. [[Ke8]], du côté long, perd.
+success.ar: البيدق ليس على الصف السادس بعد، فالكش الجانبي من b6 يبعد الملك. والطريق الآخر [[Kg8]] إلى الجهة القصيرة من البيدق. أما [[Ke8]] إلى الجهة الطويلة فتخسر.
+
+[move]
+fen: 8/8/1p2k3/3pP3/3p4/1P1K4/8/8 w - - 0 2
+solution: Kxd4 b5 b4
+en: Take what is hanging, then remember who has to move.
+fr: Prenez ce qui est en prise, puis souvenez-vous de celui qui doit jouer.
+ar: خذ ما هو متاح، ثم تذكر من عليه أن يلعب.
+success.en: Zugzwang. Both b-pawns are blocked, so Black's king must move and give up d5. A single spare pawn move decided the game.
+success.fr: Zugzwang. Les deux pions b sont bloqués : le roi noir doit bouger et abandonner d5. Un seul coup de pion en réserve a décidé de la partie.
+success.ar: زوغزوانغ. بيدقا b مسدودان، فعلى الملك الأسود أن يتحرك ويتخلى عن d5. نقلة بيدق احتياطية واحدة حسمت المباراة.
+
+[move]
+fen: 5rrk/p4pb1/4p2p/4P1N1/2pP3N/2P4R/P1K2n2/7R w - - 1 2
+solution: Ng6+ fxg6 Rxh6+ Bxh6 Rxh6+ Kg7 Rh7#
+en: Almost everything of yours is attacked. Calculate to the end before you touch a piece.
+fr: Presque tout chez vous est attaqué. Calculez jusqu'au bout avant de toucher une pièce.
+ar: كل ما لديك تقريبًا تحت الهجوم. احسب حتى النهاية قبل أن تلمس قطعة.
+success.en: The knight opens the h-file, two rooks strike one after the other, and the knight on g5 guards h7. Seven half-moves seen in advance: that is club level.
+success.fr: Le cavalier ouvre la colonne h, les deux tours frappent l'une après l'autre et le cavalier g5 garde h7. Sept demi-coups vus d'avance : voilà le niveau club.
+success.ar: يفتح الحصان العمود h، ويضرب الرخان واحدًا بعد الآخر، والحصان في g5 يحرس h7. سبع نقلات متتالية رأيتها مسبقًا: هذا هو مستوى النادي.
+
+[play]
+fen: 1K6/1P2k3/8/8/8/8/2r5/3R4 w - - 0 1
+goal: win
+en: The last task: win this ending against best defence. You know the name of the position and the tool you need.
+fr: Dernière tâche : gagnez cette finale contre la meilleure défense. Vous connaissez le nom de la position et l'outil nécessaire.
+ar: المهمة الأخيرة: اكسب هذه النهاية ضد أفضل دفاع. أنت تعرف اسم الوضعية والأداة التي تحتاج إليها.

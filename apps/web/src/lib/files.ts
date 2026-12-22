@@ -1,4 +1,13 @@
+import { isDesktop } from './offline'
+
+type Shell = { invoke: (command: string, args: object) => Promise<unknown> }
+
 export function download(name: string, content: string, type = 'text/plain') {
+  if (isDesktop) {
+    // Desktop web views do not download; the shell asks where to save.
+    void (window as unknown as { __TAURI_INTERNALS__: Shell }).__TAURI_INTERNALS__.invoke('save_text', { name, text: content })
+    return
+  }
   const link = document.createElement('a')
   link.href = URL.createObjectURL(new Blob([content], { type }))
   link.download = name

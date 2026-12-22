@@ -17,7 +17,7 @@ const credits = [
 
 <template>
   <div class="page about">
-    <header><CoachFigure :size="112" mood="happy" /><div><BrandMark /><p class="lead">{{ t('about.lead') }}</p></div></header>
+    <header><CoachFigure :size="112" mood="happy" /><div><BrandMark /><h1 class="lead">{{ t('about.lead') }}</h1></div></header>
     <section>
       <h2>{{ t('about.how') }}</h2>
       <details v-for="q in faq" :key="q"><summary>{{ t(`faq.${q}.q`) }}<ChevronDown :size="20" aria-hidden="true" /></summary><p>{{ t(`faq.${q}.a`) }}</p></details>

@@ -53,10 +53,10 @@ solution: Kg2 Nf4+ Qxf4 exf4 Nh6+ Kg7 Nxg4
 en: You are in check. There are only three legal moves, so work by elimination. What remains must be right, even if it looks dangerous.
 fr: Vous êtes en échec. Il n'y a que trois coups légaux : procédez par élimination. Ce qui reste doit être le bon coup, même s'il paraît dangereux.
 ar: أنت في كش. لا توجد إلا ثلاث نقلات قانونية، فاعمل بالاستبعاد. ما يبقى هو الصحيح حتمًا ولو بدا خطيرًا.
-hint.en: In the corner the king runs into a queen check, and taking with the queen gives her away. Then look for a fork.
+hint.en: In the corner the king runs into a queen check, and taking with the queen loses the queen. Then look for a fork.
 hint.fr: Dans le coin, le roi subit un échec de dame, et prendre avec la dame la perd. Cherchez ensuite une fourchette.
 hint.ar: في الزاوية يتلقى الملك كشًا من الوزير، والأخذ بالوزير يضيعه. ثم ابحث عن شوكة.
-success.en: Elimination saves time: you did not have to prove that the king is safe on g2, only that the other two moves fail. After that a second idea appeared, the queen for a pawn and a fork that wins her back with interest.
+success.en: Elimination saves time: you did not have to prove that the king is safe on g2, only that the other two moves fail. After that a second idea appeared, the queen for a pawn and a fork that wins the queen back with interest.
 success.fr: L'élimination fait gagner du temps : il ne fallait pas prouver que le roi est à l'abri en g2, seulement que les deux autres coups échouent. Ensuite apparaît une autre idée, donner la dame et la reprendre par une fourchette, avec bénéfice.
 success.ar: الاستبعاد يوفر الوقت: لم يكن عليك أن تثبت أن الملك آمن في g2، بل أن النقلتين الأخريين تفشلان. ثم ظهرت فكرة ثانية: إعطاء الوزير واسترداده بشوكة مع ربح.
 

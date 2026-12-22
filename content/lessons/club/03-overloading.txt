@@ -72,13 +72,15 @@ success.en: The check forces a piece to interpose, and the interposing piece blo
 success.fr: L'échec force une pièce à s'interposer, et cette pièce gêne sa propre dame. Après [[Nc3]], les Noirs prennent simplement en c3 avec échec. Une réponse forcée peut travailler pour vous.
 success.ar: يجبر الكش قطعة على الوقوف في الطريق فتحجب وزيرها. وبعد [[Nc3]] يأخذ الأسود ببساطة في c3 مع كش. الرد القسري قد يعمل لصالحك.
 
-[text]
+[demo]
 fen: 3rr1k1/1p3Np1/7p/Q4b2/P6q/1BP1R3/1P6/2K1R3 b - - 0 1
 arrows: r:h4e1 g:e8e1 g:d8d1
 flip: yes
-en: One more idea: the **x-ray**. The rook on e8 looks through the white rook on e3 as far as e1. So the queen may capture there: [[Qxe1+]] [[Rxe1]] [[Rxe1+]], and mate follows on d1. Behind an enemy piece, your line goes on.
-fr: Une autre idée : les **rayons X**. La tour e8 regarde à travers la tour blanche e3 jusqu'en e1. La dame peut donc y prendre : [[Qxe1+]] [[Rxe1]] [[Rxe1+]], et le mat suit en d1. Derrière une pièce adverse, votre ligne continue.
-ar: فكرة أخرى: **الأشعة السينية**. الرخ في e8 يرى عبر الرخ الأبيض في e3 حتى e1. لذلك يستطيع الوزير أن يأخذ هناك: [[Qxe1+]] [[Rxe1]] [[Rxe1+]] ثم يأتي المات في d1. خلف قطعة الخصم يستمر خطك.
+en: One more idea: the **x-ray**. The rook on e8 looks through the white rook on e3 as far as e1.
+fr: Une autre idée : les **rayons X**. La tour e8 regarde à travers la tour blanche e3 jusqu'en e1.
+ar: فكرة أخرى: **الأشعة السينية**. الرخ في e8 يرى عبر الرخ الأبيض في e3 حتى المربع e1.
+> Qxe1+ Rxe1 | The queen may capture there. When the front rook recaptures, it leaves the e-file open for the rook behind it. | La dame peut y prendre. Quand la tour de devant reprend, elle ouvre la colonne e à la tour noire. | يستطيع الوزير أن يأخذ هناك. وحين يسترد الرخ الأمامي يفتح العمود e للرخ الأسود.
+> Rxe1+ Bd1 Rdxd1# | Mate. Behind an enemy piece, your line goes on. | Mat. Derrière une pièce adverse, votre ligne continue. | مات. خلف قطعة الخصم يستمر خطك.
 
 [move]
 fen: 3r1rk1/pp3pp1/7p/7q/Q2R4/2B3R1/PPP3PP/7K b - - 0 1

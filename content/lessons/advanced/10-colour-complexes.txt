@@ -1,0 +1,94 @@
+title.en: Colour complexes
+title.fr: Les complexes de couleur
+title.ar: منظومات المربعات الملونة
+goal.en: Notice when all squares of one colour are weak, and bring your pieces onto them.
+goal.fr: Remarquer quand toutes les cases d'une couleur sont faibles, et y installer ses pièces.
+goal.ar: أن تلاحظ ضعف كل المربعات من لون واحد وتضع قطعك عليها.
+skill: strategy
+minutes: 14
+
+[squares]
+fen: r2q1r2/pp1bppkp/2np1np1/8/3NP3/2N2P2/PPPQ2PP/2KR1B1R w - - 0 11
+en: White has just exchanged the bishop on g7. Which two dark squares in front of the black king have lost their best protector? Tap them.
+fr: Les Blancs viennent d'échanger le fou g7. Quelles deux cases noires devant le roi noir ont perdu leur meilleur défenseur ? Touchez-les.
+ar: بادل الأبيض للتو الفيل في g7. أي مربعين داكنين أمام الملك الأسود فقدا أفضل مدافع عنهما؟ المسهما.
+answer: f6 h6
+why.en: The pawns on f7, g6 and h7 look solid, but they guard light squares only. The bishop was the main guard of f6 and h6, and now the king itself has to help. One missing piece makes a whole colour weak.
+why.fr: Les pions f7, g6 et h7 semblent solides, mais ils ne gardent que des cases blanches. Le fou était le principal gardien de f6 et h6, et le roi doit maintenant aider lui-même. Une pièce disparaît, et toute une couleur devient faible.
+why.ar: تبدو البيادق في f7 وg6 وh7 متينة، لكنها لا تحرس إلا مربعات فاتحة. كان الفيل الحارس الرئيسي للمربعين f6 وh6، والآن على الملك نفسه أن يساعد. تغيب قطعة واحدة فيضعف لون كامل.
+
+[move]
+fen: r4rk1/4bp1p/2p1p1pQ/4P3/p3N3/6RP/PPq2PP1/6K1 w - - 0 2
+solution: Nf6+ Bxf6 exf6
+en: The queen already stands on h6. Occupy the second dark square in the right way.
+fr: La dame est déjà en h6. Occupez la seconde case noire de la bonne façon.
+ar: الوزير في h6 من قبل. احتل المربع الداكن الثاني بالطريقة الصحيحة.
+hint.en: The square f6 is worth a knight.
+hint.fr: La case f6 vaut un cavalier.
+hint.ar: المربع f6 يستحق حصانًا.
+success.en: Queen on h6 and pawn on f6: mate on g7 can only be stopped by giving the queen. Black's last dark-squared piece was the bishop, and it had to leave the board.
+success.fr: Dame en h6 et pion en f6 : les Noirs ne peuvent arrêter le mat en g7 qu'en donnant la dame. Leur dernière pièce de cases noires était le fou, et il a dû quitter l'échiquier.
+success.ar: وزير في h6 وبيدق في f6: لا يمكن إيقاف المات في g7 إلا بالتضحية بالوزير. كان الفيل آخر حارس للمربعات الداكنة واضطر إلى مغادرة الرقعة.
+
+[demo]
+fen: rnbqk1nr/pp3ppp/4p3/2ppP3/1b1P4/P1N5/1PP2PPP/R1BQKBNR b KQkq - 0 5
+en: A deal in the French Defence. Black gives the dark-squared bishop and gets something in return. Watch both sides of the bargain.
+fr: Un marché dans la défense française. Les Noirs donnent leur fou de cases noires et obtiennent quelque chose en échange. Regardez les deux côtés du marché.
+ar: صفقة في الدفاع الفرنسي. يعطي الأسود فيل المربعات الداكنة وينال شيئًا في المقابل. انظر إلى وجهي الصفقة.
+> Bxc3+ bxc3 {r:c3c4} | Black's gain: White has **doubled pawns** on the c-file, and they need care for the whole game. | Le gain des Noirs : les Blancs ont des **pions doublés** sur la colonne c, qui demanderont des soins toute la partie. | مكسب الأسود: لدى الأبيض **بيدقان مزدوجان** على العمود c يحتاجان إلى رعاية طوال المباراة.
+> Ne7 Qg4 {g:g4g7 g:c1a3 g:a3f8} | White's gain: the **dark squares**. The queen strikes at g7, which no bishop guards, and once the a-pawn has moved on, the bishop from c1 will find the diagonal from a3 to f8. Nobody is wrong here. Each side knows what it has bought. | Le gain des Blancs : les **cases noires**. La dame frappe g7, qu'aucun fou ne garde, et quand le pion a aura avancé, le fou c1 trouvera la diagonale de a3 à f8. Personne n'a tort. Chacun sait ce qu'il a acheté. | مكسب الأبيض: **المربعات الداكنة**. يضرب الوزير g7 الذي لا يحرسه فيل، وبعد تقدم بيدق a سيجد فيل c1 القطر من a3 إلى f8. لا أحد مخطئ هنا. كل طرف يعرف ما اشتراه.
+
+[quiz]
+en: You had to exchange your dark-squared bishop. On which colour should you now put your pawns, if you can choose?
+fr: Vous avez dû échanger votre fou de cases noires. Sur quelle couleur placer maintenant vos pions, si vous avez le choix ?
+ar: اضطررت إلى مبادلة فيل المربعات الداكنة. على أي لون تضع بيادقك الآن إن كان لك الخيار؟
++ On dark squares | Sur les cases noires | على المربعات الداكنة
+? Yes. The pawns take over the work of the missing bishop, and your light-squared bishop keeps open diagonals. | Oui. Les pions font le travail du fou disparu, et votre fou de cases blanches garde ses diagonales ouvertes. | نعم. تتولى البيادق عمل الفيل الغائب، ويحتفظ فيل المربعات الفاتحة بأقطار مفتوحة.
+- On light squares | Sur les cases blanches | على المربعات الفاتحة
+? Then the dark squares are guarded by nobody, and your own bishop has no diagonal either. | Alors plus personne ne garde les cases noires, et votre propre fou n'a plus de diagonale. | عندها لا يحرس أحد المربعات الداكنة، ويفقد فيلك نفسه أقطاره.
+- It has no influence | Cela n'a aucune influence | لا تأثير لذلك
+? It has a great influence. Pawns and bishops should share the two colours between them. | L'influence est grande. Pions et fous doivent se partager les deux couleurs. | بل تأثيره كبير. يجب أن تتقاسم البيادق والفيلة اللونين.
+
+[move]
+fen: 4r1k1/pp3p1p/4nRpP/P2pP3/1PrB3Q/2q5/5PP1/R5K1 w - - 0 2
+solution: Rxe6 fxe6 Qf6
+en: Dark squares again: pawns on e5 and h6, a bishop on d4, a queen on h4. One black piece still holds the position together. Remove it.
+fr: Encore les cases noires : pions en e5 et h6, fou en d4, dame en h4. Une pièce noire tient encore l'ensemble. Éliminez-la.
+ar: المربعات الداكنة من جديد: بيدقان في e5 وh6 وفيل في d4 ووزير في h4. قطعة سوداء واحدة ما زالت تمسك الوضعية. أزلها.
+hint.en: The knight on e6 controls g7. After it is gone, a square becomes free for the queen.
+hint.fr: Le cavalier e6 contrôle g7. Une fois disparu, une case se libère pour la dame.
+hint.ar: الحصان في e6 يسيطر على g7. بعد زواله يخلو مربع للوزير.
+success.en: The queen on f6 threatens mate on g7, and Black attacks your pieces in vain. When a colour is yours, you may pay material for the last defender of it.
+success.fr: La dame en f6 menace mat en g7, et les Noirs attaquent vos pièces en vain. Quand une couleur vous appartient, vous pouvez payer du matériel pour son dernier défenseur.
+success.ar: الوزير في f6 يهدد بالمات في g7، ومهاجمة الأسود لقطعك لا تفيد. حين يصبح لون كامل ملكك يجوز أن تدفع مادة ثمنًا لآخر مدافع عنه.
+
+[squares]
+fen: r2q1rk1/pp3ppp/2n1pn2/3p4/3P2b1/2N1PNP1/PP3P1P/R1BQ1RK1 w - - 0 11
+en: The other side of the coin. White has played the pawn to g3, and the light-squared bishop is gone. Tap the three light squares around the white king that are now weak.
+fr: Le revers de la médaille. Les Blancs ont joué le pion en g3, et leur fou de cases blanches a disparu. Touchez les trois cases blanches faibles autour du roi blanc.
+ar: الوجه الآخر للعملة. دفع الأبيض البيدق إلى g3 وغاب فيل المربعات الفاتحة. المس المربعات الفاتحة الثلاثة الضعيفة حول الملك الأبيض.
+answer: f3 g2 h3
+why.en: The pawns on f2, g3 and h2 cover dark squares only. The bishop on g4 already pins the knight on f3, and a black queen on h3 would be a serious guest.
+why.fr: Les pions f2, g3 et h2 ne couvrent que des cases noires. Le fou g4 cloue déjà le cavalier f3, et une dame noire en h3 serait une invitée dangereuse.
+why.ar: البيادق في f2 وg3 وh2 لا تغطي إلا مربعات داكنة. الفيل في g4 يسمّر الحصان في f3 من الآن، ووزير أسود في h3 سيكون ضيفًا خطيرًا.
+
+[move]
+fen: 5bk1/1p3pp1/p1q5/2P2bQp/7P/1P4P1/PB3P2/4R1K1 b - - 1 1
+solution: Bh3 f3 Qxf3
+en: White attacks your bishop, and queen and bishop both look at g7. But look at the light squares around the white king. A quiet move decides.
+fr: Les Blancs attaquent votre fou, et leur dame et leur fou visent g7. Mais regardez les cases blanches autour du roi blanc. Un coup calme décide.
+ar: يهاجم الأبيض فيلك، ويصوب وزيره وفيله إلى g7. لكن انظر إلى المربعات الفاتحة حول الملك الأبيض. نقلة هادئة تحسم.
+hint.en: Bishop and queen want to meet on g2.
+hint.fr: Fou et dame veulent se retrouver en g2.
+hint.ar: يريد الفيل والوزير أن يلتقيا عند g2.
+success.en: White's bishop on b2 is strong, but it can only watch: every square that matters is light. A bishop does not defend the colour on which it does not move.
+success.fr: Le fou b2 est fort, mais il ne peut que regarder : toutes les cases importantes sont blanches. Un fou ne défend pas la couleur sur laquelle il ne se déplace pas.
+success.ar: فيل الأبيض في b2 قوي لكنه لا يملك إلا المشاهدة: كل المربعات المهمة فاتحة. لا يدافع الفيل عن اللون الذي لا يتحرك عليه.
+
+[practice]
+themes: kingsideAttack interference
+rating: 1950
+count: 5
+en: Five attacks. Before each one, decide which colour is weak and which defender still guards it.
+fr: Cinq attaques. Avant chacune, déterminez quelle couleur est faible et quel défenseur la garde encore.
+ar: خمس هجمات. قبل كل واحدة حدد اللون الضعيف والمدافع الذي ما زال يحرسه.

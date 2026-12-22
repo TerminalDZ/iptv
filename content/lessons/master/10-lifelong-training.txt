@@ -1,0 +1,98 @@
+title.en: Lifelong training
+title.fr: S'entraîner toute la vie
+title.ar: التدريب مدى الحياة
+goal.en: Build a weekly plan around your own mistakes, use partners well and measure progress honestly.
+goal.fr: Bâtir une semaine autour de vos fautes, bien utiliser vos partenaires et mesurer vos progrès honnêtement.
+goal.ar: أن تبني أسبوعك حول أخطائك، وتستفيد من شركائك، وتقيس تقدمك بصدق.
+skill: endgames
+minutes: 18
+
+[quiz]
+fen: 8/5pk1/R5p1/7p/4PP1P/2r3P1/6K1/8 b - - 0 41
+en: You have eight hours a week. Three of your last five losses came from rook endings like this one. Which week do you plan?
+fr: Vous avez huit heures par semaine. Trois de vos cinq dernières défaites viennent de finales de tours comme celle-ci. Quelle semaine planifiez-vous ?
+ar: لديك ثماني ساعات في الأسبوع. ثلاث من خساراتك الخمس الأخيرة جاءت من نهايات رخ كهذه. أي أسبوع تخطط؟
++ Three hours of rook endings, then calculation, one long game and its analysis | Trois heures de finales de tours, puis du calcul, une partie longue et son analyse | ثلاث ساعات لنهايات الرخ، ثم الحساب، ومباراة طويلة وتحليلها
+? The biggest block goes to the biggest leak. Calculation stays every week, and every plan needs real games. | Le plus gros bloc va à la plus grosse fuite. Le calcul reste chaque semaine, et tout plan a besoin de vraies parties. | الحصة الأكبر للثغرة الأكبر. يبقى الحساب كل أسبوع، وكل خطة تحتاج إلى مباريات حقيقية.
+- Eight hours of openings: that is what masters do | Huit heures d'ouvertures : c'est ce que font les maîtres | ثماني ساعات للافتتاحات: هذا ما يفعله الأساتذة
+? Your games were not lost in the opening. Train where your points disappear. | Vos parties n'ont pas été perdues dans l'ouverture. Entraînez-vous là où vos points disparaissent. | لم تخسر مبارياتك في الافتتاح. تدرّب حيث تضيع نقاطك.
+- One hour of everything, every week the same | Une heure de tout, chaque semaine pareille | ساعة لكل شيء وكل أسبوع مثل سابقه
+? Balanced, but blind. A plan should answer your latest games. | Équilibré, mais aveugle. Un plan doit répondre à vos dernières parties. | متوازن لكنه أعمى. يجب أن تجيب الخطة عن مبارياتك الأخيرة.
+
+[move]
+fen: 8/R5pp/1K4k1/2P3r1/8/8/8/8 w - - 1 2
+solution: c6 Rf5 c7 Rf8 Rb7 h5 Rb8
+en: A rook ending for your block of the week. One pawn against two: does White have time to win?
+fr: Une finale de tours pour votre bloc de la semaine. Un pion contre deux : les Blancs ont-ils le temps de gagner ?
+ar: نهاية رخ لحصة هذا الأسبوع. بيدق ضد بيدقين: هل لدى الأبيض وقت للفوز؟
+hint.en: The king stands perfectly. Count: pawn, pawn, and then drive the black rook from the back rank.
+hint.fr: Le roi est parfaitement placé. Comptez : pion, pion, puis chassez la tour noire de la dernière rangée.
+hint.ar: الملك في موضع مثالي. عُدّ: بيدق ثم بيدق، ثم اطرد الرخ الأسود عن الصف الأخير.
+success.en: King in front, rook behind the plan, pawn on the seventh: the two black pawns come too late. Write the pattern on a card and solve it again in a week.
+success.fr: Le roi aide, la tour chasse, le pion est en septième : les deux pions noirs arrivent trop tard. Notez le motif sur une fiche et refaites l'exercice dans une semaine.
+success.ar: الملك يساعد، والرخ يطرد، والبيدق على الصف السابع: يصل البيدقان الأسودان متأخرين. اكتب النمط على بطاقة وحله ثانية بعد أسبوع.
+
+[quiz]
+fen: r2q1rk1/pb2bppp/1pn1pn2/8/2BP4/P1N2N2/1P2QPPP/R1BR2K1 b - - 0 12
+en: You have a sparring partner of your own strength. You both meet isolated pawns in your openings. What is the best use of an evening?
+fr: Vous avez un partenaire de votre force. Vous rencontrez tous deux des pions isolés dans vos ouvertures. Quel est le meilleur usage d'une soirée ?
+ar: لديك شريك تدريب بمستواك. كلاكما يواجه بيادق معزولة في افتتاحاته. ما أفضل استعمال لأمسية؟
++ Play this position twice with colours changed, then compare our thoughts | Jouer cette position deux fois en changeant de couleur, puis comparer nos idées | نلعب هذه الوضعية مرتين بتبديل الألوان ثم نقارن أفكارنا
+? You learn the attack and the blockade in one evening, and another mind shows you what you did not even consider. | Vous apprenez l'attaque et le blocus en une soirée, et un autre esprit vous montre ce que vous n'aviez même pas envisagé. | تتعلمان الهجوم والحصار في أمسية واحدة، ويُريك عقل آخر ما لم يخطر ببالك.
+- Twenty blitz games from the first move | Vingt blitz depuis le premier coup | عشرون مباراة خاطفة من النقلة الأولى
+? Fun, but the structure will hardly appear, and nobody thinks about it. | Amusant, mais la structure apparaîtra à peine, et personne n'y réfléchira. | ممتع، لكن البنية لن تظهر إلا نادرًا، ولن يفكر فيها أحد.
+- Ask an engine for its evaluation and learn it | Demander l'évaluation au moteur et l'apprendre | نسأل المحرك عن التقييم ونحفظه
+? A number is not a plan. Play first, then ask the engine about your concrete doubts. | Un chiffre n'est pas un plan. Jouez d'abord, puis interrogez le moteur sur vos doutes concrets. | الرقم ليس خطة. العب أولًا ثم اسأل المحرك عن شكوكك المحددة.
+
+[play]
+fen: 8/8/4k3/1r6/3PP3/3K4/R7/8 w - - 2 2
+goal: win
+en: Sparring: two connected pawns with rooks on the board. Win it against the engine. Keep king and pawns together, and do not let checks separate them.
+fr: Match d'entraînement : deux pions liés, avec les tours. Gagnez contre le moteur. Gardez le roi et les pions ensemble, sans laisser les échecs les séparer.
+ar: مباراة تدريب: بيدقان متصلان مع وجود الرخين. افز على المحرك. أبقِ الملك والبيدقين معًا ولا تدع الكشات تفرقهم.
+
+[move]
+fen: 8/5k2/1p5P/r7/5PK1/8/p7/R7 b - - 0 1
+solution: b5 Kf3 b4 h7 Kg7
+en: From your notebook of mistakes: here it is tempting to bring the king to the h-pawn first. Black to move. What is urgent?
+fr: Tiré de votre cahier de fautes : ici, on est tenté d'approcher d'abord le roi du pion h. Trait aux Noirs. Qu'est-ce qui est urgent ?
+ar: من دفتر أخطائك: هنا يغريك أن تقرّب الملك أولًا من بيدق h. الدور للأسود. ما الأمر العاجل؟
+hint.en: The white rook is tied to a1. A second passed pawn would be too much for it.
+hint.fr: La tour blanche est clouée à a1. Un second pion passé serait trop pour elle.
+hint.ar: الرخ الأبيض مقيد في a1. بيدق حر ثانٍ سيكون فوق طاقته.
+success.en: The b-pawn runs, and the king handles the h-pawn at the last moment. A notebook of your own mistakes, revisited each month, is the best book you will ever own.
+success.fr: Le pion b court, et le roi s'occupe du pion h au dernier moment. Un cahier de vos propres fautes, relu chaque mois, est le meilleur livre que vous posséderez jamais.
+success.ar: يجري بيدق b ويتولى الملك بيدق h في اللحظة الأخيرة. دفتر أخطائك الذي تراجعه كل شهر هو أفضل كتاب ستملكه.
+
+[quiz]
+fen: 8/7p/6k1/4p3/3p2P1/4p1N1/6K1/8 b - - 1 1
+en: After two months your rating is 15 points lower, but you now solve such endings twice as often as before. What do you conclude?
+fr: Après deux mois, votre classement a baissé de 15 points, mais vous résolvez de telles finales deux fois plus souvent qu'avant. Que concluez-vous ?
+ar: بعد شهرين نقص تصنيفك 15 نقطة، لكنك تحل نهايات كهذه بضعف ما كنت تفعل. ماذا تستنتج؟
++ Training works; the rating needs more games to show it | L'entraînement fonctionne ; le classement a besoin de plus de parties pour le montrer | التدريب ينفع، ويحتاج التصنيف إلى مباريات أكثر ليُظهره
+? Fifteen points are noise: one or two results. Measure what you train, month by month, and look at the rating once a year. | Quinze points, c'est du bruit : un ou deux résultats. Mesurez ce que vous travaillez, mois après mois, et regardez le classement une fois par an. | خمس عشرة نقطة مجرد ضجيج: نتيجة أو اثنتان. قِس ما تتدرب عليه شهرًا بعد شهر، وانظر إلى التصنيف مرة في السنة.
+- The plan has failed; start a new one | Le plan a échoué ; en commencer un autre | فشلت الخطة، فلأبدأ غيرها
+? Who changes the plan every two months never harvests any. Give it half a year. | Qui change de plan tous les deux mois n'en récolte aucun. Donnez-lui six mois. | من يغيّر خطته كل شهرين لا يحصد شيئًا. أعطها نصف عام.
+- Only the rating counts | Seul le classement compte | التصنيف وحده هو المهم
+? It tells you where you were, late and roughly. Skills move first. | Il dit où vous étiez, avec retard et approximativement. Les compétences bougent d'abord. | يخبرك أين كنت، متأخرًا وبالتقريب. المهارات تتحرك أولًا.
+
+[move]
+fen: 3k4/8/4K3/4P1p1/1p6/1P3pN1/1P1n4/8 w - - 1 2
+solution: Kf7 f2 e6 Ne4 e7+ Kc7 Nxe4 f1=Q+ Nf6
+en: The final exercise is about courage and counting. Black's f-pawn runs. White to move.
+fr: Le dernier exercice demande du courage et du calcul. Le pion f noir court. Trait aux Blancs.
+ar: التمرين الأخير يحتاج إلى الشجاعة والعد. بيدق f الأسود يجري. الدور للأبيض.
+hint.en: Do not chase. Which king move clears the road for your own pawn?
+hint.fr: Ne poursuivez pas. Quel coup de roi libère la voie de votre propre pion ?
+hint.ar: لا تطارده. أي نقلة ملك تخلي الطريق لبيدقك؟
+success.en: Black queened first and still lost: the e-pawn cannot be stopped. Chess rewards patient work in the same way. Rule to take along: small, regular, honest, and never finished.
+success.fr: Les Noirs ont fait dame les premiers et perdent quand même : le pion e ne peut être arrêté. Les échecs récompensent ainsi le travail patient : petit, régulier, honnête, et jamais fini.
+success.ar: رقّى الأسود أولًا وخسر مع ذلك: لا يمكن إيقاف بيدق e. هكذا يكافئ الشطرنج العمل الصبور: قليل ومنتظم وصادق ولا ينتهي أبدًا.
+
+[practice]
+themes: rookEndgame
+rating: 2400
+count: 4
+en: Four rook endings. Put the ones you miss into your notebook, with the date and one sentence.
+fr: Quatre finales de tours. Notez dans votre cahier celles que vous manquez, avec la date et une phrase.
+ar: أربع نهايات رخ. دوّن في دفترك ما أخطأت فيه مع التاريخ وجملة واحدة.

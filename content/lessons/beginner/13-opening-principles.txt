@@ -35,7 +35,7 @@ ar: يريد الأبيض فوزًا سريعًا فيخرج الوزير في �
 > e4 e5 Qh5 Nc6 | Black protects the pawn on e5 and develops a knight. | Les Noirs protègent le pion e5 et développent un cavalier. | يحمي الأسود البيدق في e5 ويخرج حصانًا.
 > Bc4 {r:h5f7 r:c4f7} | Now White threatens mate on f7. | Les Blancs menacent maintenant mat en f7. | الآن يهدد الأبيض بكش ملك في f7.
 > g6 Qf3 | The queen is attacked and must move again. White threatens f7 once more. | La dame est attaquée et doit rejouer. Les Blancs menacent encore f7. | الوزير تحت الهجوم وعليه أن يتحرك من جديد. الأبيض يهدد f7 مرة أخرى.
-> Nf6! | Parried, and with a developing move. Black has two knights in play, while the white queen stands on the square her own knight needs. | C'est paré, et avec un coup de développement. Les Noirs ont deux cavaliers en jeu, tandis que la dame blanche occupe la case dont son propre cavalier a besoin. | صدّ التهديد بنقلة تطوير. للأسود حصانان في اللعب، بينما يقف الوزير الأبيض على المربع الذي يحتاجه حصانه.
+> Nf6! | Parried, and with a developing move. Black has two knights in play, while the white queen stands on the square her own knight needs. | C'est paré, et avec un coup de développement. Les Noirs ont deux cavaliers en jeu, tandis que la dame blanche occupe la case dont son propre cavalier a besoin. | صُدّ التهديد بنقلة تُخرج قطعة. للأسود حصانان في اللعب، بينما يقف الوزير الأبيض على المربع الذي يحتاجه حصانه.
 
 [quiz]
 fen: rnb1kbnr/ppp1pppp/8/3q4/8/8/PPPP1PPP/RNBQKBNR w KQkq - 0 3

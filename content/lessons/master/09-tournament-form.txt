@@ -1,0 +1,103 @@
+title.en: Tournament form
+title.fr: La forme en tournoi
+title.ar: الجاهزية في البطولة
+goal.en: Keep a routine that protects your best chess through long days and bad rounds.
+goal.fr: Garder une routine qui protège votre meilleur jeu pendant les longues journées et les mauvaises rondes.
+goal.ar: أن تحافظ على روتين يحمي أفضل ما لديك خلال الأيام الطويلة والجولات السيئة.
+skill: time_management
+minutes: 16
+
+[quiz]
+fen: r1bq1rk1/pp1nbppp/2n1p3/2ppP3/3P4/2PB1N2/PP1N1PPP/R1BQ1RK1 w - - 5 9
+en: You lost this morning. Now, at move nine, your hand itches for [[Bxh7+]] "to get the point back". What do you do?
+fr: Vous avez perdu ce matin. Maintenant, au neuvième coup, la main vous démange de jouer [[Bxh7+]] « pour récupérer le point ». Que faites-vous ?
+ar: خسرت هذا الصباح. والآن عند النقلة التاسعة تتوق يدك إلى [[Bxh7+]] "لتستعيد النقطة". ماذا تفعل؟
++ Sit on my hands and judge the board, not the morning | Garder les mains sous la table et juger l'échiquier, pas le matin | أتمهل وأحكم على الرقعة لا على الصباح
+? The bishop on e7 covers g5, so the sacrifice simply loses a piece. Each round starts at zero. You cannot win the last game now. | Le fou e7 contrôle g5 : le sacrifice perd simplement une pièce. Chaque ronde repart de zéro. On ne gagne pas maintenant la partie d'avant. | الفيل في e7 يغطي g5، فالتضحية تخسر قطعة ببساطة. كل جولة تبدأ من الصفر. لا يمكنك أن تفوز الآن بالمباراة السابقة.
+- Sacrifice: courage must be shown after a loss | Sacrifier : après une défaite, il faut du courage | أضحي: يجب إظهار الشجاعة بعد الخسارة
+? That is not courage but tilt: playing against your mood. After [[Kxh7]] and [[Ng5+]] Black just takes the knight. | Ce n'est pas du courage, mais de l'énervement. Après [[Kxh7]] et [[Ng5+]], les Noirs prennent simplement le cavalier. | هذه ليست شجاعة بل انفعال. بعد [[Kxh7]] ثم [[Ng5+]] يأخذ الأسود الحصان ببساطة.
+- Offer a draw at once to stop the bad day | Proposer la nulle tout de suite pour arrêter la mauvaise journée | أعرض التعادل فورًا لأوقف اليوم السيئ
+? A new game with White and a healthy position is an opportunity, not a danger. | Une nouvelle partie avec les Blancs et une position saine est une chance, pas un danger. | مباراة جديدة بالأبيض ووضعية سليمة فرصة لا خطر.
+
+[move]
+fen: 3r1rk1/1b4pp/p3pp2/Pp2N1Q1/3q4/7P/1PB2PP1/2R3K1 w - - 0 2
+solution: Bxh7+ Kxh7 Qg6+ Kg8 Rc7
+en: Another day, another position. White's queen on g5 is attacked by a pawn. A clear head calculates instead of hoping. What is best?
+fr: Un autre jour, une autre position. La dame blanche g5 est attaquée par un pion. Une tête claire calcule au lieu d'espérer. Quel est le meilleur coup ?
+ar: يوم آخر ووضعية أخرى. الوزير الأبيض في g5 يهاجمه بيدق. الذهن الصافي يحسب ولا يتمنى. ما الأفضل؟
+hint.en: Which squares protect Black's king? And how does your rook reach the seventh rank?
+hint.fr: Quelles cases protègent le roi noir ? Et comment votre tour atteint-elle la septième rangée ?
+hint.ar: أي مربعات تحمي الملك الأسود؟ وكيف يصل رخك إلى الصف السابع؟
+success.en: This time the sacrifice is sound, because the queen and the rook join at once on g7. Same move as before, different position. The board decides, never the mood.
+success.fr: Cette fois, le sacrifice est correct, car la dame et la tour se retrouvent aussitôt contre g7. Le même coup, une autre position. C'est l'échiquier qui décide, jamais l'humeur.
+success.ar: هذه المرة التضحية سليمة، لأن الوزير والرخ يجتمعان فورًا على g7. النقلة نفسها والوضعية مختلفة. الرقعة هي التي تقرر لا المزاج.
+
+[quiz]
+fen: 8/5pk1/4p1p1/3rP2p/1R3P1P/P5P1/6K1/8 w - - 0 1
+en: Hour five. You are a pawn up, tired, and your opponent offers a draw. You have no special need of the half point. How do you decide?
+fr: Cinquième heure. Vous avez un pion de plus, vous êtes fatigué, et l'adversaire propose la nulle. Vous n'avez pas particulièrement besoin du demi-point. Comment décider ?
+ar: الساعة الخامسة. لديك بيدق زائد وأنت متعب وخصمك يعرض التعادل. لست بحاجة خاصة إلى نصف النقطة. كيف تقرر؟
++ Play on: only White has winning chances, and I can go slowly | Continuer : seuls les Blancs ont des chances de gain, et je peux aller lentement | أواصل: فرص الفوز للأبيض وحده وأستطيع أن أتمهل
+? Look at risk first. Here your passed a-pawn is safe and your king is not in danger. The opponent is tired too. | Regardez d'abord le risque. Ici, votre pion passé a est sûr et votre roi n'est pas en danger. L'adversaire aussi est fatigué. | انظر إلى المخاطرة أولًا. هنا بيدقك الحر a آمن وملكك ليس في خطر. وخصمك متعب أيضًا.
+- Accept: tired players only lose such positions | Accepter : fatigué, on perd de telles positions | أقبل: المتعب يخسر مثل هذه الوضعيات
+? If the position were sharp, that could be wise. Here nothing can go wrong quickly. | Dans une position aiguë, ce serait peut-être sage. Ici, rien ne peut mal tourner rapidement. | لو كانت الوضعية حادة فقد يكون ذلك حكيمًا. هنا لا شيء يسوء بسرعة.
+- Refuse, and play faster to show confidence | Refuser et jouer plus vite pour montrer sa confiance | أرفض وألعب أسرع لأظهر ثقتي
+? Refusing is right, hurrying is not. An extra pawn needs patience. | Refuser est juste, se presser ne l'est pas. Un pion de plus demande de la patience. | الرفض صحيح أما الاستعجال فلا. البيدق الزائد يحتاج إلى الصبر.
+
+[quiz]
+fen: 8/5pk1/R5p1/7p/5P1P/1r4P1/6K1/8 w - - 0 40
+en: Move 40, and the round may last two hours more. What belongs to a good routine at the board?
+fr: Quarantième coup, et la ronde peut durer encore deux heures. Que comprend une bonne routine à l'échiquier ?
+ar: النقلة الأربعون، وقد تستمر الجولة ساعتين أخريين. ما الذي يدخل في روتين جيد أثناء اللعب؟
++ Water, a light snack, a short walk on the opponent's time | De l'eau, une collation légère, quelques pas sur le temps de l'adversaire | ماء ووجبة خفيفة ومشي قصير أثناء وقت الخصم
+? Try out in ordinary games what suits you, and change nothing on the day of an important one. Whatever helps you sleep and think clearly is your routine. | Essayez dans des parties ordinaires ce qui vous convient, et ne changez rien le jour d'une partie importante. Votre routine, c'est ce qui vous aide à dormir et à penser clairement. | جرّب في المباريات العادية ما يناسبك، ولا تغيّر شيئًا في يوم مباراة مهمة. روتينك هو ما يساعدك على النوم والتفكير بوضوح.
+- A heavy meal just before the endgame | Un repas copieux juste avant la finale | وجبة ثقيلة قبيل النهاية
+? Most people feel sleepy after a heavy meal. Eat earlier and lighter. | La plupart des gens somnolent après un repas copieux. Mangez plus tôt et plus léger. | يشعر معظم الناس بالنعاس بعد وجبة ثقيلة. كُل أبكر وأخف.
+- Stay seated without a break, whatever happens | Rester assis sans pause, quoi qu'il arrive | أبقى جالسًا بلا استراحة مهما حدث
+? Concentration comes in waves. A minute of rest often saves a mistake. | La concentration vient par vagues. Une minute de repos évite souvent une faute. | التركيز يأتي على موجات. دقيقة راحة توفر غالبًا خطأ.
+
+[move]
+fen: 6k1/4bpp1/4p2p/2Np4/1Q1P1B2/nP2P1PP/5K2/2r1n3 b - - 0 1
+solution: Nd3+ Nxd3 Rc2+ Kf3 Bxb4
+en: Warm-up before a round: a few exercises you can solve, not a contest. Black to move. White's queen feels safe behind the knight on c5.
+fr: Échauffement avant la ronde : quelques exercices à votre portée, pas un concours. Trait aux Noirs. La dame blanche se croit à l'abri derrière le cavalier c5.
+ar: إحماء قبل الجولة: بضعة تمارين تقدر عليها لا مسابقة. الدور للأسود. يظن الوزير الأبيض أنه آمن خلف الحصان في c5.
+hint.en: The knight on c5 stands between the bishop and the queen. Force it to leave.
+hint.fr: Le cavalier c5 se trouve entre le fou et la dame. Forcez-le à partir.
+hint.ar: الحصان في c5 يقف بين الفيل والوزير. أجبره على الرحيل.
+success.en: The knight had to take on d3 and the diagonal opened. Ten minutes of such work wake up the eye. Then put the exercises away and go to the board with an empty head.
+success.fr: Le cavalier devait prendre en d3, et la diagonale s'est ouverte. Dix minutes de ce travail réveillent l'œil. Rangez ensuite les exercices et allez jouer la tête libre.
+success.ar: اضطر الحصان إلى الأخذ في d3 فانفتح القطر. عشر دقائق من هذا العمل توقظ العين. ثم ضع التمارين جانبًا واذهب إلى الرقعة بذهن خالٍ.
+
+[quiz]
+fen: 6k1/1p3ppp/p1p5/3p4/3P4/2P5/PP3PPP/4r1K1 w - - 0 28
+en: You have just been mated on the back rank in a good position. The next round starts in two hours. What comes now?
+fr: Vous venez d'être maté sur la dernière rangée dans une bonne position. La prochaine ronde commence dans deux heures. Que faire maintenant ?
+ar: تلقيت للتو مات الصف الأخير وكانت وضعيتك جيدة. تبدأ الجولة التالية بعد ساعتين. ماذا الآن؟
++ Note the mistake in one sentence, then eat, walk and rest | Noter la faute en une phrase, puis manger, marcher et se reposer | أكتب الخطأ في جملة واحدة، ثم آكل وأمشي وأرتاح
+? The note calms the mind: nothing will be forgotten. The real analysis waits until the tournament is over. | La note apaise l'esprit : rien ne sera oublié. La vraie analyse attend la fin du tournoi. | الملاحظة تهدئ الذهن: لن يُنسى شيء. أما التحليل الحقيقي فينتظر نهاية البطولة.
+- Go through the whole game with the engine until the next round | Revoir toute la partie au moteur jusqu'à la ronde suivante | أراجع المباراة كلها بالمحرك حتى الجولة التالية
+? Then you live through the loss twice and sit down tired. | Vous revivez la défaite et vous asseyez fatigué. | هكذا تعيش الخسارة مرتين وتجلس متعبًا.
+- Play blitz online until the anger is gone | Jouer des blitz en ligne jusqu'à ce que la colère passe | ألعب مباريات خاطفة على الشبكة حتى يزول الغضب
+? The anger usually grows with every game, and the energy is gone. | La colère grandit souvent à chaque partie, et l'énergie s'en va. | يكبر الغضب عادة مع كل مباراة وتضيع الطاقة.
+
+[move]
+fen: r5k1/ppp2pbp/5qp1/2n1nN2/2B2Q2/2N5/PPP3PP/3R2K1 w - - 1 2
+solution: Nd5 Qxf5 Ne7+ Kh8 Nxf5
+en: The afternoon game. You are fresh again. White's knight on f5 looks in trouble. Is there a better idea than saving it?
+fr: La partie de l'après-midi. Vous êtes de nouveau frais. Le cavalier f5 semble en difficulté. Y a-t-il une meilleure idée que de le sauver ?
+ar: مباراة بعد الظهر. استعدت نشاطك. الحصان في f5 يبدو في مأزق. هل هناك فكرة أفضل من إنقاذه؟
+hint.en: Attack the queen and prepare a fork at the same time.
+hint.fr: Attaquez la dame et préparez une fourchette en même temps.
+hint.ar: هاجم الوزير وحضّر شوكة في الوقت نفسه.
+success.en: Two knights worked together and won the queen. Rule to take along: protect sleep, food and calm as carefully as you protect your king. The good moves come by themselves.
+success.fr: Deux cavaliers ont travaillé ensemble et gagné la dame. Règle à emporter : protégez votre sommeil, vos repas et votre calme comme votre roi. Les bons coups viendront plus facilement.
+success.ar: عمل الحصانان معًا وكسبا الوزير. القاعدة: احمِ نومك وطعامك وهدوءك كما تحمي ملكك. وستأتي النقلات الجيدة بسهولة أكبر.
+
+[practice]
+themes: middlegame advantage
+rating: 2400
+count: 3
+en: Three positions as a warm-up. Take one calm breath before each, look at the whole board, and only then calculate.
+fr: Trois positions pour s'échauffer. Respirez calmement avant chacune, regardez tout l'échiquier, puis seulement calculez.
+ar: ثلاث وضعيات للإحماء. خذ نفسًا هادئًا قبل كل واحدة، وانظر إلى الرقعة كلها، ثم احسب.

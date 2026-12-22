@@ -19,7 +19,7 @@ ar: طوّر الجيشان قطعهما والبيادق متقابلة. الق
 fen: r1bq1rk1/pp1n1ppp/2pbpn2/3p4/2PP4/2NBPN2/PP3PPP/R1BQ1RK1 w - - 5 8
 en: Watch both sides fight for open lines.
 fr: Regardez les deux camps lutter pour les lignes ouvertes.
-ar: شاهد الطرفين يتصارعان على الخطوط المفتوحة.
+ar: شاهد كيف يتصارع الطرفان على الخطوط المفتوحة.
 > e4 {g:e4d5 y:e4e5} | White breaks in the centre and also threatens a fork with [[e5]]. | Les Blancs percent au centre et menacent aussi une fourchette par [[e5]]. | يخترق الأبيض في المركز ويهدد أيضًا بشوكة بالنقلة [[e5]].
 > dxe4 Nxe4 Nxe4 Bxe4 | The bishops come alive: one looks at h7, the other at the whole c1-h6 diagonal. | Les fous se réveillent : l'un regarde h7, l'autre toute la diagonale c1-h6. | دبت الحياة في الفيلين: أحدهما ينظر إلى h7 والآخر إلى القطر c1-h6 كله.
 > e5 {r:e5d4} | Black must not wait. His own break frees the bishop on c8. If you let the opponent break and never do it yourself, you stay cramped. | Les Noirs ne doivent pas attendre. Leur propre percée libère le fou c8. Celui qui laisse percer sans jamais répondre reste à l'étroit. | يجب ألا ينتظر الأسود. اختراقه هو يحرر الفيل في c8. من يترك خصمه يخترق ولا يرد يبقى محشورًا.
@@ -55,7 +55,7 @@ fr: Votre dame regarde h7, mais un de vos propres pions barre la route du fou.
 ar: وزيرك ينظر إلى h7، لكن أحد بيادقك يسد طريق الفيل.
 success.en: The break opens the diagonal and threatens mate on h7. Black's only defence, the f-pawn, can be captured en passant, and the diagonal opens again.
 success.fr: La percée ouvre la diagonale et menace mat en h7. La seule défense, le pion f, peut être prise en passant, et la diagonale s'ouvre de nouveau.
-success.ar: الاختراق يفتح القطر ويهدد بالمات في h7. الدفاع الوحيد هو بيدق f، لكن يمكن أخذه بالمرور فيُفتح القطر من جديد.
+success.ar: الاختراق يفتح القطر ويهدد بالمات في h7. الدفاع الوحيد هو بيدق f، لكن يمكن أخذه بالتجاوز فيُفتح القطر من جديد.
 
 [move]
 fen: r4rk1/1pp2ppp/3p4/p3p3/2PbP2q/5Q1P/PP2B1P1/1RB1RK2 b - - 0 1

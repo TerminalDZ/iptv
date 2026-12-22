@@ -1,0 +1,104 @@
+title.en: Two classics: Ruy Lopez, Queen's Gambit
+title.fr: Deux classiques : Espagnole et Gambit Dame
+title.ar: افتتاحان كلاسيكيان: الإسبانية وغامبيت الوزير
+goal.en: Understand the plans behind the two great classical openings, not just the moves.
+goal.fr: Comprendre les plans derrière les deux grandes ouvertures classiques, pas seulement les coups.
+goal.ar: أن تفهم الخطط وراء الافتتاحين الكلاسيكيين الكبيرين، لا النقلات فقط.
+skill: openings
+minutes: 16
+
+[demo]
+fen: start
+en: The **Ruy Lopez**, played since the sixteenth century. White does not attack the king at once. He builds pressure on e5.
+fr: L'**Espagnole**, ou Ruy Lopez, jouée depuis le seizième siècle. Les Blancs n'attaquent pas tout de suite le roi. Ils font pression sur e5.
+ar: **اللعبة الإسبانية**، أو روي لوبيز، تُلعب منذ القرن السادس عشر. لا يهاجم الأبيض الملك فورًا، بل يضغط على e5.
+> e4 e5 Nf3 Nc6 Bb5 {g:b5c6 g:f3e5} | The knight on c6 protects e5. The bishop looks at that knight. | Le cavalier c6 protège e5. Le fou vise ce cavalier. | الحصان في c6 يحمي e5، والفيل ينظر إلى ذلك الحصان.
+> a6 Ba4 Nf6 O-O Be7 Re1 | White castles first and only then protects e4. Now the threat to take on c6 and e5 is real. | Les Blancs roquent d'abord et ne protègent e4 qu'ensuite. Maintenant, la menace de prendre en c6 puis e5 est réelle. | يبيّت الأبيض أولًا ثم يحمي e4. الآن صار التهديد بالأخذ في c6 ثم e5 حقيقيًا.
+> b5 Bb3 d6 c3 {g:c3d4 g:b3c2} | The key move of the whole opening. The c-pawn prepares [[d4]] and gives the bishop a home on c2. | Le coup clé de toute l'ouverture. Le pion c prépare [[d4]] et offre au fou une retraite en c2. | النقلة المفتاحية في الافتتاح كله. بيدق c يحضّر [[d4]] ويمنح الفيل بيتًا في c2.
+> O-O h3 {r:c8g4} | White prevents the pin from g4 before he builds the centre. A slow battle with all the pieces begins, White a little better. | Les Blancs empêchent le clouage depuis g4 avant de construire le centre. Une lutte lente avec toutes les pièces commence, les Blancs un peu mieux. | يمنع الأبيض التسمير من g4 قبل أن يبني المركز. تبدأ معركة بطيئة بكل القطع، والأبيض أفضل قليلًا.
+
+[quiz]
+fen: r1bqkbnr/1ppp1ppp/p1n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 4
+en: Black has asked the bishop a question with [[a6]]. Can White simply win the pawn with [[Bxc6]] and [[Nxe5]]?
+fr: Les Noirs interrogent le fou par [[a6]]. Les Blancs peuvent-ils simplement gagner le pion par [[Bxc6]] puis [[Nxe5]] ?
+ar: سأل الأسود الفيل بالنقلة [[a6]]. هل يستطيع الأبيض ببساطة كسب البيدق بـ[[Bxc6]] ثم [[Nxe5]]؟
++ No, [[Qd4]] wins it back | Non, [[Qd4]] le regagne | لا، النقلة [[Qd4]] تستعيده
+? The queen attacks the knight on e5 and the pawn on e4 at once. That is why Black can allow this pressure for the moment. | La dame attaque à la fois le cavalier e5 et le pion e4. Voilà pourquoi les Noirs peuvent tolérer cette pression pour l'instant. | يهاجم الوزير الحصان في e5 والبيدق في e4 معًا. لهذا يستطيع الأسود احتمال هذا الضغط مؤقتًا.
+- Yes, Black has no answer | Oui, les Noirs n'ont pas de réponse | نعم، لا رد لدى الأسود
+? Look for a double attack after the knight has landed on e5. | Cherchez une attaque double une fois le cavalier arrivé en e5. | ابحث عن هجوم مزدوج بعد وصول الحصان إلى e5.
+- No, the knight on e5 would be trapped | Non, le cavalier e5 serait enfermé | لا، سيقع الحصان في e5 في الفخ
+? The knight can go back to f3. The point is that the pawn on e4 falls. | Le cavalier peut revenir en f3. L'essentiel est que le pion e4 tombe. | يستطيع الحصان العودة إلى f3. المهم أن بيدق e4 يسقط.
+
+[quiz]
+fen: r1b2rk1/2q1bppp/p2p1n2/npp1p3/3PP3/2P2N1P/PPB2PP1/RNBQR1K1 w - - 1 12
+en: White has built his centre. Which famous journey does the knight on b1 make now?
+fr: Les Blancs ont construit leur centre. Quel célèbre voyage le cavalier b1 fait-il maintenant ?
+ar: بنى الأبيض مركزه. أي رحلة مشهورة يقوم بها الحصان في b1 الآن؟
++ To d2, f1 and g3 | Par d2 et f1 vers g3 | إلى d2 ثم f1 ثم g3
+? The Spanish knight. The closed centre gives it time, and from g3 it looks at f5, next to the black king. | Le cavalier espagnol. Le centre fermé lui en laisse le temps, et de g3 il regarde f5, près du roi noir. | الحصان الإسباني. المركز المغلق يمنحه الوقت، ومن g3 ينظر إلى f5 قرب الملك الأسود.
+- To c3 and d5 | Par c3 vers d5 | إلى c3 ثم d5
+? The pawn on c3 has taken that square. That is the price of the strong centre. | Le pion c3 occupe cette case. C'est le prix du centre solide. | البيدق في c3 احتل ذلك المربع. هذا ثمن المركز القوي.
+- To a3, and it stays there | En a3, et il y reste | إلى a3 ويبقى هناك
+? On the edge it does nothing. White's attack needs one more piece on the kingside. | Au bord, il ne sert à rien. L'attaque blanche a besoin d'une pièce de plus à l'aile roi. | على الحافة لا يفعل شيئًا. هجوم الأبيض يحتاج إلى قطعة إضافية في جناح الملك.
+
+[move]
+fen: r1bqkbnr/2p2ppp/p2p4/1p6/3QP3/1B6/PPP2PPP/RNB1K2R b KQkq - 0 8
+solution: c5 Qd5 Be6 Qc6+ Bd7
+en: White has left out the little move with the c-pawn and recaptured on d4 with his queen. An old trap waits here, you have Black.
+fr: Les Blancs ont oublié le petit coup du pion c et repris en d4 avec la dame. Un vieux piège attend ici, vous avez les Noirs.
+ar: نسي الأبيض نقلة بيدق c الصغيرة واسترد في d4 بوزيره. فخ قديم ينتظر هنا، وأنت بالأسود.
+hint.en: Which white piece has no way back?
+hint.fr: Quelle pièce blanche n'a plus de retraite ?
+hint.ar: أي قطعة بيضاء لا طريق لعودتها؟
+success.en: Noah's Ark. Both threats, f7 and a8, are parried with gain of time. The queen must move again, then [[c4]] locks the bishop in on b3. Now you know what the c2 square is worth to White.
+success.fr: L'arche de Noé. Les deux menaces, f7 et a8, sont parées avec gain de temps. La dame doit encore bouger, puis [[c4]] enferme le fou en b3. Vous savez maintenant ce que vaut la case c2 pour les Blancs.
+success.ar: سفينة نوح. التهديدان على f7 وa8 يُصدان مع كسب زمن. على الوزير أن يتحرك مرة أخرى، ثم تحبس [[c4]] الفيل في b3. الآن تعرف قيمة المربع c2 للأبيض.
+
+[demo]
+fen: start
+en: The **Queen's Gambit**. White offers a wing pawn to lure Black's d-pawn away from the centre.
+fr: Le **Gambit Dame**. Les Blancs offrent un pion de l'aile pour attirer le pion d hors du centre.
+ar: **غامبيت الوزير**. يعرض الأبيض بيدقًا جانبيًا ليستدرج بيدق d الأسود بعيدًا عن المركز.
+> d4 d5 c4 {g:c4d5} | It is hardly a real gambit: Black can hardly keep the pawn. You will see why in a moment. | Ce n'est guère un vrai gambit : les Noirs ne peuvent guère garder le pion. Vous verrez bientôt pourquoi. | ليس غامبيت حقيقيًا: يصعب على الأسود الاحتفاظ بالبيدق. سترى السبب بعد قليل.
+> e6 {b:c8e6} | Black holds the centre, but he shuts in his bishop on c8. This piece is his problem for the next ten moves. | Les Noirs tiennent le centre, mais enferment leur fou c8. Cette pièce sera leur souci pendant dix coups. | يمسك الأسود المركز لكنه يحبس فيله في c8. ستكون هذه القطعة همه في النقلات العشر القادمة.
+> Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 | White brings his own bishop outside the pawns first and only then plays the e-pawn. Every piece presses on d5. | Les Blancs sortent d'abord leur fou de la chaîne de pions et ne jouent le pion e qu'ensuite. Tout fait pression sur d5. | يخرج الأبيض فيله خارج البيادق أولًا ثم يلعب بيدق e. كل شيء يضغط على d5.
+> h6 Bh4 b6 {b:c8b7} | Black solves his problem: the bishop comes out on b7. A solid game, and both sides wait for the right break. | Les Noirs règlent leur problème : le fou sort en b7. Un jeu solide, où chacun attend la bonne percée. | يحل الأسود مشكلته: يخرج الفيل إلى b7. لعب متين، وكل طرف ينتظر الاختراق المناسب.
+
+[move]
+fen: rnbqkbnr/p3pppp/8/1p6/2pP4/4P3/1P3PPP/RNBQKBNR w KQkq - 0 6
+solution: Qf3
+en: Black has taken the gambit pawn and wants to keep it with his b-pawn. Show him why this fails.
+fr: Les Noirs ont pris le pion du gambit et veulent le garder avec le pion b. Montrez pourquoi cela échoue.
+ar: أخذ الأسود بيدق الغامبيت ويريد الاحتفاظ به ببيدق b. بيّن له لماذا يفشل ذلك.
+success.en: The long diagonal is open and the rook on a8 has no good protection. Black must give a piece. Against the accepted gambit, attack the pawn chain with [[a4]] and develop.
+success.fr: La grande diagonale est ouverte et la tour a8 n'a pas de bonne protection. Les Noirs doivent donner une pièce. Contre le gambit accepté, attaquez la chaîne par [[a4]] et développez-vous.
+success.ar: القطر الطويل مفتوح والرخ في a8 بلا حماية جيدة. على الأسود أن يعطي قطعة. ضد الغامبيت المقبول هاجم سلسلة البيادق بنقلة [[a4]] وطوّر قطعك.
+
+[squares]
+fen: rnbq1rk1/p1p1bpp1/1p2pn1p/3p4/2PP3B/2N1PN2/PP3PPP/R2QKB1R w KQ - 0 8
+answer: c5
+flip: yes
+en: The end of our main line, seen by Black. Tap the square where his c-pawn wants to arrive to challenge White's centre.
+fr: La fin de notre ligne principale, vue par les Noirs. Touchez la case où leur pion c veut arriver pour contester le centre blanc.
+ar: نهاية التفريعة الرئيسية من جهة الأسود. المس المربع الذي يريد بيدق c الوصول إليه لتحدي مركز الأبيض.
+why.en: This is the freeing break of the Queen's Gambit. In the Ruy Lopez Black plays the same move with the c-pawn. Classical openings are arguments about the four central squares.
+why.fr: C'est la percée libératrice du Gambit Dame. Dans l'Espagnole, les Noirs avancent aussi leur pion c. Les ouvertures classiques sont un débat sur les quatre cases centrales.
+why.ar: هذا هو الاختراق المحرر في غامبيت الوزير. وفي الإسبانية أيضًا يدفع الأسود بيدق c. الافتتاحات الكلاسيكية نقاش حول المربعات المركزية الأربعة.
+
+[move]
+fen: r1bqkb1r/pppn1ppp/5n2/3N2B1/3P4/8/PP2PPPP/R2QKBNR b KQkq - 0 6
+solution: Nxd5 Bxd8 Bb4+
+en: White believed that the knight on f6 was pinned and took on d5. You have Black. Is it really pinned?
+fr: Les Blancs ont cru le cavalier f6 cloué et ont pris en d5. Vous avez les Noirs. Est-il vraiment cloué ?
+ar: ظن الأبيض أن الحصان في f6 مسمّر فأخذ في d5. أنت بالأسود. هل هو مسمّر حقًا؟
+success.en: White's only answer to the check is to put his queen in the way. You win it back and stay a piece ahead. Pressure on d5 is strong, but count before you take.
+success.fr: Les Blancs ne peuvent parer l'échec qu'en interposant leur dame. Vous la regagnez et gardez une pièce de plus. La pression sur d5 est forte, mais comptez avant de prendre.
+success.ar: لا يستطيع الأبيض صد الكش إلا بوزيره. تستعيد الوزير ويبقى لك قطعة زائدة. الضغط على d5 قوي، لكن احسب قبل أن تأخذ.
+
+[practice]
+themes: opening
+rating: 1500
+count: 5
+en: Five positions from the first moves of real games. Which piece is loose, which king is late?
+fr: Cinq positions issues des premiers coups de vraies parties. Quelle pièce est mal protégée, quel roi est en retard ?
+ar: خمس وضعيات من النقلات الأولى في مباريات حقيقية. أي قطعة غير محمية، وأي ملك تأخر؟

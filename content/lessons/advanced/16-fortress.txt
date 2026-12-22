@@ -26,8 +26,8 @@ flip: yes
 en: Queen against rook and pawn. The rook has two posts, **a6** and **c6**, both protected by the pawn on b7. Watch how the wall holds.
 fr: Dame contre tour et pion. La tour a deux postes, **a6** et **c6**, tous deux protégés par le pion b7. Voyez comme le mur tient.
 ar: وزير ضد رخ وبيدق. للرخ موقعان هما **a6** و**c6**، وكلاهما يحميه بيدق b7. انظر كيف يصمد الجدار.
-> Kd3 Ra6 Kc4 Rc6+ | The rook moves between its two posts and gives a check as soon as the king comes near. | La tour va d'un poste à l'autre et donne échec dès que le roi s'approche. | يتنقل الرخ بين موقعيه ويعطي كشًا كلما اقترب الملك.
-> Kb5 Re6 Qd8+ Ka7 | Even with the king on b5 nothing happens. The black king stays close to b7, and the rook comes back to its posts. The classic rule: the pawn must still be on its starting square. | Même avec le roi en b5, rien ne se passe. Le roi noir reste près de b7 et la tour revient à ses postes. La règle classique : le pion doit être encore sur sa case de départ. | حتى مع الملك في b5 لا يحدث شيء. يبقى الملك الأسود قرب b7 ويعود الرخ إلى مواقعه. القاعدة الكلاسيكية: يجب أن يكون البيدق ما زال في مربعه الأصلي.
+> Kd3 Ra6 Qd8+ Ka7 Kc4 Rc6+ | The rook moves between its two posts and gives a check as soon as the king comes near. | La tour va d'un poste à l'autre et donne échec dès que le roi s'approche. | يتنقل الرخ بين موقعيه ويعطي كشًا كلما اقترب الملك.
+> Kb5 Ra6 Qd4+ Kb8 | Even with the king on b5 nothing happens. The black king stays close to b7, and the rook keeps to its two posts. The classic rule: the pawn must still be on its starting square. | Même avec le roi en b5, rien ne se passe. Le roi noir reste près de b7 et la tour ne quitte pas ses deux postes. La règle classique : le pion doit être encore sur sa case de départ. | حتى مع الملك في b5 لا يحدث شيء. يبقى الملك الأسود قرب b7 ولا يغادر الرخ موقعيه. القاعدة الكلاسيكية: يجب أن يكون البيدق ما زال في مربعه الأصلي.
 
 [play]
 fen: 1k6/1p6/2r5/8/3Q4/4K3/8/8 b - - 0 1

@@ -1,0 +1,36 @@
+# Publishes the web app on GitHub Pages. Pages needs a public repository on the
+# free plan, so nothing runs while the repository is private.
+name: Site
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md']
+  workflow_dispatch:
+
+concurrency:
+  group: site
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/configure-pages@v6
+        with: { enablement: true }
+      - uses: ./.github/actions/web
+      - uses: actions/upload-pages-artifact@v5
+        with: { path: apps/web/dist }
+      - id: deployment
+        uses: actions/deploy-pages@v5

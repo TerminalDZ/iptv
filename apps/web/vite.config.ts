@@ -34,7 +34,7 @@ function serviceWorker(): Plugin {
         files[name] = [createHash('sha256').update(bytes).digest('hex').slice(0, 10), bytes.length]
       }
       const source = readFileSync(new URL('./src/sw.js', import.meta.url), 'utf8')
-      writeFileSync(join(root, 'sw.js'), source.replace('__FILES__', JSON.stringify(files)))
+      writeFileSync(join(root, 'sw.js'), source.replace('= __FILES__', () => `= ${JSON.stringify(files)}`))
     },
   }
 }

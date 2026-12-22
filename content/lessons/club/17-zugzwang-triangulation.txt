@@ -1,0 +1,94 @@
+title.en: Zugzwang and triangulation
+title.fr: Zugzwang et triangulation
+title.ar: الزوغزوانغ والمثلث
+goal.en: Win by making your opponent move, with a spare move or a small detour of your king.
+goal.fr: Gagner en obligeant l'adversaire à jouer, grâce à un coup d'attente ou un petit détour du roi.
+goal.ar: أن تفوز بإجبار خصمك على اللعب، بنقلة احتياطية أو بالتفاف صغير لملكك.
+skill: endgames
+minutes: 14
+
+[text]
+fen: 8/8/8/3Kp3/4Pk2/8/8/8 w - - 0 1
+arrows: g:d5e5 r:f4e4
+en: Each king attacks one pawn and protects the other. If nobody had to move, nothing would happen. But in chess you must move: the side to move has to step away and loses its pawn. That is **zugzwang**, a German word for the duty to move.
+fr: Chaque roi attaque un pion et protège l'autre. Si personne ne devait jouer, rien ne se passerait. Mais aux échecs, il faut jouer : le camp au trait doit s'écarter et perd son pion. C'est le **zugzwang**, mot allemand pour l'obligation de jouer.
+ar: كل ملك يهاجم بيدقًا ويحمي الآخر. لو لم يكن على أحد أن يلعب لما حدث شيء. لكن في الشطرنج يجب أن تلعب: صاحب الدور مضطر إلى الابتعاد فيخسر بيدقه. هذا هو **الزوغزوانغ**، كلمة ألمانية تعني إلزامية اللعب.
+
+[quiz]
+fen: 8/8/8/3Kp3/4Pk2/8/8/8 w - - 0 1
+en: It is White's move in this position. What is the result?
+fr: Dans cette position, c'est aux Blancs de jouer. Quel est le résultat ?
+ar: الدور للأبيض في هذه الوضعية. ما النتيجة؟
++ Black wins | Les Noirs gagnent | يفوز الأسود
+? White's king must leave e4. Black takes the pawn, and the black king then leads the e-pawn home. With Black to move, White would win in the same way. | Le roi blanc doit abandonner e4. Les Noirs prennent le pion, puis leur roi escorte le pion e. Avec le trait aux Noirs, ce sont les Blancs qui gagneraient. | على الملك الأبيض أن يترك e4. يأخذ الأسود البيدق ثم يرافق ملكه بيدق e. ولو كان الدور للأسود لفاز الأبيض بالطريقة نفسها.
+- A draw, everything is protected | Nulle, tout est protégé | تعادل، فكل شيء محمي
+? Everything is protected only until somebody moves. White has no neutral move. | Tout n'est protégé que jusqu'au prochain coup. Les Blancs n'ont aucun coup neutre. | كل شيء محمي فقط إلى أن يلعب أحدهما. لا يملك الأبيض أي نقلة محايدة.
+- White wins | Les Blancs gagnent | يفوز الأبيض
+? That would be true with Black to move. Here the move is a burden. | Ce serait vrai avec le trait aux Noirs. Ici, le trait est un fardeau. | هذا صحيح لو كان الدور للأسود. هنا الدور عبء.
+
+[demo]
+fen: 8/2k5/p1P5/P1K5/8/8/8/8 w - - 0 1
+en: Often you need the same position with the other side to move. The king can lose a move by walking a **triangle**.
+fr: Souvent, il vous faut la même position avec le trait à l'adversaire. Le roi peut perdre un temps en parcourant un **triangle**.
+ar: كثيرًا ما تحتاج إلى الوضعية نفسها والدور لخصمك. يستطيع الملك أن يضيع زمنًا إذا مشى في **مثلث**.
+> Kd5 {g:c5d5} | The king sets off. The aim: to come back to c5 with Black to move. | Le roi part. Le but : revenir en c5 avec le trait aux Noirs. | ينطلق الملك. الهدف: العودة إلى c5 والدور للأسود.
+> Kc8 Kc4 Kd8 Kd4 {g:d5c4 g:c4d4 g:d4d5} | White walks from d5 to c4 and d4. Black only has c8 and d8, because he must watch c7 and the way to the pawn. | Les Blancs vont de d5 en c4 puis d4. Les Noirs n'ont que c8 et d8 : ils doivent surveiller c7 et l'accès au pion. | يمشي الأبيض من d5 إلى c4 ثم d4. لا يملك الأسود إلا c8 وd8 لأن عليه مراقبة c7 والطريق إلى البيدق.
+> Kc8 Kd5 | White needed three moves to return to d5, Black two moves to return to c8. One tempo has been lost, on purpose. | Les Blancs ont mis trois coups pour revenir en d5, les Noirs deux pour revenir en c8. Un temps est perdu, exprès. | احتاج الأبيض إلى ثلاث نقلات للعودة إلى d5، والأسود إلى نقلتين للعودة إلى c8. ضاع زمن واحد عن قصد.
+> Kc7 Kc5 | The starting position, but now it is Black's move. His king must step back, and White enters on b6 or d6. | La position de départ, mais avec le trait aux Noirs. Leur roi doit reculer et les Blancs entrent en b6 ou d6. | الوضعية الأولى نفسها، لكن الدور الآن للأسود. على ملكه أن يتراجع فيدخل الأبيض من b6 أو d6.
+
+[move]
+fen: 8/8/4k2p/p1p1P1p1/P3K1P1/8/7P/8 w - - 0 2
+solution: h3
+en: If a king moves first, that side loses. You have a pawn that can move once or twice. Which is right?
+fr: Le camp dont le roi doit bouger le premier perd. Vous avez un pion qui peut avancer d'une ou deux cases. Que choisir ?
+ar: من يضطر إلى تحريك ملكه أولًا يخسر. لديك بيدق يستطيع التقدم مربعًا أو مربعين. أيهما الصحيح؟
+hint.en: You need a quiet spare move, not an exchange.
+hint.fr: Il vous faut un coup d'attente tranquille, pas un échange.
+hint.ar: تحتاج إلى نقلة احتياطية هادئة، لا إلى تبادل.
+success.en: The spare move passes the duty to Black. He can only push the c-pawn, which your king collects. Count the spare pawn moves of both sides before you touch your king.
+success.fr: Le coup d'attente passe l'obligation aux Noirs. Il ne leur reste qu'à pousser le pion c, que votre roi va ramasser. Comptez les coups de pion en réserve des deux camps avant de toucher au roi.
+success.ar: النقلة الاحتياطية تنقل الواجب إلى الأسود. لا يبقى له إلا دفع بيدق c فيلتقطه ملكك. عد نقلات البيادق الاحتياطية للطرفين قبل أن تلمس ملكك.
+
+[move]
+fen: 8/8/8/4kp1p/5p1P/8/5KP1/8 w - - 1 2
+solution: Kf3 Ke6 Kxf4 Kf6 g3
+en: Win the pawn, then ask yourself who is really in trouble.
+fr: Gagnez le pion, puis demandez-vous qui a vraiment des ennuis.
+ar: اكسب البيدق ثم اسأل نفسك: من في ورطة حقًا؟
+success.en: After [[Kf6]] both kings guard each other. Because you still had the small move with the g-pawn, it is Black who must give way and let your king in.
+success.fr: Après [[Kf6]], les rois se tiennent l'un l'autre. Comme il vous restait le petit coup du pion g, ce sont les Noirs qui doivent céder et laisser entrer votre roi.
+success.ar: بعد [[Kf6]] يحرس كل ملك الآخر. ولأنك احتفظت بنقلة بيدق g الصغيرة فالأسود هو من يجب أن يفسح الطريق لملكك.
+
+[move]
+fen: 8/5p2/4pP2/2kp3p/5P2/2PK3P/6P1/8 b - - 1 1
+solution: h4
+en: You have Black. White would like to play [[g4]] and make a passed pawn. Find the move that solves this and hands over the move.
+fr: Vous avez les Noirs. Les Blancs aimeraient jouer [[g4]] et créer un pion passé. Trouvez le coup qui règle cela et rend le trait.
+ar: أنت بالأسود. يود الأبيض لعب [[g4]] وصنع بيدق سالك. جد النقلة التي تحل هذا وتعيد الدور إليه.
+success.en: Your pawn on h4 holds two white pawns, and White runs out of good moves. His king must leave d3, and yours enters on c4. Zugzwang works best when the pawns are fixed.
+success.fr: Votre pion h4 retient deux pions blancs, et les Blancs n'ont plus de bons coups. Leur roi doit quitter d3 et le vôtre entre en c4. Le zugzwang fonctionne au mieux quand les pions sont fixés.
+success.ar: بيدقك في h4 يوقف بيدقين أبيضين، وتنفد نقلات الأبيض الجيدة. على ملكه أن يترك d3 فيدخل ملكك إلى c4. يعمل الزوغزوانغ أفضل ما يكون حين تكون البيادق ثابتة.
+
+[demo]
+fen: r5k1/3q2pp/p2bp3/1b1p3Q/1p1Pp3/6PP/PP1B1rBK/1NR3R1 w - - 0 22
+flip: yes
+en: Zugzwang with a full board: Sämisch against Nimzowitsch, Copenhagen 1923. Black has given a knight for two pawns and a grip on the position.
+fr: Le zugzwang sur un échiquier plein : Sämisch contre Nimzowitsch, Copenhague 1923. Les Noirs ont donné un cavalier pour deux pions et l'emprise sur la position.
+ar: زوغزوانغ والرقعة ممتلئة: زيميش ضد نيمزوفيتش، كوبنهاغن 1923. أعطى الأسود حصانًا مقابل بيدقين وسيطرة خانقة.
+> Qg5 Raf8 Kh1 R8f5 | The queen is attacked again and again, and each time it has fewer squares. | La dame est attaquée encore et encore, et chaque fois elle a moins de cases. | يتعرض الوزير للهجوم مرة بعد مرة، وفي كل مرة تقل مربعاته.
+> Qe3 Bd3 Rce1 h6 {r:h7h6} | A quiet pawn move on a full board, and White resigned. Every white move makes the position worse, and [[Rf3]] with the rook from f5 threatens the queen. | Un coup de pion tranquille, et les Blancs ont abandonné. Chaque coup blanc aggrave leur position, et [[Rf3]] avec la tour f5 menace la dame. | نقلة بيدق هادئة، فاستسلم الأبيض. كل نقلة بيضاء تزيد وضعه سوءًا، والرخ في f5 يهدد بلعب [[Rf3]] ومهاجمة الوزير.
+
+[practice]
+themes: zugzwang
+rating: 1550
+count: 5
+en: Five positions where the opponent would love to pass. Look for quiet moves.
+fr: Cinq positions où l'adversaire aimerait passer son tour. Cherchez les coups tranquilles.
+ar: خمس وضعيات يتمنى فيها الخصم لو يستطيع تمرير دوره. ابحث عن النقلات الهادئة.
+
+[play]
+fen: 8/5k2/5P1p/5K1P/8/8/8/8 w - - 0 1
+goal: win
+en: The triangle again, on the other wing. Reach this same position with Black to move, then go in.
+fr: Encore le triangle, à l'autre aile. Obtenez cette même position avec le trait aux Noirs, puis entrez.
+ar: المثلث من جديد على الجناح الآخر. اصل إلى هذه الوضعية نفسها والدور للأسود ثم ادخل.

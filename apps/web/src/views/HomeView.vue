@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
+import { onMounted, ref } from 'vue'
 import CoachFigure from '@/components/CoachFigure.vue'
 import BotAvatar from '@/components/BotAvatar.vue'
 import BrandMark from '@/components/BrandMark.vue'
@@ -9,6 +10,7 @@ import LiveBoard from '@/components/LiveBoard.vue'
 import PlanCard from '@/components/PlanCard.vue'
 import ZelligeBand from '@/components/ZelligeBand.vue'
 import { BOTS } from '@/content/bots'
+import { lessonIndex } from '@/content/lessons'
 import { STAGES } from '@/content/stages'
 import type { Grade } from '@/core/types'
 import { LOCALE_NAMES, LOCALES, locale, pick, t } from '@/i18n'
@@ -17,7 +19,8 @@ import { useSettings } from '@/stores/settings'
 
 const profile = useProfile()
 const settings = useSettings()
-const LESSONS = __LESSON_COUNT__
+const lessons = ref(__LESSON_COUNT__)
+onMounted(async () => (lessons.value = (await lessonIndex().catch(() => [])).length || lessons.value))
 const PUZZLES = 113_326
 const strip: Grade[] = ['book', 'best', 'great', 'inaccuracy', 'excellent', 'brilliant', 'blunder']
 const faq = ['free', 'server', 'offline', 'level', 'master'] as const
@@ -49,7 +52,7 @@ const faq = ['free', 'server', 'offline', 'level', 'master'] as const
       <h2 class="title">{{ t('home.everything') }}</h2>
       <div class="bento">
         <RouterLink to="/learn" class="card learn">
-          <div><h3>{{ t('nav.learn') }}</h3><p>{{ t('home.academy', { n: LESSONS }) }}</p></div>
+          <div><h3>{{ t('nav.learn') }}</h3><p>{{ t('home.academy', { n: lessons }) }}</p></div>
           <ol class="ladder" aria-hidden="true">
             <li v-for="(s, i) in STAGES" :key="s.id" :style="{ height: `${34 + i * 11}%` }" :class="{ here: i === profile.stage && profile.onboarded }"><span>{{ pick(s.name) }}</span></li>
           </ol>

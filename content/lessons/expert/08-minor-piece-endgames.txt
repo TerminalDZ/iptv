@@ -12,7 +12,7 @@ fen: k7/8/1K6/P7/3B4/8/8/8 w - - 0 1
 squares: a8
 en: A bishop and a pawn ahead, and still a draw. The pawn must promote on **a8**, a light square, and the bishop runs on dark squares. It can never drive the king out of the corner. This is the **wrong rook pawn**, the defender's best friend.
 fr: Un fou et un pion de plus, et pourtant nulle. Le pion doit aller à dame en **a8**, une case claire, et le fou est de cases foncées. Il ne chassera jamais le roi du coin. C'est le **mauvais pion tour**, le meilleur ami du défenseur.
-ar: فيل وبيدق زيادة، ومع ذلك تعادل. على البيدق أن يترقى في **a8** وهو مربع فاتح، والفيل يسير على المربعات الداكنة فلا يستطيع أبدًا أن يطرد الملك من الركن. هذا هو **بيدق الرخ الخطأ**، أفضل صديق للمدافع.
+ar: فيل وبيدق زائدان، ومع ذلك تعادل. على البيدق أن يترقى في **a8** وهو مربع فاتح، والفيل يسير على المربعات الداكنة فلا يستطيع أبدًا أن يطرد الملك من الركن. هذا هو **بيدق الرخ الخطأ**، أفضل صديق للمدافع.
 
 [move]
 fen: 1k6/8/8/PP6/1K1B4/2n5/8/8 b - - 0 1
@@ -32,7 +32,7 @@ fen: 8/8/8/6K1/3n3P/8/8/6k1 w - - 1 2
 solution: Kf6 Nb3 h5 Nc5 h6
 en: Knight endings are close relatives of pawn endings: one tempo decides, and the rook pawn is the knight's worst enemy. Win.
 fr: Les finales de cavaliers sont proches des finales de pions : un temps décide, et le pion tour est le pire ennemi du cavalier. Gagnez.
-ar: نهايات الأحصنة قريبة جدًا من نهايات البيادق: زمن واحد يحسم، وبيدق الرخ أسوأ عدو للحصان. اكسب.
+ar: نهايات الأحصنة قريبة جدًا من نهايات البيادق: نقلة واحدة تحسم، وبيدق الرخ أسوأ عدو للحصان. اكسب.
 hint.en: If you push at once, the knight arrives in time. Which squares does it need?
 hint.fr: Si vous poussez tout de suite, le cavalier arrive à temps. De quelles cases a-t-il besoin ?
 hint.ar: إن دفعت البيدق فورًا وصل الحصان في الوقت المناسب. أي مربعات يحتاج إليها؟
@@ -57,7 +57,7 @@ fen: 8/p7/2pk4/4p2P/5p2/3KN1n1/8/8 w - - 0 2
 solution: h6 fxe3 h7 e2 Kd2
 en: White's knight is attacked and Black is three pawns up. Find the winning idea.
 fr: Le cavalier blanc est attaqué et les Noirs ont trois pions de plus. Trouvez l'idée gagnante.
-ar: الحصان الأبيض مهاجَم وللأسود ثلاثة بيادق زيادة. جد الفكرة الرابحة.
+ar: الحصان الأبيض مهاجَم وللأسود ثلاثة بيادق زائدة. جد الفكرة الرابحة.
 hint.en: Count the moves your only pawn needs.
 hint.fr: Comptez les coups dont votre unique pion a besoin.
 hint.ar: احسب النقلات التي يحتاجها بيدقك الوحيد.

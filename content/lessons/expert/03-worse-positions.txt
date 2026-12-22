@@ -11,7 +11,7 @@ minutes: 16
 fen: 3rq1k1/4rppp/2n3b1/pp2P3/2pP1QB1/P1P1R3/1B4PP/4R1K1 b - - 3 25
 en: Reshevsky against Petrosian, Zurich 1953. White's centre pawns are about to roll over Black. Every normal move loses slowly. Petrosian looks for the lesser evil.
 fr: Reshevsky contre Petrossian, Zurich 1953. Les pions centraux blancs vont tout écraser. Les coups normaux perdent lentement. Petrossian cherche le moindre mal.
-ar: ريشيفسكي ضد بيتروسيان، زيورخ 1953. بيادق الأبيض في الوسط على وشك أن تجتاح كل شيء. النقلات العادية تخسر ببطء. يبحث بيتروسيان عن أهون الشرين.
+ar: ريشيفسكي ضد بيتروسيان، زيورخ 1953. بيادق الأبيض في المركز على وشك أن تجتاح كل شيء. النقلات العادية تخسر ببطء. يبحث بيتروسيان عن أهون الشرين.
 > Re6! {g:e7e6 r:c6e7} | The rook sacrifices itself for the bishop. It blocks the pawns and frees e7 for the knight. | La tour s'offre contre le fou. Elle bloque les pions et libère e7 pour le cavalier. | يضحي الرخ بنفسه مقابل الفيل. إنه يوقف البيادق ويخلي e7 للحصان.
 > a4 Ne7 Bxe6 fxe6 {g:e7d5} | Black has lost the exchange, but the danger is gone: the pawns stand still. | Les Noirs ont perdu la qualité, mais le danger a disparu : les pions sont arrêtés. | خسر الأسود الجودة، لكن الخطر زال: توقفت البيادق.
 > Qf1 Nd5! | No white pawn can ever chase this knight. The game was drawn. A small, clear loss is often better than a slow collapse. | Aucun pion blanc ne pourra chasser ce cavalier. La partie fut nulle. Une petite perte claire vaut souvent mieux qu'un lent effondrement. | لا يستطيع أي بيدق أبيض أن يطرد هذا الحصان. انتهت المباراة بالتعادل. الخسارة الصغيرة الواضحة أفضل غالبًا من الانهيار البطيء.
@@ -21,7 +21,7 @@ fen: 8/5pk1/R7/8/8/3K4/PPr3PP/8 b - - 1 32
 solution: Rxb2
 en: Black is three pawns down but has the move. You can take on b2 or on g2. Which pawn must go first?
 fr: Les Noirs ont trois pions de moins, mais ils ont le trait. Vous pouvez prendre en b2 ou en g2. Quel pion doit disparaître en premier ?
-ar: للأسود ثلاثة بيادق ناقصة لكن الدور له. تستطيع الأخذ في b2 أو في g2. أي بيدق يجب أن يختفي أولًا؟
+ar: ينقص الأسود ثلاثة بيادق، لكن الدور له. تستطيع الأخذ في b2 أو في g2. أي بيدق يجب أن يختفي أولًا؟
 hint.en: Which white pawns are the most dangerous when they walk together?
 hint.fr: Quels pions blancs sont les plus dangereux quand ils avancent ensemble ?
 hint.ar: أي بيادق بيضاء هي الأخطر حين تتقدم معًا؟
@@ -34,7 +34,7 @@ fen: 8/p7/8/1p1pNk2/3P4/8/b2K4/8 w - - 2 54
 solution: Nc6
 en: Two pawns down, knight attacked, d4 weak. Passive moves lose. Where does the knight make trouble?
 fr: Deux pions de moins, cavalier attaqué, d4 faible. Les coups passifs perdent. Où le cavalier peut-il déranger ?
-ar: بيدقان ناقصان، والحصان مهاجَم، وd4 ضعيف. النقلات السلبية تخسر. أين يسبب الحصان المتاعب؟
+ar: ينقص الأبيض بيدقان، والحصان مهاجَم، وd4 ضعيف. النقلات السلبية تخسر. أين يسبب الحصان المتاعب؟
 hint.en: Give up the d-pawn and eat something in return.
 hint.fr: Abandonnez le pion d et mangez autre chose en échange.
 hint.ar: تخلَّ عن بيدق d وكُل شيئًا في المقابل.
@@ -46,7 +46,7 @@ success.ar: بعد [[Ke4]] يأخذ الحصان في a7 ثم في b5 مع كش�
 fen: 6k1/1R3p2/6p1/7p/4P2P/r4PP1/6K1/8 b - - 0 1
 en: Black is a pawn down in this rook ending. What should the defender want to exchange?
 fr: Les Noirs ont un pion de moins dans cette finale de tours. Que doit vouloir échanger le défenseur ?
-ar: للأسود بيدق ناقص في نهاية الرخين هذه. ماذا ينبغي أن يرغب المدافع في تبادله؟
+ar: ينقص الأسود بيدق في نهاية الرخين هذه. ماذا ينبغي أن يرغب المدافع في تبادله؟
 + Pawns, and never the rooks | Des pions, mais jamais les tours | البيادق، لا الرخين أبدًا
 ? Every pawn that disappears brings the draw closer. Without rooks, the extra pawn wins here. | Chaque pion qui disparaît rapproche la nulle. Sans les tours, le pion de plus gagne ici. | كل بيدق يختفي يقرّب التعادل. أما بلا رخين فالبيدق الزائد يفوز هنا.
 - The rooks, to reach a simple pawn ending | Les tours, pour une finale de pions simple | الرخان، للوصول إلى نهاية بيادق بسيطة
@@ -72,7 +72,7 @@ fen: 5rk1/3R3R/8/6rp/P7/7P/5PPK/8 b - - 0 40
 solution: Rxf2
 en: White is three pawns up and both white rooks stand on the seventh rank. Passive defence is hopeless. What is the active answer?
 fr: Les Blancs ont trois pions de plus et leurs deux tours occupent la septième rangée. La défense passive est sans espoir. Quelle est la réponse active ?
-ar: للأبيض ثلاثة بيادق زيادة ورخاه كلاهما على الصف السابع. الدفاع السلبي بلا أمل. ما الرد النشيط؟
+ar: للأبيض ثلاثة بيادق زائدة ورخاه كلاهما على الصف السابع. الدفاع السلبي بلا أمل. ما الرد النشيط؟
 hint.en: Your rooks can reach the same rank on the other side.
 hint.fr: Vos tours peuvent atteindre la même rangée de l'autre côté.
 hint.ar: يستطيع رخاك أن يبلغا الصف نفسه من الجهة الأخرى.

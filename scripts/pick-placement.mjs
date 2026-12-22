@@ -15,7 +15,7 @@ for (const p of found) {
   const [top] = await engine.search(p.fen, { depth: 12, nodes: 120_000 })
   if (top.mate !== null || Math.abs(top.cp) > 250) continue
   const lines = await engine.search(p.fen, { depth: 11, lines: legal.length + 6, nodes: 500_000 })
-  const best = winPercent(lines[0])
+  const best = Math.max(...lines.map(winPercent)) // limits can leave the list unsorted
   const loss = {}
   for (const l of lines) loss[l.pv.split(' ')[0]] = Math.round((best - winPercent(l)) * 10) / 10
   if (legal.some((m) => loss[m] === undefined && loss[`${m}q`] === undefined)) continue

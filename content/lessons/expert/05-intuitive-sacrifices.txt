@@ -35,7 +35,7 @@ en: White has just lost a piece on d5. Count attackers and defenders near the bl
 fr: Les Blancs viennent de perdre une pièce en d5. Comptez attaquants et défenseurs près du roi noir, puis décidez.
 ar: خسر الأبيض للتو قطعة في d5. عُدّ المهاجمين والمدافعين قرب الملك الأسود ثم قرر.
 hint.en: Bishop, knight, queen and the rook on h1 against one bishop on e7.
-hint.fr: Fou, cavalier, dame et la tour h1 contre un seul fou en e7.
+hint.fr: Fou, cavalier, dame et tour h1 contre un seul fou en e7.
 hint.ar: الفيل والحصان والوزير والرخ في h1 ضد فيل واحد في e7.
 success.en: Four attackers, one real defender. If the knight on g5 is taken, the h-file opens with deadly effect. You did not need to see every line, only that Black has nobody to call for help.
 success.fr: Quatre attaquants, un seul vrai défenseur. Si le cavalier g5 est pris, la colonne h s'ouvre avec un effet mortel. Pas besoin de voir toutes les variantes : les Noirs n'ont personne à appeler.
@@ -77,7 +77,7 @@ hint.fr: Après le sacrifice, la dame est clouée. Améliorez avec échec jusqu'
 hint.ar: بعد التضحية يصبح الوزير مسمَّرًا. حسّن وضعك مع كش حتى يسقط.
 success.en: A small sacrifice with a big return, because the king stood among White's rooks. An exposed king is the most reliable compensation of all.
 success.fr: Un petit sacrifice et un grand gain, car le roi se trouvait au milieu des tours blanches. Un roi exposé est la plus fiable des compensations.
-success.ar: تضحية صغيرة وعائد كبير، لأن الملك وقف وسط رخي الأبيض. الملك المكشوف هو أوثق أنواع التعويض.
+success.ar: تضحية صغيرة وعائد كبير، لأن الملك وقف بين رخي الأبيض. الملك المكشوف هو أوثق أنواع التعويض.
 
 [move]
 fen: r3rk2/p4p2/3q1nbN/3pR1Q1/3P4/1P6/P1p2PPP/2R3K1 w - - 1 2

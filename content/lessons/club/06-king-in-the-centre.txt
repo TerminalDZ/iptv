@@ -9,7 +9,7 @@ minutes: 15
 
 [demo]
 fen: rn2kb1r/p3qppp/2p2n2/1p2p1B1/2B1P3/1QN5/PPP2PPP/R3K2R w KQkq - 0 10
-en: Morphy, Paris 1858. Black has just attacked the bishop. White has three pieces in play, Black has one, and his king is still on **e8**. This is no moment to retreat.
+en: Morphy, Paris 1858. Black has just attacked the bishop. White has three minor pieces in play, Black has one, and his king is still on **e8**. This is no moment to retreat.
 fr: Morphy, Paris 1858. Les Noirs viennent d'attaquer le fou. Les Blancs ont trois pièces légères en jeu, les Noirs une seule, et leur roi est encore en **e8**. Ce n'est pas le moment de reculer.
 ar: مورفي، باريس 1858. هاجم الأسود الفيل للتو. للأبيض ثلاث قطع خفيفة في اللعب وللأسود واحدة، وملكه ما زال في **e8**. ليس هذا وقت التراجع.
 > Nxb5 cxb5 Bxb5+ {g:b5e8} | A knight for two pawns and open lines. Every white move now comes with a threat. | Un cavalier pour deux pions et des lignes ouvertes. Chaque coup blanc porte désormais une menace. | حصان مقابل بيدقين وخطوط مفتوحة. كل نقلة بيضاء تحمل الآن تهديدًا.

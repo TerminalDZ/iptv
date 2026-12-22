@@ -1,0 +1,103 @@
+title.en: Endgame studies as training
+title.fr: S'entraîner avec les études
+title.ar: دراسات النهايات تدريبًا
+goal.en: Solve positions with one single solution to sharpen imagination and precision.
+goal.fr: Résoudre des positions à solution unique pour affiner l'imagination et la précision.
+goal.ar: أن تحل وضعيات لها حل وحيد لتشحذ خيالك ودقتك.
+skill: endgames
+minutes: 20
+
+[demo]
+fen: 8/8/1KP5/3r4/8/8/8/k7 w - - 0 1
+en: The most famous study of all, known as the Saavedra position (1895). White has one pawn against a rook and is to win. It taught generations to distrust the word "obvious".
+fr: La plus célèbre des études, dite position de Saavedra (1895). Les Blancs ont un pion contre une tour et doivent gagner. Elle a appris à des générations à se méfier du mot « évident ».
+ar: أشهر دراسة على الإطلاق، وتُعرف بوضعية سافيدرا (1895). للأبيض بيدق ضد رخ وعليه أن يفوز. علّمت أجيالًا ألا تثق بكلمة "بديهي".
+> c7 Rd6+ Kb5 Rd5+ Kb4 Rd4+ Kb3 Rd3+ Kc2! {r:d3d4} | The king comes down the board square by square. On the c-file a rook check from behind would win the pawn, so it waits until here. | Le roi descend case par case. Sur la colonne c, une tour placée derrière gagnerait le pion : il attend donc cette case. | ينزل الملك مربعًا بعد مربع. لو دخل العمود c مبكرًا لكسب الرخ البيدق من الخلف، لذلك ينتظر حتى هذا المربع.
+> Rd4! {g:d4c4} | The last trap. If White makes a queen, Black gives check on c4, and taking the rook is stalemate. | Le dernier piège. Si les Blancs font une dame, les Noirs donnent échec en c4, et prendre la tour donne le pat. | الفخ الأخير. إن رقّى الأبيض إلى وزير أعطى الأسود كشًا في c4، وأخذ الرخ يؤدي إلى الجمود.
+> c8=R! Ra4 Kb3! {r:c8c1 r:b3a4} | A rook instead of a queen. White threatens mate and attacks the rook at once. One move, two purposes: that is the soul of a study. | Une tour au lieu d'une dame. Les Blancs menacent mat et attaquent la tour. Un coup, deux idées : c'est l'âme d'une étude. | رخ بدلًا من وزير. يهدد الأبيض بالمات ويهاجم الرخ معًا. نقلة واحدة بهدفين: هذه روح الدراسة.
+
+[move]
+fen: k7/8/K4Q2/8/8/8/8/3r4 b - - 0 1
+solution: Rd6+
+en: Black to move and draw. The rook alone cannot stop the queen. Or can it?
+fr: Les Noirs jouent et font nulle. La tour seule ne peut pas arrêter la dame. Vraiment ?
+ar: الأسود يلعب ويتعادل. لا يستطيع الرخ وحده أن يوقف الوزير. أم يستطيع؟
+hint.en: Your king has no moves. What is that good for?
+hint.fr: Votre roi n'a pas de coups. À quoi cela peut-il servir ?
+hint.ar: ملكك بلا نقلات. بماذا يفيد ذلك؟
+success.en: Taking the rook leaves the black king without a move: stalemate. Studies love it when a weakness turns into a resource. Look for it in your own bad positions too.
+success.fr: Prendre la tour laisse le roi noir sans coup : pat. Les études adorent qu'une faiblesse devienne une ressource. Cherchez-la aussi dans vos mauvaises positions.
+success.ar: أخذ الرخ يترك الملك الأسود بلا نقلة: جمود. تحب الدراسات أن يتحول الضعف إلى مورد. ابحث عنه في وضعياتك السيئة أيضًا.
+
+[move]
+fen: 4n1K1/8/k5P1/8/8/8/8/8 w - - 0 2
+solution: Kf8 Nf6 g7 Ka5 Kf7
+en: Knight against pawn, and White wins with one move only. Which side should the king choose?
+fr: Cavalier contre pion, et un seul coup gagne pour les Blancs. De quel côté le roi doit-il passer ?
+ar: حصان ضد بيدق، ونقلة واحدة فقط تفوز للأبيض. أي جانب يختار الملك؟
+hint.en: Picture the knight's checks after the natural move to f7.
+hint.fr: Imaginez les échecs du cavalier après le coup naturel en f7.
+hint.ar: تخيل كشات الحصان بعد النقلة الطبيعية إلى f7.
+success.en: On f7 the king would be checked from d6 and never shake the knight off. From f8 it first drives the knight, then supports the pawn. In studies the natural move is the first suspect.
+success.fr: En f7, le roi subirait l'échec en d6 et ne se débarrasserait jamais du cavalier. Depuis f8, il chasse d'abord le cavalier, puis soutient le pion. Dans une étude, le coup naturel est le premier suspect.
+success.ar: في f7 يتلقى الملك كشًا من d6 ولا يتخلص من الحصان أبدًا. من f8 يطرد الحصان أولًا ثم يساند البيدق. في الدراسات النقلة الطبيعية هي المشتبه به الأول.
+
+[move]
+fen: 8/1p6/6p1/2P5/7P/2Kpk3/3N1p2/8 b - - 0 1
+solution: Ke2 Ne4 f1=N
+en: Black to move and win. You will need one unusual idea.
+fr: Les Noirs jouent et gagnent. Il vous faudra une idée inhabituelle.
+ar: الأسود يلعب ويفوز. ستحتاج إلى فكرة غير مألوفة.
+hint.en: After the knight's reply, where is the fork, and which piece does not fall into it?
+hint.fr: Après la réponse du cavalier, où est la fourchette, et quelle pièce n'y tombe pas ?
+hint.ar: بعد رد الحصان، أين الشوكة، وأي قطعة لا تقع فيها؟
+success.en: A queen on f1 would be lost to the fork on g3. The knight covers g3 itself, and the d-pawn becomes the hero. Before you promote, ask what the new piece can lose to.
+success.fr: Une dame en f1 serait perdue par la fourchette en g3. Le cavalier contrôle lui-même g3, et le pion d devient le héros. Avant de promouvoir, demandez ce que la nouvelle pièce risque.
+success.ar: الوزير في f1 كان سيضيع بشوكة في g3. أما الحصان فيسيطر بنفسه على g3، ويصبح بيدق d هو البطل. قبل أن ترقّي اسأل: ما الخطر على القطعة الجديدة؟
+
+[move]
+fen: 6k1/8/3b2KP/4p3/4P1P1/5P2/8/8 w - - 1 2
+solution: h7+ Kh8 Kf7 Kxh7 g5
+en: White to move and win. Black's bishop seems to hold everything.
+fr: Les Blancs jouent et gagnent. Le fou noir semble tout tenir.
+ar: الأبيض يلعب ويفوز. يبدو أن الفيل الأسود يمسك بكل شيء.
+hint.en: The h-pawn is more useful dead than alive.
+hint.fr: Le pion h est plus utile mort que vivant.
+hint.ar: بيدق h أنفع ميتًا منه حيًا.
+success.en: The king gave the h-pawn to lock the black king in the corner. Now the g-pawn marches, and the bishop cannot stop it from behind.
+success.fr: Le roi a donné le pion h pour enfermer le roi noir près du coin. Le pion g avance maintenant, et le fou ne peut plus l'arrêter.
+success.ar: تخلى الملك عن بيدق h ليحبس الملك الأسود قرب الركن. الآن يتقدم بيدق g ولا يستطيع الفيل إيقافه.
+
+[move]
+fen: 8/8/8/N1K5/pp6/1k6/8/8 b - - 1 1
+solution: Kc3 Kb5 b3 Nc4 b2 Nxb2 a3 Na4+ Kc2
+en: Black is in check. Two pawns against a knight, and every tempo counts. Win.
+fr: Les Noirs sont en échec. Deux pions contre un cavalier, et chaque temps compte. Gagnez.
+ar: الأسود في كش. بيدقان ضد حصان، وكل نقلة محسوبة. افز.
+hint.en: One pawn will be sacrificed. The last king move takes a square away from the knight.
+hint.fr: Un pion sera sacrifié. Le dernier coup de roi enlève une case au cavalier.
+hint.ar: سيُضحّى ببيدق. والنقلة الأخيرة للملك تنتزع مربعًا من الحصان.
+success.en: The second pawn cannot be stopped, because the king guards the squares the knight needs. Four quiet decisions, each the only winning one. That is what studies train: precision to the end.
+success.fr: Le second pion ne peut plus être arrêté, car le roi garde les cases dont le cavalier a besoin. Plusieurs décisions calmes, chacune la seule gagnante : voilà ce qu'entraînent les études, la précision jusqu'au bout.
+success.ar: لا يمكن إيقاف البيدق الثاني، لأن الملك يحرس المربعات التي يحتاجها الحصان. قرارات هادئة عدة، كل منها هو الفائز الوحيد. هذا ما تدرّبه الدراسات: الدقة حتى النهاية.
+
+[move]
+fen: 3n4/8/PkP5/1P6/2K5/8/8/8 w - - 1 2
+solution: Kd5 Kxb5 a7 Nxc6 a8=Q
+en: White to move and win. Three pawns, but the knight guards c6 and the king is close.
+fr: Les Blancs jouent et gagnent. Trois pions, mais le cavalier garde c6 et le roi est proche.
+ar: الأبيض يلعب ويفوز. ثلاثة بيادق، لكن الحصان يحرس c6 والملك قريب.
+hint.en: Do not hurry the pawns. Which of them can you afford to lose?
+hint.fr: Ne pressez pas les pions. Lequel pouvez-vous vous permettre de perdre ?
+hint.ar: لا تستعجل البيادق. أيها تستطيع أن تخسره؟
+success.en: White gave two pawns so that the third could pass. A good habit for every day: one study, no board, ten minutes, and write down your solution before you look.
+success.fr: Les Blancs ont donné deux pions pour que le troisième passe. Une bonne habitude quotidienne : une étude, sans échiquier, dix minutes, et notez votre solution avant de regarder.
+success.ar: أعطى الأبيض بيدقين ليمر الثالث. عادة يومية جيدة: دراسة واحدة، بلا رقعة، عشر دقائق، واكتب حلك قبل أن تنظر إلى الجواب.
+
+[practice]
+themes: zugzwang underPromotion
+rating: 2500
+count: 3
+en: Three positions from real games that could be studies. Find the whole solution before the first move.
+fr: Trois positions de parties réelles dignes d'une étude. Trouvez toute la solution avant le premier coup.
+ar: ثلاث وضعيات من مباريات حقيقية تصلح أن تكون دراسات. جد الحل كله قبل النقلة الأولى.

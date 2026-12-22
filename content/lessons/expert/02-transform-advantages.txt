@@ -20,9 +20,9 @@ ar: فيشر ضد بيتروسيان، بوينس آيرس 1971. الحصان ف
 fen: r1b1kbnr/1pp2ppp/p1p5/8/3NP3/8/PPP2PPP/RNB1K2R b KQkq - 0 7
 en: The Exchange Spanish: White has given the bishop pair to double Black's pawns. Which long-term transformation is White dreaming of?
 fr: L'espagnole d'échange : les Blancs ont donné la paire de fous pour doubler les pions noirs. De quelle transformation à long terme rêvent-ils ?
-ar: الإسبانية التبادلية: أعطى الأبيض زوج الفيلين ليضاعف بيادق الأسود. بأي تحويل بعيد المدى يحلم الأبيض؟
+ar: تفريع التبادل في الإسبانية: أعطى الأبيض زوج الفيلين ليصبح للأسود بيدقان مزدوجان. بأي تحويل بعيد المدى يحلم الأبيض؟
 + Exchange all the pieces and win the pawn ending | Échanger toutes les pièces et gagner la finale de pions | تبادل كل القطع والفوز بنهاية البيادق
-? On the kingside White has four pawns against three and can make a passed pawn. Black's majority on the other wing is doubled and cannot. Every exchange brings that advantage closer. | À l'aile roi, les Blancs ont quatre pions contre trois et peuvent créer un pion passé. La majorité noire est doublée et n'y arrive pas. Chaque échange rapproche cet avantage. | في جناح الملك للأبيض أربعة بيادق ضد ثلاثة ويستطيع صنع بيدق حر. أما أغلبية الأسود فمضاعفة ولا تستطيع ذلك. كل تبادل يقرّب هذه الميزة.
+? On the kingside White has four pawns against three and can make a passed pawn. Black's majority on the other wing is doubled and cannot. Every exchange brings that advantage closer. | À l'aile roi, les Blancs ont quatre pions contre trois et peuvent créer un pion passé. La majorité noire est doublée et n'y arrive pas. Chaque échange rapproche cet avantage. | في جناح الملك للأبيض أربعة بيادق ضد ثلاثة ويستطيع صنع بيدق حر. أما أغلبية الأسود ففيها بيدقان مزدوجان ولا تستطيع ذلك. كل تبادل يقرّب هذه الميزة.
 - Open the position for a direct attack | Ouvrir la position pour une attaque directe | فتح الوضعية لهجوم مباشر
 ? Open lines suit the side with two bishops, and that is Black. | Les lignes ouvertes conviennent au camp qui a les deux fous : les Noirs. | الخطوط المفتوحة تناسب صاحب الفيلين، وهو الأسود.
 - Win back the bishop pair at any price | Récupérer la paire de fous à tout prix | استعادة زوج الفيلين بأي ثمن
@@ -55,7 +55,7 @@ success.ar: تخلى الأبيض عن حصان جيد وعن الضغط على 
 fen: 4r1k1/pp1n2pN/1q2p1Qn/3pP3/P5P1/1Pr4P/5P2/1R2R1K1 w - - 1 2
 solution: Nf6+ Nxf6 exf6 Qc7 Qxe8+
 en: The knight on h7 looks lost, but White has the attack. Cash it in.
-fr: Le cavalier h7 semble perdu, mais les Blancs ont l'attaque. Encaissez-la.
+fr: Le cavalier h7 semble perdu, mais les Blancs ont l'attaque. Transformez-la en gain.
 ar: يبدو الحصان في h7 ضائعًا، لكن الهجوم للأبيض. حوّله إلى مكسب.
 hint.en: The pawn on g7 is pinned.
 hint.fr: Le pion g7 est cloué.

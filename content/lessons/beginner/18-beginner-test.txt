@@ -15,7 +15,7 @@ fr: Plus de thème annoncé désormais. Trait aux Blancs. Échecs, prises, menac
 ar: من الآن لن نذكر الموضوع. الدور للأبيض. كشات ثم أخذات ثم تهديدات: ابدأ.
 success.en: King and rook stood on squares of the same colour, a knight's jump away from b6. A fork, and with check.
 success.fr: Roi et tour étaient sur des cases de même couleur, à un saut de cavalier de b6. Une fourchette, et avec échec.
-success.ar: كان الملك والرخ على مربعين من اللون نفسه، وكلاهما على بُعد قفزة حصان من b6. شوكة ومع كش.
+success.ar: كان الملك والرخ على مربعين من اللون نفسه، وكلاهما على بُعد قفزة حصان من b6. شوكة مع كش.
 
 [quiz]
 fen: r2q1rk1/pp2bppp/2n1bn2/3p4/3N4/2N1B3/PPP1BPPP/R2Q1RK1 w - - 0 1

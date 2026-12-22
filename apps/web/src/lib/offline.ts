@@ -70,5 +70,5 @@ export function startOffline() {
     else navigator.serviceWorker.addEventListener('controllerchange', () => setTimeout(warm, 2500), { once: true })
     // Installed apps may stay open for days.
     setInterval(() => void registration.update().catch(() => {}), 6 * 3_600_000)
-  })
+  }).catch(() => (offline.failed = true))
 }

@@ -65,7 +65,12 @@ export function tn(key: MessageKey, n: number, params: Params = {}): string {
   return polish(fill((forms[index] ?? forms.at(-1)!).trim(), { n, ...params }))
 }
 
-export const pick = (text: Localized) => text[locale.value] || text.en
+/** Moves inside Arabic text keep their own direction, else `1.e4` turns round. */
+const isolate = (text: string) =>
+  text.replace(/[0-9A-Za-z][0-9A-Za-z.+#=\-…!? ]*[0-9A-Za-z+#=!?]/g, (run) => (/[A-Za-z]/.test(run) && /\d\.|\s/.test(run) ? `\u2066${run}\u2069` : run))
+
+export const pick = (text: Localized) =>
+  locale.value === 'ar' ? isolate(text.ar || text.en) : text[locale.value] || text.en
 
 const PIECES: Record<string, Triple> = {
   K: ['the king', 'le roi', 'الملك'],

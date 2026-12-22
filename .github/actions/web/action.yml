@@ -1,0 +1,27 @@
+name: Build the web app
+description: Compiles the Rust core to WebAssembly, the lessons to JSON, and bundles the app into apps/web/dist
+
+runs:
+  using: composite
+  steps:
+    - uses: dtolnay/rust-toolchain@stable
+      with: { targets: wasm32-unknown-unknown }
+    - uses: Swatinem/rust-cache@v2
+      with: { shared-key: web }
+    - uses: actions/setup-node@v7
+      with: { node-version: 22, cache: npm }
+    - name: Install wasm-bindgen in the version the core asks for
+      shell: bash
+      run: |
+        version=$(sed -nE 's/^wasm-bindgen = "=([0-9.]+)".*/\1/p' crates/firzan-wasm/Cargo.toml)
+        if [ "$(wasm-bindgen --version 2>/dev/null | cut -d' ' -f2)" != "$version" ]; then
+          cargo install wasm-bindgen-cli --version "$version" --locked
+        fi
+    - shell: bash
+      run: npm ci
+    - shell: bash
+      run: npm run wasm
+    - shell: bash
+      run: npm run content
+    - shell: bash
+      run: npm run build

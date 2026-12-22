@@ -1,0 +1,106 @@
+title.en: Knight against bishop
+title.fr: Cavalier contre fou
+title.ar: الحصان ضد الفيل
+goal.en: Judge which minor piece is better, and choose exchanges and pawn moves that suit yours.
+goal.fr: Juger quelle pièce mineure est la meilleure et choisir échanges et coups de pion en conséquence.
+goal.ar: أن تقدّر أي القطعتين الخفيفتين أفضل وتختار التبادلات ونقلات البيادق التي تناسب قطعتك.
+skill: strategy
+minutes: 15
+
+[text]
+fen: r2q1rk1/5pbp/p2p2p1/1p1Np3/4P3/2P5/PP3PPP/R2Q1RK1 w - - 0 15
+squares: d5 e5 d6
+en: A knight loves a **fixed square** that no pawn can attack, like d5 here. A bishop loves **open diagonals** and pawns on both wings. Black's bishop on g7 looks at its own pawn on e5. Material is equal, but White is clearly better.
+fr: Un cavalier aime une **case fixe** qu'aucun pion ne peut attaquer, comme d5 ici. Un fou aime les **diagonales ouvertes** et les pions sur les deux ailes. Le fou noir g7 regarde son propre pion e5. Le matériel est égal, mais les Blancs sont nettement mieux.
+ar: يحب الحصان **مربعًا ثابتًا** لا يستطيع أي بيدق مهاجمته، مثل d5 هنا. ويحب الفيل **الأقطار المفتوحة** والبيادق على الجناحين. فيل الأسود في g7 ينظر إلى بيدقه في e5. المادة متساوية لكن الأبيض أفضل بوضوح.
+
+[demo]
+fen: r1bqkb1r/5ppp/p1np1n2/1p2p1B1/4P3/N1N5/PPP2PPP/R2QKB1R w KQkq - 0 9
+arrows: g:c3d5 g:g5f6
+en: How such a position arises. In this Sicilian, White gives the bishop for the knight on f6 on purpose, because that knight was the guardian of d5.
+fr: Comment naît une telle position. Dans cette sicilienne, les Blancs donnent exprès leur fou contre le cavalier f6, car ce cavalier gardait d5.
+ar: كيف تنشأ وضعية كهذه. في هذا الدفاع الصقلي يعطي الأبيض فيله مقابل الحصان في f6 عمدًا، لأن ذلك الحصان كان حارس d5.
+> Nd5 Be7 Bxf6 Bxf6 | One guard of d5 is gone. The pawns on c7 and e7 that could have chased the knight left long ago. | Un gardien de d5 a disparu. Les pions c et e, qui auraient pu chasser le cavalier, ne sont plus là pour le faire. | اختفى أحد حراس d5. أما بيدقا c وe اللذان كان يمكنهما طرد الحصان فلم يعودا قادرين على ذلك.
+> c3 O-O Nc2 {g:c2e3 g:a4b5} | The second knight comes over e3 to support d5. Black keeps two bishops and seeks activity, so the game is balanced, but both sides know what it is about: one square. | Le second cavalier vient par e3 soutenir d5. Les Noirs gardent la paire de fous et cherchent l'activité. Le jeu est équilibré, mais chacun sait de quoi il s'agit : d'une seule case. | يأتي الحصان الثاني عبر e3 ليدعم d5. يحتفظ الأسود بزوج الفيلين ويبحث عن النشاط. اللعب متوازن، لكن الطرفين يعرفان أن الأمر كله يدور حول مربع واحد.
+
+[quiz]
+fen: 6k1/pp3ppp/4n3/8/8/4B3/PP3PPP/6K1 b - - 0 1
+en: Pawns on both wings, an open centre, no fixed squares. Which piece would you rather have here?
+fr: Des pions sur les deux ailes, un centre ouvert, pas de case fixe. Quelle pièce préférez-vous ici ?
+ar: بيادق على الجناحين ومركز مفتوح ولا مربعات ثابتة. أي قطعة تفضل هنا؟
+- The knight, it jumps over pawns | Le cavalier, il saute par-dessus les pions | الحصان لأنه يقفز فوق البيادق
+? There is nothing to jump over. To go from one wing to the other the knight needs several moves. | Il n'y a rien à sauter. Pour passer d'une aile à l'autre, il faut plusieurs coups au cavalier. | لا شيء هنا ليقفز فوقه. يحتاج الحصان إلى نقلات عدة لينتقل من جناح إلى آخر.
++ The bishop, it works on both wings at once | Le fou, il agit sur les deux ailes à la fois | الفيل لأنه يعمل على الجناحين معًا
+? Yes. From e3 it attacks a7 and also looks at h6. The advantage is small, but it lasts. | Oui. Depuis e3, il attaque a7 et regarde aussi h6. L'avantage est petit, mais durable. | نعم. من e3 يهاجم a7 وينظر أيضًا إلى h6. الأفضلية صغيرة لكنها تدوم.
+- They are always worth the same | Elles se valent toujours | قيمتهما واحدة دائمًا
+? On average yes. In a given position almost never. That is why exchanges need thought. | En moyenne, oui. Dans une position donnée, presque jamais. C'est pourquoi un échange se réfléchit. | في المتوسط نعم، أما في وضعية بعينها فنادرًا. لذلك يحتاج التبادل إلى تفكير.
+
+[move]
+fen: 8/6N1/3p1b2/3Pp1p1/4KpP1/5P2/4k3/8 w - - 1 2
+solution: Nf5 Bd8 Nxd6
+en: A blocked position, made for the knight. All black pawns stand on dark squares, like their bishop. Find the winning square.
+fr: Une position bloquée, faite pour le cavalier. Tous les pions noirs sont sur des cases noires, comme leur fou. Trouvez la case gagnante.
+ar: وضعية مغلقة صُنعت للحصان. كل البيادق السوداء على مربعات داكنة مثل فيلها. اعثر على المربع الرابح.
+hint.en: From one light square the knight attacks what the bishop can no longer defend in time.
+hint.fr: Depuis une case blanche, le cavalier attaque un pion que le fou ne peut plus sauver.
+hint.ar: من مربع فاتح يهاجم الحصان بيدقًا لم يعد الفيل قادرًا على إنقاذه.
+success.en: On f5 the knight cannot be attacked by the bishop, and d6 falls. A knight on the colour that the bishop does not control is untouchable.
+success.fr: En f5, le fou ne peut attaquer le cavalier, et d6 tombe. Un cavalier sur la couleur que le fou ne contrôle pas est intouchable.
+success.ar: في f5 لا يستطيع الفيل مهاجمة الحصان، ويسقط d6. الحصان على اللون الذي لا يسيطر عليه الفيل لا يُمس.
+
+[move]
+fen: 8/8/p1p1p1k1/1pBpP1Pn/1P1P2K1/8/P7/8 w - - 1 2
+solution: Bf8
+en: Now the bishop shows its strength. The knight stands on the edge. One move takes away all its good squares.
+fr: Au tour du fou de montrer sa force. Le cavalier est au bord. Un coup lui ôte toutes ses bonnes cases.
+ar: الآن يُظهر الفيل قوته. الحصان على الطرف. نقلة واحدة تحرمه من كل مربعاته الجيدة.
+hint.en: From h5 the knight wants to go to g7. From which square can the bishop cover it?
+hint.fr: Depuis h5, le cavalier voudrait aller en g7. D'où le fou couvre-t-il cette case ?
+hint.ar: من h5 يود الحصان الذهاب إلى g7. من أي مربع يغطيه الفيل؟
+success.en: The knight has no safe square, and the black king must stay close to protect it. Soon Black runs out of moves. A knight on the rim has four moves at most, and one good bishop can cover the important ones.
+success.fr: Le cavalier n'a plus de case sûre, et le roi noir doit rester près de lui pour le protéger. Bientôt, les Noirs n'ont plus de bons coups. Au bord, un cavalier a quatre coups au plus, et un bon fou peut couvrir les plus importants.
+success.ar: لم يبق للحصان مربع آمن، وعلى الملك الأسود أن يبقى قربه ليحميه. سرعان ما تنفد نقلات الأسود الجيدة. على الطرف للحصان أربع نقلات على الأكثر، ويستطيع فيل جيد تغطية أهمها.
+
+[move]
+fen: 5k2/2N2pp1/3p3p/2pP4/2P5/2K1P3/b5PP/8 w - - 1 2
+solution: Nb5 Ke7 Na3
+en: Black's bishop stands deep in your camp on a2 and wants to go home. Your knight can lock the door. How?
+fr: Le fou noir est allé en a2 et voudrait rentrer. Votre cavalier peut fermer la porte. Comment ?
+ar: ذهب فيل الأسود إلى a2 ويريد العودة. يستطيع حصانك أن يغلق الباب. كيف؟
+hint.en: The bishop has two ways out: over b1 and over c4. Protect one and guard the other.
+hint.fr: Le fou a deux sorties : par b1 et par c4. Protégez l'une et gardez l'autre.
+hint.ar: للفيل مخرجان: عبر b1 وعبر c4. احمِ أحدهما وراقب الآخر.
+success.en: On a3 the knight protects c4 and controls b1, and the king comes to b2 to collect the prisoner. A bishop behind enemy pawns can become the worst piece on the board.
+success.fr: En a3, le cavalier protège c4 et contrôle b1, et le roi vient en b2 cueillir le prisonnier. Un fou derrière les pions adverses peut devenir la pire pièce de l'échiquier.
+success.ar: في a3 يحمي الحصان c4 ويسيطر على b1، ثم يأتي الملك إلى b2 ليأخذ الأسير. فيل خلف بيادق الخصم قد يصبح أسوأ قطعة على الرقعة.
+
+[squares]
+fen: 6k1/1p3p1p/p2p2p1/2n1p3/2P1P3/1P3P2/P2B2PP/6K1 w - - 0 1
+en: White has a bishop against a knight that stands well on c5. Which pawn advance would drive it away for good? Tap the square where that pawn lands.
+fr: Les Blancs ont un fou contre un cavalier bien placé en c5. Quelle avance de pion le chasserait durablement ? Touchez la case où arrive ce pion.
+ar: لدى الأبيض فيل ضد حصان يقف جيدًا في c5. أي تقدم لبيدق يطرده نهائيًا؟ المس المربع الذي يصل إليه ذلك البيدق.
+answer: b4
+why.en: Against a knight, use your pawns to take away its fixed squares. Often the support move a3 comes first. Against a bishop you do the opposite: block its diagonal with pawns on its colour.
+why.fr: Contre un cavalier, servez-vous des pions pour lui ôter ses cases fixes. Souvent, il faut d'abord préparer par a3. Contre un fou, faites l'inverse : fermez sa diagonale avec des pions sur sa couleur.
+why.ar: ضد الحصان استعمل بيادقك لتحرمه من مربعاته الثابتة، وغالبًا ما تسبقها نقلة التحضير a3. وضد الفيل افعل العكس: أغلق قطره ببيادق على لونه.
+
+[move]
+fen: 8/p2B3p/1p6/2p1kn2/2P1p3/1P2K1P1/P6P/8 w - - 1 2
+solution: Bxf5 Kxf5 h3 Ke5 g4
+en: The knight gives check. You may step aside or exchange. Judge the pawn endgame exactly before you decide.
+fr: Le cavalier donne échec. Vous pouvez vous écarter ou échanger. Jugez la finale de pions avec précision avant de décider.
+ar: الحصان يعطي كشًا. يمكنك التنحي أو المبادلة. قدّر نهاية البيادق بدقة قبل أن تقرر.
+hint.en: After the exchange, which side can make a passed pawn far from the other pawns?
+hint.fr: Après l'échange, quel camp peut obtenir un pion passé éloigné ?
+hint.ar: بعد التبادل، أي طرف يستطيع الحصول على بيدق حر بعيد؟
+success.en: The best use of a minor piece can be its exchange. White will get a passed pawn on the g-file, and the black king cannot guard both this pawn and e4.
+success.fr: Le meilleur emploi d'une pièce mineure peut être son échange. Les Blancs obtiendront un pion passé sur la colonne g, et le roi noir ne peut garder à la fois ce pion et e4.
+success.ar: قد يكون أفضل استعمال لقطعة خفيفة هو مبادلتها. سيحصل الأبيض على بيدق حر على العمود g، ولا يستطيع الملك الأسود حراسة هذا البيدق وe4 معًا.
+
+[practice]
+themes: knightEndgame bishopEndgame
+rating: 1950
+count: 6
+en: Six endgames with minor pieces. Ask each time what the piece needs: a square or a diagonal.
+fr: Six finales de pièces mineures. Demandez-vous chaque fois ce qu'il faut à la pièce : une case ou une diagonale.
+ar: ست نهايات بالقطع الخفيفة. اسأل كل مرة: ماذا تحتاج القطعة، مربعًا أم قطرًا؟

@@ -21,7 +21,7 @@ fr: Vous avez un pion de moins en finale. En règle générale, que devez-vous �
 ar: لديك بيدق أقل في النهاية. كقاعدة عامة، ماذا يجب أن تبادل؟
 - Pieces, to get closer to the end | Les pièces, pour se rapprocher de la fin | القطع، لتقترب من النهاية
 ? This helps the stronger side. Most pawn endgames with an extra pawn are won. | Cela aide le camp le plus fort. La plupart des finales de pions avec un pion de plus sont gagnées. | هذا يساعد الطرف الأقوى. معظم نهايات البيادق ببيدق زائد رابحة.
-+ Pawns, to leave little material to win with | Les pions, pour laisser peu de matériel gagnant | البيادق، لتبقي مادة قليلة للفوز
++ Pawns, to leave little material to win with | Les pions, pour qu'il reste peu de quoi gagner | البيادق، لتبقي مادة قليلة للفوز
 ? Yes. Every exchanged pawn brings you closer to a draw. With few pawns left you can even give a piece for the last one. | Oui. Chaque pion échangé vous rapproche de la nulle. Avec peu de pions, vous pouvez même donner une pièce contre le dernier. | نعم. كل بيدق مبادَل يقربك من التعادل. وحين تقل البيادق يمكنك حتى أن تعطي قطعة مقابل الأخير.
 - Nothing, wait for a mistake | Rien, attendre une faute | لا شيء، انتظر خطأ
 ? Waiting is right only in a real fortress. Otherwise the opponent improves the position without hurry. | Attendre n'est juste que dans une vraie forteresse. Sinon l'adversaire améliore sa position tranquillement. | الانتظار صحيح في القلعة الحقيقية فقط. وإلا حسّن الخصم وضعيته على مهل.
@@ -82,8 +82,8 @@ success.ar: يهاجم البيدق الرخ ويزول الخطر على الع
 fen: 5Q2/8/6pk/8/5P2/6PK/pq6/8 b - - 1 1
 solution: Qg7 Qd8 Kh7
 en: Your pawn is one step from promotion, but White gives check. One reply is mated at once, one allows a perpetual check, and one wins.
-fr: Votre pion est à un pas de la promotion, mais les Blancs donnent échec. Une réponse est matée aussitôt, une autre permet l'échec perpétuel, la troisième gagne.
-ar: بيدقك على بعد خطوة من الترقية لكن الأبيض يعطي كشًا. رد يُمات فورًا، وآخر يسمح بكش دائم، والثالث يفوز.
+fr: Votre pion est à un pas de la promotion, mais les Blancs donnent échec. Une réponse mène au mat immédiat, une autre permet l'échec perpétuel, la troisième gagne.
+ar: بيدقك على بعد خطوة من الترقية لكن الأبيض يعطي كشًا. رد يؤدي إلى مات فوري، وآخر يسمح بكش دائم، والثالث يفوز.
 hint.en: The king alone cannot escape the checks. The queen has to come back.
 hint.fr: Le roi seul n'échappe pas aux échecs. La dame doit revenir.
 hint.ar: لا ينجو الملك من الكشوش وحده. على الوزير أن يعود.

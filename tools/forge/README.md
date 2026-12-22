@@ -20,5 +20,15 @@ Two commands measure rather than build:
 - `maia-check data/club.tsv 400 <nets…>` compares the networks with the moves
   people really played. Each network should fit its own rating band best.
 
+The positions of the level test (`apps/web/src/content/placement.json`) are
+chosen in two steps: positions from real games in which the five Maia networks
+disagree most about the likely move, then Stockfish's verdict on every legal
+move of each. `tests/placement.test.ts` checks the result with simulated players.
+
+```bash
+cargo run --release -p forge -- placement data/club.tsv 6000 400 found.json maia-1100.bin … maia-1900.bin
+node scripts/pick-placement.mjs found.json apps/web/src/content/placement.json 0/1 52
+```
+
 Sources: puzzles, games and opening names from Lichess (see `NOTICE.md`), Maia
 weights from <https://github.com/CSSLab/maia-chess>.

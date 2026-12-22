@@ -1,0 +1,47 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md']
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  core:
+    name: Rust core and content
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+        with: { components: clippy }
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo clippy --workspace --exclude firzan-wasm --all-targets -- -D warnings
+      - run: cargo test --workspace --exclude firzan-wasm
+      - name: Validate every lesson, drill, opening and game
+        run: cargo run --release -p forge -- content content target/content
+
+  web:
+    name: Web app
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/web
+      - run: npm run test -w apps/web
+      - run: npx playwright install --with-deps chromium webkit
+        working-directory: apps/web
+      - run: npm run e2e -w apps/web -- --trace retain-on-failure
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with: { name: playwright, path: apps/web/test-results, retention-days: 7 }
+      - uses: actions/upload-artifact@v7
+        with: { name: web, path: apps/web/dist, retention-days: 14 }

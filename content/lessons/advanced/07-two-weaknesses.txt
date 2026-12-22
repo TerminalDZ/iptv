@@ -1,0 +1,107 @@
+title.en: The principle of two weaknesses
+title.fr: Le principe des deux faiblesses
+title.ar: مبدأ نقطتي الضعف
+goal.en: One weakness can be defended. Create a second one and win by switching the attack.
+goal.fr: Une faiblesse se défend. Créez-en une seconde et gagnez en changeant de cible.
+goal.ar: نقطة ضعف واحدة يمكن الدفاع عنها. اخلق ثانية وافز بنقل الهجوم بينهما.
+skill: strategy
+minutes: 14
+
+[text]
+fen: 8/R4pk1/1r4pp/1p6/1P6/4P1P1/5PKP/8 w - - 0 1
+squares: b5 f7
+arrows: r:b6b5 g:a7f7
+en: Equal pawns, but White is winning. The black rook must guard **b5** and the king must guard **f7**. One weakness ties one piece. Two weaknesses, far apart, tie them all, and then every new threat is one too many.
+fr: À pions égaux, les Blancs gagnent. La tour noire doit garder **b5** et le roi **f7**. Une faiblesse occupe une pièce. Deux faiblesses éloignées les occupent toutes, et chaque nouvelle menace est alors de trop.
+ar: البيادق متساوية لكن الأبيض يفوز. على الرخ الأسود أن يحرس **b5** وعلى الملك أن يحرس **f7**. نقطة ضعف واحدة تشغل قطعة واحدة. نقطتان متباعدتان تشغلان الجميع، ثم يصبح كل تهديد جديد أكثر مما يُحتمل.
+
+[quiz]
+fen: 8/3b1p2/3k2p1/1p1p3p/1P1K1P1P/3B2P1/8/8 w - - 0 1
+en: White has the better bishop. Black's bishop guards b5, the pawn on f7 guards g6. Can White make progress?
+fr: Les Blancs ont le meilleur fou. Le fou noir garde b5, le pion f7 garde g6. Les Blancs peuvent-ils progresser ?
+ar: لدى الأبيض الفيل الأفضل. فيل الأسود يحرس b5 وبيدق f7 يحرس g6. هل يستطيع الأبيض التقدم؟
+- Yes, the bad bishop always loses | Oui, le mauvais fou perd toujours | نعم، الفيل السيئ يخسر دائمًا
+? Not always. Here the bishop has only one pawn to protect, and it does that easily. | Pas toujours. Ici, le fou n'a qu'un pion à protéger, et il le fait facilement. | ليس دائمًا. هنا ليس على الفيل إلا حماية بيدق واحد، وهو يفعل ذلك بسهولة.
++ No, one weakness is not enough | Non, une seule faiblesse ne suffit pas | لا، نقطة ضعف واحدة لا تكفي
+? Yes. Black simply waits and the game is level. White needs a second target before the good bishop can show its strength. | Oui. Les Noirs attendent simplement et la partie est égale. Il faut une seconde cible pour que le bon fou montre sa force. | نعم. ينتظر الأسود ببساطة والمباراة متعادلة. يحتاج الأبيض إلى هدف ثانٍ قبل أن يُظهر الفيل الجيد قوته.
+- Yes, by taking on g6 | Oui, en prenant en g6 | نعم، بالأخذ في g6
+? The pawn on f7 takes back. The bishop is lost for one pawn, or at best for two. | Le pion f7 reprend. Le fou est perdu pour un pion, au mieux pour deux. | يسترد بيدق f7. يضيع الفيل مقابل بيدق أو بيدقين على الأكثر.
+
+[move]
+fen: 8/3b4/3k1pp1/1p1p3p/1P1K1P1P/3B2P1/8/8 w - - 0 1
+solution: Bxg6
+en: Compare with the last position: the f-pawn has moved to f6. What has changed?
+fr: Comparez avec la position précédente : le pion f est allé en f6. Qu'est-ce qui a changé ?
+ar: قارن بالوضعية السابقة: انتقل بيدق f إلى f6. ما الذي تغير؟
+hint.en: How many pawns does the black bishop have to guard now?
+hint.fr: Combien de pions le fou noir doit-il garder maintenant ?
+hint.ar: كم بيدقًا على الفيل الأسود أن يحرس الآن؟
+success.en: With b5 and g6 the bishop had two jobs on two wings, and from d7 it can only do one. One careless pawn move created the second weakness. Often the stronger side has only to wait for it, or to provoke it.
+success.fr: Avec b5 et g6, le fou avait deux tâches sur deux ailes, et de d7 il n'en remplit qu'une. Un coup de pion négligent a créé la seconde faiblesse. Souvent, il suffit de l'attendre ou de la provoquer.
+success.ar: مع b5 وg6 صار للفيل عملان على جناحين، ومن d7 لا يستطيع إلا القيام بأحدهما. نقلة بيدق غير متأنية خلقت نقطة الضعف الثانية. كثيرًا ما يكفي الطرف الأقوى أن ينتظرها أو يستدرجها.
+
+[demo]
+fen: 8/R4pk1/1r4p1/1p5p/1P5P/4PKP1/5P2/8 b - - 1 2
+en: How to use the two weaknesses. White does not hurry: first the king comes closer, then a new target appears.
+fr: Comment exploiter les deux faiblesses. Les Blancs ne se pressent pas : d'abord le roi s'approche, ensuite apparaît une nouvelle cible.
+ar: كيف تُستغل نقطتا الضعف. لا يتعجل الأبيض: يقترب الملك أولًا ثم يظهر هدف جديد.
+> Kf6 e4 Ke6 Kf4 {b:f4g5} | The white king moves up and looks at **g5**. Black can only wait, because the rook may not leave b5. | Le roi blanc avance et regarde **g5**. Les Noirs ne peuvent qu'attendre, car la tour ne peut quitter b5. | يتقدم الملك الأبيض وينظر إلى **g5**. لا يملك الأسود إلا الانتظار لأن الرخ لا يستطيع ترك b5.
+> f6 Rg7 {g:g7g6} | The pawn had to stop the king, but it gives up the support of **g6**. The rook changes its target at once. Now b5 and g6 are both weak, and one of them falls. | Le pion devait arrêter le roi, mais il abandonne le soutien de **g6**. La tour change aussitôt de cible. Maintenant b5 et g6 sont faibles, et l'un des deux tombe. | كان على البيدق أن يوقف الملك لكنه تخلى عن سند **g6**. يغير الرخ هدفه فورًا. الآن b5 وg6 ضعيفان معًا وسيسقط أحدهما.
+
+[move]
+fen: 8/8/1p2k2p/p7/P2K2P1/2P5/8/8 w - - 1 2
+solution: Kc4 Kf6 Kb5
+en: Equal pawns once more. White has a pawn on g4 that the black king must watch. Where is the second front?
+fr: Encore une fois, pions égaux. Le roi noir doit surveiller le pion g4. Où est le second front ?
+ar: البيادق متساوية مرة أخرى. على الملك الأسود أن يراقب بيدق g4. أين الجبهة الثانية؟
+hint.en: While the black king goes to the g-pawn, yours can go the other way.
+hint.fr: Pendant que le roi noir va vers le pion g, le vôtre peut aller de l'autre côté.
+hint.ar: بينما يذهب الملك الأسود إلى بيدق g يستطيع ملكك الذهاب في الاتجاه الآخر.
+success.en: The g-pawn works as a decoy and falls sooner or later, but the pawns on b6 and a5 are worth more. In a pawn endgame the second weakness is usually on the other wing, far from the defending king.
+success.fr: Le pion g sert d'appât et tombera tôt ou tard, mais les pions b6 et a5 valent davantage. En finale de pions, la seconde faiblesse est le plus souvent sur l'autre aile, loin du roi défenseur.
+success.ar: بيدق g طُعم وسيسقط عاجلًا أم آجلًا، لكن بيدقي b6 وa5 أثمن. في نهايات البيادق تكون نقطة الضعف الثانية غالبًا على الجناح الآخر بعيدًا عن الملك المدافع.
+
+[move]
+fen: 8/5pp1/p2p4/1p1P3p/1P3PkP/4K3/P1P5/8 w - - 1 2
+solution: c4 bxc4 a4 Kxh4 b5
+en: Black's king attacks your pawns on the kingside, and you cannot hold them. Create your own second front, quickly.
+fr: Le roi noir attaque vos pions de l'aile roi, et vous ne pouvez pas les tenir. Créez vite votre propre second front.
+ar: يهاجم الملك الأسود بيادقك في جناح الملك ولا تستطيع حمايتها. اصنع جبهتك الثانية بسرعة.
+hint.en: You need a passed pawn that the black king can no longer reach. A pawn may be given for it.
+hint.fr: Il vous faut un pion passé que le roi noir ne peut plus rattraper. Vous pouvez donner un pion pour cela.
+hint.ar: تحتاج إلى بيدق حر لا يستطيع الملك الأسود اللحاق به. يجوز أن تعطي بيدقًا من أجله.
+success.en: The king cannot be on both wings. White gave up a pawn for time, and the a-pawn or b-pawn will promote. The same principle works for the attacker and for the defender.
+success.fr: Le roi ne peut être sur les deux ailes. Les Blancs ont donné un pion pour du temps, et un pion de l'aile dame ira à dame. Le même principe sert à l'attaquant et au défenseur.
+success.ar: لا يستطيع الملك أن يكون في الجناحين معًا. أعطى الأبيض بيدقًا مقابل الوقت، وسيترقى أحد بيادق جناح الوزير. المبدأ نفسه يخدم المهاجم والمدافع.
+
+[quiz]
+en: You have a lasting advantage and the opponent has no counterplay. What does the principle advise?
+fr: Vous avez un avantage durable et l'adversaire n'a aucun contre-jeu. Que conseille le principe ?
+ar: لديك أفضلية دائمة وليس لخصمك لعب مضاد. بماذا ينصح المبدأ؟
+- Force matters as fast as possible | Forcer les choses le plus vite possible | حسم الأمور بأسرع ما يمكن
+? Haste gives the defender the activity that was missing. Force only when it wins clearly. | La hâte donne au défenseur l'activité qui lui manquait. Ne forcez que si cela gagne nettement. | العجلة تمنح المدافع النشاط الذي كان ينقصه. لا تفرض الحسم إلا حين يفوز بوضوح.
++ Improve everything first, then open a second front | Tout améliorer d'abord, puis ouvrir un second front | تحسين كل شيء أولًا ثم فتح جبهة ثانية
+? Yes. Bring the king closer, fix the pawns, and strike on the other wing when all the defenders stand on the first one. | Oui. Approchez le roi, fixez les pions, puis frappez sur l'autre aile quand tous les défenseurs sont sur la première. | نعم. قرّب الملك وثبّت البيادق ثم اضرب على الجناح الآخر حين يكون كل المدافعين على الأول.
+- Exchange everything at once | Tout échanger tout de suite | مبادلة كل شيء فورًا
+? Some exchanges help, but each one also removes an attacker. Keep the pieces that attack the weaknesses. | Certains échanges aident, mais chacun enlève aussi un attaquant. Gardez les pièces qui attaquent les faiblesses. | بعض التبادلات مفيدة، لكن كلًا منها يزيل مهاجمًا أيضًا. احتفظ بالقطع التي تهاجم نقاط الضعف.
+
+[move]
+fen: 8/8/1p1p2k1/p1p1p3/2P1P3/PP1P2K1/8/8 w - - 1 2
+solution: Kg4 Kf6 Kh5 Kg7 Kg5
+en: Black's pawns are fixed on both sides of the board. The king is the only defender. Win the way in.
+fr: Les pions noirs sont fixés, et leur roi est le seul défenseur. Gagnez l'entrée.
+ar: بيادق الأسود مثبتة والملك هو المدافع الوحيد. اكسب طريق الدخول.
+hint.en: Take the opposition, then walk around the black king.
+hint.fr: Prenez l'opposition, puis contournez le roi noir.
+hint.ar: خذ التقابل ثم التف حول الملك الأسود.
+success.en: The king enters and attacks e5, d6 and b6 one after the other. The defender alone cannot guard them all. Notice that no pawn had to move: White kept the spare moves for later.
+success.fr: Le roi entre et attaque tour à tour e5, d6 et b6. Le défenseur seul ne peut tout garder. Remarquez qu'aucun pion n'a bougé : les Blancs gardent leurs coups de réserve pour plus tard.
+success.ar: يدخل الملك ويهاجم e5 وd6 وb6 واحدًا بعد آخر. لا يستطيع المدافع وحده حراستها كلها. لاحظ أن أي بيدق لم يتحرك: احتفظ الأبيض بنقلاته الاحتياطية لوقت لاحق.
+
+[practice]
+themes: zugzwang quietMove
+rating: 1950
+count: 5
+en: Five positions in which calm moves overload the defence.
+fr: Cinq positions où des coups calmes surchargent la défense.
+ar: خمس وضعيات ترهق فيها النقلات الهادئة دفاع الخصم.

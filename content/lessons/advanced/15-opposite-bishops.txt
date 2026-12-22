@@ -10,7 +10,7 @@ minutes: 16
 [text]
 fen: 4k3/8/4bP2/4P3/5K2/8/3B4/8 w - - 3 5
 squares: e6 f7
-en: White is two pawns up, and still it is a draw. The black bishop controls **e6** and **f7**, and the white bishop can never attack it or drive it away. With opposite colours, whoever holds a **blockade** on the squares of the own bishop holds the game.
+en: White is two pawns up, and still it is a draw. The black bishop controls **e6** and **f7**, and the white bishop can never attack it or drive it away. With opposite colours, whoever sets up a **blockade** on the squares of the friendly bishop holds the game.
 fr: Les Blancs ont deux pions de plus, et pourtant c'est nulle. Le fou noir contrôle **e6** et **f7**, et le fou blanc ne pourra jamais l'attaquer ni le chasser. Avec des fous de couleurs opposées, celui qui tient un **blocus** sur les cases de son fou tient la partie.
 ar: لدى الأبيض بيدقان زائدان ومع ذلك فالنتيجة تعادل. يسيطر الفيل الأسود على **e6** و**f7**، ولا يستطيع الفيل الأبيض أبدًا مهاجمته أو طرده. مع فيلين على لونين مختلفين، من يقيم **حصارًا** على مربعات فيله يصمد.
 
@@ -24,7 +24,7 @@ hint.en: The bishop must watch e6 and attack f5 at the same time.
 hint.fr: Le fou doit surveiller e6 et attaquer f5 en même temps.
 hint.ar: يجب أن يراقب الفيل e6 ويهاجم f5 في الوقت نفسه.
 success.en: On the diagonal from c8 to f5 the bishop does two jobs: it stops the e-pawn and ties the white king to f5. After an advance to f6 the blockade moves to e6. Do not hurry with the king, it stands well on f7.
-success.fr: Sur la diagonale c8 et f5, le fou fait deux choses : il arrête le pion e et attache le roi blanc à f5. Après l'avance en f6, le blocus se fait en e6. Ne bougez pas le roi sans raison, il est bien en f7.
+success.fr: Sur la diagonale de c8 à f5, le fou fait deux choses : il arrête le pion e et attache le roi blanc à f5. Après l'avance en f6, le blocus se fait en e6. Ne bougez pas le roi sans raison, il est bien en f7.
 success.ar: على القطر من c8 إلى f5 يقوم الفيل بعملين: يوقف بيدق e ويربط الملك الأبيض بالمربع f5. وبعد التقدم إلى f6 ينتقل الحصار إلى e6. لا تتعجل بالملك فهو في مكان جيد في f7.
 
 [quiz]

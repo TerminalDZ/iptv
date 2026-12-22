@@ -1,0 +1,99 @@
+title.en: Deep calculation
+title.fr: Le calcul profond
+title.ar: الحساب العميق
+goal.en: Calculate long forced lines with stepping stones and see the final position clearly.
+goal.fr: Calculer de longues suites forcées par étapes et voir clairement la position finale.
+goal.ar: أن تحسب سلاسل قسرية طويلة على مراحل وترى الوضعية النهائية بوضوح.
+skill: tactics
+minutes: 20
+
+[demo]
+fen: 7B/p3kP2/1p2P1q1/3p3p/3Pb2K/8/7P/2R5 w - - 0 2
+en: Long lines break in the head because the picture fades. The cure: stop at **stepping stones**. After every two or three moves, freeze the position, name the changes, and only then go on.
+fr: Les longues variantes se brisent parce que l'image s'efface. Le remède : des **étapes**. Tous les deux ou trois coups, figez la position, nommez les changements, puis seulement continuez.
+ar: تنهار التفريعات الطويلة في الرأس لأن الصورة تبهت. العلاج: **محطات** على الطريق. بعد كل نقلتين أو ثلاث جمّد الوضعية، وسمِّ ما تغيّر، ثم تابع.
+> Rc7+! Kd6 {g:h8e5} | First stone. The king is on d6, the rook on c7 can be taken, and the diagonal to e5 is open for the bishop. | Première étape. Le roi est en d6, la tour c7 est en prise, et la diagonale vers e5 est ouverte au fou. | المحطة الأولى. الملك في d6، والرخ في c7 معرّض للأخذ، والقطر نحو e5 مفتوح للفيل.
+> Be5+! Kxe6 {r:e6g6} | Second stone. The e-pawn is gone, the king stands on e6 and the queen on g6. Which piece attacks both? | Deuxième étape. Le pion e a disparu, le roi est en e6 et la dame en g6. Quelle pièce attaque les deux ? | المحطة الثانية. اختفى بيدق e، والملك في e6 والوزير في g6. أي قطعة تهاجمهما معًا؟
+> f8=N+! Kf5 Nxg6 | A knight, not a queen. Without the second stone you would calculate with a pawn on e6 that is no longer there. | Un cavalier, pas une dame. Sans la deuxième étape, vous calculeriez avec un pion e6 qui n'existe plus. | حصان لا وزير. من دون المحطة الثانية كنت ستحسب ببيدق في e6 لم يعد موجودًا.
+
+[squares]
+fen: r3k2r/1bqnbppp/p2ppn2/1p4B1/3NPP2/2NB1Q2/PPP3PP/2KRR3 w kq - 2 12
+answer: e7
+en: Blindfold training. Play in your head: White [[Nd5]], Black [[exd5]], White [[exd5]]. In that position, tap the black piece that is pinned to its king.
+fr: Entraînement à l'aveugle. Jouez de tête : les Blancs [[Nd5]], les Noirs [[exd5]], les Blancs [[exd5]]. Dans cette position, touchez la pièce noire clouée sur son roi.
+ar: تدريب دون نظر. العب في ذهنك: الأبيض [[Nd5]]، والأسود [[exd5]]، والأبيض [[exd5]]. في تلك الوضعية المس القطعة السوداء المسمَّرة إلى ملكها.
+why.en: The e-file has opened from e1 to e8, and only the bishop on e7 stands in between. Seeing lines that are still closed on the board is half of calculation.
+why.fr: La colonne e s'est ouverte de e1 à e8, et seul le fou e7 se trouve entre les deux. Voir des lignes encore fermées sur l'échiquier, c'est la moitié du calcul.
+why.ar: انفتح العمود e من e1 إلى e8 ولا يقف بينهما إلا الفيل في e7. رؤية خطوط ما زالت مغلقة على الرقعة هي نصف الحساب.
+
+[move]
+fen: 1k4nr/1p4pp/p4p2/4pQ2/2P5/q1bB3P/P3KPP1/1R6 w - - 1 2
+solution: Rxb7+ Kxb7 Qd7+ Kb6 Qd8+ Kc6 Be4+
+en: Calculate all the way to the end before you touch the first piece. White to move.
+fr: Calculez jusqu'au bout avant de toucher la première pièce. Trait aux Blancs.
+ar: احسب حتى النهاية قبل أن تلمس القطعة الأولى. الدور للأبيض.
+hint.en: The first stone is the king on b7. Which queen checks keep it from running home?
+hint.fr: Première étape : le roi en b7. Quels échecs de dame l'empêchent de rentrer ?
+hint.ar: المحطة الأولى: الملك في b7. أي كشات للوزير تمنعه من العودة إلى بيته؟
+success.en: At the end the bishop joins in and the king is caught in the open. In long lines, only checks and captures come first; the quiet pieces decide when the storm has cleared the way.
+success.fr: À la fin, le fou intervient et le roi est pris à découvert. Dans les longues suites, les échecs et les prises viennent d'abord ; les autres pièces décident quand la voie est libre.
+success.ar: في النهاية يتدخل الفيل ويقع الملك في العراء. في السلاسل الطويلة تأتي الكشات والأخذات أولًا، ثم تحسم بقية القطع حين يخلو الطريق.
+
+[move]
+fen: 8/4k3/5pp1/4P2p/4KP1P/8/8/8 w - - 1 2
+solution: Kd5 fxe5 fxe5 g5 hxg5 h4 Ke4 h3 Kf3 h2 Kg2 h1=R Kxh1
+en: Pawn endings are the best gymnasium. Black will get a dangerous passed pawn. Count before you start.
+fr: Les finales de pions sont le meilleur gymnase. Les Noirs auront un pion passé dangereux. Comptez avant de commencer.
+ar: نهايات البيادق أفضل صالة تدريب. سيحصل الأسود على بيدق حر خطير. عُدّ قبل أن تبدأ.
+hint.en: First force matters, then ask whether your king is still in the square of the h-pawn.
+hint.fr: Forcez d'abord les choses, puis demandez-vous si votre roi est encore dans le carré du pion h.
+hint.ar: أجبر الخصم أولًا، ثم اسأل هل ما زال ملكك داخل مربع بيدق h.
+success.en: The king went forward, came back in time and White keeps two pawns against none. You had to see one fact at move five: the square of the pawn on h4.
+success.fr: Le roi est parti en avant, revenu à temps, et les Blancs gardent deux pions contre zéro. Il fallait voir un seul fait au cinquième coup : le carré du pion h4.
+success.ar: تقدم الملك ثم عاد في الوقت المناسب، وبقي للأبيض بيدقان مقابل لا شيء. كان عليك أن ترى حقيقة واحدة عند النقلة الخامسة: مربع البيدق في h4.
+
+[quiz]
+fen: r4r2/k2p1p2/b7/1q1Q4/4P3/2P4P/BP1K2P1/R5R1 b - - 0 1
+en: You look at [[Qxb2+]] and after three minutes you are lost in branches. What is the professional reaction?
+fr: Vous regardez [[Qxb2+]] et, après trois minutes, vous êtes perdu dans les branches. Quelle est la réaction professionnelle ?
+ar: تنظر في [[Qxb2+]] وبعد ثلاث دقائق تضيع بين التفريعات. ما رد الفعل المهني؟
++ Reset: return to the last clear position and list the opponent's replies | Repartir : revenir à la dernière position claire et lister les réponses adverses | أعد الضبط: ارجع إلى آخر وضعية واضحة واسرد في ذهنك ردود الخصم
+? A clean restart from a stepping stone costs one minute. Going round in circles costs ten and gives nothing. | Un nouveau départ depuis une étape coûte une minute. Tourner en rond en coûte dix et ne donne rien. | إعادة البدء من محطة واضحة تكلف دقيقة. أما الدوران في حلقة فيكلف عشرًا ولا يعطي شيئًا.
+- Play it: it looks strong | Le jouer : il a l'air fort | العبها: تبدو قوية
+? It may be, but you have not finished the work. An unclear picture is a reason to restart, not to gamble. | Peut-être, mais le travail n'est pas fini. Une image floue est une raison de recommencer, pas de parier. | ربما، لكنك لم تنهِ العمل. الصورة الضبابية سبب لإعادة البدء لا للمقامرة.
+- Drop it and make a safe move | L'abandonner et jouer un coup sûr | اتركها والعب نقلة آمنة
+? You would throw away the work of three minutes just before the harvest. | Vous jetteriez le travail de trois minutes juste avant la récolte. | سترمي عمل ثلاث دقائق قبيل الحصاد.
+
+[move]
+fen: r4r2/p4p1k/4pBp1/2RpP2b/1p1q1P1Q/8/P6K/6R1 w - - 0 2
+solution: Rxg6 fxg6 Rc7+ Rf7 Rxf7+ Kg8 Rg7+ Kf8 Rxg6
+en: Now use your stones in earnest. White to move. Carry the attack to the very end.
+fr: Utilisez maintenant vos étapes pour de bon. Trait aux Blancs. Menez l'attaque jusqu'au bout.
+ar: استعمل الآن محطاتك بجدية. الدور للأبيض. قُد الهجوم حتى النهاية.
+hint.en: Break open the king's cover first. Then the seventh rank is free. Which piece uses it?
+hint.fr: Brisez d'abord l'abri du roi. Ensuite la septième rangée est libre. Quelle pièce s'en sert ?
+hint.ar: حطّم غطاء الملك أولًا. بعدها يصبح الصف السابع حرًا. أي قطعة تستعمله؟
+success.en: The rook on the seventh, the bishop on f6 and a king without air. If you saw the rook come back to g6, you calculated nine half-moves. That is master level.
+success.fr: La tour en septième, le fou en f6 et un roi sans air. Si vous avez vu la tour revenir en g6, vous avez calculé neuf demi-coups. C'est le niveau d'un maître.
+success.ar: الرخ على الصف السابع، والفيل في f6، وملك بلا هواء. إن رأيت الرخ يعود إلى g6 فقد حسبت تسعة أنصاف نقلات. هذا مستوى أستاذ.
+
+[move]
+fen: 2k2r2/ppp1N3/2np1B2/8/4P2p/1Q3Prq/PPP2RP1/R5K1 b - - 1 1
+solution: Nxe7 Bxe7 Rfg8 Kf1 Qh1+ Ke2 Qxa1
+en: The hardest one. Black is in check, White's pieces swarm. Calm down, find the first stone and go on from there.
+fr: Le plus difficile. Les Noirs sont en échec, les pièces blanches fourmillent. Du calme : trouvez la première étape et continuez de là.
+ar: الأصعب. الأسود في كش وقطع الأبيض في كل مكان. اهدأ، وجد المحطة الأولى، وتابع منها.
+hint.en: After the exchange on e7, ignore the attack on f8. Which rook move adds the last attacker?
+hint.fr: Après l'échange en e7, ignorez l'attaque sur f8. Quel coup de tour ajoute le dernier attaquant ?
+hint.ar: بعد التبادل في e7 تجاهل الهجوم على f8. أي نقلة رخ تضيف المهاجم الأخير؟
+success.en: A quiet rook move in the middle of the storm. Most calculation errors happen exactly there: we look only at checks and forget the calm move that ends the argument.
+success.fr: Un coup de tour tranquille en pleine tempête. C'est là que naissent la plupart des erreurs de calcul : on ne regarde que les échecs et l'on oublie le coup calme qui tranche.
+success.ar: نقلة رخ هادئة وسط العاصفة. هنا تحدث أكثر أخطاء الحساب: ننظر إلى الكشات وحدها وننسى النقلة الهادئة التي تحسم الأمر.
+
+[practice]
+themes: sacrifice quietMove
+rating: 2500
+count: 4
+en: Four long ones. Close your eyes after reading the position and say the line aloud before you play it.
+fr: Quatre longues suites. Fermez les yeux après avoir lu la position et dites la variante à voix haute avant de la jouer.
+ar: أربع سلاسل طويلة. أغمض عينيك بعد قراءة الوضعية وقل التفريع بصوت مسموع قبل أن تلعبه.

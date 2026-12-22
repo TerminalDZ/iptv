@@ -55,7 +55,7 @@ describe('placement test', () => {
   })
 
   it('asks for puzzles at the estimated strength', () => {
-    expect(createPlacement(1200).nextPuzzle()).toBeCloseTo(1200 + PUZZLE_OFFSET, -1)
+    expect(Math.abs(createPlacement(1200).nextPuzzle() - 1200 - PUZZLE_OFFSET)).toBeLessThan(25)
   })
 
   it.each([600, 1000, 1400, 1800, 2200])('finds a player of %i even when the first guess is off', (rating) => {

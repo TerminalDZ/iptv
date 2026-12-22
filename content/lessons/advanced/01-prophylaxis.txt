@@ -98,7 +98,7 @@ hint.fr: Regardez la case h7.
 hint.ar: انظر إلى المربع h7.
 success.en: The threat of mate on h7 is worth more than any black check, because the king walks to f2 and is safe. Compare: if your own threat is the stronger one, play it; if not, stop your opponent's.
 success.fr: La menace de mat en h7 vaut plus que les échecs noirs, car le roi va en f2 et s'y trouve à l'abri. Comparez : si votre propre menace est la plus forte, jouez-la ; sinon, arrêtez celle de l'adversaire.
-success.ar: التهديد بالمات في h7 أثمن من كشات الأسود، لأن الملك يذهب إلى f2 ويأمن هناك. قارن: إن كان تهديدك هو الأقوى فالعبه، وإلا فأوقف تهديد الخصم.
+success.ar: التهديد بالمات في h7 أثمن من كشوش الأسود، لأن الملك يذهب إلى f2 ويأمن هناك. قارن: إن كان تهديدك هو الأقوى فالعبه، وإلا فأوقف تهديد الخصم.
 
 [practice]
 themes: defensiveMove
