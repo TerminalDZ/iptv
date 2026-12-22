@@ -15,9 +15,9 @@ squares: a6 b6 c6 d6 e6 f6 g6 h6
 name.en: Philidor's third rank
 name.fr: La troisième rangée de Philidor
 name.ar: صف فيليدور الثالث
-en: This draw saves more half points than any other. While the pawn stands on the fifth rank, keep your rook on the sixth, your own third rank: go to a6 and then move only along that rank. The white king cannot come forward. Once the pawn steps to e6, he has lost his shelter: drop the rook to the first rank and check from behind.
-fr: Aucune nulle ne sauve plus de demi-points. Tant que le pion est sur la cinquième rangée, gardez la tour sur la sixième, votre troisième à vous : allez en a6, puis ne bougez que le long de cette rangée. Le roi blanc ne peut plus avancer. Dès que le pion va en e6, son roi perd son abri : ramenez la tour sur la première rangée et donnez échec par derrière.
-ar: لا يوجد تعادل أنقذ أنصاف نقاط أكثر من هذا. ما دام البيدق على الصف الخامس فأبقِ رخك على الصف السادس، أي صفك الثالث: اذهب إلى a6 ثم تحرك على هذا الصف فقط، فلا يستطيع الملك الأبيض التقدم. وحين يتقدم البيدق إلى e6 يفقد ملكه مأواه: انزل بالرخ إلى الصف الأول وأعطِ الكش من الخلف.
+en: Few positions save as many half points as this one. While the pawn stands on the fifth rank, keep your rook on the sixth, your own third rank: go to a6 and then move only along that rank. The white king cannot come forward. Once the pawn steps to e6, he has lost his shelter: drop the rook to the first rank and check from behind.
+fr: Peu de positions sauvent autant de demi-points que celle-ci. Tant que le pion est sur la cinquième rangée, gardez la tour sur la sixième, votre troisième à vous : allez en a6, puis ne bougez que le long de cette rangée. Le roi blanc ne peut plus avancer. Dès que le pion va en e6, son roi perd son abri : ramenez la tour sur la première rangée et donnez échec par derrière.
+ar: قلّما أنقذ وضع آخر هذا العدد من أنصاف النقاط. ما دام البيدق على الصف الخامس فأبقِ رخك على الصف السادس، أي صفك الثالث: اذهب إلى a6 ثم تحرك على هذا الصف فقط، فلا يستطيع الملك الأبيض التقدم. وحين يتقدم البيدق إلى e6 يفقد ملكه مأواه: انزل بالرخ إلى الصف الأول وأعطِ الكش من الخلف.
 
 [drill]
 id: lucena
@@ -106,9 +106,9 @@ arrows: r:e1e8
 name.en: Cutting off the king
 name.fr: Couper le roi
 name.ar: عزل الملك
-en: The black king wants to reach the c-file. Shut him out with your rook on the e-file, two files away from the pawn, before anything else. Then your king goes ahead of the pawn: it meets the checks by walking towards the black rook, over b4, a5, b5 and a6. When the checks run out, protect the pawn from c1 and push it.
-fr: Le roi noir veut atteindre la colonne c. Avant toute chose, barrez-lui la route avec la tour sur la colonne e, à deux colonnes du pion. Puis votre roi passe devant le pion : il répond aux échecs en marchant vers la tour noire, par b4, a5, b5 et a6. Quand il n'y a plus d'échecs, protégez le pion depuis c1 et poussez-le.
-ar: يريد الملك الأسود بلوغ العمود c. قبل كل شيء أغلق عليه الطريق برخك على العمود e، على بعد عمودين من البيدق. ثم يتقدم ملكك أمام البيدق، ويجيب عن الكشات بالسير نحو الرخ الأسود عبر b4 ثم a5 ثم b5 ثم a6. وحين تنفد الكشات احمِ البيدق من c1 وادفعه.
+en: The black king wants to reach the c-file. Shut him out with your rook on the e-file, two files away from the pawn, before anything else. Then your king goes ahead of the pawn: it answers the checks by walking up the a-file and the b-file, towards the black rook. When the checks run out, protect the pawn from c1 and push it.
+fr: Le roi noir veut atteindre la colonne c. Avant toute chose, barrez-lui la route avec la tour sur la colonne e, à deux colonnes du pion. Puis votre roi passe devant le pion : il répond aux échecs en remontant les colonnes a et b, vers la tour noire. Quand il n'y a plus d'échecs, protégez le pion depuis c1 et poussez-le.
+ar: يريد الملك الأسود بلوغ العمود c. قبل كل شيء أغلق عليه الطريق برخك على العمود e، على بعد عمودين من البيدق. ثم يتقدم ملكك أمام البيدق، ويجيب عن الكشات بالصعود على العمودين a وb نحو الرخ الأسود. وحين تنفد الكشات احمِ البيدق من c1 وادفعه.
 
 [drill]
 id: short-side
@@ -134,7 +134,7 @@ name.en: Vancura's side attack
 name.fr: L'attaque latérale de Vancura
 name.ar: هجوم فانكورا الجانبي
 en: White's rook stands in front of its own pawn. Tie it down there: attack the pawn from the side, with your rook on f6 and your king on g7 or h7. If the white king comes to b5 or b6 to free his rook, chase him with checks along the ranks and return to the sixth. If the pawn steps to a7, get behind it at once, on the a-file.
-fr: La tour blanche est devant son propre pion. Clouez-la à cette tâche : attaquez le pion de côté, la tour en f6 et le roi en g7 ou en h7. Si le roi blanc vient en b5 ou en b6 pour libérer sa tour, chassez-le par des échecs de côté, puis revenez sur la sixième rangée. Si le pion va en a7, passez aussitôt derrière lui, sur la colonne a.
+fr: La tour blanche est devant son propre pion. Obligez-la à y rester : attaquez le pion de côté, la tour en f6 et le roi en g7 ou en h7. Si le roi blanc vient en b5 ou en b6 pour libérer sa tour, chassez-le par des échecs de côté, puis revenez sur la sixième rangée. Si le pion va en a7, passez aussitôt derrière lui, sur la colonne a.
 ar: الرخ الأبيض واقف أمام بيدقه. أبقه مقيدًا هناك: هاجم البيدق من الجانب برخك على f6 وملكك على g7 أو h7. إذا جاء الملك الأبيض إلى b5 أو b6 ليحرر رخه، فاطرده بكشات من الجانب ثم عد إلى الصف السادس. وإذا تقدم البيدق إلى a7 فانتقل خلفه فورًا على العمود a.
 
 [drill]

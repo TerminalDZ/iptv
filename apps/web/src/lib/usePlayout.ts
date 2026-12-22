@@ -43,6 +43,17 @@ export function usePlayout(onEnd?: (won: boolean, clean: boolean) => void) {
   }
   const lead = (fen: string) => info(fen).material * (s.side === 'white' ? 1 : -1)
 
+  /**
+   * The chance below which a win counts as given away. Against a bare king the
+   * engine sees the mate with bishop and knight only late and starts with a
+   * modest number, although nothing but losing a piece can spoil the win.
+   */
+  const enough = (fen: string) => {
+    const men = fen.split(' ')[0]!.replace(/[\d/]/g, '')
+    const [own, other] = s.side === 'white' ? [/[A-Z]/g, /[a-z]/g] : [/[a-z]/g, /[A-Z]/g]
+    return men.match(other)?.length === 1 && !/p/i.test(men.match(own)!.join('')) ? 55 : 72
+  }
+
   function load(fen: string, goal: Goal) {
     abort.abort()
     abort = new AbortController()
@@ -102,7 +113,7 @@ export function usePlayout(onEnd?: (won: boolean, clean: boolean) => void) {
       const reply = await best(s.fen)
       if (!reply) return
       const chance = mine(reply)
-      if (s.goal === 'draw' ? chance < 22 : chance < 72) {
+      if (s.goal === 'draw' ? chance < 22 : chance < enough(s.fen)) {
         s.better = (await best(before.fen))?.pv.split(' ')[0] ?? null
         s.slips++
         s.phase = 'slipped'

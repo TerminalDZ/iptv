@@ -152,7 +152,7 @@ useKeys({
 </script>
 
 <template>
-  <div v-if="failed" class="page"><p role="alert">{{ t('model.missing') }} <bdi class="faint small">{{ failed }}</bdi></p><RouterLink to="/models" class="btn primary">{{ t('model.back') }}</RouterLink></div>
+  <div v-if="failed" class="page"><h1>{{ t('nav.models') }}</h1><p role="alert">{{ t('model.missing') }} <bdi class="faint small">{{ failed }}</bdi></p><RouterLink to="/models" class="btn primary">{{ t('model.back') }}</RouterLink></div>
   <div v-else-if="game && replay" class="boardroom">
     <BoardWithBar>
       <template #top><p class="player"><b>{{ pick(game[orientation === 'white' ? 'black' : 'white']) }}</b></p></template>

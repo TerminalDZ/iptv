@@ -15,9 +15,9 @@ squares: a8 b8 b7
 name.en: The rook's pawn holds
 name.fr: Le pion de tour résiste
 name.ar: بيدق الرخ يصمد
-en: The pawn on a7 is your lifeline. Keep your king beside it, on b7 or b8, so that it always threatens to queen. Checks may drive you into the corner a8, but there your own pawn shuts you in: if the queen stops checking, it is stalemate. So Black never finds the time to bring his king closer.
-fr: Le pion a7 est votre bouée de sauvetage. Gardez votre roi à côté de lui, en b7 ou en b8, pour qu'il menace toujours d'aller à dame. Les échecs peuvent vous pousser dans le coin a8, mais là, votre propre pion vous enferme : si la dame cesse de donner échec, c'est pat. Les Noirs n'ont donc jamais le temps d'approcher leur roi.
-ar: بيدق a7 هو طوق نجاتك. أبقِ ملكك بجانبه على b7 أو b8 ليظل يهدد بالترقية. قد تدفعك الكشات إلى الزاوية a8، لكن بيدقك نفسه يحبسك هناك: إذا توقف الوزير عن الكش وقع الجمود. لذلك لا يجد الأسود وقتًا لتقريب ملكه أبدًا.
+en: The pawn on a7 is your lifeline. Keep your king beside it, on b7 or b8, so that it always threatens to queen. Checks may drive you into the corner a8, but there your own pawn shuts you in: if the queen takes b7 and b8 from you, it is stalemate. So Black never finds the time to bring his king closer.
+fr: Le pion a7 est votre bouée de sauvetage. Gardez votre roi à côté de lui, en b7 ou en b8, pour qu'il menace toujours d'aller à dame. Les échecs peuvent vous pousser dans le coin a8, mais là, votre propre pion vous enferme : si la dame vous prend b7 et b8, c'est pat. Les Noirs n'ont donc jamais le temps d'approcher leur roi.
+ar: بيدق a7 هو طوق نجاتك. أبقِ ملكك بجانبه على b7 أو b8 ليظل يهدد بالترقية. قد تدفعك الكشات إلى الزاوية a8، لكن بيدقك نفسه يحبسك هناك: إذا منعك الوزير من b7 وb8 وقع الجمود. لذلك لا يجد الأسود وقتًا لتقريب ملكه أبدًا.
 
 [drill]
 id: queen-bishop-pawn

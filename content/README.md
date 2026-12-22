@@ -119,7 +119,7 @@ square مربع, kingside جناح الملك, queenside جناح الوزير, 
 open file عمود مفتوح, passed pawn بيدق حر, isolated معزول, doubled مزدوج, backward متخلف,
 outpost موقع متقدم, promotion الترقية, en passant الأخذ بالتجاوز, opening افتتاح,
 middlegame وسط اللعب, endgame نهاية, opposition التقابل, zugzwang زوغزوانغ,
-initiative المبادرة, tempo نقلة or زمن, prophylaxis الوقاية, light/dark squares المربعات الفاتحة/الداكنة.
+initiative المبادرة, tempo نقلة or زمن, prophylaxis الوقاية, fortress الحصن الدفاعي, light/dark squares المربعات الفاتحة/الداكنة.
 
 ## French chess terms
 

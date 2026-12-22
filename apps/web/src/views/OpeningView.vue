@@ -147,7 +147,7 @@ useKeys({
 </script>
 
 <template>
-  <div v-if="failed" class="page"><p role="alert">{{ t('open.missing') }} <bdi class="faint small">{{ failed }}</bdi></p><RouterLink to="/openings" class="btn primary">{{ t('open.back') }}</RouterLink></div>
+  <div v-if="failed" class="page"><h1>{{ t('nav.openings') }}</h1><p role="alert">{{ t('open.missing') }} <bdi class="faint small">{{ failed }}</bdi></p><RouterLink to="/openings" class="btn primary">{{ t('open.back') }}</RouterLink></div>
   <div v-else-if="course && (mode === 'ideas' || replay)" class="boardroom">
     <BoardWithBar>
       <ChessBoard v-bind="board" :orientation="orientation" @move="recall.answer" />

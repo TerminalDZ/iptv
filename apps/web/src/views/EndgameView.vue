@@ -51,7 +51,7 @@ const marks = computed(() => (s.moves ? {} : Object.fromEntries((drill.value?.sq
 </script>
 
 <template>
-  <div v-if="failed" class="page"><p role="alert">{{ failed }}</p><RouterLink to="/endgames" class="btn primary">{{ t('end.back') }}</RouterLink></div>
+  <div v-if="failed" class="page"><h1>{{ t('nav.endgames') }}</h1><p role="alert">{{ failed }}</p><RouterLink to="/endgames" class="btn primary">{{ t('end.back') }}</RouterLink></div>
   <div v-else-if="drill && set && s.fen" class="boardroom">
     <ChessBoard :fen="s.fen" :orientation="s.side" :last-move="s.last" :movable="s.phase === 'yours' ? s.side : null" :arrows="arrows" :marks="marks" @move="playout.move" />
     <aside>

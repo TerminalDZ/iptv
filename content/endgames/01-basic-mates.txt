@@ -70,13 +70,13 @@ ar: يشكّل الفيلان جنبًا إلى جنب جدارًا من الأ�
 [drill]
 id: mate-bishop-knight
 rating: 2000
-fen: 4k3/5N1B/5K2/8/8/8/8/8 w - - 0 1
+fen: 5k2/7B/5K2/4N3/8/8/8/8 w - - 0 1
 goal: mate
 squares: a8 h1
-arrows: g:f7e5 g:e5d7
+arrows: g:e5d7 g:d7c5 g:c5b7
 name.en: Bishop and knight
 name.fr: Fou et cavalier
 name.ar: الفيل والحصان
-en: You can force mate only in a corner of your bishop's colour, here a8 or h1. Black wants to stay near h8, so walk him along the edge towards a8. The bishop on h7 closes g8, the knight goes from f7 over e5 to d7, your king follows on the sixth rank. When he breaks out over c7, the knight on d7 and the bishop on d3 close the net.
-fr: Le mat ne se force que dans un coin de la couleur de votre fou, ici a8 ou h1. Le roi noir veut rester près de h8 : menez-le le long du bord vers a8. Le fou en h7 ferme g8, le cavalier va de f7 en d7 par e5, votre roi suit sur la sixième rangée. S'il s'échappe par c7, le cavalier en d7 et le fou en d3 referment le filet.
-ar: لا يمكن فرض المات إلا في زاوية من لون فيلك، وهي هنا a8 أو h1. يريد الملك الأسود البقاء قرب h8، فسُقه على امتداد الحافة نحو a8. الفيل على h7 يغلق g8، والحصان ينتقل من f7 عبر e5 إلى d7، وملكك يرافقهما على الصف السادس. وإذا هرب عبر c7، أغلق الحصان على d7 والفيل على d3 الشبكة.
+en: You can force mate only in a corner of your bishop's colour, here a8 or h1. The bishop on h7 already takes g8 away, so drive the king along the edge towards a8. The knight draws a W: from e5 to d7, then to c5 and b7. Your king follows on the sixth rank, and when the bishop closes e8 as well, there is no way back.
+fr: Le mat ne se force que dans un coin de la couleur de votre fou, ici a8 ou h1. Le fou en h7 prive déjà le roi de g8 : poussez-le donc le long du bord vers a8. Le cavalier dessine un W : de e5 en d7, puis en c5 et en b7. Votre roi suit sur la sixième rangée, et quand le fou ferme aussi e8, il n'y a plus de retour possible.
+ar: لا يمكن فرض المات إلا في زاوية من لون فيلك، وهي هنا a8 أو h1. الفيل على h7 يمنع الملك من g8 منذ الآن، فسُقه على امتداد الحافة نحو a8. يرسم الحصان حرف W: من e5 إلى d7 ثم إلى c5 وb7. يرافقه ملكك على الصف السادس، وحين يغلق الفيل e8 أيضًا لا يبقى للملك الأسود طريق للعودة.

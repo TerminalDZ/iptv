@@ -77,7 +77,7 @@ export class App {
   async move(uci: string) {
     await this.square(uci.slice(0, 2))
     await this.square(uci.slice(2, 4))
-    if (uci[4]) await this.page.locator('.promo button').nth('qnrb'.indexOf(uci[4])).click()
+    if (uci[4]) await this.page.locator('.promo button').nth('qnrb'.indexOf(uci[4])).click({ timeout: 5000 })
   }
 
   /** The strongest move of the position on the board that has not been tried in vain. */

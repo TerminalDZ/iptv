@@ -46,25 +46,39 @@ async function expected(fen: string, moves: string[]) {
   return moves[at]!
 }
 
-test('an endgame is won against the engine', async ({ app, page }) => {
-  test.setTimeout(200_000)
-  await settle(app)
-  await app.open('/endgames/mate-queen')
-  for (let i = 0; i < 40 && !(await page.locator('.verdict').isVisible()); i++) {
-    const back = app.button('play.takeBack')
-    if (await back.isVisible()) await back.click()
+// `DRILLS=all` plays every endgame, `DRILLS=id,id` some of them.
+const drills = (data('index.json') as { endgames: { drills: { id: string }[] }[] }).endgames.flatMap((set) => set.drills.map((d) => d.id))
+const chosen = process.env.DRILLS === 'all' ? drills : (process.env.DRILLS ?? 'mate-queen').split(',')
+for (const id of chosen) {
+  test(`endgame ${id} is played out against the engine`, async ({ app, page }) => {
+    test.setTimeout(240_000)
+    await settle(app)
+    await app.open(`/endgames/${id}`)
+    const verdict = page.locator('.verdict')
     const yours = page.getByText(t('play.yourMove'))
-    await expect(yours.or(page.locator('.verdict')).or(back).first()).toBeVisible()
-    if (await yours.isVisible()) {
-      const fen = await app.fen()
-      await app.move(await app.best(16))
-      await expect.poll(async () => (await app.fen()) !== fen).toBe(true)
+    const back = app.button('play.takeBack')
+    const tried: Record<string, string[]> = {}
+    let last = ''
+    for (let i = 0; i < 90 && !(await verdict.isVisible()); i++) {
+      await expect(yours.or(verdict).or(back).first()).toBeVisible()
+      if (await back.isVisible()) {
+        await back.click()
+        await expect(yours).toBeVisible()
+        const fen = await app.fen()
+        ;(tried[fen] ??= []).push(last)
+        test.info().annotations.push({ type: 'slip', description: `${last} in ${fen}` })
+      }
+      if (await yours.isVisible()) {
+        const fen = await app.fen()
+        last = await app.best(16, tried[fen])
+        await app.move(last)
+        await expect.poll(async () => (await app.fen()) !== fen).toBe(true)
+      }
     }
-  }
-  await expect(page.locator('.verdict')).toBeVisible()
-  await app.open('/profile')
-  await expect(page.locator('main')).toBeVisible()
-})
+    await expect(verdict).toBeVisible()
+    expect(test.info().annotations.length, 'best moves judged as slips').toBeLessThan(3)
+  })
+}
 
 test('a great game is read and guessed', async ({ app, page }) => {
   await settle(app)

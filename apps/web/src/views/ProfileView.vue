@@ -75,12 +75,12 @@ const hovered = ref<{ at: number; n: number } | null>(null)
       <RouterLink to="/welcome?test=1" class="btn test"><Compass :size="19" />{{ t(profile.placement ? 'me.retest' : 'me.test') }}</RouterLink>
     </section>
 
-    <section v-rise class="figures">
+    <dl v-rise class="figures">
       <div><dt>{{ t('me.streak') }}</dt><dd><Flame :size="26" :class="{ lit: profile.streak }" aria-hidden="true" /><CountUp :value="profile.streak" /></dd></div>
       <div><dt>{{ t('me.lessons') }}</dt><dd><CountUp :value="study.lessonsDone" /><small v-if="lessons">/ {{ number(lessons) }}</small></dd></div>
       <div><dt>{{ t('me.solved') }}</dt><dd><CountUp :value="solved" /></dd></div>
       <div><dt>{{ t('me.beaten') }}</dt><dd><CountUp :value="profile.botsBeaten.length" /><small>/ {{ number(BOTS.length) }}</small></dd></div>
-    </section>
+    </dl>
 
     <div class="cols">
       <section class="card">

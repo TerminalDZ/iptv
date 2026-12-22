@@ -1,9 +1,9 @@
 title.en: The fortress
 title.fr: La forteresse
-title.ar: القلعة الدفاعية
+title.ar: الحصن الدفاعي
 goal.en: Know the classic fortresses and steer towards them in time when material is lost.
 goal.fr: Connaître les forteresses classiques et s'y réfugier à temps quand le matériel est perdu.
-goal.ar: أن تعرف القلاع الدفاعية الكلاسيكية وتتجه إليها في الوقت المناسب حين تضيع المادة.
+goal.ar: أن تعرف الحصون الدفاعية الكلاسيكية وتتجه إليها في الوقت المناسب حين تضيع المادة.
 skill: endgames
 minutes: 15
 
@@ -15,7 +15,7 @@ ar: لدى الأبيض رخ كامل زائد. لا يستطيع الأسود �
 - White, by bringing the rook round | Les Blancs, en contournant avec la tour | الأبيض، بالالتفاف بالرخ
 ? Look for an open file. There is none, and every pawn is blocked. The rook never gets past its own pawns. | Cherchez une colonne ouverte. Il n'y en a pas, et tous les pions sont bloqués. La tour ne passera jamais ses propres pions. | ابحث عن عمود مفتوح. لا يوجد، وكل البيادق مسدودة. لن يتجاوز الرخ بيادقه أبدًا.
 + Nobody, it is a draw | Personne, c'est nulle | لا أحد، إنه تعادل
-? Yes. This is a **fortress**: the stronger side has more material but no way in. The defender only has to move calmly to and fro. | Oui. C'est une **forteresse** : le camp le plus fort a plus de matériel, mais aucune entrée. Le défenseur n'a qu'à aller et venir calmement. | نعم. هذه **قلعة دفاعية**: الطرف الأقوى يملك مادة أكثر لكن لا مدخل له. يكفي المدافع أن يتحرك بهدوء ذهابًا وإيابًا.
+? Yes. This is a **fortress**: the stronger side has more material but no way in. The defender only has to move calmly to and fro. | Oui. C'est une **forteresse** : le camp le plus fort a plus de matériel, mais aucune entrée. Le défenseur n'a qu'à aller et venir calmement. | نعم. هذا **حصن دفاعي**: الطرف الأقوى يملك مادة أكثر لكن لا مدخل له. يكفي المدافع أن يتحرك بهدوء ذهابًا وإيابًا.
 - Black, because the king is active | Les Noirs, car leur roi est actif | الأسود، لأن ملكه نشط
 ? The black king cannot get through either. The wall holds in both directions. | Le roi noir ne passe pas non plus. Le mur tient dans les deux sens. | لا يستطيع الملك الأسود العبور أيضًا. الجدار يصمد من الجهتين.
 
@@ -54,13 +54,13 @@ fen: 8/6kn/8/5KPP/8/8/4B3/8 b - - 0 1
 solution: Nxg5
 en: You are two pawns down and the knight will not stop them for long. Which fortress can you still reach?
 fr: Vous avez deux pions de moins et le cavalier ne les arrêtera pas longtemps. Quelle forteresse pouvez-vous encore atteindre ?
-ar: لديك بيدقان أقل والحصان لن يوقفهما طويلًا. أي قلعة ما زلت تستطيع بلوغها؟
+ar: لديك بيدقان أقل والحصان لن يوقفهما طويلًا. أي حصن ما زلت تستطيع بلوغه؟
 hint.en: Compare the colour of the bishop with the corner h8.
 hint.fr: Comparez la couleur du fou et celle du coin h8.
 hint.ar: قارن لون الفيل بلون الزاوية h8.
 success.en: The knight gives itself for the pawn that mattered. What remains is a rook pawn with the wrong bishop. The engine still shows a small plus for White, but it never grows, and that is the sign of a fortress.
 success.fr: Le cavalier se donne contre le pion qui comptait. Il reste un pion de bord avec le mauvais fou. L'ordinateur montre encore un petit plus pour les Blancs, mais il ne grandit jamais : c'est le signe d'une forteresse.
-success.ar: ضحى الحصان بنفسه مقابل البيدق المهم. ما يبقى بيدق طرفي مع الفيل الخطأ. ما زال المحرك يظهر أفضلية صغيرة للأبيض، لكنها لا تكبر أبدًا، وهذه علامة القلعة.
+success.ar: ضحى الحصان بنفسه مقابل البيدق المهم. ما يبقى بيدق طرفي مع الفيل الخطأ. ما زال المحرك يظهر أفضلية صغيرة للأبيض، لكنها لا تكبر أبدًا، وهذه علامة الحصن.
 
 [quiz]
 en: Rook against bishop, no pawns. Your king is driven into a corner. Which corner is safe?

@@ -1,6 +1,6 @@
 title.en: Colour complexes
 title.fr: Les complexes de couleur
-title.ar: منظومات المربعات الملونة
+title.ar: ضعف المربعات من لون واحد
 goal.en: Notice when all squares of one colour are weak, and bring your pieces onto them.
 goal.fr: Remarquer quand toutes les cases d'une couleur sont faibles, et y installer ses pièces.
 goal.ar: أن تلاحظ ضعف كل المربعات من لون واحد وتضع قطعك عليها.

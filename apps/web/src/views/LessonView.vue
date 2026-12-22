@@ -97,6 +97,7 @@ useKeys({ Enter: main, ArrowRight: () => kind.value === 'demo' && !s.value.ready
 
 <template>
   <div v-if="failed" class="page">
+    <h1>{{ t('nav.learn') }}</h1>
     <p role="alert">{{ t('lesson.missing') }} <bdi class="faint small">{{ failed }}</bdi></p>
     <RouterLink to="/learn" class="btn primary">{{ t('lesson.leave') }}</RouterLink>
   </div>
@@ -105,9 +106,9 @@ useKeys({ Enter: main, ArrowRight: () => kind.value === 'demo' && !s.value.ready
     <CoachSays :text="verdict" mood="proud" />
     <h1><Check :size="34" :stroke-width="3" />{{ t('lesson.done') }}</h1>
     <p class="muted big-title">{{ pick(run.lesson.title) }}</p>
-    <ol v-rise class="steps ltr" aria-hidden="true">
-      <li v-for="(ok, i) in run.results" :key="i" :class="ok ? 'ok' : 'no'" />
-    </ol>
+    <div v-rise class="steps ltr" aria-hidden="true">
+      <i v-for="(ok, i) in run.results" :key="i" :class="ok ? 'ok' : 'no'" />
+    </div>
     <div class="row wrap center">
       <RouterLink v-if="following" :to="`/learn/${following.id}`" class="btn primary big">{{ t('lesson.next') }}<ArrowRight :size="20" class="flip" /></RouterLink>
       <RouterLink to="/learn" class="btn">{{ t('lesson.leave') }}</RouterLink>
@@ -119,9 +120,9 @@ useKeys({ Enter: main, ArrowRight: () => kind.value === 'demo' && !s.value.ready
   <div v-else-if="run && step" class="lesson">
     <header class="row">
       <RouterLink to="/learn" class="icon-btn" :aria-label="t('lesson.leave')" :title="t('lesson.leave')"><X :size="22" /></RouterLink>
-      <ol class="steps ltr" role="img" :aria-label="t('lesson.stepOf', { n: run.index.value + 1, total: run.lesson.steps.length })">
-        <li v-for="(x, i) in run.lesson.steps" :key="i" :class="{ past: i < run.index.value, now: i === run.index.value, no: run.results[i] === false, ex: isExercise(x) }" />
-      </ol>
+      <div class="steps ltr" role="img" :aria-label="t('lesson.stepOf', { n: run.index.value + 1, total: run.lesson.steps.length })">
+        <i v-for="(x, i) in run.lesson.steps" :key="i" :class="{ past: i < run.index.value, now: i === run.index.value, no: run.results[i] === false, ex: isExercise(x) }" />
+      </div>
       <button class="icon-btn" :disabled="run.index.value === 0" :aria-label="t('lesson.back')" :title="t('lesson.back')" @click="run.back"><ArrowLeft :size="22" class="flip" /></button>
     </header>
 
@@ -150,7 +151,7 @@ useKeys({ Enter: main, ArrowRight: () => kind.value === 'demo' && !s.value.ready
             <button v-if="kind === 'demo'" class="btn primary grow" @click="run.forward">{{ t('lesson.nextMove') }}<ArrowRight :size="19" class="flip" /></button>
             <button v-if="s.wrong" class="btn primary grow" @click="run.retry"><RotateCcw :size="18" />{{ t('lesson.tryAgain') }}</button>
             <button v-if="kind === 'practice' && puzzleOver" class="btn primary grow" @click="run.nextPuzzle">{{ t('puzzle.next') }}<ArrowRight :size="19" class="flip" /></button>
-            <button v-if="kind === 'move' || (kind === 'practice' && !puzzleOver)" class="btn" @click="run.hint"><Lightbulb :size="19" />{{ t('hint') }}</button>
+            <button v-if="kind === 'move' || (kind === 'practice' && !puzzleOver)" class="btn" :disabled="!board.movable" @click="run.hint"><Lightbulb :size="19" />{{ t('hint') }}</button>
             <button v-if="kind === 'practice' && !puzzleOver" class="btn" @click="run.puzzle.reveal"><Eye :size="19" />{{ t('solution') }}</button>
             <button v-if="kind === 'collect' && s.moves" class="btn" @click="run.restartStep"><RotateCcw :size="18" />{{ t('lesson.startOver') }}</button>
           </template>
@@ -163,9 +164,9 @@ useKeys({ Enter: main, ArrowRight: () => kind.value === 'demo' && !s.value.ready
 
 <style scoped>
 .lesson > header { gap: 14px; max-width: 1240px; margin-inline: auto; padding: 14px clamp(12px, 2vw, 28px) 0; }
-.steps { display: flex; gap: 5px; flex: 1; padding: 0; margin: 0; list-style: none; }
+.steps { display: flex; gap: 5px; flex: 1; }
 [dir='rtl'] .steps { direction: rtl; }
-.steps li { flex: 1; height: 9px; border-radius: 5px; background: var(--panel-3); transition: background 0.35s, scale 0.35s cubic-bezier(0.3, 1.8, 0.5, 1); }
+.steps i { flex: 1; height: 9px; border-radius: 5px; background: var(--panel-3); transition: background 0.35s, scale 0.35s cubic-bezier(0.3, 1.8, 0.5, 1); }
 .lesson .steps .now { scale: 1 1.45; }
 .steps .past { background: var(--glaze); }
 .steps .now { background: var(--clay); }

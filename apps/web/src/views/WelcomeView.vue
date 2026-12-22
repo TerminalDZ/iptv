@@ -165,9 +165,9 @@ watch(step, () => scrollTo({ top: 0 }))
   <div v-if="step === 'puzzles' || step === 'moves'" class="test">
     <header class="row">
       <button class="icon-btn" :aria-label="t('test.quit')" :title="t('test.quit')" @click="skip"><X :size="22" /></button>
-      <ol class="steps" role="progressbar" :aria-valuenow="done" aria-valuemin="0" :aria-valuemax="PUZZLES + MOVES">
-        <li v-for="i in PUZZLES + MOVES" :key="i" :class="{ now: i === done, ok: results[i - 1] === true, no: results[i - 1] === false, past: i < done && results[i - 1] === null, gap: i === PUZZLES + 1 }" />
-      </ol>
+      <div class="steps" role="progressbar" :aria-label="t('me.test')" :aria-valuenow="done" aria-valuemin="0" :aria-valuemax="PUZZLES + MOVES">
+        <i v-for="i in PUZZLES + MOVES" :key="i" :class="{ now: i === done, ok: results[i - 1] === true, no: results[i - 1] === false, past: i < done && results[i - 1] === null, gap: i === PUZZLES + 1 }" />
+      </div>
     </header>
     <div class="boardroom">
       <PuzzleBoard v-if="step === 'puzzles'" :run="run" />
@@ -272,7 +272,7 @@ dt { font-size: 14px; color: var(--ink-3); }
 dd { margin: 0; font: 700 22px/1.3 var(--display); }
 .test > header { gap: 14px; max-width: 1240px; margin-inline: auto; padding: 14px clamp(12px, 2vw, 28px) 0; }
 .steps { display: flex; gap: 5px; flex: 1; }
-.steps li { flex: 1; height: 9px; border-radius: 5px; background: var(--panel-3); transition: background 0.35s, scale 0.35s cubic-bezier(0.3, 1.8, 0.5, 1); }
+.steps i { flex: 1; height: 9px; border-radius: 5px; background: var(--panel-3); transition: background 0.35s, scale 0.35s cubic-bezier(0.3, 1.8, 0.5, 1); }
 .steps .now { background: var(--clay); scale: 1 1.45; }
 .steps .past, .steps .ok { background: var(--glaze); }
 .steps .no { background: color-mix(in oklab, var(--bad), var(--panel-3) 35%); }

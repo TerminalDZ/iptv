@@ -52,9 +52,9 @@ squares: e4 g4
 name.en: A pawn down, with an active king
 name.fr: Un pion de moins, mais un roi actif
 name.ar: بيدق ناقص وملك نشيط
-en: You are a pawn down, but your king can hold everything if it stays close. The squares e4 and g4 must be closed to the black king: once he gets to either of them, you lose. So face him now. If he pushes the pawn to f4, take it and stand in front of it on f3. If he goes round to d4, step to f4 and attack.
-fr: Vous avez un pion de moins, mais votre roi peut tout tenir s'il reste tout près. Les cases e4 et g4 doivent rester fermées au roi noir : s'il atteint l'une d'elles, vous perdez. Faites-lui donc face maintenant. S'il pousse le pion en f4, prenez-le et placez-vous en f3. S'il fait le tour par d4, allez en f4 et attaquez.
-ar: ينقصك بيدق، لكن ملكك يستطيع الصمود إذا بقي قريبًا. يجب أن يظل المربعان e4 وg4 مغلقين أمام الملك الأسود: إذا بلغ أحدهما خسرت. لذلك قف في مواجهته الآن. إذا دفع البيدق إلى f4 فخذه ثم قف على f3. وإذا التف عبر d4 فاذهب إلى f4 وهاجم.
+en: You are a pawn down, but your king can hold everything if it stays close. The squares e4 and g4 must be closed to the black king: if he settles on either of them, you are losing. So face him now. If he pushes the pawn to f4, take it and stand in front of it on f3. If he walks away to d5, step to f4 and attack.
+fr: Vous avez un pion de moins, mais votre roi peut tout tenir s'il reste tout près. Les cases e4 et g4 doivent rester fermées au roi noir : s'il s'installe sur l'une d'elles, vous êtes perdu. Faites-lui donc face maintenant. S'il pousse le pion en f4, prenez-le et placez-vous en f3. S'il s'écarte en d5, allez en f4 et attaquez.
+ar: ينقصك بيدق، لكن ملكك يستطيع الصمود إذا بقي قريبًا. يجب أن يظل المربعان e4 وg4 مغلقين أمام الملك الأسود: إذا استقر على أحدهما فأنت خاسر. لذلك قف في مواجهته الآن. إذا دفع البيدق إلى f4 فخذه ثم قف على f3. وإذا ابتعد إلى d5 فاذهب إلى f4 وهاجم.
 
 [drill]
 id: give-back-the-rook
@@ -64,9 +64,9 @@ goal: win
 name.en: Give back to win
 name.fr: Rendre pour gagner
 name.ar: أعِد لتربح
-en: Your rook is attacked, and if it retreats, Black takes on e4 and his pawns hold. An advantage is there to be exchanged for another one: take the bishop on f5. After two recaptures you have a protected passed pawn on f5, your king collects b4 and then e5, and the black king cannot be everywhere.
-fr: Votre tour est attaquée, et si elle recule, les Noirs prennent en e4 et leurs pions tiennent. Un avantage est fait pour être échangé contre un autre : prenez le fou en f5. Après les deux reprises, vous avez un pion passé protégé en f5, votre roi ramasse b4 puis e5, et le roi noir ne peut pas être partout.
-ar: رخك مهاجَم، وإذا تراجع أخذ الأسود على e4 وصمدت بيادقه. التفوق خُلق ليُستبدل بتفوق آخر: خذ الفيل على f5. بعد الأخذ المتبادل يصبح لديك بيدق حر محمي على f5، ويجمع ملكك بيدق b4 ثم e5، ولا يستطيع الملك الأسود أن يكون في كل مكان.
+en: Your rook is attacked, and if it simply retreats, Black's pawns hold. An advantage is there to be exchanged for another one: take the bishop on f5. After two recaptures you have a protected passed pawn on f5, your king collects b4 and then e5, and the black king cannot be everywhere.
+fr: Votre tour est attaquée, et si elle se contente de reculer, les pions noirs tiennent. Un avantage est fait pour être échangé contre un autre : prenez le fou en f5. Après les deux reprises, vous avez un pion passé protégé en f5, votre roi ramasse b4 puis e5, et le roi noir ne peut pas être partout.
+ar: رخك مهاجَم، وإذا اكتفى بالتراجع صمدت بيادق الأسود. التفوق خُلق ليُستبدل بتفوق آخر: خذ الفيل على f5. بعد الأخذ المتبادل يصبح لديك بيدق حر محمي على f5، ويجمع ملكك بيدق b4 ثم e5، ولا يستطيع الملك الأسود أن يكون في كل مكان.
 
 [drill]
 id: rook-against-bishop

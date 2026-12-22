@@ -13,7 +13,7 @@ const label = computed(() => formatScore(props))
 </script>
 
 <template>
-  <div class="eval" :class="{ flipped: orientation === 'black' }" role="img" :aria-label="label">
+  <div class="eval" :class="{ flipped: orientation === 'black' }" :role="label ? 'img' : undefined" :aria-label="label || undefined">
     <i :style="{ height: `${white}%` }" />
     <span class="ltr" :class="white >= 50 ? 'w' : 'b'">{{ label.replace(/^[+−]/, '') }}</span>
   </div>

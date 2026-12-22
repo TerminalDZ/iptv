@@ -289,7 +289,7 @@ useKeys({
 </script>
 
 <template>
-  <div v-if="missing" class="page"><CoachSays mood="worried" :text="t('review.missing')" /><RouterLink class="btn" to="/games">{{ t('nav.games') }}</RouterLink></div>
+  <div v-if="missing" class="page"><h1>{{ t('nav.games') }}</h1><CoachSays mood="worried" :text="t('review.missing')" /><RouterLink class="btn" to="/games">{{ t('nav.games') }}</RouterLink></div>
   <div v-else-if="game" class="boardroom">
     <BoardWithBar bar :cp="score.cp" :mate="score.mate" :orientation="orientation">
       <template #top><PlayerStrip v-bind="players[other]" :fen="tree.current.value.fen" /></template>

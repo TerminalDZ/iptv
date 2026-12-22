@@ -24,7 +24,7 @@ ar: لديك بيدق أقل في النهاية. كقاعدة عامة، ماذ
 + Pawns, to leave little material to win with | Les pions, pour qu'il reste peu de quoi gagner | البيادق، لتبقي مادة قليلة للفوز
 ? Yes. Every exchanged pawn brings you closer to a draw. With few pawns left you can even give a piece for the last one. | Oui. Chaque pion échangé vous rapproche de la nulle. Avec peu de pions, vous pouvez même donner une pièce contre le dernier. | نعم. كل بيدق مبادَل يقربك من التعادل. وحين تقل البيادق يمكنك حتى أن تعطي قطعة مقابل الأخير.
 - Nothing, wait for a mistake | Rien, attendre une faute | لا شيء، انتظر خطأ
-? Waiting is right only in a real fortress. Otherwise the opponent improves the position without hurry. | Attendre n'est juste que dans une vraie forteresse. Sinon l'adversaire améliore sa position tranquillement. | الانتظار صحيح في القلعة الحقيقية فقط. وإلا حسّن الخصم وضعيته على مهل.
+? Waiting is right only in a real fortress. Otherwise the opponent improves the position without hurry. | Attendre n'est juste que dans une vraie forteresse. Sinon l'adversaire améliore sa position tranquillement. | الانتظار صحيح في الحصن الدفاعي الحقيقي فقط. وإلا حسّن الخصم وضعيته على مهل.
 
 [move]
 fen: r5k1/Np3pbp/5np1/Q2np1N1/1q6/1P2BP2/P5PP/3R2K1 w - - 0 1

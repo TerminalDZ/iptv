@@ -58,7 +58,7 @@ en: From your notebook of mistakes: here it is tempting to bring the king to the
 fr: Tiré de votre cahier de fautes : ici, on est tenté d'approcher d'abord le roi du pion h. Trait aux Noirs. Qu'est-ce qui est urgent ?
 ar: من دفتر أخطائك: هنا يغريك أن تقرّب الملك أولًا من بيدق h. الدور للأسود. ما الأمر العاجل؟
 hint.en: The white rook is tied to a1. A second passed pawn would be too much for it.
-hint.fr: La tour blanche est clouée à a1. Un second pion passé serait trop pour elle.
+hint.fr: La tour blanche est attachée à a1. Un second pion passé serait trop pour elle.
 hint.ar: الرخ الأبيض مقيد في a1. بيدق حر ثانٍ سيكون فوق طاقته.
 success.en: The b-pawn runs, and the king handles the h-pawn at the last moment. A notebook of your own mistakes, revisited each month, is the best book you will ever own.
 success.fr: Le pion b court, et le roi s'occupe du pion h au dernier moment. Un cahier de vos propres fautes, relu chaque mois, est le meilleur livre que vous posséderez jamais.
@@ -86,7 +86,7 @@ hint.en: Do not chase. Which king move clears the road for your own pawn?
 hint.fr: Ne poursuivez pas. Quel coup de roi libère la voie de votre propre pion ?
 hint.ar: لا تطارده. أي نقلة ملك تخلي الطريق لبيدقك؟
 success.en: Black queened first and still lost: the e-pawn cannot be stopped. Chess rewards patient work in the same way. Rule to take along: small, regular, honest, and never finished.
-success.fr: Les Noirs ont fait dame les premiers et perdent quand même : le pion e ne peut être arrêté. Les échecs récompensent ainsi le travail patient : petit, régulier, honnête, et jamais fini.
+success.fr: Les Noirs ont fait dame les premiers et perdent quand même : le pion e ne peut être arrêté. Les échecs récompensent ainsi le travail patient : modeste, régulier, honnête, et jamais fini.
 success.ar: رقّى الأسود أولًا وخسر مع ذلك: لا يمكن إيقاف بيدق e. هكذا يكافئ الشطرنج العمل المثابر: قليل ومنتظم وصادق ولا ينتهي أبدًا.
 
 [practice]
