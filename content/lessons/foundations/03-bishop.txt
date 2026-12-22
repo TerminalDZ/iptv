@@ -1,0 +1,80 @@
+title.en: The bishop
+title.fr: Le fou
+title.ar: الفيل
+goal.en: Move the bishop along its diagonals and know which squares it can never reach.
+goal.fr: Déplacer le fou sur ses diagonales et savoir quelles cases il n'atteindra jamais.
+goal.ar: أن تحرك الفيل على أقطاره وتعرف المربعات التي لن يصل إليها أبدًا.
+skill: board_vision
+minutes: 5
+
+[text]
+fen: 8/8/8/8/3B4/8/8/8 w - - 0 1
+arrows: g:d4a7 g:d4h8 g:d4a1 g:d4g1
+en: The bishop moves along the diagonals, as far as it likes. From **d4** it reaches thirteen squares, and every one of them is dark, like d4 itself.
+fr: Le fou se déplace en diagonale, aussi loin qu'il veut. De **d4**, il atteint treize cases, et toutes sont foncées, comme d4.
+ar: يتحرك الفيل على الأقطار إلى أي مسافة. من **d4** يصل إلى ثلاثة عشر مربعًا، وكلها داكنة مثل d4 نفسه.
+
+[collect]
+fen: 8/8/8/8/8/8/8/2B5 w - - 0 1
+piece: c1
+targets: a3 f8 h6
+en: Collect the three stars with as few moves as you can.
+fr: Ramassez les trois étoiles en jouant le moins de coups possible.
+ar: اجمع النجوم الثلاث بأقل عدد من النقلات.
+
+[quiz]
+fen: 8/8/8/8/8/8/8/5B2 w - - 0 1
+squares: d4
+en: This bishop starts on f1, a light square. How many moves does it need to reach d4?
+fr: Ce fou part de f1, une case claire. Combien de coups lui faut-il pour atteindre d4 ?
+ar: يبدأ هذا الفيل من f1، وهو مربع فاتح. كم نقلة يحتاج للوصول إلى d4؟
++ It will never get there | Il n'y arrivera jamais | لن يصل إليه أبدًا
+? A bishop stays on its colour for the whole game. It started on a light square, and d4 is dark. | Un fou garde sa couleur toute la partie. Il est parti d'une case claire, et d4 est foncée. | يبقى الفيل على لونه طوال المباراة. بدأ من مربع فاتح، وd4 داكن.
+- Two moves | Deux coups | نقلتان
+? Try it in your mind: after every move the bishop stands on a light square again. | Essayez de tête : après chaque coup, le fou est de nouveau sur une case claire. | جرّب في ذهنك: بعد كل نقلة يقف الفيل على مربع فاتح من جديد.
+- Three moves | Trois coups | ثلاث نقلات
+
+[text]
+fen: 8/8/8/5p2/8/3B4/2P5/8 w - - 0 1
+arrows: r:d3f5 g:d3a6 g:d3f1
+en: The bishop cannot jump. Its own pawn on **c2** closes that diagonal. The enemy pawn on **f5** can be captured: the bishop lands on f5 and the pawn leaves the board. It cannot go on to g6 in the same move.
+fr: Le fou ne saute pas. Son propre pion en **c2** ferme cette diagonale. Le pion adverse en **f5** peut être pris : le fou se pose en f5 et le pion quitte l'échiquier. Il ne peut pas continuer vers g6 dans le même coup.
+ar: لا يقفز الفيل. بيدقه في **c2** يغلق ذلك القطر. أما بيدق الخصم في **f5** فيمكن أخذه: يحل الفيل في f5 ويغادر البيدق الرقعة. ولا يستطيع أن يتابع إلى g6 في النقلة نفسها.
+
+[squares]
+fen: 8/7p/2p5/8/4B3/8/6P1/8 w - - 0 1
+answer: @moves e4
+en: Tap every square the bishop can go to, captures included.
+fr: Touchez toutes les cases où le fou peut aller, prises comprises.
+ar: المس كل المربعات التي يمكن للفيل أن يذهب إليها، بما فيها الأخذ.
+why.en: Its own pawn on g2 stops the bishop at f3. The pawns on c6 and h7 can be captured, but b7 and a8 behind c6 stay out of reach.
+why.fr: Son propre pion en g2 arrête le fou en f3. Les pions c6 et h7 peuvent être pris, mais b7 et a8, derrière c6, restent hors d'atteinte.
+why.ar: بيدقه في g2 يوقفه عند f3. ويمكن أخذ البيدقين في c6 وh7، أما b7 وa8 خلف c6 فلا يصل إليهما.
+
+[collect]
+fen: 8/8/8/4P3/8/8/3P4/2B5 w - - 0 1
+piece: c1
+targets: e7 h8
+en: Its own pawns stand in the way this time. Find a road around them to the two stars.
+fr: Cette fois, ses propres pions gênent le passage. Trouvez un chemin pour les contourner et atteindre les deux étoiles.
+ar: بيادقه تسد الطريق هذه المرة. ابحث عن طريق يلتف حولها إلى النجمتين.
+
+[move]
+fen: 6k1/5p2/8/3r4/8/1B6/5P2/6K1 w - - 0 1
+solution: Bxd5
+en: Black has left a piece on one of your diagonals, and nobody protects it.
+fr: Les Noirs ont laissé une pièce sur une de vos diagonales, et personne ne la protège.
+ar: ترك الأسود قطعة على أحد أقطارك، ولا أحد يحميها.
+success.en: The bishop crossed the open diagonal and won a rook. Before each move, follow your bishops' diagonals right to the end.
+success.fr: Le fou a traversé la diagonale ouverte et gagné une tour. Avant chaque coup, suivez les diagonales de vos fous jusqu'au bout.
+success.ar: عبر الفيل القطر المفتوح وكسب رخًا. قبل كل نقلة تتبّع أقطار فيليك حتى نهايتها.
+
+[quiz]
+fen: 8/8/8/8/8/8/8/2B2B2 w - - 0 1
+en: You start the game with two bishops. Why do they work so well together?
+fr: Vous commencez la partie avec deux fous. Pourquoi se complètent-ils si bien ?
+ar: تبدأ المباراة بفيلين. لماذا يكمل أحدهما الآخر؟
++ One rules the light squares, the other the dark ones | L'un tient les cases claires, l'autre les cases foncées | أحدهما للمربعات الفاتحة والآخر للداكنة
+? Together they can reach the whole board. If you lose one, watch the squares of its colour more closely. | À deux, ils peuvent atteindre tout l'échiquier. Si vous en perdez un, surveillez mieux les cases de sa couleur. | معًا يصلان إلى الرقعة كلها. وإذا فقدت أحدهما فانتبه أكثر إلى مربعات لونه.
+- They can protect each other | Ils peuvent se protéger l'un l'autre | يمكن لأحدهما أن يحمي الآخر
+? They never can: they always stand on squares of different colours. | Jamais : ils sont toujours sur des cases de couleurs différentes. | لا يمكن ذلك أبدًا، فهما دائمًا على مربعين مختلفي اللون.

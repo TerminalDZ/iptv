@@ -1,0 +1,99 @@
+title.en: The trapped piece
+title.fr: La pièce enfermée
+title.ar: القطعة المحاصرة
+goal.en: Notice a piece with no safe square and win it with a quiet move.
+goal.fr: Repérer une pièce sans case sûre et la gagner par un coup tranquille.
+goal.ar: أن تلاحظ قطعة لا مربع آمن لها وتكسبها بنقلة هادئة.
+skill: tactics
+minutes: 11
+
+[demo]
+fen: r4qk1/1b3pp1/pn5p/1p1pPp1Q/3P3P/2P2N2/5PP1/R3K2R b KQ - 1 1
+flip: yes
+en: The white queen has gone out alone to **h5**. Count the squares to which she can return. Black counted too.
+fr: La dame blanche s'est aventurée seule en **h5**. Comptez les cases par où elle peut revenir. Les Noirs ont compté aussi.
+ar: خرج وزير الأبيض وحيدًا إلى **h5**. عُدّ المربعات التي يستطيع الرجوع إليها. الأسود عدّها أيضًا.
+> g6! {r:g6h5 r:f5g4 r:h6g5} | A pawn attacks the queen, and every square around her is covered: g4 by a pawn, g5 by a pawn, h6 by the queen on f8. | Un pion attaque la dame et toutes les cases autour d'elle sont contrôlées : g4 et g5 par des pions, h6 par la dame en f8. | بيدق يهاجم الوزير، وكل المربعات من حوله مراقبة: g4 وg5 ببيدقين، وh6 بالوزير في f8.
+> Qg5 hxg5 | No sacrifice, no fork: the piece simply had nowhere to go. When an enemy piece comes close alone, count its **exits**. | Ni sacrifice ni fourchette : la pièce n'avait simplement nulle part où aller. Quand une pièce adverse s'approche seule, comptez ses **sorties**. | لا تضحية ولا شوكة: لم تجد القطعة مكانًا تذهب إليه فحسب. حين تقترب قطعة للخصم وحدها عُدّ **مخارجها**.
+
+[quiz]
+fen: 2kr4/ppp2ppp/5n2/8/8/4B1P1/PPP2P1P/2K1R3 w - - 0 1
+en: The pawn on a7 is not protected. Is [[Bxa7]] a good idea for White?
+fr: Le pion a7 n'est pas protégé. [[Bxa7]] est-il un bon coup pour les Blancs ?
+ar: البيدق في a7 غير محمي. هل [[Bxa7]] فكرة جيدة للأبيض؟
+- Yes, it wins a pawn | Oui, cela gagne un pion | نعم، تكسب بيدقًا
+? It wins a pawn and loses a bishop. How does the bishop get out after Black's next pawn move? | Cela gagne un pion et perd un fou. Comment le fou sortira-t-il après le prochain coup de pion noir ? | تكسب بيدقًا وتخسر فيلًا. كيف يخرج الفيل بعد نقلة البيدق الأسود التالية؟
+- No, the king takes the bishop at once | Non, le roi prend le fou tout de suite | لا، الملك يأخذ الفيل فورًا
+? The king on c8 cannot reach a7 in one move. It needs one preparation. | Le roi en c8 n'atteint pas a7 en un coup. Il lui faut une préparation. | لا يصل الملك من c8 إلى a7 في نقلة واحدة. يحتاج إلى تحضير.
++ No, the move [[b6]] shuts the bishop in | Non, le coup [[b6]] enferme le fou | لا، فالنقلة [[b6]] تحبس الفيل
+? After [[b6]] the king walks to b7 and collects the bishop. Remember this trap whenever a bishop is tempted by a7, h7, a2 or h2. | Après [[b6]], le roi vient en b7 et ramasse le fou. Pensez à ce piège dès qu'un fou est tenté par a7, h7, a2 ou h2. | بعد [[b6]] يمشي الملك إلى b7 ويأخذ الفيل. تذكر هذا الفخ كلما أغرى الفيلَ بيدقٌ في a7 أو h7 أو a2 أو h2.
+
+[move]
+fen: 2k5/pp4pp/2p5/4p3/2PbP1N1/PP6/2K3PP/8 b - - 0 1
+solution: h5 Nf2 Bxf2
+en: The knight on g4 has strayed from its king. Your bishop and your pawns already watch most of its squares. Finish the job.
+fr: Le cavalier en g4 s'est éloigné de son roi. Votre fou et vos pions surveillent déjà la plupart de ses cases. Terminez le travail.
+ar: ابتعد الحصان في g4 عن ملكه. فيلك وبيادقك تراقب معظم مربعاته. أكمل المهمة.
+hint.en: The bishop covers e3, e5, f2 and f6, the g-pawn covers f6 and h6. Now attack.
+hint.fr: Le fou contrôle e3, e5, f2 et f6, le pion g contrôle f6 et h6. Attaquez maintenant.
+hint.ar: الفيل يسيطر على e3 وe5 وf2، وبيدق g يسيطر على f6 وh6. هاجم الآن.
+success.en: First the exits were closed, then a small pawn attacked. A knight near the edge has few squares, and one bishop can control several of them.
+success.fr: Les sorties étaient fermées, un petit pion a suffi pour attaquer. Près du bord, un cavalier a peu de cases, et un seul fou peut en contrôler plusieurs.
+success.ar: كانت المخارج مغلقة فكفى بيدق صغير للهجوم. الحصان قرب الحافة مربعاته قليلة، وفيل واحد يستطيع السيطرة على عدد منها.
+
+[move]
+fen: 3b1k2/5p2/1pBpb1p1/1PpN4/2P1PP1p/4NK2/7P/4n3 w - - 1 2
+solution: Ke2 Nc2 Nxc2
+en: The black knight has just given check from e1. Leave the check in a way that keeps the knight from getting home.
+fr: Le cavalier noir vient de donner échec en e1. Parez l'échec de façon à lui couper le chemin du retour.
+ar: أعطى الحصان الأسود للتو كشًا من e1. اخرج من الكش بطريقة تمنعه من العودة.
+hint.en: The knight could jump to c2, d3, f3 or g2. Which king move guards the squares your knight on e3 does not?
+hint.fr: Le cavalier peut aller en c2, d3, f3 ou g2. Quel coup de roi garde les cases que votre cavalier e3 ne garde pas ?
+hint.ar: يستطيع الحصان أن يقفز إلى c2 أو d3 أو f3 أو g2. أي نقلة للملك تحرس المربعات التي لا يحرسها حصانك في e3؟
+success.en: The king guards d3 and f3, the knight on e3 guards c2 and g2. In the endgame your king is a good hunter.
+success.fr: Le roi garde d3 et f3, le cavalier en e3 garde c2 et g2. En finale, votre roi est un bon chasseur.
+success.ar: الملك يحرس d3 وf3، والحصان في e3 يحرس c2 وg2. في النهاية ملكك صياد ماهر.
+
+[move]
+fen: r1b2rk1/pp3pp1/4p2p/3p4/4nQPP/3RP3/qPP1BP2/2K3NR w - - 0 2
+solution: Ra3 Qxa3 bxa3
+en: The black queen has just eaten the pawn on a2. White has an answer that is not a check.
+fr: La dame noire vient de manger le pion a2. Les Blancs ont une réponse qui n'est pas un échec.
+ar: أكل وزير الأسود للتو البيدق في a2. لدى الأبيض رد ليس كشًا.
+hint.en: Where can the queen still go from a2? Close the a-file behind her.
+hint.fr: Où la dame peut-elle encore aller depuis a2 ? Fermez la colonne a derrière elle.
+hint.ar: إلى أين يستطيع الوزير أن يذهب من a2؟ أغلق العمود a خلفه.
+success.en: The rook cut off the way back, and every other square was covered. Queens that take corner pawns early often pay for it.
+success.fr: La tour a coupé le chemin du retour et toutes les autres cases étaient contrôlées. Une dame qui prend trop tôt les pions du coin le paie souvent.
+success.ar: قطع الرخ طريق العودة وكانت بقية المربعات مراقبة. الوزير الذي يأخذ بيادق الأطراف مبكرًا كثيرًا ما يدفع الثمن.
+
+[move]
+fen: 2k4r/pp3p2/7p/8/P4b2/2P2r2/1P3P2/R2R2K1 w - - 0 2
+solution: Kg2 Rxf2+ Kxf2
+en: A rook can be trapped too. One modest move is enough.
+fr: Une tour aussi peut se faire enfermer. Un coup modeste suffit.
+ar: الرخ أيضًا قد يُحاصر. نقلة متواضعة واحدة تكفي.
+success.en: On the third rank the rook was shut in by pawns, by the king and by its own bishop. Before you enter enemy ground, check that you can also leave it.
+success.fr: Sur la troisième rangée, la tour était enfermée par les pions, le roi et son propre fou. Avant d'entrer en terrain adverse, vérifiez que vous pourrez en sortir.
+success.ar: كان الرخ في الصف الثالث محاصرًا بالبيادق والملك وفيله هو. قبل أن تدخل أرض الخصم تأكد من أنك تستطيع الخروج منها.
+
+[move]
+fen: r7/pp1n1pk1/2p1pp2/6pr/2PP3q/1P2R2P/P2Q1P2/R3N1K1 w - - 1 2
+solution: Ng2 Qxh3 Rxh3
+en: The hardest one. Black attacks h3 with queen and rook. White defends by attacking.
+fr: Le plus difficile. Les Noirs attaquent h3 avec la dame et la tour. Les Blancs se défendent en attaquant.
+ar: الأصعب. يهاجم الأسود h3 بالوزير والرخ. يدافع الأبيض بالهجوم.
+hint.en: The black queen stands between her own rook and her own pawn. Which piece can attack her?
+hint.fr: La dame noire est coincée entre sa tour et son pion. Quelle pièce peut l'attaquer ?
+hint.ar: وزير الأسود عالق بين رخه وبيدقه. أي قطعة تستطيع مهاجمته؟
+success.en: The queen's own pieces took her squares away. When you attack with heavy pieces near the enemy king, keep a way back for the queen.
+success.fr: Les propres pièces de la dame lui ont pris ses cases. Quand vous attaquez près du roi adverse, gardez une retraite pour votre dame.
+success.ar: قطع الوزير نفسه هي التي سلبته مربعاته. حين تهاجم قرب ملك الخصم احتفظ لوزيرك بطريق للرجوع.
+
+[practice]
+themes: trappedPiece
+rating: 1200
+count: 5
+en: The key move is often a quiet one. Pick the enemy piece with the fewest squares and count its exits.
+fr: Le bon coup est souvent tranquille. Choisissez la pièce adverse qui a le moins de cases et comptez ses sorties.
+ar: كثيرًا ما تكون النقلة المفتاح هادئة. اختر قطعة الخصم ذات المربعات الأقل وعُدّ مخارجها.

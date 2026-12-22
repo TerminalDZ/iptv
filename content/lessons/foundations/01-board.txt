@@ -1,0 +1,113 @@
+title.en: Reading the board
+title.fr: Lire l'échiquier
+title.ar: قراءة الرقعة
+goal.en: Name any square, from either side of the board, and know where every piece starts.
+goal.fr: Nommer n'importe quelle case, d'un côté comme de l'autre, et connaître la place de départ de chaque pièce.
+goal.ar: أن تسمّي أي مربع من جهتي الرقعة، وتعرف مكان كل قطعة في بداية المباراة.
+skill: board_vision
+minutes: 7
+
+[text]
+fen: 8/8/8/8/8/8/8/8 w - - 0 1
+arrows: b:e1e8 y:a4h4
+squares: e4
+en: The board has 64 squares, light and dark in turn. The columns are called **files** and carry letters, from a to h. The rows are called **ranks** and carry numbers, from 1 to 8. The arrows show the **e-file** and the **fourth rank**. They cross on **e4**.
+fr: L'échiquier compte 64 cases, claires et foncées en alternance. Les **colonnes** portent une lettre, de a à h. Les **rangées** portent un numéro, de 1 à 8. Les flèches montrent la **colonne e** et la **quatrième rangée**. Elles se croisent en **e4**.
+ar: في الرقعة 64 مربعًا، فاتح وداكن بالتناوب. **الأعمدة** تحمل حروفًا من a إلى h، و**الصفوف** تحمل أرقامًا من 1 إلى 8. يبيّن السهمان **العمود e** و**الصف الرابع**، وهما يلتقيان في **e4**.
+
+[squares]
+fen: 8/8/8/8/8/8/8/8 w - - 0 1
+answer: b7 g5 h1
+en: The name of a square is its letter, then its number. Tap b7, g5 and h1.
+fr: Le nom d'une case, c'est sa lettre, puis son numéro. Touchez b7, g5 et h1.
+ar: اسم المربع هو حرفه ثم رقمه. المس b7 وg5 وh1.
+why.en: Letter first, number second. For b7, find the b-file at the bottom, then climb to the seventh rank.
+why.fr: D'abord la lettre, ensuite le numéro. Pour b7, trouvez la colonne b en bas, puis montez jusqu'à la septième rangée.
+why.ar: الحرف أولًا ثم الرقم. للوصول إلى b7 ابحث عن العمود b في الأسفل ثم اصعد إلى الصف السابع.
+
+[quiz]
+fen: 8/8/8/8/8/8/8/8 w - - 0 1
+squares: f3
+en: One square is marked. What is its name?
+fr: Une case est marquée. Quel est son nom ?
+ar: هناك مربع واحد مميّز. ما اسمه؟
++ The square f3 | La case f3 | المربع f3
+? It is on the f-file and on the third rank. | Elle se trouve sur la colonne f et sur la troisième rangée. | يقع على العمود f وعلى الصف الثالث.
+- The square 3f | La case 3f | المربع 3f
+? The right square, but the letter always comes before the number. | C'est la bonne case, mais la lettre vient toujours avant le numéro. | المربع صحيح، لكن الحرف يأتي دائمًا قبل الرقم.
+- The square c6 | La case c6 | المربع c6
+? Count the files from the left: a, b, c, d, e, f. | Comptez les colonnes depuis la gauche : a, b, c, d, e, f. | عُدّ الأعمدة من اليسار: a ثم b ثم c ثم d ثم e ثم f.
+
+[squares]
+fen: 8/8/8/8/8/8/8/8 w - - 0 1
+squares: d5
+answer: d6 e5
+en: The marked square is d5. Tap the square just above it and the square just to its right.
+fr: La case marquée est d5. Touchez la case juste au-dessus et la case juste à sa droite.
+ar: المربع المميّز هو d5. المس المربع الذي فوقه مباشرة والمربع الذي عن يمينه مباشرة.
+why.en: One step up changes only the number: d6. One step to the side changes only the letter: e5.
+why.fr: Un pas vers le haut ne change que le numéro : d6. Un pas de côté ne change que la lettre : e5.
+why.ar: خطوة إلى الأعلى تغيّر الرقم وحده: d6. وخطوة إلى الجانب تغيّر الحرف وحده: e5.
+
+[text]
+fen: 8/8/8/8/8/8/8/8 w - - 0 1
+squares: a1 b2 c3 d4 e5 f6 g7 h8
+en: Squares that touch at their corners form a **diagonal**. All the squares of one diagonal have the same colour. The two longest have eight squares each: the dark one from **a1** to **h8**, marked here, and the light one from **h1** to **a8**.
+fr: Les cases qui se touchent par un coin forment une **diagonale**. Toutes les cases d'une diagonale ont la même couleur. Les deux plus longues comptent huit cases : la foncée de **a1** à **h8**, marquée ici, et la claire de **h1** à **a8**.
+ar: المربعات التي تتلامس من زواياها تكوّن **قطرًا**. وكل مربعات القطر الواحد من اللون نفسه. أطول قطرين فيهما ثمانية مربعات: الداكن من **a1** إلى **h8**، وهو المميّز هنا، والفاتح من **h1** إلى **a8**.
+
+[squares]
+fen: 8/8/8/8/8/8/8/8 w - - 0 1
+answer: c1 d2 e3 f4 g5 h6
+en: Another diagonal leads from c1 to h6. Tap its six squares, both ends included.
+fr: Une autre diagonale mène de c1 à h6. Touchez ses six cases, extrémités comprises.
+ar: قطر آخر يمتد من c1 إلى h6. المس مربعاته الستة، بما فيها الطرفان.
+why.en: One file to the right, one rank up, again and again: c1, d2, e3, f4, g5, h6. All six are dark.
+why.fr: Une colonne vers la droite, une rangée vers le haut, et ainsi de suite : c1, d2, e3, f4, g5, h6. Toutes les six sont foncées.
+why.ar: عمود إلى اليمين وصف إلى الأعلى في كل خطوة: c1 ثم d2 ثم e3 ثم f4 ثم g5 ثم h6. وكلها داكنة.
+
+[quiz]
+en: You put a real board on the table and sit down on White's side. What colour must the corner square at your right hand be?
+fr: Vous posez un vrai échiquier sur la table et vous vous asseyez du côté des Blancs. De quelle couleur doit être la case du coin à votre droite ?
+ar: تضع رقعة حقيقية على الطاولة وتجلس في جهة الأبيض. ما لون مربع الزاوية الذي عن يمينك؟
++ Light | Claire | فاتح
+? That square is h1. Remember: light on the right. It is true for Black too, whose right-hand corner is a8. | Cette case est h1. Retenez : case claire à droite. C'est vrai aussi pour les Noirs, dont le coin droit est a8. | هذا المربع هو h1. تذكّر: الفاتح إلى اليمين. وينطبق ذلك على الأسود أيضًا، فزاويته اليمنى هي a8.
+- Dark | Foncée | داكن
+? Then the board is turned by a quarter. Give it a quarter turn before you set up the pieces. | L'échiquier est alors tourné d'un quart. Redressez-le avant de placer les pièces. | عندئذ تكون الرقعة مدارة ربع دورة. عدّلها قبل أن ترتّب القطع.
+
+[text]
+fen: start
+en: White starts on ranks 1 and 2, Black on ranks 7 and 8. From each corner towards the middle stand a **rook**, a **knight** and a **bishop**. The **queen** and the **king** take the centre, with eight **pawns** in front. White always makes the first move.
+fr: Les Blancs partent des rangées 1 et 2, les Noirs des rangées 7 et 8. De chaque coin vers le milieu, on trouve une **tour**, un **cavalier** et un **fou**. La **dame** et le **roi** occupent le centre, avec huit **pions** devant. Les Blancs jouent toujours en premier.
+ar: يبدأ الأبيض من الصفين 1 و2، والأسود من الصفين 7 و8. من كل زاوية نحو الوسط يقف **رخ** ثم **حصان** ثم **فيل**. ويحتل **الوزير** و**الملك** الوسط، وأمامهم ثمانية **بيادق**. والأبيض هو من يبدأ اللعب دائمًا.
+
+[squares]
+fen: start
+answer: b1 g1 b8 g8
+en: The knights look like horses. Tap all four of them.
+fr: Les cavaliers ont une tête de cheval. Touchez-les tous les quatre.
+ar: للحصان في الشطرنج رأس فرس. المس الأحصنة الأربعة كلها.
+why.en: Knights start on b1 and g1, b8 and g8, always between a rook and a bishop.
+why.fr: Les cavaliers partent de b1 et g1, b8 et g8, toujours entre une tour et un fou.
+why.ar: تبدأ الأحصنة من b1 وg1 ومن b8 وg8، دائمًا بين رخ وفيل.
+
+[squares]
+fen: rnb1kbnr/pppppppp/8/8/8/8/PPPPPPPP/RNB1KBNR w KQkq - 0 1
+answer: d1 d8
+en: The two queens are missing. Tap the squares where they belong.
+fr: Il manque les deux dames. Touchez les cases où elles doivent se trouver.
+ar: الوزيران غائبان. المس المربعين اللذين يجب أن يقفا عليهما.
+why.en: A queen starts on her own colour: the white queen on the light square d1, the black queen on the dark square d8. The kings stand beside them on e1 and e8.
+why.fr: La dame commence sur sa couleur : la blanche sur la case claire d1, la noire sur la case foncée d8. Les rois se tiennent à côté, en e1 et e8.
+why.ar: يبدأ الوزير على مربع من لونه: الأبيض على المربع الفاتح d1، والأسود على المربع الداكن d8. ويقف الملكان بجوارهما في e1 وe8.
+
+[squares]
+fen: start
+flip: yes
+answer: f6 b3
+en: Now you sit behind the black pieces. The board looks different, but the squares keep their names. Tap f6 and b3.
+fr: Vous êtes maintenant assis derrière les pièces noires. L'échiquier paraît différent, mais les cases gardent leur nom. Touchez f6 et b3.
+ar: أنت تجلس الآن خلف القطع السوداء. تبدو الرقعة مختلفة، لكن أسماء المربعات لا تتغير. المس f6 وb3.
+why.en: From Black's side a1 is at the top right and h8 at the bottom left. The letters now run from h to a, and the numbers grow downwards.
+why.fr: Vue du côté noir, a1 est en haut à droite et h8 en bas à gauche. Les lettres vont alors de h à a, et les numéros augmentent vers le bas.
+why.ar: من جهة الأسود يكون a1 في أعلى اليمين وh8 في أسفل اليسار. فتسير الحروف من h إلى a، وتزداد الأرقام نزولًا.

@@ -1,0 +1,96 @@
+title.en: Removing the defender
+title.fr: Supprimer le défenseur
+title.ar: إزالة المدافع
+goal.en: Win a protected piece by getting rid of the piece that protects it.
+goal.fr: Gagner une pièce protégée en éliminant celle qui la protège.
+goal.ar: أن تكسب قطعة محمية بالتخلص من القطعة التي تحميها.
+skill: tactics
+minutes: 10
+
+[demo]
+fen: rn3rk1/pp1qbppp/5n2/1Q1p4/3N4/2N5/PPP2PPP/R1B1R1K1 w - - 1 2
+arrows: g:e1e7 r:d7e7
+en: White's rook looks at the bishop on **e7**, but the queen on **d7** protects it. So White asks: what if the queen were not there?
+fr: La tour blanche vise le fou en **e7**, mais la dame en **d7** le protège. Les Blancs se demandent donc : et si la dame n'était plus là ?
+ar: رخ الأبيض ينظر إلى الفيل في **e7**، لكن الوزير في **d7** يحميه. فيسأل الأبيض: ماذا لو لم يكن الوزير هناك؟
+> Qxd7 Nbxd7 | An even trade of queens, but look at the bishop: its only defender has left the board. | Un échange de dames équitable, mais regardez le fou : son seul défenseur a quitté l'échiquier. | تبادل متكافئ للوزيرين، لكن انظر إلى الفيل: مدافعه الوحيد غادر الرقعة.
+> Rxe7 {g:e1e7} | White wins a whole bishop. A protected piece is only as safe as its **defender**. | Les Blancs gagnent un fou entier. Une pièce protégée n'est en sécurité que si son **défenseur** l'est aussi. | كسب الأبيض فيلًا كاملًا. القطعة المحمية آمنة ما دام **المدافع** عنها آمنًا، لا أكثر.
+
+[squares]
+fen: 6k1/5p1p/p3p1p1/2bp4/Pnq5/4B2P/5PP1/1BQ3K1 w - - 1 2
+answer: c4
+en: White would like to take the bishop on c5. Tap the only piece that protects it.
+fr: Les Blancs aimeraient prendre le fou en c5. Touchez la seule pièce qui le protège.
+ar: يريد الأبيض أخذ الفيل في c5. المس القطعة الوحيدة التي تحميه.
+why.en: Only the queen protects it. White trades queens with [[Qxc4]], and after [[dxc4]] the bishop falls to [[Bxc5]]. Always count the defenders first.
+why.fr: Seule la dame le protège. Les Blancs échangent les dames par [[Qxc4]], et après [[dxc4]] le fou tombe : [[Bxc5]]. Comptez toujours d'abord les défenseurs.
+why.ar: الوزير وحده يحميه. يبادل الأبيض الوزيرين بـ[[Qxc4]]، وبعد [[dxc4]] يسقط الفيل بـ[[Bxc5]]. عُدّ المدافعين أولًا دائمًا.
+
+[move]
+fen: 2r1nrk1/R4ppp/3b4/8/4q3/1QN1B1P1/P4P1P/1R4K1 b - - 1 1
+solution: Rxc3 Qxc3 Qxb1+
+en: Your queen is attacked, but it also looks at the rook on b1. Two white pieces protect that rook. Black to move.
+fr: Votre dame est attaquée, mais elle vise aussi la tour en b1. Deux pièces blanches protègent cette tour. Les Noirs jouent.
+ar: وزيرك مهاجَم، لكنه ينظر أيضًا إلى الرخ في b1. قطعتان بيضاوان تحميان هذا الرخ. الدور للأسود.
+hint.en: One capture removes the knight and pulls the queen off the b-file.
+hint.fr: Une seule prise élimine le cavalier et attire la dame hors de la colonne b.
+hint.ar: أخذ واحد يزيل الحصان ويسحب الوزير عن العمود b.
+success.en: The knight disappears, the queen leaves the b-file to recapture, and b1 loses both defenders at once. Black gave a rook for a knight and a rook.
+success.fr: Le cavalier disparaît, la dame quitte la colonne b pour reprendre, et b1 perd ses deux défenseurs d'un coup. Les Noirs donnent une tour pour un cavalier et une tour.
+success.ar: اختفى الحصان وترك الوزير العمود b ليستعيد القطعة، ففقد b1 مدافعَيه دفعة واحدة. أعطى الأسود رخًا مقابل حصان ورخ.
+
+[move]
+fen: r1bq1rk1/pp1n1ppp/2p1pn2/8/3PP3/2NQ1N2/PPB2PPP/R4RK1 w - - 0 1
+solution: e5 g6 exf6
+en: The queen on d3 and the bishop on c2 aim at h7. Only the knight on f6 guards that square. You need not capture it: there is another way to disturb a defender.
+fr: La dame en d3 et le fou en c2 visent h7. Seul le cavalier en f6 garde cette case. Inutile de le prendre : il y a une autre façon de déranger un défenseur.
+ar: الوزير في d3 والفيل في c2 يصوّبان نحو h7. الحصان في f6 وحده يحرس هذا المربع. لست مضطرًا إلى أخذه: هناك طريقة أخرى لإزعاج المدافع.
+hint.en: Which white pawn can attack the knight?
+hint.fr: Quel pion blanc peut attaquer le cavalier ?
+hint.ar: أي بيدق أبيض يستطيع مهاجمة الحصان؟
+success.en: If the knight moves away, [[Qxh7#]] is mate. Black had to stop the mate with a pawn and leave the knight behind. You can also **chase** a defender.
+success.fr: Si le cavalier s'en va, [[Qxh7#]] fait mat. Les Noirs ont dû parer le mat avec un pion et abandonner le cavalier. Un défenseur, cela se **chasse** aussi.
+success.ar: إذا ابتعد الحصان فإن [[Qxh7#]] كش ملك. اضطر الأسود إلى منع المات ببيدق وترك الحصان. يمكنك أيضًا أن **تطرد** المدافع.
+
+[quiz]
+fen: r4rk1/ppp2ppp/2nb4/1B2n3/8/2P5/PP1N1PPP/R1B1R1K1 w - - 0 1
+en: White wants to win the knight on e5 by first playing [[Bxc6]]. Does it work?
+fr: Les Blancs veulent gagner le cavalier en e5 en commençant par [[Bxc6]]. Est-ce que cela marche ?
+ar: يريد الأبيض أن يكسب الحصان في e5 بأن يبدأ بـ[[Bxc6]]. هل ينجح ذلك؟
+- Yes, the defender on c6 is gone | Oui, le défenseur en c6 a disparu | نعم، زال المدافع في c6
+? One defender is gone, but not the last one. Look along the diagonal from d6. | Un défenseur a disparu, mais pas le dernier. Regardez la diagonale à partir de d6. | زال مدافع واحد، لكنه ليس الأخير. انظر إلى القطر الذي يبدأ من d6.
++ No, the bishop on d6 protects it too | Non, le fou en d6 le protège aussi | لا، الفيل في d6 يحميه أيضًا
+? With one attacker against two defenders you must remove both, or bring a second attacker first. | Avec un attaquant contre deux défenseurs, il faut les éliminer tous les deux ou amener d'abord un second attaquant. | مهاجم واحد ضد مدافعَين: عليك أن تزيلهما معًا أو أن تأتي أولًا بمهاجم ثانٍ.
+- No, the pawn on b7 protects it | Non, le pion b7 le protège | لا، البيدق في b7 يحميه
+? The pawn on b7 only protects c6 and a6. | Le pion b7 ne protège que c6 et a6. | البيدق في b7 لا يحمي إلا c6 وa6.
+
+[move]
+fen: 2b2rk1/rp1n1pbp/p5p1/2pN4/4PP2/8/PPP3PP/3RRBK1 w - - 1 2
+solution: Ne7+ Kh8 Nxc8 Rxc8 Rxd7
+en: From a real game. The knight on d7 has one defender. White can reach it with a check.
+fr: Tiré d'une vraie partie. Le cavalier en d7 n'a qu'un défenseur. Les Blancs peuvent l'atteindre avec un échec.
+ar: من مباراة حقيقية. للحصان في d7 مدافع واحد، ويستطيع الأبيض الوصول إليه بنقلة فيها كش.
+hint.en: The knight on d5 can visit e7 on its way.
+hint.fr: Le cavalier en d5 peut passer par e7.
+hint.ar: يستطيع الحصان في d5 أن يمر بالمربع e7.
+success.en: The bishop on c8 was the defender. The check on e7 gave White the time to take it, and then the knight on d7 fell. Checks are the best way to reach a defender.
+success.fr: Le fou en c8 était le défenseur. L'échec en e7 a donné aux Blancs le temps de le prendre, et le cavalier en d7 est tombé. L'échec est le meilleur moyen d'atteindre un défenseur.
+success.ar: كان الفيل في c8 هو المدافع. بفضل الكش من e7 وجد الأبيض الوقت ليأخذه، ثم سقط الحصان في d7. الكش أفضل وسيلة للوصول إلى المدافع.
+
+[move]
+fen: 3r4/1p1q3k/p1n4p/2P1rp2/BP1ppQp1/P7/5PPP/2R1R1K1 w - - 1 2
+solution: Bxc6 bxc6 Qxe5
+en: A harder one. White's queen attacks the rook on e5. What holds that rook, and what else does your capture attack?
+fr: Un peu plus difficile. La dame blanche attaque la tour en e5. Qu'est-ce qui tient cette tour, et qu'attaque encore votre prise ?
+ar: تمرين أصعب. وزير الأبيض يهاجم الرخ في e5. ما الذي يحمي هذا الرخ؟ وماذا تهاجم نقلة الأخذ أيضًا؟
+success.en: The bishop took the defender **and** attacked the queen on d7, so Black had no time to save the rook. The best way to remove a defender creates a second threat.
+success.fr: Le fou a pris le défenseur **et** attaqué la dame en d7 : les Noirs n'ont pas eu le temps de sauver la tour. L'idéal est de supprimer un défenseur en créant une seconde menace.
+success.ar: أخذ الفيل المدافع **و**هاجم الوزير في d7 معًا، فلم يجد الأسود وقتًا لإنقاذ الرخ. أفضل إزالة للمدافع هي التي تخلق تهديدًا ثانيًا.
+
+[practice]
+themes: capturingDefender
+rating: 1150
+count: 5
+en: Before each move, name the target and its defender. Then find the way to take, trade or chase that defender.
+fr: Avant chaque coup, nommez la cible et son défenseur. Cherchez ensuite comment prendre, échanger ou chasser ce défenseur.
+ar: قبل كل نقلة سمِّ الهدف والمدافع عنه، ثم ابحث كيف تأخذ هذا المدافع أو تبادله أو تطرده.

@@ -1,0 +1,87 @@
+title.en: What the engine is saying
+title.fr: Ce que dit le moteur
+title.ar: ماذا يقول المحرك
+goal.en: Read the evaluation bar, +0.3, M5, depth and the engine's lines.
+goal.fr: Lire la barre d'évaluation, +0.3, M5, la profondeur et les lignes du moteur.
+goal.ar: أن تقرأ شريط التقييم و+0.3 وM5 والعمق وسطور المحرك.
+skill: board_vision
+minutes: 7
+
+[text]
+fen: rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2
+en: Beside the analysis board stands a bar. The more light it shows, the better White stands. The number counts in **pawns**: **+1.0** means that White is about one pawn better, **−1.0** that Black is. // Here it says about **+0.3**: White has moved first, nothing more.
+fr: À côté de l'échiquier d'analyse se trouve une barre. Plus elle est claire, mieux sont les Blancs. Le nombre se compte en **pions** : **+1.0**, les Blancs ont environ un pion d'avantage ; **−1.0**, ce sont les Noirs. // Ici, elle indique environ **+0.3** : les Blancs ont joué en premier, rien de plus.
+ar: بجانب رقعة التحليل شريط. كلما زاد لونه الفاتح كان الأبيض أفضل. والرقم يُحسب **بالبيادق**: **+1.0** يعني أن الأبيض متقدم بنحو بيدق، و**−1.0** أن الأسود هو المتقدم. // هنا يقول نحو **+0.3**: لعب الأبيض أولًا، لا أكثر.
+
+[quiz]
+fen: r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3
+en: The engine shows **+0.3**. What should you conclude?
+fr: Le moteur affiche **+0.3**. Que faut-il en conclure ?
+ar: يعرض المحرك **+0.3**. ماذا تستنتج؟
+- White is winning | Les Blancs gagnent | الأبيض يفوز
+? A win starts at around three pawns, unless the position is very simple. | Le gain commence vers trois pions, sauf dans une position très simple. | يبدأ الفوز عند نحو ثلاثة بيادق، إلا في وضعية بسيطة جدًا.
++ The game is about even | La partie est à peu près égale | المباراة متكافئة تقريبًا
+? A third of a pawn is a small pull. Between people, either side can win. | Un tiers de pion est un petit plus. Entre humains, chacun peut gagner. | ثلث بيدق أفضلية بسيطة. وبين البشر يمكن لأي طرف أن يفوز.
+- Black is better | Les Noirs sont mieux | الأسود أفضل
+? Black's advantage carries a minus sign. | L'avantage noir porte un signe moins. | أفضلية الأسود تحمل علامة ناقص.
+
+[quiz]
+fen: r2q1rk1/ppp2ppp/2np1n2/2b1p3/2B1P1b1/2NP4/PPP2PPP/R1BQ1RK1 w - - 0 8
+en: Count the pieces. Which number would you expect here?
+fr: Comptez les pièces. Quel nombre attendez-vous ici ?
+ar: عُدّ القطع. أي رقم تتوقع هنا؟
+- About +6 | Environ +6 | نحو +6
+? The sign is wrong: the missing knight is White's. | Le signe est faux : c'est un cavalier blanc qui manque. | الإشارة خاطئة: الحصان الناقص هو حصان الأبيض.
+- About 0.0 | Environ 0.0 | نحو 0.0
+? White has one knight, Black has two. | Les Blancs ont un cavalier, les Noirs deux. | للأبيض حصان واحد وللأسود حصانان.
++ About −6 | Environ −6 | نحو −6
+? Black is a knight ahead and White's queen is under attack as well. A whole piece usually shows as three pawns or more. | Les Noirs ont un cavalier de plus et la dame blanche est attaquée. Une pièce entière vaut en général trois pions ou plus. | الأسود متقدم بحصان، والوزير الأبيض مهاجَم أيضًا. القطعة الكاملة تظهر عادة كثلاثة بيادق أو أكثر.
+
+[text]
+fen: 7k/8/R7/1R6/8/8/8/6K1 w - - 0 1
+en: **+M2** is not a number of pawns. It says: White can force checkmate in two moves, whatever Black does. **−M4** says the same for Black in four. // An engine sees a mate exactly, so once an **M** appears, look for checks first.
+fr: **+M2** n'est pas un nombre de pions. Cela veut dire : les Blancs peuvent forcer le mat en deux coups, quoi que fassent les Noirs. **−M4** dit la même chose pour les Noirs en quatre. // Le moteur voit un mat avec exactitude : dès qu'un **M** apparaît, cherchez d'abord les échecs et les menaces.
+ar: الرمز **+M2** ليس عدد بيادق، بل يعني أن الأبيض يستطيع فرض المات في نقلتين مهما فعل الأسود. و**−M4** يعني الشيء نفسه للأسود في أربع نقلات. // يرى المحرك المات بدقة، فإذا ظهر الحرف **M** فابحث أولًا عن الكش والتهديد.
+
+[move]
+fen: 7k/8/R7/1R6/8/8/8/6K1 w - - 0 1
+solution: Rb7 Kg8 Ra8#
+alts: Ra7
+en: The engine says **+M2**. Prove that it is right.
+fr: Le moteur annonce **+M2**. Prouvez qu'il a raison.
+ar: يقول المحرك **+M2**. أثبت أنه على حق.
+hint.en: One rook takes the 7th rank away, the other gives mate on the 8th.
+hint.fr: Une tour interdit la 7e rangée, l'autre mate sur la 8e.
+hint.ar: رخ يغلق الصف السابع، والآخر ينفذ المات على الثامن.
+success.en: Two moves of yours, one of Black's in between: that is what **M2** counts, your moves only.
+success.fr: Deux coups à vous, un coup noir entre les deux : **M2** ne compte que vos coups.
+success.ar: نقلتان لك وبينهما نقلة للأسود: الرمز **M2** يعدّ نقلاتك وحدها.
+
+[text]
+fen: r1bqkb1r/pppp1ppp/2n2n2/4p1N1/2B1P3/8/PPPP1PPP/RNBQK2R b KQkq - 5 4
+arrows: g:d7d5
+en: The engine also writes **lines**: the moves it expects from both sides, the best line on top. Here the first begins **4…** [[d5]], the only good answer to the attack on f7. // **Depth 20** means it looked about twenty single moves ahead. Deeper is more reliable.
+fr: Le moteur écrit aussi des **lignes** : les coups qu'il attend des deux camps, la meilleure en haut. Ici, la première commence par **4…** [[d5]], seule bonne réponse à l'attaque sur f7. // **Profondeur 20** : il a regardé environ vingt demi-coups plus loin. Plus c'est profond, plus c'est fiable.
+ar: يكتب المحرك أيضًا **سطورًا**: النقلات التي يتوقعها من الطرفين، وأفضل سطر في الأعلى. يبدأ الأول هنا بـ **4…** [[d5]]، وهي الرد الجيد الوحيد على الهجوم على f7. // و**العمق 20** يعني أنه نظر نحو عشرين نقلة مفردة إلى الأمام. وكلما زاد العمق زادت الثقة.
+
+[quiz]
+en: White to move. Three lines are shown: **+0.4**, **+0.3** and **−2.8**. What does this tell you?
+fr: Trait aux Blancs. Trois lignes : **+0.4**, **+0.3** et **−2.8**. Qu'en retenir ?
+ar: الدور للأبيض. ثلاثة سطور: **+0.4** و**+0.3** و**−2.8**. ماذا تفهم منها؟
+- Only the first move is playable | Seul le premier coup est jouable | النقلة الأولى وحدها صالحة
+? A tenth of a pawn is nothing: choose the move you understand better. | Un dixième de pion n'est rien : choisissez le coup que vous comprenez le mieux. | عُشر بيدق لا يعني شيئًا: اختر النقلة التي تفهمها أكثر.
++ Two moves are equally good, the third loses material | Deux coups se valent, le troisième perd du matériel | نقلتان متساويتان، والثالثة تخسر قطعًا
+? Small gaps do not matter, a jump of three pawns does. Play the third line on the board to see what goes wrong. | Les petits écarts ne comptent pas, un saut de trois pions si. Jouez la troisième ligne pour voir ce qui cloche. | الفروق الصغيرة لا تهم، أما قفزة ثلاثة بيادق فتهم. العب السطر الثالث على الرقعة لترى الخلل.
+- The third move is best because its number is biggest | Le troisième est le meilleur, son nombre est le plus grand | الثالثة أفضل لأن رقمها أكبر
+? The minus sign means that Black is better. | Le signe moins veut dire que les Noirs sont mieux. | علامة الناقص تعني أن الأسود أفضل.
+
+[quiz]
+en: How do strong players learn from an engine?
+fr: Comment les bons joueurs apprennent-ils avec un moteur ?
+ar: كيف يتعلم اللاعبون الأقوياء من المحرك؟
+- They copy its first move | Ils recopient son premier coup | ينسخون نقلته الأولى
+? A move without its reason does not come back to you in your next game. | Un coup sans sa raison ne vous reviendra pas dans la prochaine partie. | نقلة بلا سبب لن تتذكرها في مباراتك القادمة.
++ They think first, then compare and ask why | Ils réfléchissent d'abord, comparent, puis demandent pourquoi | يفكرون أولًا ثم يقارنون ويسألون عن السبب
+? Decide on your own move, look at the engine, then play its answer to your idea on the board. The answer is the lesson. | Choisissez votre coup, regardez le moteur, puis jouez sa réponse à votre idée. Cette réponse est la leçon. | قرر نقلتك، ثم انظر إلى المحرك، ثم العب رده على فكرتك على الرقعة. ذلك الرد هو الدرس.
+- They trust it only when it agrees with them | Ils ne le croient que s'il est d'accord | يثقون به فقط حين يوافقهم
+? It is stronger than any human. When it disagrees, there is something to learn. | Il est plus fort que tout humain. Son désaccord a quelque chose à vous apprendre. | هو أقوى من أي إنسان. وحين يخالفك فهناك ما تتعلمه.

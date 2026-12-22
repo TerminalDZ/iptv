@@ -1,0 +1,95 @@
+title.en: Attackers and defenders
+title.fr: Attaquants et défenseurs
+title.ar: المهاجمون والمدافعون
+goal.en: Count who attacks and who defends a square, and take in the right order.
+goal.fr: Compter qui attaque et qui défend une case, et prendre dans le bon ordre.
+goal.ar: أن تعدّ من يهاجم المربع ومن يدافع عنه، وأن تأخذ بالترتيب الصحيح.
+skill: tactics
+minutes: 9
+
+[text]
+fen: r4rk1/ppp2ppp/2n5/4p3/8/2P2N2/PP3PPP/R3R1K1 w - - 0 1
+arrows: g:f3e5 g:e1e5 r:c6e5
+en: Can White take the pawn on **e5**? Count. **Two** attackers: the knight and the rook. **One** defender: the knight on c6. More attackers than defenders: after [[Nxe5]] [[Nxe5]] [[Rxe5]] White has won a pawn.
+fr: Les Blancs peuvent-ils prendre le pion en **e5** ? Comptez. **Deux** attaquants : le cavalier et la tour. **Un** défenseur : le cavalier en c6. Plus d'attaquants que de défenseurs : après [[Nxe5]] [[Nxe5]] [[Rxe5]], les Blancs ont gagné un pion.
+ar: هل يستطيع الأبيض أخذ البيدق في **e5**؟ عُدّ. **مهاجمان**: الحصان والرخ. و**مدافع واحد**: الحصان في c6. المهاجمون أكثر من المدافعين: بعد [[Nxe5]] ثم [[Nxe5]] ثم [[Rxe5]] يكون الأبيض قد كسب بيدقًا.
+
+[squares]
+fen: 3r1rk1/pp3ppp/2n1bn2/q2p4/3P4/2N2NP1/PP2PPBP/R2Q1RK1 w - - 0 1
+answer: a5 d8 e6 f6
+en: Tap every black piece that defends the pawn on d5.
+fr: Touchez toutes les pièces noires qui défendent le pion en d5.
+ar: المس كل قطع الأسود التي تدافع عن البيدق في d5.
+why.en: Bishop, knight, rook and queen: four defenders. The queen protects from afar along the fifth rank, and that is the one people forget. The knight on c6 does not reach d5.
+why.fr: Fou, cavalier, tour et dame : quatre défenseurs. La dame protège de loin, le long de la cinquième rangée : c'est elle qu'on oublie. Le cavalier en c6 n'atteint pas d5.
+why.ar: الفيل والحصان والرخ والوزير: أربعة مدافعين. الوزير يحمي من بعيد على الصف الخامس، وهو الذي يُنسى عادة. أما الحصان في c6 فلا يصل إلى d5.
+
+[demo]
+fen: r1b2rk1/ppp2ppp/2nb4/4p3/8/1P1P1N2/PBP2PPP/R3RBK1 w - - 0 1
+en: Now three attackers against two defenders on e5. Watch the order: the cheapest piece goes first.
+fr: Maintenant, trois attaquants contre deux défenseurs en e5. Observez l'ordre : la pièce la moins chère passe en premier.
+ar: الآن ثلاثة مهاجمين ضد مدافعين اثنين على e5. لاحظ الترتيب: القطعة الأرخص تبدأ.
+> Nxe5 {g:e1e5 g:b2e5} | The knight starts. The bishop and the rook wait behind it. | Le cavalier commence. Le fou et la tour attendent derrière. | الحصان يبدأ، والفيل والرخ ينتظران خلفه.
+> Nxe5 Bxe5 | Knight for knight, and White already has a pawn more. | Cavalier contre cavalier, et les Blancs ont déjà un pion de plus. | حصان مقابل حصان، وللأبيض بيدق زائد من الآن.
+> Bxe5 Rxe5 | Black has no defender left, so the rook takes last and stays. Had the rook taken first, White would have given a rook for a knight. | Les Noirs n'ont plus de défenseur : la tour prend en dernier et reste. Si la tour avait pris en premier, les Blancs auraient donné une tour pour un cavalier. | لم يبق للأسود مدافع، فيأخذ الرخ أخيرًا ويبقى في مكانه. لو أخذ الرخ أولًا لأعطى الأبيض رخًا مقابل حصان.
+
+[quiz]
+fen: r1bqr1k1/pp1n1ppp/2pb4/3Np3/2B1P3/3P1N2/PPP2PPP/R1BQ1RK1 w - - 0 1
+en: The pawn on c6 attacks your knight on d5. A pawn and a bishop protect the knight. Is it safe?
+fr: Le pion c6 attaque votre cavalier en d5. Un pion et un fou le protègent. Est-il en sécurité ?
+ar: البيدق في c6 يهاجم حصانك في d5. ويحمي الحصانَ بيدقٌ وفيل. هل هو في أمان؟
++ No, it must move or trade itself | Non, il doit partir ou s'échanger | لا، عليه أن يتحرك أو يُستبدل
+? If the pawn takes the knight, you only get a pawn back: three points lost for one. Against a **cheaper** attacker, protection is not enough. | Si le pion prend le cavalier, vous ne récupérez qu'un pion : trois points perdus pour un. Contre un attaquant **moins cher**, la protection ne suffit pas. | إذا أخذ البيدق الحصان لم تسترد إلا بيدقًا: ثلاث نقاط مقابل نقطة. أمام مهاجم **أرخص** لا تكفي الحماية.
+- Yes, two defenders beat one attacker | Oui, deux défenseurs contre un attaquant | نعم، مدافعان ضد مهاجم واحد
+? Counting is only half the work. Compare the **values** too: a knight for a pawn is a bad deal. | Compter n'est que la moitié du travail. Comparez aussi les **valeurs** : un cavalier pour un pion, c'est une mauvaise affaire. | العدّ نصف العمل فقط. قارن **القيم** أيضًا: حصان مقابل بيدق صفقة خاسرة.
+
+[move]
+fen: 6r1/pp3qrk/3p4/1PpPp3/4Ppn1/8/PP3BRK/3Q2R1 w - - 0 2
+solution: Rxg4 Rxg4 Rxg4 Rxg4 Qxg4
+en: A real game: the knight on g4 gives check. Count attackers and defenders, then take in the right order.
+fr: Une vraie partie : le cavalier en g4 donne échec. Comptez attaquants et défenseurs, puis prenez dans le bon ordre.
+ar: مباراة حقيقية: الحصان في g4 يعطي كشًا. عُدّ المهاجمين والمدافعين ثم خذ بالترتيب الصحيح.
+hint.en: The rook on g1 stands behind the rook on g2 and counts too. Keep the queen for last.
+hint.fr: La tour en g1 est derrière celle de g2 : elle compte aussi. Gardez la dame pour la fin.
+hint.ar: الرخ في g1 يقف خلف الرخ في g2 فاحسبه أيضًا. واترك الوزير للنهاية.
+success.en: Three attackers against two defenders. Pieces lined up on one file all count, even when they stand behind each other. Because the queen came last, nobody could take her.
+success.fr: Trois attaquants contre deux défenseurs. Les pièces alignées sur une colonne comptent toutes, même l'une derrière l'autre. La dame a pris en dernier : personne ne pouvait la reprendre.
+success.ar: ثلاثة مهاجمين ضد مدافعين اثنين. القطع المصطفة على عمود واحد تُحسب كلها حتى لو وقفت الواحدة خلف الأخرى. ولأن الوزير أخذ أخيرًا لم يستطع أحد أن يأخذه.
+
+[move]
+fen: 4rrk1/pp4pp/2pp1q2/4n3/1Pb1PB2/P5P1/2Q2PBP/R4RK1 w - - 1 2
+solution: Bxe5 dxe5 Qxc4+
+en: Your queen attacks the bishop on c4, but it has one defender. Can you change the count?
+fr: Votre dame attaque le fou en c4, mais il a un défenseur. Pouvez-vous changer le compte ?
+ar: وزيرك يهاجم الفيل في c4، لكن له مدافعًا واحدًا. هل تستطيع تغيير الحساب؟
+hint.en: Find the defender and take it.
+hint.fr: Trouvez le défenseur et prenez-le.
+hint.ar: ابحث عن المدافع وخذه.
+success.en: The knight on e5 was the only guard of the bishop. Remove the defender and the piece behind it falls. If the count is not in your favour, look for a way to take a defender away.
+success.fr: Le cavalier en e5 était le seul gardien du fou. Supprimez le défenseur et la pièce tombe. Si le compte n'est pas bon, cherchez comment éliminer un défenseur.
+success.ar: كان الحصان في e5 الحارس الوحيد للفيل. أزل المدافع فتسقط القطعة. إذا لم يكن الحساب في صالحك فابحث عن طريقة للتخلص من مدافع.
+
+[move]
+fen: r4rk1/1pq2pbp/p3b1p1/P1Q1p3/2B1P3/4B2P/1PP2PP1/R4RK1 b - - 0 1
+solution: Qxc5 Bxc5 Bxc4
+en: You have Black. White's bishop on c4 has one defender. Win it.
+fr: Vous avez les Noirs. Le fou blanc en c4 a un seul défenseur. Gagnez-le.
+ar: أنت تلعب بالأسود. لفيل الأبيض في c4 مدافع واحد. اكسبه.
+success.en: White's queen was the defender, and the trade took her off the board. Even an equal trade can win a piece when the traded piece had a job.
+success.fr: La dame blanche était le défenseur, et l'échange l'a fait disparaître. Même un échange égal peut gagner une pièce si celle qu'on échange avait un travail.
+success.ar: كان وزير الأبيض هو المدافع، فأزاله التبادل عن الرقعة. حتى التبادل المتساوي قد يكسب قطعة إذا كانت للقطعة المتبادلة مهمة.
+
+[text]
+fen: r4rk1/pp3ppp/2n1pn2/3p4/1b1P4/2N1PN2/PPQ1BPPP/R4RK1 w - - 0 1
+arrows: r:b4c3 g:c2c3 g:b2c3
+en: Take the rule along: **1.** Count attackers and defenders. **2.** Compare the values. **3.** Let the cheapest piece take first. Here one bishop attacks the knight on **c3**, a pawn and the queen defend it: Black can trade, but wins nothing.
+fr: La règle à retenir : **1.** Comptez attaquants et défenseurs. **2.** Comparez les valeurs. **3.** La pièce la moins chère prend en premier. Ici, un fou attaque le cavalier en **c3**, un pion et la dame le défendent : les Noirs peuvent échanger, mais ne gagnent rien.
+ar: احفظ القاعدة: **1.** عُدّ المهاجمين والمدافعين. **2.** قارن القيم. **3.** دع القطعة الأرخص تأخذ أولًا. هنا فيل واحد يهاجم الحصان في **c3**، ويدافع عنه بيدق والوزير: يستطيع الأسود أن يبادل لكنه لا يكسب شيئًا.
+
+[practice]
+themes: capturingDefender
+rating: 900
+count: 4
+en: Four positions where a defender must go first. Ask each time: who protects the piece I want?
+fr: Quatre positions où il faut d'abord éliminer un défenseur. Demandez-vous chaque fois : qui protège la pièce que je veux ?
+ar: أربع وضعيات يجب فيها التخلص من مدافع أولًا. اسأل كل مرة: من يحمي القطعة التي أريدها؟
