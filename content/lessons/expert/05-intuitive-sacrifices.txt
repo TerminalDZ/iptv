@@ -1,0 +1,101 @@
+title.en: Intuitive sacrifices
+title.fr: Les sacrifices intuitifs
+title.ar: التضحيات الحدسية
+goal.en: Judge a sacrifice by its compensation when you cannot calculate it to the end.
+goal.fr: Juger un sacrifice à sa compensation quand on ne peut pas le calculer jusqu'au bout.
+goal.ar: أن تحكم على التضحية من خلال التعويض حين لا تستطيع حسابها حتى النهاية.
+skill: strategy
+minutes: 16
+
+[demo]
+fen: 3q1rk1/pp1bppbp/3p2pB/8/2rNn1P1/2N1QP2/PPP5/2KR3R b - - 1 17
+en: A well-known Dragon position. Black's knight on e4 is attacked and White dreams of mate on h7. Black answers with a typical exchange sacrifice.
+fr: Une position bien connue du Dragon. Le cavalier e4 est attaqué et les Blancs rêvent d'un mat en h7. Les Noirs répondent par un sacrifice de qualité typique.
+ar: وضعية معروفة من دفاع التنين. الحصان في e4 مهاجَم والأبيض يحلم بالمات في h7. يرد الأسود بتضحية جودة نموذجية.
+> Rxc3! {g:c4c3} | Rook for knight. Black does not see a mate. Black sees that the white king will never have a safe home again. | Tour contre cavalier. Les Noirs ne voient pas de mat. Ils voient que le roi blanc n'aura plus jamais d'abri. | رخ مقابل حصان. لا يرى الأسود ماتًا، بل يرى أن الملك الأبيض لن يجد مأوى آمنًا بعد الآن.
+> bxc3 Nf6 {g:d8a5 r:a5c3} | The balance: rook for knight and two pawns, a broken king's shelter, and the knight is back in defence. | Le bilan : une tour contre un cavalier et deux pions, un abri du roi en ruine, et le cavalier est revenu défendre. | الحصيلة: رخ مقابل حصان وبيدقين، ومأوى ملك محطم، والحصان عاد إلى الدفاع.
+> Bxg7 Kxg7 Qh6+ Kh8 | White still attacks, but Black holds, and every endgame is fine for Black. Engines call it about equal. That is what sound compensation looks like. | Les Blancs attaquent encore, mais les Noirs tiennent, et les finales leur conviennent. Les moteurs jugent cela à peu près égal. Voilà une compensation saine. | ما زال الأبيض يهاجم، لكن الأسود صامد والنهايات تناسبه. تعدّها المحركات متعادلة تقريبًا. هكذا يبدو التعويض السليم.
+
+[quiz]
+fen: rnbq1rk1/pppnbppp/4p3/3pP3/3P4/2NB1N2/PPP2PPP/R1BQK2R w KQ - 5 7
+en: You feel like giving the bishop on h7. You cannot see mate. Which question helps you most to judge the sacrifice?
+fr: Vous avez envie de donner le fou en h7. Vous ne voyez pas le mat. Quelle question vous aide le plus à juger le sacrifice ?
+ar: ترغب في التضحية بالفيل في h7 ولا ترى ماتًا. أي سؤال يساعدك أكثر على تقييم التضحية؟
++ How many attackers arrive, and how many defenders? | Combien d'attaquants arrivent, et combien de défenseurs ? | كم مهاجمًا سيصل، وكم مدافعًا هناك؟
+? Count the pieces that can join within two or three moves on each side, then the free moves of the king. If the attackers are clearly more, trust the attack. | Comptez les pièces qui peuvent arriver en deux ou trois coups de chaque côté, puis les cases du roi. Si les attaquants sont nettement plus nombreux, faites confiance à l'attaque. | عُدّ القطع التي تستطيع الوصول خلال نقلتين أو ثلاث من كل جانب، ثم مربعات الملك. إن كان المهاجمون أكثر بوضوح فثق بالهجوم.
+- Did a grandmaster ever play it here? | Un grand maître l'a-t-il déjà joué ici ? | هل لعبها أستاذ كبير هنا من قبل؟
+? A memory can inspire you, but one changed detail turns a brilliancy into a blunder. | Un souvenir peut inspirer, mais un seul détail différent change un chef-d'œuvre en gaffe. | الذكرى قد تلهمك، لكن تفصيلًا واحدًا مختلفًا يحوّل التحفة إلى خطأ فادح.
+- Can I win the piece back at once? | Puis-je regagner la pièce tout de suite ? | هل أستطيع استعادة القطعة فورًا؟
+? That would be a combination, not an intuitive sacrifice. Here you invest and collect later. | Ce serait une combinaison, pas un sacrifice intuitif. Ici, vous investissez et récoltez plus tard. | ستكون تلك تركيبة لا تضحية حدسية. هنا تستثمر ثم تحصد لاحقًا.
+
+[move]
+fen: r2q1rk1/4b1pp/p3p3/1p1b2N1/2nP1p1P/3BP3/PP2Q1P1/1K1R3R w - - 0 2
+solution: Bxh7+ Kh8 Qh5
+en: White has just lost a piece on d5. Count attackers and defenders near the black king, then decide.
+fr: Les Blancs viennent de perdre une pièce en d5. Comptez attaquants et défenseurs près du roi noir, puis décidez.
+ar: خسر الأبيض للتو قطعة في d5. عُدّ المهاجمين والمدافعين قرب الملك الأسود ثم قرر.
+hint.en: Bishop, knight, queen and the rook on h1 against one bishop on e7.
+hint.fr: Fou, cavalier, dame et la tour h1 contre un seul fou en e7.
+hint.ar: الفيل والحصان والوزير والرخ في h1 ضد فيل واحد في e7.
+success.en: Four attackers, one real defender. If the knight on g5 is taken, the h-file opens with deadly effect. You did not need to see every line, only that Black has nobody to call for help.
+success.fr: Quatre attaquants, un seul vrai défenseur. Si le cavalier g5 est pris, la colonne h s'ouvre avec un effet mortel. Pas besoin de voir toutes les variantes : les Noirs n'ont personne à appeler.
+success.ar: أربعة مهاجمين ومدافع حقيقي واحد. إن أُخذ الحصان في g5 انفتح العمود h بأثر قاتل. لم تكن بحاجة إلى رؤية كل التفريعات، يكفي أن ترى أن الأسود لا يجد من يستنجد به.
+
+[move]
+fen: 5rk1/q3npp1/b3p2R/p3P3/1pP1P1Q1/3r1N2/6PP/1R5K w - - 0 2
+solution: Rh8+ Kxh8 Qh5+ Kg8 Ng5
+en: White is behind in material, but the rook on h6 burns to do something. What is it worth here?
+fr: Les Blancs sont en retard de matériel, mais la tour h6 brûle d'agir. Que vaut-elle ici ?
+ar: الأبيض متأخر في المادة، لكن الرخ في h6 متلهف إلى العمل. كم يساوي هنا؟
+hint.en: It stands on the square your queen needs. Clear the way with check.
+hint.fr: Elle occupe la colonne dont la dame a besoin. Dégagez-la avec échec.
+hint.ar: إنه يقف على العمود الذي يحتاجه الوزير. أخلِ الطريق مع كش.
+success.en: Queen and knight are the best attacking pair, and Black's pieces watch from the queenside. After a sacrifice ask: which of my pieces work together, and which of theirs can come back?
+success.fr: Dame et cavalier forment le meilleur duo d'attaque, et les pièces noires regardent depuis l'aile dame. Après un sacrifice, demandez : lesquelles de mes pièces collaborent, et lesquelles des siennes peuvent revenir ?
+success.ar: الوزير والحصان أفضل ثنائي هجومي، وقطع الأسود تتفرج من جناح الوزير. بعد التضحية اسأل: أي قطعي تتعاون، وأي قطعه تستطيع العودة؟
+
+[quiz]
+fen: r1bq1rk1/pp2bppp/2n1p3/3pPn2/3P4/2NB1N2/PP3PPP/R1BQ1RK1 w - - 5 11
+en: Here [[Bxh7+]] is tempting again. What does the count say this time?
+fr: Ici, [[Bxh7+]] est de nouveau tentant. Que dit le décompte cette fois ?
+ar: هنا يغري [[Bxh7+]] من جديد. ماذا يقول العدّ هذه المرة؟
++ Do not sacrifice: Black has enough defenders | Pas de sacrifice : les Noirs ont assez de défenseurs | لا تضحِّ: للأسود ما يكفي من المدافعين
+? The bishop on e7 and the queen cover g5, the knight on f5 covers h4, g7 and h6. White's rooks are far away. The bishop would simply be lost. | Le fou e7 et la dame couvrent g5, le cavalier f5 couvre h4, g7 et h6. Les tours blanches sont loin. Le fou serait simplement perdu. | الفيل في e7 والوزير يحرسان g5، والحصان في f5 يحرس h4 وg7 وh6. رخا الأبيض بعيدان. سيضيع الفيل ببساطة.
+- Sacrifice: the pattern is the same | Sacrifier : le motif est le même | ضحِّ: النمط هو نفسه
+? The pattern looks the same, but the defenders are different, and they decide. | Le motif se ressemble, mais les défenseurs sont différents, et ce sont eux qui décident. | النمط متشابه، لكن المدافعين مختلفون، وهم من يحسم الأمر.
+- Sacrifice: an open king is always worth a piece | Sacrifier : un roi exposé vaut toujours une pièce | ضحِّ: الملك المكشوف يساوي قطعة دائمًا
+? Only if somebody can reach the open king in time. | Seulement si quelqu'un peut atteindre ce roi à temps. | فقط إن استطاع أحد الوصول إلى الملك في الوقت المناسب.
+
+[move]
+fen: 2rq2r1/pp3k2/4Rbp1/7p/3p4/2P2R2/PPQ5/1K6 w - - 1 2
+solution: Rexf6+ Qxf6 Qb3+ Kg7 Qxb7+ Kh6 Rxf6
+en: The black king has run to f7 and the bishop on f6 is pinned to it by the rook on f3. Destroy the defence.
+fr: Le roi noir s'est aventuré en f7 et le fou f6 est cloué par la tour f3. Détruisez la défense.
+ar: ركض الملك الأسود إلى f7 والفيل في f6 مسمَّر برخ f3. حطّم الدفاع.
+hint.en: After the sacrifice the queen is pinned. Improve with check until she falls.
+hint.fr: Après le sacrifice, la dame est clouée. Améliorez avec échec jusqu'à ce qu'elle tombe.
+hint.ar: بعد التضحية يصبح الوزير مسمَّرًا. حسّن وضعك مع كش حتى يسقط.
+success.en: A small sacrifice with a big return, because the king stood among White's rooks. An exposed king is the most reliable compensation of all.
+success.fr: Un petit sacrifice et un grand gain, car le roi se trouvait au milieu des tours blanches. Un roi exposé est la plus fiable des compensations.
+success.ar: تضحية صغيرة وعائد كبير، لأن الملك وقف وسط رخي الأبيض. الملك المكشوف هو أوثق أنواع التعويض.
+
+[move]
+fen: r3rk2/p4p2/3q1nbN/3pR1Q1/3P4/1P6/P1p2PPP/2R3K1 w - - 1 2
+solution: Nf5 Bxf5 Qh6+ Kg8 Rxf5
+en: Black's pawn on c2 is dangerous and White's knight on h6 has no way back. Give it, but where?
+fr: Le pion noir c2 est dangereux et le cavalier h6 n'a pas de retraite. Donnez-le, mais où ?
+ar: البيدق الأسود في c2 خطير والحصان في h6 بلا طريق عودة. تخلَّ عنه، لكن أين؟
+hint.en: It should attack the queen and open the way for your own queen.
+hint.fr: Il doit attaquer la dame et ouvrir le chemin à la vôtre.
+hint.ar: يجب أن يهاجم الوزير ويفتح الطريق لوزيرك.
+success.en: A piece that is lost anyway should sell itself as dearly as possible. The bishop was dragged from g6, queen and rook stand at the door, and the threat on the g-file cannot be met cheaply.
+success.fr: Une pièce perdue de toute façon doit se vendre le plus cher possible. Le fou a été arraché de g6, dame et tour sont à la porte, et la menace sur la colonne g ne se pare pas à bon compte.
+success.ar: القطعة الضائعة على أي حال يجب أن تبيع نفسها بأغلى ثمن. سُحب الفيل من g6، والوزير والرخ على الباب، والتهديد على العمود g لا يُصد بثمن رخيص.
+
+[practice]
+themes: sacrifice attraction
+rating: 2200
+count: 4
+en: Four sacrifices. Before you calculate, count attackers and defenders and make your guess. Then check it.
+fr: Quatre sacrifices. Avant de calculer, comptez attaquants et défenseurs et faites votre pari. Puis vérifiez.
+ar: أربع تضحيات. قبل أن تحسب عُدّ المهاجمين والمدافعين وخمّن، ثم تحقق.

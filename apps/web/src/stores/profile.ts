@@ -41,8 +41,10 @@ const defaults = () => ({
   skills: {} as Partial<Record<Skill, Rating>>,
   /** Mean "played like" rating of the user's own reviewed games. */
   games: null as { rating: number; count: number } | null,
+  /** Rating on Chess.com or Lichess according to the imported games. */
+  site: null as { rating: number; date: number } | null,
   placement: null as Placement | null,
-  bests: { rush3: 0, rush5: 0, survival: 0, streak: 0, coordinates: 0, vision: 0 },
+  bests: { rush3: 0, rush5: 0, survival: 0, streak: 0, coordinates: 0, naming: 0, vision: 0, squares: 0 },
   botsBeaten: [] as string[],
   endgames: {} as Record<string, number>,
   models: {} as Record<string, { score: number; of: number }>,
@@ -82,7 +84,7 @@ export const useProfile = defineStore('profile', () => {
    * a puzzle announces that there is something to find, hence the offset.
    */
   const evidence = computed(() => {
-    const list: { source: 'stated' | 'placement' | 'puzzles' | 'play' | 'games'; rating: number; rd: number }[] = []
+    const list: { source: 'stated' | 'placement' | 'puzzles' | 'play' | 'games' | 'site'; rating: number; rd: number }[] = []
     if (state.placement) {
       const age = (Date.now() - state.placement.date) / DAY
       list.push({ source: 'placement', rating: state.placement.rating, rd: state.placement.margin / 2 + age * 1.5 })
@@ -90,6 +92,7 @@ export const useProfile = defineStore('profile', () => {
     if (state.puzzle.rd < 200) list.push({ source: 'puzzles', rating: state.puzzle.rating - 150, rd: state.puzzle.rd + 90 })
     if (state.play && state.play.rd < 200) list.push({ source: 'play', rating: state.play.rating, rd: state.play.rd + 30 })
     if (state.games) list.push({ source: 'games', rating: state.games.rating, rd: 60 + 300 / Math.sqrt(state.games.count) })
+    if (state.site) list.push({ source: 'site', rating: state.site.rating, rd: 70 + ((Date.now() - state.site.date) / DAY) * 0.3 })
     return list
   })
   const level = computed(() => {

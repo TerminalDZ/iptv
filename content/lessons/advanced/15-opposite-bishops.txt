@@ -1,0 +1,107 @@
+title.en: Bishops of opposite colours
+title.fr: Les fous de couleurs opposées
+title.ar: الفيلان على لونين مختلفين
+goal.en: Draw with a blockade, win with two distant pawns, and attack with heavy pieces on the board.
+goal.fr: Annuler par un blocus, gagner avec deux pions éloignés, attaquer s'il reste des pièces lourdes.
+goal.ar: أن تتعادل بالحصار وتفوز ببيدقين متباعدين وتهاجم حين تبقى القطع الثقيلة.
+skill: endgames
+minutes: 16
+
+[text]
+fen: 4k3/8/4bP2/4P3/5K2/8/3B4/8 w - - 3 5
+squares: e6 f7
+en: White is two pawns up, and still it is a draw. The black bishop controls **e6** and **f7**, and the white bishop can never attack it or drive it away. With opposite colours, whoever holds a **blockade** on the squares of the own bishop holds the game.
+fr: Les Blancs ont deux pions de plus, et pourtant c'est nulle. Le fou noir contrôle **e6** et **f7**, et le fou blanc ne pourra jamais l'attaquer ni le chasser. Avec des fous de couleurs opposées, celui qui tient un **blocus** sur les cases de son fou tient la partie.
+ar: لدى الأبيض بيدقان زائدان ومع ذلك فالنتيجة تعادل. يسيطر الفيل الأسود على **e6** و**f7**، ولا يستطيع الفيل الأبيض أبدًا مهاجمته أو طرده. مع فيلين على لونين مختلفين، من يقيم **حصارًا** على مربعات فيله يصمد.
+
+[move]
+fen: 8/5k2/2b5/4PP2/5K2/8/3B4/8 b - - 0 1
+solution: Bd7 Kg5 Bc8
+en: The pawns want to go to e6. Set up the blockade. Only one square works for the bishop, and after the white king moves you must find another exact move.
+fr: Les pions veulent avancer en e6. Installez le blocus. Une seule case convient au fou, et après le coup du roi blanc il faudra encore un coup précis.
+ar: يريد البيدقان التقدم إلى e6. أقم الحصار. مربع واحد فقط يصلح للفيل، وبعد نقلة الملك الأبيض يلزمك إيجاد نقلة دقيقة أخرى.
+hint.en: The bishop must watch e6 and attack f5 at the same time.
+hint.fr: Le fou doit surveiller e6 et attaquer f5 en même temps.
+hint.ar: يجب أن يراقب الفيل e6 ويهاجم f5 في الوقت نفسه.
+success.en: On the diagonal from c8 to f5 the bishop does two jobs: it stops the e-pawn and ties the white king to f5. After an advance to f6 the blockade moves to e6. Do not hurry with the king, it stands well on f7.
+success.fr: Sur la diagonale c8 et f5, le fou fait deux choses : il arrête le pion e et attache le roi blanc à f5. Après l'avance en f6, le blocus se fait en e6. Ne bougez pas le roi sans raison, il est bien en f7.
+success.ar: على القطر من c8 إلى f5 يقوم الفيل بعملين: يوقف بيدق e ويربط الملك الأبيض بالمربع f5. وبعد التقدم إلى f6 ينتقل الحصار إلى e6. لا تتعجل بالملك فهو في مكان جيد في f7.
+
+[quiz]
+fen: 8/3b4/3k4/1P6/5P2/4KB2/8/8 w - - 0 1
+en: Again two extra pawns, again opposite colours. What is different this time?
+fr: Encore deux pions de plus, encore des couleurs opposées. Qu'est-ce qui change cette fois ?
+ar: مرة أخرى بيدقان زائدان ولونان مختلفان. ما الفرق هذه المرة؟
+- Nothing, it is a draw as well | Rien, c'est nulle aussi | لا شيء، إنه تعادل أيضًا
+? Look at the distance between the pawns. The defenders cannot be everywhere. | Regardez la distance entre les pions. Les défenseurs ne peuvent être partout. | انظر إلى المسافة بين البيدقين. لا يستطيع المدافعون أن يكونوا في كل مكان.
++ The pawns are far apart, so White wins | Les pions sont éloignés, les Blancs gagnent | البيدقان متباعدان، فيفوز الأبيض
+? Yes. One pawn ties the bishop, the other one the king, and White's king walks to the side where help is missing. The wider the gap, the better. | Oui. Un pion occupe le fou, l'autre le roi, et le roi blanc marche vers le côté où l'aide manque. Plus l'écart est grand, mieux c'est. | نعم. بيدق يشغل الفيل وآخر يشغل الملك، ويسير الملك الأبيض إلى الجهة التي تنقصها المساعدة. كلما اتسعت المسافة كان ذلك أفضل.
+- The black bishop is on the wrong colour | Le fou noir est de la mauvaise couleur | الفيل الأسود على اللون الخطأ
+? The colour is not the reason. With connected or close pawns the same bishop would hold. | La couleur n'est pas la raison. Contre des pions liés ou proches, le même fou tiendrait. | ليس اللون هو السبب. أمام بيدقين متصلين أو متقاربين كان الفيل نفسه سيصمد.
+
+[play]
+fen: 8/3b4/3k4/1P6/5P2/4KB2/8/8 w - - 0 1
+goal: win
+en: Prove it. Push the b-pawn first so that both defenders are tied, then lead your king to the pawn that is guarded only by the bishop.
+fr: Prouvez-le. Avancez d'abord le pion b pour occuper les défenseurs, puis menez le roi vers le pion que seul le fou surveille.
+ar: أثبت ذلك. ادفع بيدق b أولًا لتشغل المدافعين، ثم قُد ملكك نحو البيدق الذي لا يحرسه إلا الفيل.
+
+[move]
+fen: 8/8/6B1/2p3p1/P2k4/6P1/4K3/2b5 w - - 1 2
+solution: a5 Kd5 Be4+ Kxe4 a6 Kd5 a7
+en: A passed pawn on the edge, and the black king is near enough to stop it. Or is it?
+fr: Un pion passé sur la bande, et le roi noir est assez près pour l'arrêter. Vraiment ?
+ar: بيدق حر على الطرف، والملك الأسود قريب بما يكفي لإيقافه. أحقًا؟
+hint.en: The black bishop cannot control a8. Only the king can help, so disturb the king.
+hint.fr: Le fou noir ne peut contrôler a8. Seul le roi peut aider : dérangez-le.
+hint.ar: لا يستطيع الفيل الأسود السيطرة على a8. الملك وحده يساعد، فأزعجه.
+success.en: The bishop gave itself to win one tempo. The promotion square has the colour of **your** bishop, so the enemy bishop can only watch.
+success.fr: Le fou s'est donné pour gagner un temps. La case de promotion est de la couleur de **votre** fou : le fou adverse ne peut que regarder.
+success.ar: ضحى الفيل بنفسه ليكسب نقلة. مربع الترقية من لون فيلك **أنت**، فلا يملك فيل الخصم إلا المشاهدة.
+
+[move]
+fen: 6b1/6P1/5K2/B2k4/1pp5/P7/1P6/8 b - - 0 1
+solution: c3 bxc3 b3 c4+ Kxc4
+en: Black to move. White attacks b4 with two units. Which advance makes the most of the light squares?
+fr: Trait aux Noirs. Les Blancs attaquent b4 deux fois. Quelle avance exploite le mieux les cases blanches ?
+ar: الدور للأسود. يهاجم الأبيض b4 مرتين. أي تقدم يستغل المربعات الفاتحة أفضل استغلال؟
+hint.en: A pawn on b3 would be out of reach for the white bishop.
+hint.fr: Un pion en b3 serait hors d'atteinte du fou blanc.
+hint.ar: بيدق في b3 يكون بعيدًا عن متناول الفيل الأبيض.
+success.en: The pawn runs to b1, and the dark-squared bishop has no say there. Place your passed pawns on the squares that the enemy bishop cannot reach, and your blockade on the squares of your own.
+success.fr: Le pion court vers b1, où le fou de cases noires n'a rien à dire. Placez vos pions passés sur les cases inaccessibles au fou adverse, et votre blocus sur celles du vôtre.
+success.ar: يركض البيدق إلى b1 حيث لا كلمة لفيل المربعات الداكنة. ضع بيادقك الحرة على مربعات لا يبلغها فيل الخصم، وأقم حصارك على مربعات فيلك.
+
+[move]
+fen: 8/1k3p2/3K2p1/3pP1P1/1P6/5b2/5B2/8 w - - 1 2
+solution: Ke7 d4 Kxf7
+en: Black has a passed pawn and only one weakness, f7. Is there time to go there? Compare the speed of both sides.
+fr: Les Noirs ont un pion passé et une seule faiblesse, f7. Avez-vous le temps d'y aller ? Comparez la vitesse des deux camps.
+ar: لدى الأسود بيدق حر وضعف واحد هو f7. هل لديك وقت للذهاب إليه؟ قارن سرعة الطرفين.
+hint.en: Your bishop already guards the path of the d-pawn.
+hint.fr: Votre fou garde déjà le chemin du pion d.
+hint.ar: فيلك يحرس طريق بيدق d من قبل.
+success.en: The bishop stops the passed pawn alone, while your king creates a second front. A king that works as an attacker is worth more than an extra pawn in these endings.
+success.fr: Le fou arrête seul le pion passé, pendant que votre roi ouvre un second front. Dans ces finales, un roi qui attaque vaut plus qu'un pion de plus.
+success.ar: يوقف الفيل البيدق الحر وحده بينما يفتح ملكك جبهة ثانية. في هذه النهايات الملك المهاجم أثمن من بيدق زائد.
+
+[move]
+fen: 1r3r1k/2q2pp1/3p1b1p/p1p1pP1P/6R1/1B1PQ2P/P4PR1/7K w - - 1 2
+solution: Rxg7 Bxg7 f6 Qd8 fxg7+
+en: With queens and rooks everything changes: opposite bishops now help the **attacker**, because the defending bishop cannot guard the squares under attack. Prove it.
+fr: Avec dames et tours, tout change : les fous de couleurs opposées aident alors l'**attaquant**, car le fou défenseur ne peut garder les cases attaquées. Prouvez-le.
+ar: مع الوزراء والرخاخ يتغير كل شيء: الفيلان المختلفان يساعدان **المهاجم**، لأن فيل المدافع لا يستطيع حراسة المربعات المهاجَمة. أثبت ذلك.
+hint.en: Remove the best defender of g7, then advance a pawn.
+hint.fr: Éliminez le meilleur défenseur de g7, puis avancez un pion.
+hint.ar: أزل أفضل مدافع عن g7 ثم ادفع بيدقًا.
+success.en: The bishop on f6 was Black's only good defender, and it left the board. White's bishop on b3 has no opponent at all on the light squares and keeps f7 under fire.
+success.fr: Le fou f6 était le seul bon défenseur noir, et il a quitté l'échiquier. Le fou b3 n'a aucun rival sur les cases blanches et vise toujours f7.
+success.ar: كان الفيل في f6 المدافع الجيد الوحيد لدى الأسود، وقد غادر الرقعة. وليس لفيل الأبيض في b3 أي منافس على المربعات الفاتحة، وهو يبقي f7 تحت النار.
+
+[practice]
+themes: bishopEndgame
+rating: 1950
+count: 5
+en: Five endgames with bishops, some with the same colour and some with opposite colours. Note the colours first.
+fr: Cinq finales de fous, certaines de même couleur, d'autres de couleurs opposées. Repérez d'abord les couleurs.
+ar: خمس نهايات بالفيلة، بعضها بلون واحد وبعضها بلونين مختلفين. انتبه إلى الألوان أولًا.

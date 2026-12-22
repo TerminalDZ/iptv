@@ -23,7 +23,7 @@ en: Two black knights stand without protection, on b7 and h4. Tap the square fro
 fr: Deux cavaliers noirs sont sans protection, en b7 et en h4. Touchez la case d'où la dame attaque les deux.
 ar: حصانان أسودان بلا حماية في b7 وh4. المس المربع الذي يهاجم منه الوزير الاثنين معًا.
 why.en: From e4 the queen sees b7 along the diagonal and h4 along the rank. She moves like a rook and a bishop together, so she is the best forking piece of all against loose pieces.
-why.fr: De e4, la dame voit b7 sur la diagonale et h4 sur la rangée. Elle bouge comme une tour et un fou réunis : contre des pièces non protégées, aucune pièce ne fourche mieux.
+why.fr: De e4, la dame voit b7 sur la diagonale et h4 sur la rangée. Elle bouge comme une tour et un fou réunis : contre des pièces non protégées, c'est la meilleure pièce pour une attaque double.
 why.ar: من e4 يرى الوزير b7 على القطر وh4 على الصف. يتحرك كالرخ والفيل معًا، فهو أفضل قطعة للهجوم المزدوج على القطع غير المحمية.
 
 [move]
@@ -59,7 +59,7 @@ hint.en: Bishop on d6, knight on f6: which square attacks both?
 hint.fr: Fou en d6, cavalier en f6 : quelle case attaque les deux ?
 hint.ar: فيل في d6 وحصان في f6: أي مربع يهاجمهما معًا؟
 success.en: The pawn on d4 protects the attacker, so Black loses a piece. The pawn is the cheapest forking piece: it does not even matter whether its targets are protected.
-success.fr: Le pion d4 protège l'attaquant : les Noirs perdent une pièce. Le pion est le fourcheur le moins cher : peu importe même que ses cibles soient protégées.
+success.fr: Le pion d4 protège l'attaquant : les Noirs perdent une pièce. Le pion est la pièce la moins chère pour une fourchette : peu importe même que ses cibles soient protégées.
 success.ar: البيدق في d4 يحمي المهاجم، فيخسر الأسود قطعة. البيدق أرخص من يشوك: لا يهم حتى إن كانت أهدافه محمية.
 
 [move]
@@ -82,7 +82,7 @@ hint.en: The king on c7 and the knight on c4 share a file.
 hint.fr: Le roi en c7 et le cavalier en c4 partagent une colonne.
 hint.ar: الملك في c7 والحصان في c4 على العمود نفسه.
 success.en: The pawn on b7 protected the rook for a moment, and that was enough. A rook forks along a file or a rank, even in two opposite directions.
-success.fr: Le pion b7 a protégé la tour un instant, et cela a suffi. Une tour fourche le long d'une colonne ou d'une rangée, même dans deux directions opposées.
+success.fr: Le pion b7 a protégé la tour un instant, et cela a suffi. Une tour attaque deux cibles sur une colonne ou une rangée, même dans deux directions opposées.
 success.ar: حمى البيدق في b7 الرخ للحظة وكان ذلك كافيًا. الرخ يهاجم هدفين على عمود أو صف، حتى في اتجاهين متعاكسين.
 
 [move]

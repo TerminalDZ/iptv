@@ -1,0 +1,26 @@
+side: white
+white: Alexander Alekhine | Alexandre Alekhine | ألكسندر أليخين
+black: Aron Nimzowitsch | Aaron Nimzowitsch | آرون نيمزوفيتش
+place: San Remo | San Remo | سان ريمو
+year: 1930
+result: 1-0
+rating: 1900
+title.en: Three heavy pieces on one file
+title.fr: Trois pièces lourdes sur une colonne
+title.ar: ثلاث قطع ثقيلة على عمود واحد
+goal.en: Use more space and an open file, pile up on a pinned knight, and win by leaving the opponent without a move.
+goal.fr: Exploiter l'espace et une colonne ouverte, s'acharner sur un cavalier cloué, et gagner en privant l'adversaire de coups.
+goal.ar: أن تستغل المساحة والعمود المفتوح، وتضغط على حصان مسمّر، وتفوز بترك خصمك بلا نقلة.
+
+[moves]
+> e4 e6 d4 d5 Nc3 Bb4 e5 c5 Bd2 Ne7 Nb5 | The French Winawer. White wants to exchange the dark-squared bishops, because Black's dark squares will then have no guard. | La variante Winawer de la française. Les Blancs veulent échanger les fous de cases noires : les cases noires adverses n'auront alors plus de gardien. | تفريعة فيناور في الدفاع الفرنسي. يريد الأبيض تبديل فيلي المربعات الداكنة، فتبقى المربعات الداكنة للأسود بلا حارس.
+> Bxd2+ Qxd2 O-O c3 b6 f4 Ba6 Nf3 | White supports his pawn chain first. The pawns on d4, e5 and f4 take space from the black pieces. | Les Blancs consolident d'abord leur chaîne de pions. Les pions d4, e5 et f4 retirent de l'espace aux pièces noires. | يدعم الأبيض سلسلة بيادقه أولًا. البيادق في d4 وe5 وf4 تسلب قطع الأسود المساحة.
+> Qd7 a4 Nbc6 b4! | White gains space on the queenside too. Whoever has more room can move his pieces from wing to wing faster. | Les Blancs gagnent aussi de l'espace à l'aile dame. Celui qui a plus de place déplace ses pièces plus vite d'une aile à l'autre. | يكسب الأبيض مساحة في جناح الوزير أيضًا. من يملك مساحة أكبر ينقل قطعه بين الجناحين أسرع.
+> cxb4 cxb4 Bb7 Nd6 | The outpost on d6 is occupied. Black will have to exchange this knight, and that costs time. | L'avant-poste d6 est occupé. Les Noirs devront échanger ce cavalier, et cela coûte du temps. | احتُل الموقع المتقدم في d6. سيضطر الأسود إلى تبديل هذا الحصان، وذلك يكلف وقتًا.
+> f5 a5 Nc8 Nxb7 Qxb7 a6! | The pawn drives the queen from the b-file and fixes the square b7. The pawn on a7 will never move again. | Le pion chasse la dame et fixe la case b7. Le pion a7 ne bougera plus jamais. | يطرد البيدق الوزير ويثبّت السيطرة على b7. لن يتحرك البيدق a7 بعد الآن.
+> Qf7 Bb5! {g:b5c6} | The target is chosen: the knight on c6. White will attack it with everything he has. | La cible est choisie : le cavalier c6. Les Blancs vont l'attaquer avec tout ce qu'ils ont. | تم اختيار الهدف: الحصان في c6. سيهاجمه الأبيض بكل ما لديه.
+> N8e7 O-O h6 Rfc1 Rfc8 Rc2 | A rook first moves up so that the other one can stand behind it. That is how you double on an open file. | Une tour avance d'abord pour que l'autre se place derrière elle. C'est ainsi que l'on double sur une colonne ouverte. | يتقدم رخ أولًا ليقف الآخر خلفه. هكذا تضاعف الرخين على العمود المفتوح.
+> Qe8 Rac1 Rab8 Qe3 Rc7 Rc3 Qd7 R1c2 Kf8 Qc1! {g:c1c6} | Two rooks in front, the queen behind: this battery is called Alekhine's gun. The strongest piece stands last, because it should not take first. | Deux tours devant, la dame derrière : cette batterie s'appelle le canon d'Alekhine. La pièce la plus forte est derrière, car elle ne doit pas prendre la première. | رخان في الأمام والوزير خلفهما: تسمى هذه البطارية مدفع أليخين. القطعة الأقوى في الخلف لأنها لا ينبغي أن تأخذ أولًا.
+> Rbc8 Ba4! {g:b4b5} | The real threat is b5: the knight on c6 is pinned against the rook and the queen and would be lost. | La vraie menace est b5 : le cavalier c6 est cloué devant la tour et la dame et serait perdu. | التهديد الحقيقي هو b5: الحصان في c6 مسمّر أمام الرخ والوزير وسيضيع.
+> b5 Bxb5 Ke8 Ba4 Kd8 | Black gave a pawn to bring the king to c7's defence just in time. Everything is protected, but look: which black piece can still move? | Les Noirs ont donné un pion pour amener à temps le roi à la défense de c7. Tout est protégé, mais regardez : quelle pièce noire peut encore bouger ? | أعطى الأسود بيدقًا ليصل الملك في الوقت المناسب إلى حماية c7. كل شيء محمي، لكن انظر: أي قطعة سوداء تستطيع أن تتحرك بعد؟
+> h4! | Black resigned in zugzwang: every piece move loses material, and after a few pawn moves he must make one. When your opponent is tied up, do not hurry. A calm waiting move can be the strongest threat. | Les Noirs abandonnent en zugzwang : tout coup de pièce perd du matériel, et après quelques coups de pions il faudra bien en jouer un. Quand l'adversaire est ligoté, ne vous pressez pas. Un simple coup d'attente peut être la plus forte des menaces. | استسلم الأسود في زوغزوانغ: كل نقلة لقطعة تخسر مادة، وبعد بضع نقلات بيادق سيضطر إليها. حين يكون خصمك مقيدًا لا تستعجل. قد تكون نقلة انتظار هادئة أقوى تهديد.

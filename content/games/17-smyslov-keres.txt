@@ -1,0 +1,27 @@
+side: white
+white: Vasily Smyslov | Vassili Smyslov | فاسيلي سميسلوف
+black: Paul Keres | Paul Keres | بول كيريس
+place: World Championship, The Hague and Moscow | Championnat du monde, La Haye et Moscou | بطولة العالم، لاهاي وموسكو
+year: 1948
+result: 1-0
+rating: 1950
+title.en: The minority attack
+title.fr: L'attaque de minorité
+title.ar: هجوم الأقلية
+goal.en: Attack three pawns with two: create a weak pawn on c6, enter on the b-file and collect the harvest.
+goal.fr: Attaquer trois pions avec deux : créer une faiblesse en c6, entrer par la colonne b et récolter.
+goal.ar: أن تهاجم ثلاثة بيادق ببيدقين: تصنع ضعفًا في c6 وتدخل من العمود b ثم تجني الثمار.
+
+[moves]
+> d4 d5 c4 e6 Nc3 Nf6 Bg5 c6 e3 Nbd7 cxd5 exd5 | The Exchange Variation. White has two pawns on the queenside, Black has three. It is White who will attack there. | La variante d'échange. Les Blancs ont deux pions à l'aile dame, les Noirs trois. Et pourtant ce sont les Blancs qui y attaqueront. | تفريعة التبادل. للأبيض بيدقان في جناح الوزير وللأسود ثلاثة. ومع ذلك فالأبيض هو من سيهاجم هناك.
+> Bd3 Be7 Nf3 O-O Qc2 Re8 O-O Nf8 Rab1! {g:b2b4 g:b4b5} | The rook announces the plan: b4 and b5. The aim is not to win a pawn at once but to break the chain b7, c6, d5. | La tour annonce le plan : b4 puis b5. Le but n'est pas de gagner un pion tout de suite, mais de briser la chaîne b7, c6, d5. | يعلن الرخ الخطة: b4 ثم b5. الهدف ليس كسب بيدق فورًا بل كسر السلسلة b7 وc6 وd5.
+> Ng6 b4 Bd6 b5 Bd7 bxc6 Bxc6 | Black took back with the bishop to keep the pawns together. The b-file is open now and b7 and d5 need protection. | Les Noirs ont repris du fou pour garder leurs pions groupés. La colonne b est ouverte, et b7 et d5 demandent protection. | استعاد الأسود بالفيل ليبقي بيادقه متماسكة. انفتح العمود b وصار b7 وd5 يحتاجان إلى حماية.
+> Qb3 Be7 Bxf6 Bxf6 Bb5! | White offers the exchange of the bishop that holds the black pawns together. Afterwards the c-pawn will be a lasting weakness. | Les Blancs proposent d'échanger le fou qui tient les pions noirs. Ensuite, le pion c sera une faiblesse durable. | يعرض الأبيض تبديل الفيل الذي يمسك بيادق الأسود معًا. بعد ذلك سيصبح البيدق c نقطة ضعف دائمة.
+> Qd6 Rfc1 h5 Ne2 h4 Bxc6 bxc6 Qa4 | The minority attack has reached its goal: a backward pawn on c6 on a half-open file. It can only be defended by pieces. | L'attaque de minorité a atteint son but : un pion arriéré en c6 sur une colonne semi-ouverte. Seules des pièces peuvent le défendre. | بلغ هجوم الأقلية هدفه: بيدق متخلف في c6 على عمود نصف مفتوح. لا تستطيع حمايته إلا القطع.
+> Ne7 Rb7! | While Black guards c6, the rook enters on the seventh rank. A weakness ties the defenders down, the open file does the rest. | Pendant que les Noirs gardent c6, la tour entre en septième rangée. La faiblesse immobilise les défenseurs, la colonne ouverte fait le reste. | بينما يحرس الأسود c6 يدخل الرخ إلى الصف السابع. الضعف يقيّد المدافعين، والعمود المفتوح يتكفل بالباقي.
+> a5 h3 | Before going on, White gives his king a window. Black's advance on the wing has no target now. | Avant de continuer, les Blancs donnent de l'air à leur roi. L'avance noire à l'aile n'a plus de cible. | قبل المتابعة يفتح الأبيض نافذة لملكه. لم يعد لتقدم الأسود على الجناح أي هدف.
+> Reb8 Rcb1 Rxb7 Rxb7 c5 Rb5! | Black frees himself from the weak pawn but creates new ones. The rook attacks a5 and c5 from the side. | Les Noirs se débarrassent du pion faible, mais en créent d'autres. La tour attaque a5 et c5 de côté. | يتخلص الأسود من البيدق الضعيف لكنه يصنع غيره. يهاجم الرخ a5 وc5 من الجانب.
+> cxd4 Nexd4 Rc8 Nb3 Bc3 Qxh4 | The first harvest: a pawn. White's queen changes wings in one move, while Black's pieces are busy on the other side. | Première récolte : un pion. La dame blanche change d'aile en un coup, alors que les pièces noires sont occupées de l'autre côté. | أول الحصاد: بيدق. ينتقل وزير الأبيض إلى الجناح الآخر بنقلة واحدة بينما قطع الأسود مشغولة في الجهة الأخرى.
+> Rc4 g4 a4 Nbd4 Bxd4 Nxd4 Qe5 Nf3 Qd6 Ra5 Rc8 Rxa4 | A second pawn. White defends calmly and lets no black piece become active. | Un deuxième pion. Les Blancs défendent calmement et ne laissent aucune pièce noire devenir active. | بيدق ثانٍ. يدافع الأبيض بهدوء ولا يسمح لأي قطعة سوداء بأن تنشط.
+> Ng6 Qh5 Qf6 Qf5 Qc6 Ra7 Rf8 Rd7 | The rook is on the seventh rank again and attacks the next weak pawn from behind. | La tour est de nouveau en septième et attaque par derrière le prochain pion faible. | عاد الرخ إلى الصف السابع ويهاجم البيدق الضعيف التالي من الخلف.
+> d4 Rxd4 Ra8 a4 | Black resigned: three pawns down without counterplay. Remember the order: b4, b5, exchange on c6, press the weak pawn, enter on the open file. | Les Noirs abandonnent : trois pions de moins et aucun contre-jeu. Retenez l'ordre : b4, b5, échange en c6, pression sur le pion faible, entrée par la colonne ouverte. | استسلم الأسود: نقص ثلاثة بيادق بلا أي لعب مضاد. تذكّر الترتيب: b4 ثم b5 ثم التبادل في c6 ثم الضغط على البيدق الضعيف ثم الدخول من العمود المفتوح.

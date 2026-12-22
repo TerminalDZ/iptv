@@ -1,0 +1,98 @@
+title.en: Dynamic and static advantages
+title.fr: Avantages dynamiques et statiques
+title.ar: الميزات الحركية والثابتة
+goal.en: Know which advantages last and which melt away, and choose between speed and patience.
+goal.fr: Savoir quels avantages durent et lesquels fondent, et choisir entre vitesse et patience.
+goal.ar: أن تعرف أي الميزات تدوم وأيها تذوب، وأن تختار بين السرعة والصبر.
+skill: strategy
+minutes: 15
+
+[text]
+fen: r1bqr1k1/pp2bpp1/2n2n1p/3p4/3N4/2N1B1P1/PP2PPBP/R2Q1RK1 w - - 2 12
+squares: d5
+arrows: e8e3 c8g4 b7d5
+en: Both sides can be proud here. White has a **static** plus: the pawn on d5 is isolated and will still be weak in twenty moves. Black has **dynamic** pluses: open lines and free pieces, which count only now. // The rule: with a static advantage, exchange and wait. With a dynamic one, act before it melts.
+fr: Chaque camp a de quoi être fier. Les Blancs ont un atout **statique** : le pion d5 est isolé et le restera dans vingt coups. Les Noirs ont des atouts **dynamiques** : lignes ouvertes et pièces libres, qui ne comptent que maintenant. // La règle : avec un avantage statique, échangez et attendez. Avec un avantage dynamique, agissez avant qu'il ne fonde.
+ar: لكل طرف ما يفخر به هنا. للأبيض ميزة **ثابتة**: البيدق في d5 معزول وسيبقى ضعيفًا بعد عشرين نقلة. وللأسود ميزات **حركية**: خطوط مفتوحة وقطع حرة، وهي لا تنفع إلا الآن. // القاعدة: مع الميزة الثابتة بادل وانتظر، ومع الميزة الحركية تحرك قبل أن تذوب.
+
+[squares]
+fen: r1bq1rk1/pp3ppp/2n1pn2/8/1bBP4/2N2N2/PP3PPP/R1BQR1K1 w - - 0 10
+answer: e5 c5
+en: The isolated pawn on d4 also gives something. Tap the two squares it offers to White's pieces as outposts.
+fr: Le pion isolé d4 donne aussi quelque chose. Touchez les deux cases qu'il offre aux pièces blanches comme avant-postes.
+ar: البيدق المعزول في d4 يعطي أيضًا شيئًا. المس المربعين اللذين يمنحهما لقطع الأبيض كموقعين متقدمين.
+why.en: A knight on e5 supported by the pawn is the engine of White's attack; c5 is the second support point. That is the dynamic side of the isolated pawn.
+why.fr: Un cavalier en e5, soutenu par le pion, est le moteur de l'attaque blanche ; c5 est le second point d'appui. Voilà le côté dynamique du pion isolé.
+why.ar: الحصان في e5 المدعوم بالبيدق هو محرك هجوم الأبيض، وc5 نقطة الارتكاز الثانية. هذا هو الجانب الحركي للبيدق المعزول.
+
+[move]
+fen: 2rqr1k1/pb2bppp/1pn1pn2/8/3P4/P1NQ1N2/1PB2PPP/R1B1R1K1 w - - 5 15
+solution: d5 exd5 Bg5
+en: White's pieces are ideally placed, and it will not get better than this. Black is one move away from a solid set-up. Act.
+fr: Les pièces blanches sont idéalement placées, et cela ne s'améliorera plus. Les Noirs sont à un coup d'une position solide. Agissez.
+ar: قطع الأبيض في أفضل مواقعها ولن يتحسن الوضع أكثر. الأسود على بعد نقلة واحدة من بناء متين. تحرك.
+hint.en: Give the pawn away, so that every white piece gets an open line. The queen already looks at h7.
+hint.fr: Donnez le pion pour que chaque pièce blanche ait une ligne ouverte. La dame regarde déjà h7.
+hint.ar: تخلَّ عن البيدق لتحصل كل قطعة بيضاء على خط مفتوح. الوزير ينظر أصلًا إلى h7.
+success.en: The knight on f6 guards h7 and must not be disturbed, but now it is. White paid a pawn, a static value, for a wave of threats. Dynamic play means spending before the money loses its value.
+success.fr: Le cavalier f6 garde h7, et le voilà dérangé. Les Blancs ont payé un pion, valeur statique, pour une vague de menaces. Jouer dynamique, c'est dépenser avant que la monnaie ne perde sa valeur.
+success.ar: الحصان في f6 يحرس h7، وها هو يتعرض للضغط. دفع الأبيض بيدقًا، وهو قيمة ثابتة، مقابل موجة من التهديدات. اللعب الحركي يعني أن تنفق قبل أن تفقد العملة قيمتها.
+
+[quiz]
+fen: 3r2k1/pp2qppp/4p3/8/3P4/1Q6/PP3PPP/3R2K1 w - - 0 1
+en: The same structure later: all minor pieces have been exchanged. Who is happier now?
+fr: La même structure plus tard : toutes les pièces mineures ont été échangées. Qui est le plus content ?
+ar: البنية نفسها لاحقًا: تم تبادل كل القطع الخفيفة. من الأسعد الآن؟
++ Black: only the weakness on d4 is left | Les Noirs : il ne reste que la faiblesse d4 | الأسود: لم يبق إلا الضعف في d4
+? White has no attack any more, but the pawn on d4 must be guarded for the rest of the game. White can still hold, but only Black has something to play for. | Les Blancs n'ont plus d'attaque, mais il faut garder le pion d4 jusqu'à la fin. Ils peuvent tenir, mais seuls les Noirs ont de quoi jouer. | لم يعد للأبيض هجوم، لكن البيدق d4 يحتاج إلى حراسة حتى نهاية المباراة. يستطيع الأبيض الصمود، لكن الأسود وحده يملك ما يلعب من أجله.
+- White: the pawn controls the centre | Les Blancs : le pion contrôle le centre | الأبيض: البيدق يسيطر على الوسط
+? A centre pawn is useful when pieces stand behind it. Here none is left to use e5 and c5. | Un pion central est utile quand des pièces en profitent. Ici, plus aucune n'utilise e5 et c5. | بيدق الوسط مفيد حين تستفيد منه القطع. هنا لم تبق قطعة خفيفة تستعمل e5 وc5.
+- White: with fewer pieces the pawn runs through | Les Blancs : avec moins de pièces, le pion passe | الأبيض: مع قلة القطع سيمر البيدق
+? It is not a passed pawn: the pawn on e6 guards d5. | Ce n'est pas un pion passé : le pion e6 garde d5. | ليس بيدقًا حرًا: البيدق في e6 يحرس d5.
+
+[move]
+fen: 5rk1/1br2pp1/p1p1p2p/2Np4/3P4/1P3B2/P1q2PPP/Q2R2K1 w - - 0 2
+solution: Rd3 e5 Bd1 Qxc5 dxc5
+en: Black's queen has just taken a pawn on c2, a static gain. What did it cost in dynamic terms?
+fr: La dame noire vient de prendre un pion en c2, un gain statique. Combien cela a-t-il coûté sur le plan dynamique ?
+ar: أخذ الوزير الأسود للتو بيدقًا في c2، وهو مكسب ثابت. كم كلّف ذلك من الناحية الحركية؟
+hint.en: Count the queen's way out. A calm rook move closes most of them.
+hint.fr: Comptez les issues de la dame. Un coup de tour calme en ferme la plupart.
+hint.ar: عُدّ مخارج الوزير. نقلة رخ هادئة تغلق معظمها.
+success.en: The queen was caught in broad daylight. A pawn is a static gain, but a queen without squares is a dynamic disaster, and it comes first.
+success.fr: La dame s'est fait prendre en plein jour. Un pion est un gain statique, mais une dame sans cases est un désastre dynamique, et il passe en premier.
+success.ar: وقع الوزير في الأسر في وضح النهار. البيدق مكسب ثابت، أما وزير بلا مربعات فكارثة حركية، وهي التي تأتي أولًا.
+
+[move]
+fen: r5k1/pp1bp2p/6p1/n3B3/2pP4/2P2q1P/P1BQ1P2/R4RK1 b - - 0 1
+solution: Bc6 d5 Bxd5 Qxd5+ Qxd5
+en: White is the exchange ahead: rook against knight. But whose king is safer? Find Black's quiet move.
+fr: Les Blancs ont la qualité de plus : une tour contre un cavalier. Mais quel roi est le plus sûr ? Trouvez le coup tranquille des Noirs.
+ar: للأبيض الجودة: رخ ضد حصان. لكن أي ملك أكثر أمانًا؟ جد نقلة الأسود الهادئة.
+hint.en: Queen and bishop on the same long diagonal: which squares does that threaten?
+hint.fr: Dame et fou sur la même grande diagonale : quelles cases sont menacées ?
+hint.ar: الوزير والفيل على القطر الطويل نفسه: أي مربعات يهددان؟
+success.en: White had to give the queen to stop mate. Material is static, an attack is dynamic, and with no defender near the king the attack is worth more than a rook.
+success.fr: Les Blancs ont dû donner la dame pour éviter le mat. Le matériel est statique, l'attaque dynamique, et sans défenseur près du roi, l'attaque vaut plus qu'une tour.
+success.ar: اضطر الأبيض إلى إعطاء الوزير ليمنع المات. المادة ثابتة والهجوم حركي، ومن دون مدافع قرب الملك يساوي الهجوم أكثر من رخ.
+
+[move]
+fen: r1bk3r/pp5Q/3pPq2/2p2N2/1n1p4/6P1/P4P1P/R3R1K1 w - - 1 2
+solution: e7+ Kc7 e8=N+ Kb6 Qc7+
+en: Pieces are hanging everywhere and the black king is open. Speed is everything. Find the forcing line.
+fr: Des pièces sont en prise partout et le roi noir est exposé. La vitesse est tout. Trouvez la suite forcée.
+ar: القطع معلقة في كل مكان والملك الأسود مكشوف. السرعة هي كل شيء. جد السلسلة القسرية.
+hint.en: The e-pawn moves twice. Think about what it should become.
+hint.fr: Le pion e avance deux fois. Réfléchissez à ce qu'il doit devenir.
+hint.ar: يتحرك بيدق e مرتين. فكر في ما ينبغي أن يصير إليه.
+success.en: A knight, because it gives check with the tempo that a queen would lose. In dynamic positions one tempo is worth more than the size of the piece.
+success.fr: Un cavalier, car il donne échec, avec le temps qu'une dame perdrait. Dans une position dynamique, un temps vaut plus que la taille de la pièce.
+success.ar: حصان، لأنه يعطي كشًا ويكسب الزمن الذي كان الوزير سيخسره. في الوضعيات الحركية تساوي النقلة الواحدة أكثر من حجم القطعة.
+
+[practice]
+themes: quietMove attraction exposedKing
+rating: 2200
+count: 4
+en: Four sharp positions. Ask first: whose advantage lasts, and who must hurry?
+fr: Quatre positions vives. Demandez-vous d'abord : quel avantage dure, et qui doit se dépêcher ?
+ar: أربع وضعيات حادة. اسأل أولًا: ميزة من تدوم، ومن عليه أن يسرع؟

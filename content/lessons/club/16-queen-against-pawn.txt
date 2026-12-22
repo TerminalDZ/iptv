@@ -1,0 +1,107 @@
+title.en: Queen against pawn
+title.fr: Dame contre pion
+title.ar: الوزير ضد البيدق
+goal.en: Stop a pawn on the seventh rank with your queen, and know when it cannot be done.
+goal.fr: Arrêter avec la dame un pion en septième rangée et savoir quand c'est impossible.
+goal.ar: أن توقف بوزيرك بيدقًا على الصف السابع، وأن تعرف متى يستحيل ذلك.
+skill: endgames
+minutes: 14
+
+[text]
+fen: 1K6/8/8/8/8/8/3pk3/7Q w - - 0 1
+squares: d1
+arrows: r:d2d1
+en: Black needs one more move to promote. In general the queen beats a **central or knight's pawn**, even when your king is far away. The secret: force the black king to stand **in front of its own pawn**. While it stands there, you have a free move for your king.
+fr: Les Noirs n'ont plus qu'un coup avant la promotion. En général, la dame bat un pion **central ou de cavalier**, même si votre roi est loin. Le secret : forcer le roi noir à se placer **devant son propre pion**. Pendant ce temps, votre roi a un coup libre.
+ar: لم يبقَ للأسود إلا نقلة واحدة ليرقي. عمومًا يغلب الوزير **البيدق المركزي أو بيدق الحصان** حتى لو كان ملكك بعيدًا. السر: أجبر الملك الأسود على الوقوف **أمام بيدقه**. وما دام واقفًا هناك فلملكك نقلة مجانية.
+
+[demo]
+fen: 1K6/8/8/8/8/8/3pk3/7Q w - - 0 1
+en: The staircase: the queen comes closer with checks and pins.
+fr: L'escalier : la dame se rapproche par des échecs et des clouages.
+ar: السلّم: يقترب الوزير بالكشوش والتسميرات.
+> Qe4+ Kf2 Qd3 {g:d3d2} | The queen attacks the pawn. The king must come back to protect it. | La dame attaque le pion. Le roi doit revenir le protéger. | يهاجم الوزير البيدق، فعلى الملك أن يعود لحمايته.
+> Ke1 Qe3+ | The key check. If the king goes to f1 or leaves the pawn, the queen takes on d2. | L'échec clé. Si le roi va en f1 ou abandonne le pion, la dame prend en d2. | الكش المفتاحي. إذا ذهب الملك إلى f1 أو ترك البيدق أخذ الوزير في d2.
+> Kd1 Kc7 {g:b8c7} | The king blocks its own pawn. Now your king makes one step. | Le roi bloque son propre pion. Votre roi fait un pas. | الملك يسد طريق بيدقه. الآن يخطو ملكك خطوة.
+> Kc2 Qe2 Kc1 Qc4+ Kb2 Qd3 Kc1 Qc3+ Kd1 Kd6 | The same staircase from the other side, and again one step. When your king arrives, the pawn falls. | Le même escalier de l'autre côté, et encore un pas. Quand votre roi arrive, le pion tombe. | السلّم نفسه من الجهة الأخرى، وخطوة جديدة. وحين يصل ملكك يسقط البيدق.
+
+[move]
+fen: 8/6Q1/6K1/8/8/8/2kp4/8 w - - 0 1
+solution: Qc7+
+en: Only one move keeps the win. Where must the queen give check?
+fr: Un seul coup garde le gain. Où la dame doit-elle donner échec ?
+ar: نقلة واحدة فقط تحافظ على الفوز. من أين يجب أن يكش الوزير؟
+hint.en: There is only one safe check on the board.
+hint.fr: Il n'y a qu'un seul échec sans perdre la dame.
+hint.ar: لا يوجد إلا كش واحد آمن على الرقعة.
+success.en: With a check Black has no time to promote. If the king goes to b1 or b2, the queen comes behind the pawn on the d-file. If it goes to d1 or d3, the staircase starts.
+success.fr: Avec échec, les Noirs n'ont pas le temps de promouvoir. Si le roi va en b1 ou b2, la dame passe derrière le pion sur la colonne d. S'il va en d1 ou d3, l'escalier commence.
+success.ar: مع الكش لا وقت للأسود كي يرقي. إذا ذهب الملك إلى b1 أو b2 أتى الوزير خلف البيدق على العمود d. وإذا ذهب إلى d1 أو d3 بدأ السلّم.
+
+[move]
+fen: 8/8/Q1K5/8/8/8/3p4/4k3 w - - 0 1
+solution: Qa5
+en: There is no useful check here. Find the other way to stop the pawn.
+fr: Ici, aucun échec utile. Trouvez l'autre façon d'arrêter le pion.
+ar: لا كش مفيد هنا. جد الطريقة الأخرى لإيقاف البيدق.
+hint.en: A pinned pawn does not move.
+hint.fr: Un pion cloué n'avance pas.
+hint.ar: البيدق المسمّر لا يتحرك.
+success.en: The pawn is pinned to the king. Black loses a move to unpin it, and your king comes closer. Check or pin, that is the queen's toolbox.
+success.fr: Le pion est cloué sur le roi. Les Noirs perdent un coup pour le déclouer et votre roi se rapproche. Échec ou clouage, voilà les outils de la dame.
+success.ar: البيدق مسمّر على الملك. يخسر الأسود نقلة لفك التسمير فيقترب ملكك. الكش أو التسمير، هذه أدوات الوزير.
+
+[play]
+fen: 1K6/8/8/8/8/8/5kp1/2Q5 w - - 0 1
+goal: win
+en: A knight's pawn, and your king is far away. Climb the staircase, bring your king step by step, then mate.
+fr: Un pion de cavalier, et votre roi est loin. Montez l'escalier, amenez votre roi pas à pas, puis matez.
+ar: بيدق حصان وملكك بعيد. اصعد السلّم وقرّب ملكك خطوة خطوة ثم أمت الملك.
+
+[demo]
+fen: 1K6/6Q1/8/8/8/8/2p5/1k6 w - - 0 1
+en: Now the exceptions. First the **bishop's pawn**.
+fr: Voici les exceptions. D'abord le **pion de fou**.
+ar: الآن الاستثناءات. أولًا **بيدق الفيل**.
+> Qb7+ Ka2 Qc6 Kb2 Qb5+ Ka1 | The king goes to the corner instead of standing in front of the pawn. | Le roi va dans le coin au lieu de se placer devant le pion. | يذهب الملك إلى الزاوية بدل أن يقف أمام البيدق.
+> Qa4+ Kb1 Qb3+ Ka1 {r:b3c2} | If the queen takes on c2, Black is stalemated. No free move for your king, so it is a draw. | Si la dame prend en c2, les Noirs sont pat. Pas de coup libre pour votre roi, donc nulle. | إذا أخذ الوزير في c2 صار الأسود في وضع الجمود. لا نقلة مجانية لملكك، فالنتيجة تعادل.
+
+[quiz]
+fen: 1K6/6Q1/8/8/8/8/p7/1k6 w - - 0 1
+en: And the **rook's pawn**? White forces the king to a1 with a check on the b-file. What then?
+fr: Et le **pion de tour** ? Les Blancs forcent le roi en a1 par un échec sur la colonne b. Et ensuite ?
+ar: و**بيدق الرخ**؟ يجبر الأبيض الملك على الذهاب إلى a1 بكش على العمود b. ثم ماذا؟
++ Black has no legal move, the queen must let go | Les Noirs n'ont plus de coup, la dame doit relâcher | لا نقلة قانونية للأسود، فعلى الوزير أن يبتعد
+? King in the corner, pawn blocked: every quiet move by your king would be stalemate. With a far king it is a draw. | Roi dans le coin, pion bloqué : tout coup tranquille de votre roi serait pat. Avec un roi lointain, c'est nulle. | الملك في الزاوية والبيدق مسدود: أي نقلة هادئة لملكك تعني الجمود. مع ملك بعيد النتيجة تعادل.
+- White wins as against a central pawn | Les Blancs gagnent comme contre un pion central | يفوز الأبيض كما ضد البيدق المركزي
+? The king stands in front of its pawn here too, but it has no square at all. The free move would be stalemate. | Ici aussi le roi est devant son pion, mais il n'a plus aucune case. Le coup libre donnerait pat. | هنا أيضًا يقف الملك أمام بيدقه، لكن لا مربع له إطلاقًا. النقلة المجانية تعني الجمود.
+- White takes the pawn | Les Blancs prennent le pion | يأخذ الأبيض البيدق
+? The king on a1 or b1 protects it. Without your own king nearby the queen cannot capture. | Le roi en a1 ou b1 le protège. Sans votre roi à côté, la dame ne peut pas prendre. | الملك في a1 أو b1 يحميه. من دون ملكك قربه لا يستطيع الوزير الأخذ.
+
+[move]
+fen: 8/8/8/4K3/8/k7/p4Q2/8 w - - 0 1
+solution: Qd4
+en: A rook's pawn, but Black's king is not in front of it yet. Do not let it settle there.
+fr: Un pion de tour, mais le roi noir n'est pas encore devant. Ne le laissez pas s'y installer.
+ar: بيدق رخ، لكن الملك الأسود ليس أمامه بعد. لا تدعه يستقر هناك.
+hint.en: Control a1 and b2 at the same time.
+hint.fr: Contrôlez a1 et b2 en même temps.
+hint.ar: سيطر على a1 وb2 في آن واحد.
+success.en: From d4 the queen watches b2 and a1. If the pawn promotes, you take it. If the king walks around, your own king arrives in time. The exceptions only work when the king is well placed.
+success.fr: De d4, la dame surveille b2 et a1. Si le pion est promu, vous le prenez. Si le roi fait le tour, le vôtre arrive à temps. Les exceptions ne valent que si le roi est bien placé.
+success.ar: من d4 يراقب الوزير b2 وa1. إذا ترقى البيدق أخذته، وإذا دار الملك حوله وصل ملكك في الوقت المناسب. الاستثناءات لا تصح إلا إذا كان ملك المدافع في مكانه.
+
+[play]
+fen: 8/8/8/8/3K4/8/p5Q1/1k6 w - - 0 1
+goal: win
+en: The last secret: when your king is close, let the pawn promote and give mate. Find the right step.
+fr: Le dernier secret : quand votre roi est proche, laissez le pion se promouvoir et matez. Trouvez le bon pas.
+ar: السر الأخير: حين يكون ملكك قريبًا دع البيدق يترقى ثم أمت الملك. جد الخطوة الصحيحة.
+
+[practice]
+themes: queenEndgame
+rating: 1500
+count: 5
+en: Five queen endgames. Look for checks, pins and stalemates before anything else.
+fr: Cinq finales de dames. Cherchez d'abord les échecs, les clouages et les pats.
+ar: خمس نهايات وزير. ابحث أولًا عن الكشوش والتسميرات وحالات الجمود.

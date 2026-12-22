@@ -2,6 +2,7 @@
 import { FileUp } from '@lucide/vue'
 import { ref } from 'vue'
 import { t, tn } from '@/i18n'
+import { learnFromGames } from '@/lib/diagnosis'
 import { importChessCom, ImportError, importLichess, importLink, importPgn, type Speed } from '@/lib/import'
 import { toast } from '@/lib/toast'
 import { useGames, type SavedGame } from '@/stores/games'
@@ -34,6 +35,7 @@ async function run(work: (signal: AbortSignal) => Promise<SavedGame[]>) {
   try {
     const list = await work(job.signal)
     const added = await games.add(list)
+    learnFromGames()
     toast(added ? tn('import.added', added) : t('import.nothingNew'))
     emit('done', list)
   } catch (error) {

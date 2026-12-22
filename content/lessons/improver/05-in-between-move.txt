@@ -65,7 +65,7 @@ hint.fr: La case h6 est libre pour la dame, et c'est un échec.
 hint.ar: المربع h6 متاح للوزير، وفيه كش.
 success.en: The queen left the attack with check, and the recapture on e6 became mate. An in-between check can turn a simple exchange into a win.
 success.fr: La dame a quitté l'attaque avec échec, et la reprise en e6 est devenue un mat. Un échec intermédiaire peut transformer un simple échange en victoire.
-success.ar: خرج الوزير من الهجوم بكش، فصارت استعادة القطعة في e6 مات. قد يحول كش بيني تبادلًا بسيطًا إلى فوز.
+success.ar: خرج الوزير من الهجوم بكش، فصارت استعادة القطعة في e6 ماتًا. قد يحول كش بيني تبادلًا بسيطًا إلى فوز.
 
 [move]
 fen: 8/pp3p2/k1p1p1P1/8/2P5/1P3R1P/5QPK/1q1r4 b - - 0 1

@@ -1,0 +1,90 @@
+title.en: Think before you move
+title.fr: Réfléchir avant de jouer
+title.ar: فكّر قبل أن تلعب
+goal.en: Use a short routine before every move and stop giving pieces away.
+goal.fr: Suivre une petite routine avant chaque coup et ne plus donner de pièces.
+goal.ar: أن تتبع خطوات قصيرة قبل كل نقلة وتكفّ عن إهداء القطع.
+skill: board_vision
+minutes: 9
+
+[text]
+fen: r1bq1rk1/pp2bppp/2n1pn2/2pp4/3P1B2/2PBPN2/PP1N1PPP/R2QK2R w KQ - 0 1
+en: At this level, most games are decided by gifts, not by deep plans. Four questions prevent them: // **1.** What does my opponent's last move threaten? // **2.** Which checks, captures and threats do I have? // **3.** I choose a move, but do not play it yet. // **4.** What is the most annoying reply to it?
+fr: À ce niveau, la plupart des parties se décident par des cadeaux, pas par des plans profonds. Quatre questions les évitent : // **1.** Que menace le dernier coup adverse ? // **2.** Quels échecs, prises et menaces ai-je ? // **3.** Je choisis un coup, sans le jouer encore. // **4.** Quelle est la réponse la plus gênante ?
+ar: في هذا المستوى تُحسم معظم المباريات بالهدايا لا بالخطط العميقة. أربع خطوات تمنعها: // **1.** بماذا تهدد نقلة الخصم الأخيرة؟ // **2.** ما الكشات والأخذات والتهديدات المتاحة لي؟ // **3.** أختار نقلة لكن لا ألعبها بعد. // **4.** ما أكثر رد يزعجني عليها؟
+
+[quiz]
+fen: r1b2rk1/pppp1ppp/3b4/8/3P3q/2PB4/PP3PPP/RNBQ1RK1 w - - 0 1
+en: Question one. The black queen has just come to h4. What does she threaten?
+fr: Première question. La dame noire vient d'arriver en h4. Que menace-t-elle ?
+ar: السؤال الأول. وصل الوزير الأسود للتو إلى h4. بماذا يهدد؟
++ Mate on h2 | Mat en h2 | كش ملك في h2
+? The bishop on d6 looks at h2 as well, so your king could not take the queen there. | Le fou en d6 regarde aussi h2, votre roi ne pourrait donc pas y prendre la dame. | الفيل في d6 ينظر أيضًا إلى h2، فلا يستطيع ملكك أخذ الوزير هناك.
+- Only the pawn on d4 | Seulement le pion d4 | البيدق في d4 فقط
+? That pawn is protected by its neighbour on c3. Look further: what else can the queen reach? | Ce pion est protégé par son voisin en c3. Regardez plus loin : que peut encore atteindre la dame ? | هذا البيدق يحميه جاره في c3. انظر أبعد: إلى أين يصل الوزير أيضًا؟
+- Nothing, the king guards h2 | Rien, le roi garde h2 | لا شيء، فالملك يحرس h2
+? A king may not take a protected piece, and the queen on h2 would be protected. | Un roi ne peut pas prendre une pièce protégée, et la dame en h2 le serait. | لا يجوز للملك أخذ قطعة محمية، والوزير في h2 سيكون محميًا.
+
+[squares]
+fen: r5k1/5ppp/8/8/2Q5/8/5PPP/6K1 w - - 0 1
+answer: c8 f7
+en: Question two starts with the checks. Tap the two squares from which your queen would give check.
+fr: La deuxième question commence par les échecs. Touchez les deux cases d'où votre dame donnerait échec.
+ar: السؤال الثاني يبدأ بالكشات. المس المربعين اللذين يعطي منهما وزيرك كشًا.
+why.en: On c8 the rook takes the queen, on f7 the king does. Both checks are bad, but it cost you only a few seconds to know that. You look at every check, you play only the good ones.
+why.fr: En c8, la tour prend la dame ; en f7, c'est le roi. Les deux échecs sont mauvais, mais il a suffi de quelques secondes pour le savoir. On regarde chaque échec, on ne joue que les bons.
+why.ar: في c8 يأخذ الرخ الوزير، وفي f7 يأخذه الملك. الكشان سيئان، لكن معرفة ذلك لم تكلفك إلا ثواني. انظر إلى كل كش والعب الجيد منها فقط.
+
+[move]
+fen: r3kb1r/pp3ppp/2n1pn2/8/2Pq4/2N2B2/PP3PPP/R1BQK2R w KQkq - 0 2
+solution: Bxc6+ bxc6 Qxd4
+en: The queens attack each other. Go through your checks and captures before you decide.
+fr: Les dames s'attaquent. Passez en revue vos échecs et vos prises avant de décider.
+ar: الوزيران يهاجم أحدهما الآخر. راجع كشاتك وأخذاتك قبل أن تقرر.
+hint.en: The knight on c6 protects the black queen.
+hint.fr: Le cavalier en c6 protège la dame noire.
+hint.ar: الحصان في c6 يحمي الوزير الأسود.
+success.en: The obvious capture of the queen was only a trade. The check first removed her protector, and then she was free. The order of moves matters.
+success.fr: La prise évidente de la dame n'était qu'un échange. L'échec a d'abord éliminé son défenseur, puis elle était gratuite. L'ordre des coups compte.
+success.ar: أخذ الوزير مباشرة لم يكن إلا تبادلًا. أما الكش فقد أزال حاميه أولًا ثم صار مجانيًا. ترتيب النقلات مهم.
+
+[move]
+fen: 5rk1/pp3p1p/6p1/5b2/8/4PNP1/Pbq2PBP/1R1Q2K1 w - - 1 2
+solution: Qxc2 Bxc2 Rxb2
+en: Several pieces attack each other. Follow the captures to the end.
+fr: Plusieurs pièces s'attaquent. Suivez les prises jusqu'au bout.
+ar: عدة قطع يهاجم بعضها بعضًا. تتبع الأخذات حتى النهاية.
+hint.en: After the queens are gone, who protects the bishop on b2?
+hint.fr: Une fois les dames parties, qui protège le fou en b2 ?
+hint.ar: بعد اختفاء الوزيرين، من يحمي الفيل في b2؟
+success.en: The queen was the only protector of the bishop on b2. After each capture, look again: which piece has just lost its guard?
+success.fr: La dame était la seule à protéger le fou en b2. Après chaque prise, regardez de nouveau : quelle pièce vient de perdre son gardien ?
+success.ar: كان الوزير وحده يحمي الفيل في b2. بعد كل أخذ انظر من جديد: أي قطعة فقدت حارسها للتو؟
+
+[quiz]
+fen: 2q3k1/5ppp/p7/p2pn3/8/2P3P1/1P5P/2RQ2K1 w - - 0 1
+en: Question four, the blunder check. White is thinking about two queen moves. Which one is safe?
+fr: Quatrième question, le contrôle anti-gaffe. Les Blancs hésitent entre deux coups de dame. Lequel est sûr ?
+ar: السؤال الرابع: فحص الأخطاء. يفكر الأبيض في نقلتين للوزير. أيهما آمنة؟
++ Take the pawn, [[Qxd5]] | Prendre le pion, [[Qxd5]] | أخذ البيدق [[Qxd5]]
+? From d5 the queen still guards f3, so the knight has no good check there. | De d5, la dame garde toujours f3 : le cavalier n'y a pas de bon échec. | من d5 يبقى الوزير حارسًا للمربع f3، فلا يجد الحصان كشًا جيدًا هناك.
+- Attack the knight, [[Qd4]] | Attaquer le cavalier, [[Qd4]] | مهاجمة الحصان [[Qd4]]
+? It looks strong, but the knight answers with a check on f3 that forks king and queen. | Cela semble fort, mais le cavalier répond par un échec en f3 qui attaque à la fois le roi et la dame. | تبدو قوية، لكن الحصان يرد بكش في f3 يشوك الملك والوزير.
+
+[move]
+fen: 3r1r1k/6pp/p2qQ3/2p5/8/4B3/PPP2PPP/R5K1 w - - 0 2
+solution: Qxd6 Rxd6 Bxc5
+en: Use the whole routine on this one: checks, captures, threats.
+fr: Appliquez ici toute la routine : échecs, prises, menaces.
+ar: طبّق هنا الخطوات كاملة: الكشات ثم الأخذات ثم التهديدات.
+success.en: The trade brought the rook to d6, and the bishop took a pawn while attacking both rooks. Do not stop calculating when the queens come off. Look one move further.
+success.fr: L'échange a amené la tour en d6, et le fou a pris un pion en attaquant les deux tours. N'arrêtez pas de calculer quand les dames disparaissent. Regardez un coup plus loin.
+success.ar: جلب التبادل الرخ إلى d6، ثم أخذ الفيل بيدقًا وهو يهاجم الرخين معًا. لا تتوقف عن الحساب حين يختفي الوزيران، بل انظر نقلة أبعد.
+
+[practice]
+themes: hangingPiece fork mateIn1 pin
+rating: 800
+count: 6
+en: Six mixed positions, and nobody tells you the theme. Checks, captures, threats, then the blunder check.
+fr: Six positions variées, et personne ne vous donne le thème. Échecs, prises, menaces, puis le contrôle anti-gaffe.
+ar: ست وضعيات متنوعة ولا أحد يخبرك بموضوعها. كشات ثم أخذات ثم تهديدات، وبعدها فحص الأخطاء.

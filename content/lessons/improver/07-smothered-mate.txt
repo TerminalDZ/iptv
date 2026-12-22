@@ -20,7 +20,7 @@ fen: r1bqkb1r/pp1pnppp/4p3/1N4B1/3nP3/5N2/PP3PPP/2KR1B1R w kq - 0 2
 solution: Nd6#
 en: It happens in the opening too. White mates in one.
 fr: Cela arrive aussi dans l'ouverture. Les Blancs font mat en un coup.
-ar: يحدث هذا في الافتتاح أيضًا. الأبيض يعطي مات في نقلة واحدة.
+ar: يحدث هذا في الافتتاح أيضًا. يعطي الأبيض ماتًا في نقلة واحدة.
 hint.en: The bishop on f8 would normally guard d6. What stands in its way?
 hint.fr: D'habitude, le fou en f8 garde la case d6. Qu'est-ce qui le gêne ?
 hint.ar: يحرس الفيل في f8 المربع d6 عادة. ما الذي يقف في طريقه؟
@@ -81,7 +81,7 @@ fen: 1r2k2r/4bppp/p2ppP2/q1p3B1/1nP3PP/2N2N2/1PPQ1P2/2KR3R b k - 0 1
 solution: Qa1+ Nb1 Na2#
 en: After castling queenside a king can be smothered as well. Black mates in two.
 fr: Après le grand roque, un roi peut aussi s'étouffer. Les Noirs font mat en deux coups.
-ar: بعد التبييت الطويل قد يُخنق الملك أيضًا. الأسود يعطي مات في نقلتين.
+ar: بعد التبييت الطويل قد يُخنق الملك أيضًا. يعطي الأسود ماتًا في نقلتين.
 hint.en: The a-file is open and the knight on b4 is ready.
 hint.fr: La colonne a est ouverte et le cavalier en b4 est prêt.
 hint.ar: العمود a مفتوح والحصان في b4 جاهز.

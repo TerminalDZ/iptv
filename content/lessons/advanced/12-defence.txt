@@ -1,0 +1,120 @@
+title.en: Defending difficult positions
+title.fr: Défendre une position difficile
+title.ar: الدفاع في الوضعيات الصعبة
+goal.en: Hold worse positions with active pieces, the right exchanges, counterplay and only moves.
+goal.fr: Tenir une position inférieure par l'activité, les bons échanges, le contre-jeu et les coups uniques.
+goal.ar: أن تصمد في وضعية أسوأ بالقطع النشطة والتبادلات الصحيحة واللعب المضاد والنقلات الوحيدة.
+skill: strategy
+minutes: 15
+
+[text]
+fen: 8/3r1p2/p3k1pp/1p1p4/1P1R1P1P/P3P1P1/4K3/8 b - - 0 1
+arrows: r:d7c7 r:c7c2
+squares: d5
+en: A worse position is not a lost one. Black's pawn on **d5** is weak, but the rook must not stand behind it for ever: it goes to the open file. Four tools help every defender: **activity**, the **right exchanges**, **counterplay**, and patience to look for the **only move**.
+fr: Une position inférieure n'est pas perdue. Le pion **d5** des Noirs est faible, mais la tour ne doit pas rester éternellement derrière lui : elle va sur la colonne ouverte. Quatre outils aident tout défenseur : l'**activité**, les **bons échanges**, le **contre-jeu** et la patience de chercher le **coup unique**.
+ar: الوضعية الأسوأ ليست خاسرة. بيدق **d5** الأسود ضعيف، لكن الرخ يجب ألا يقف خلفه إلى الأبد بل يذهب إلى العمود المفتوح. أربع أدوات تساعد كل مدافع: **النشاط** و**التبادلات الصحيحة** و**اللعب المضاد** والصبر في البحث عن **النقلة الوحيدة**.
+
+[quiz]
+en: You are a pawn down in an endgame. As a rule, what should you exchange?
+fr: Vous avez un pion de moins en finale. En règle générale, que devez-vous échanger ?
+ar: لديك بيدق أقل في النهاية. كقاعدة عامة، ماذا يجب أن تبادل؟
+- Pieces, to get closer to the end | Les pièces, pour se rapprocher de la fin | القطع، لتقترب من النهاية
+? This helps the stronger side. Most pawn endgames with an extra pawn are won. | Cela aide le camp le plus fort. La plupart des finales de pions avec un pion de plus sont gagnées. | هذا يساعد الطرف الأقوى. معظم نهايات البيادق ببيدق زائد رابحة.
++ Pawns, to leave little material to win with | Les pions, pour laisser peu de matériel gagnant | البيادق، لتبقي مادة قليلة للفوز
+? Yes. Every exchanged pawn brings you closer to a draw. With few pawns left you can even give a piece for the last one. | Oui. Chaque pion échangé vous rapproche de la nulle. Avec peu de pions, vous pouvez même donner une pièce contre le dernier. | نعم. كل بيدق مبادَل يقربك من التعادل. وحين تقل البيادق يمكنك حتى أن تعطي قطعة مقابل الأخير.
+- Nothing, wait for a mistake | Rien, attendre une faute | لا شيء، انتظر خطأ
+? Waiting is right only in a real fortress. Otherwise the opponent improves the position without hurry. | Attendre n'est juste que dans une vraie forteresse. Sinon l'adversaire améliore sa position tranquillement. | الانتظار صحيح في القلعة الحقيقية فقط. وإلا حسّن الخصم وضعيته على مهل.
+
+[move]
+fen: r5k1/Np3pbp/5np1/Q2np1N1/1q6/1P2BP2/P5PP/3R2K1 w - - 0 1
+solution: Qxb4
+en: White is under pressure: the knight on a7, the bishop on e3 and the queen are all attacked. Which exchange keeps the position together?
+fr: Les Blancs sont sous pression : le cavalier a7, le fou e3 et la dame sont tous attaqués. Quel échange fait tenir la position ?
+ar: الأبيض تحت الضغط: الحصان في a7 والفيل في e3 والوزير كلها مهاجَمة. أي تبادل يحفظ تماسك الوضعية؟
+hint.en: Draw the knight on d5 away from the attack on your bishop.
+hint.fr: Attirez le cavalier d5 loin de votre fou.
+hint.ar: أبعد الحصان في d5 عن مهاجمة فيلك.
+success.en: Without queens there is hardly an attack left, and the knight from d5 has to recapture. White remains a little worse, but the game goes on. Exchange the piece that causes most of the trouble.
+success.fr: Sans les dames, il ne reste presque plus d'attaque, et le cavalier d5 doit reprendre. Les Blancs restent un peu moins bien, mais la partie continue. Échangez la pièce qui cause le plus d'ennuis.
+success.ar: دون الوزيرين لا يكاد يبقى هجوم، ويضطر الحصان في d5 إلى الاسترداد. يبقى الأبيض أسوأ قليلًا لكن المباراة مستمرة. بادل القطعة التي تسبب أكبر المتاعب.
+
+[move]
+fen: r3r1k1/pp3p1p/3p1npB/8/3P1Qb1/1P3N2/P3q1PP/R4RK1 b - - 0 1
+solution: Bf5
+en: White attacks the knight on f6 and the bishop on g4 at the same time, and the king on g8 is short of dark squares. Only one move holds everything.
+fr: Les Blancs attaquent à la fois le cavalier f6 et le fou g4, et le roi g8 manque de cases noires. Un seul coup tient tout.
+ar: يهاجم الأبيض الحصان في f6 والفيل في g4 معًا، والملك في g8 تنقصه المربعات الداكنة. نقلة واحدة فقط تحفظ كل شيء.
+hint.en: Move the attacked bishop so that it closes the line of the white queen.
+hint.fr: Déplacez le fou attaqué de façon à fermer la ligne de la dame blanche.
+hint.ar: انقل الفيل المهاجَم بحيث يغلق خط الوزير الأبيض.
+success.en: The bishop saves itself and shields the knight on the f-file. One move against two threats: this is what an **only move** often looks like. Look for it before you give material.
+success.fr: Le fou se sauve et protège le cavalier en fermant la colonne f. Un coup contre deux menaces : un **coup unique** ressemble souvent à cela. Cherchez-le avant de rendre du matériel.
+success.ar: ينجو الفيل ويحجب الحصان على العمود f. نقلة واحدة ضد تهديدين: هكذا تبدو **النقلة الوحيدة** غالبًا. ابحث عنها قبل أن تعطي مادة.
+
+[move]
+fen: 7k/nq4p1/7p/pPp1Bp2/P4P2/N4Q1P/3r1nP1/4R2K w - - 0 1
+solution: Kg1
+en: Check from the knight, and your queen is attacked as well. Three legal answers, two of them lose. Which one saves the draw?
+fr: Échec du cavalier, et votre dame est attaquée aussi. Trois réponses légales, deux perdent. Laquelle sauve la nulle ?
+ar: كش من الحصان ووزيرك مهاجَم أيضًا. ثلاثة ردود قانونية، اثنان منها يخسران. أيها ينقذ التعادل؟
+hint.en: Taking the knight costs the queen. From which square does the king keep an eye on f2 and g2?
+hint.fr: Prendre le cavalier coûte la dame. De quelle case le roi garde-t-il f2 et g2 ?
+hint.ar: أخذ الحصان يكلف الوزير. من أي مربع يراقب الملك f2 وg2؟
+success.en: Black can exchange queens and then has nothing better than a perpetual check with the knight. A perpetual check is not luck. Good defenders steer towards it from far away.
+success.fr: Les Noirs peuvent échanger les dames, puis n'ont rien de mieux qu'un échec perpétuel avec le cavalier. L'échec perpétuel n'est pas de la chance : un bon défenseur le prépare de loin.
+success.ar: يستطيع الأسود مبادلة الوزيرين ثم لا يجد أفضل من كش دائم بالحصان. الكش الدائم ليس حظًا: المدافع الجيد يتجه إليه من بعيد.
+
+[move]
+fen: 3k4/5bR1/7r/7p/6PK/8/6P1/8 w - - 0 2
+solution: g5 Rd6 Rxf7
+en: Now a defence that wins. Your rook attacks the bishop, but the black rook looks at your king along the h-file. What comes first?
+fr: Voici une défense qui gagne. Votre tour attaque le fou, mais la tour noire vise votre roi sur la colonne h. Par quoi commencer ?
+ar: والآن دفاع يفوز. رخك يهاجم الفيل، لكن الرخ الأسود ينظر إلى ملكك على العمود h. بماذا تبدأ؟
+hint.en: If you take at once, Black answers with a pawn capture that gives check. Attack before you take.
+hint.fr: Si vous prenez tout de suite, les Noirs répondent par une prise de pion avec échec. Attaquez avant de prendre.
+hint.ar: إن أخذت فورًا رد الأسود بأخذ بيدق مع كش. هاجم قبل أن تأخذ.
+success.en: The pawn hits the rook and closes the danger on the h-file, and the bishop still falls. Taking at once would only have led to a draw. Defenders need intermediate moves as much as attackers do.
+success.fr: Le pion attaque la tour, le danger sur la colonne h disparaît et le fou tombe quand même. Prendre tout de suite n'aurait donné que la nulle. Le défenseur a autant besoin de coups intermédiaires que l'attaquant.
+success.ar: يهاجم البيدق الرخ ويزول الخطر على العمود h، ثم يسقط الفيل مع ذلك. الأخذ الفوري ما كان ليعطي إلا التعادل. يحتاج المدافع إلى النقلات البينية كما يحتاج إليها المهاجم.
+
+[move]
+fen: 5Q2/8/6pk/8/5P2/6PK/pq6/8 b - - 1 1
+solution: Qg7 Qd8 Kh7
+en: Your pawn is one step from promotion, but White gives check. One reply is mated at once, one allows a perpetual check, and one wins.
+fr: Votre pion est à un pas de la promotion, mais les Blancs donnent échec. Une réponse est matée aussitôt, une autre permet l'échec perpétuel, la troisième gagne.
+ar: بيدقك على بعد خطوة من الترقية لكن الأبيض يعطي كشًا. رد يُمات فورًا، وآخر يسمح بكش دائم، والثالث يفوز.
+hint.en: The king alone cannot escape the checks. The queen has to come back.
+hint.fr: Le roi seul n'échappe pas aux échecs. La dame doit revenir.
+hint.ar: لا ينجو الملك من الكشوش وحده. على الوزير أن يعود.
+success.en: The queen steps back as a shield, and the pawn on a2 is still there. Safety first, promotion second: the pawn will not run away.
+success.fr: La dame recule pour servir de bouclier, et le pion a2 est toujours là. D'abord la sécurité, ensuite la promotion : le pion ne s'enfuit pas.
+success.ar: يتراجع الوزير ليكون درعًا، وما زال بيدق a2 في مكانه. الأمان أولًا ثم الترقية: البيدق لن يهرب.
+
+[move]
+fen: rr6/1k3p2/b4n2/3pQ3/3P4/4P1P1/1q3PP1/R3K2R w KQ - 1 2
+solution: Qe7+ Kc6 Qxf6+ Kb5 O-O
+en: Counterattack in its purest form. Black threatens mate on e2 and attacks the rook on a1. White has only one way to win.
+fr: La contre-attaque à l'état pur. Les Noirs menacent mat en e2 et attaquent la tour a1. Les Blancs n'ont qu'une seule façon de gagner.
+ar: الهجوم المضاد في أنقى صوره. يهدد الأسود بالمات في e2 ويهاجم الرخ في a1. لدى الأبيض طريقة واحدة للفوز.
+hint.en: Use checks to lead the black king onto the diagonal of its own bishop.
+hint.fr: Servez-vous des échecs pour amener le roi noir sur la diagonale de son propre fou.
+hint.ar: استعمل الكشوش لتقود الملك الأسود إلى قطر فيله نفسه.
+success.en: On b5 the king blocks its own bishop. The mate on e2 is gone, castling has become legal, and the rook on a1 is protected. When you defend, always look at the **other** king too.
+success.fr: En b5, le roi bloque son propre fou. Le mat en e2 disparaît, le roque devient légal et la tour a1 est protégée. En défense, regardez toujours aussi **l'autre** roi.
+success.ar: في b5 يسد الملك طريق فيله. زال المات في e2 وأصبح التبييت قانونيًا وصار الرخ في a1 محميًا. حين تدافع انظر دائمًا إلى الملك **الآخر** أيضًا.
+
+[play]
+fen: 8/3r1p2/p3k1pp/1p1p4/1P1R1P1P/P3P1P1/4K3/8 b - - 0 1
+goal: draw
+en: The position from the beginning. Activate the rook on the c-file, attack the white pawns from behind, and keep the king near d5.
+fr: La position du début. Activez la tour sur la colonne c, attaquez les pions blancs par derrière et gardez le roi près de d5.
+ar: الوضعية التي بدأنا بها. فعّل الرخ على العمود c، وهاجم بيادق الأبيض من الخلف، وأبقِ الملك قرب d5.
+
+[practice]
+themes: defensiveMove
+rating: 1950
+count: 6
+en: Six positions with only one good defence. First find the threat, then the move.
+fr: Six positions où une seule défense est bonne. Trouvez d'abord la menace, ensuite le coup.
+ar: ست وضعيات لا يصلح فيها إلا دفاع واحد. اعثر على التهديد أولًا ثم على النقلة.

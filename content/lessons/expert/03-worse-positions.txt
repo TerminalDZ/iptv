@@ -1,0 +1,96 @@
+title.en: Defend worse positions
+title.fr: Défendre les positions inférieures
+title.ar: دافع في الوضعيات الأسوأ
+goal.en: Choose the lesser evil, look for activity and steer towards endings you can hold.
+goal.fr: Choisir le moindre mal, chercher l'activité et viser des finales que l'on peut tenir.
+goal.ar: أن تختار أهون الشرين، وتبحث عن النشاط، وتتجه إلى نهايات تستطيع الصمود فيها.
+skill: strategy
+minutes: 16
+
+[demo]
+fen: 3rq1k1/4rppp/2n3b1/pp2P3/2pP1QB1/P1P1R3/1B4PP/4R1K1 b - - 3 25
+en: Reshevsky against Petrosian, Zurich 1953. White's centre pawns are about to roll over Black. Every normal move loses slowly. Petrosian looks for the lesser evil.
+fr: Reshevsky contre Petrossian, Zurich 1953. Les pions centraux blancs vont tout écraser. Les coups normaux perdent lentement. Petrossian cherche le moindre mal.
+ar: ريشيفسكي ضد بيتروسيان، زيورخ 1953. بيادق الأبيض في الوسط على وشك أن تجتاح كل شيء. النقلات العادية تخسر ببطء. يبحث بيتروسيان عن أهون الشرين.
+> Re6! {g:e7e6 r:c6e7} | The rook sacrifices itself for the bishop. It blocks the pawns and frees e7 for the knight. | La tour s'offre contre le fou. Elle bloque les pions et libère e7 pour le cavalier. | يضحي الرخ بنفسه مقابل الفيل. إنه يوقف البيادق ويخلي e7 للحصان.
+> a4 Ne7 Bxe6 fxe6 {g:e7d5} | Black has lost the exchange, but the danger is gone: the pawns stand still. | Les Noirs ont perdu la qualité, mais le danger a disparu : les pions sont arrêtés. | خسر الأسود الجودة، لكن الخطر زال: توقفت البيادق.
+> Qf1 Nd5! | No white pawn can ever chase this knight. The game was drawn. A small, clear loss is often better than a slow collapse. | Aucun pion blanc ne pourra chasser ce cavalier. La partie fut nulle. Une petite perte claire vaut souvent mieux qu'un lent effondrement. | لا يستطيع أي بيدق أبيض أن يطرد هذا الحصان. انتهت المباراة بالتعادل. الخسارة الصغيرة الواضحة أفضل غالبًا من الانهيار البطيء.
+
+[move]
+fen: 8/5pk1/R7/8/8/3K4/PPr3PP/8 b - - 1 32
+solution: Rxb2
+en: Black is three pawns down but has the move. You can take on b2 or on g2. Which pawn must go first?
+fr: Les Noirs ont trois pions de moins, mais ils ont le trait. Vous pouvez prendre en b2 ou en g2. Quel pion doit disparaître en premier ?
+ar: للأسود ثلاثة بيادق ناقصة لكن الدور له. تستطيع الأخذ في b2 أو في g2. أي بيدق يجب أن يختفي أولًا؟
+hint.en: Which white pawns are the most dangerous when they walk together?
+hint.fr: Quels pions blancs sont les plus dangereux quand ils avancent ensemble ?
+hint.ar: أي بيادق بيضاء هي الأخطر حين تتقدم معًا؟
+success.en: Two connected passed pawns far from your king would decide the game. Alone, the a-pawn can be held. In defence, count dangers, not pawns.
+success.fr: Deux pions passés liés, loin de votre roi, décideraient la partie. Seul, le pion a peut être contenu. En défense, comptez les dangers, pas les pions.
+success.ar: بيدقان حران متصلان بعيدان عن ملكك كانا سيحسمان المباراة. أما بيدق a وحده فيمكن إيقافه. في الدفاع عُدّ الأخطار لا البيادق.
+
+[move]
+fen: 8/p7/8/1p1pNk2/3P4/8/b2K4/8 w - - 2 54
+solution: Nc6
+en: Two pawns down, knight attacked, d4 weak. Passive moves lose. Where does the knight make trouble?
+fr: Deux pions de moins, cavalier attaqué, d4 faible. Les coups passifs perdent. Où le cavalier peut-il déranger ?
+ar: بيدقان ناقصان، والحصان مهاجَم، وd4 ضعيف. النقلات السلبية تخسر. أين يسبب الحصان المتاعب؟
+hint.en: Give up the d-pawn and eat something in return.
+hint.fr: Abandonnez le pion d et mangez autre chose en échange.
+hint.ar: تخلَّ عن بيدق d وكُل شيئًا في المقابل.
+success.en: After [[Ke4]] the knight takes on a7 and then on b5 with check, and only one black pawn is left. White did not try to hold everything. Activity is the best defender.
+success.fr: Après [[Ke4]], le cavalier prend en a7, puis en b5 avec échec, et il ne reste qu'un pion noir. Les Blancs n'ont pas essayé de tout tenir. L'activité est le meilleur défenseur.
+success.ar: بعد [[Ke4]] يأخذ الحصان في a7 ثم في b5 مع كش، ولا يبقى إلا بيدق أسود واحد. لم يحاول الأبيض أن يحافظ على كل شيء. النشاط أفضل مدافع.
+
+[quiz]
+fen: 6k1/1R3p2/6p1/7p/4P2P/r4PP1/6K1/8 b - - 0 1
+en: Black is a pawn down in this rook ending. What should the defender want to exchange?
+fr: Les Noirs ont un pion de moins dans cette finale de tours. Que doit vouloir échanger le défenseur ?
+ar: للأسود بيدق ناقص في نهاية الرخين هذه. ماذا ينبغي أن يرغب المدافع في تبادله؟
++ Pawns, and never the rooks | Des pions, mais jamais les tours | البيادق، لا الرخين أبدًا
+? Every pawn that disappears brings the draw closer. Without rooks, the extra pawn wins here. | Chaque pion qui disparaît rapproche la nulle. Sans les tours, le pion de plus gagne ici. | كل بيدق يختفي يقرّب التعادل. أما بلا رخين فالبيدق الزائد يفوز هنا.
+- The rooks, to reach a simple pawn ending | Les tours, pour une finale de pions simple | الرخان، للوصول إلى نهاية بيادق بسيطة
+? Simple for White. The pawn ending with four against three is lost. | Simple pour les Blancs. La finale de pions à quatre contre trois est perdue. | بسيطة للأبيض. نهاية أربعة بيادق ضد ثلاثة خاسرة.
+- Nothing: every exchange helps White | Rien : tout échange aide les Blancs | لا شيء: كل تبادل يساعد الأبيض
+? Pawn exchanges help the defender. With few pawns, even an extra one may not be enough. | Les échanges de pions aident le défenseur. Avec peu de pions, même un de plus peut ne pas suffire. | تبادل البيادق يساعد المدافع. حين تقل البيادق قد لا يكفي حتى البيدق الزائد.
+
+[move]
+fen: 8/8/8/1R1p4/3kp3/2r5/3K4/8 w - - 26 65
+solution: Rxd5+ Kxd5 Kxc3 Ke5 Kd2 Kd4 Ke2
+en: Two connected pawns and an active black king: with rooks on, White is lost. Is there a drawn ending within reach?
+fr: Deux pions liés et un roi noir actif : avec les tours, les Blancs sont perdus. Y a-t-il une finale nulle à portée de main ?
+ar: بيدقان متصلان وملك أسود نشيط: مع بقاء الرخين يخسر الأبيض. هل هناك نهاية تعادل في المتناول؟
+hint.en: What is the only pawn ending with one pawn less that your king can always hold?
+hint.fr: Quelle finale de pions, avec un pion de moins, votre roi sait-il tenir ?
+hint.ar: أي نهاية بيادق ينقصك فيها بيدق يستطيع ملكك الصمود فيها؟
+success.en: Rook and pawn went off, and the king stands in front of the last pawn with the opposition within reach. Know your drawn endings: they are the harbour you steer for.
+success.fr: Tours et pion ont disparu, et le roi est devant le dernier pion, l'opposition à portée. Connaissez vos finales nulles : c'est le port vers lequel vous naviguez.
+success.ar: اختفى الرخان وبيدق، والملك يقف أمام البيدق الأخير والتقابل في متناوله. اعرف نهايات التعادل جيدًا: إنها الميناء الذي تبحر نحوه.
+
+[move]
+fen: 5rk1/3R3R/8/6rp/P7/7P/5PPK/8 b - - 0 40
+solution: Rxf2
+en: White is three pawns up and both white rooks stand on the seventh rank. Passive defence is hopeless. What is the active answer?
+fr: Les Blancs ont trois pions de plus et leurs deux tours occupent la septième rangée. La défense passive est sans espoir. Quelle est la réponse active ?
+ar: للأبيض ثلاثة بيادق زيادة ورخاه كلاهما على الصف السابع. الدفاع السلبي بلا أمل. ما الرد النشيط؟
+hint.en: Your rooks can reach the same rank on the other side.
+hint.fr: Vos tours peuvent atteindre la même rangée de l'autre côté.
+hint.ar: يستطيع رخاك أن يبلغا الصف نفسه من الجهة الأخرى.
+success.en: After [[Kg1]] Black takes on g2 with check, and the two rooks keep checking along the second rank for ever. Before you defend passively, ask whether your own pieces can attack.
+success.fr: Après [[Kg1]], les Noirs prennent en g2 avec échec, et les deux tours donnent échec sans fin sur la deuxième rangée. Avant de défendre passivement, demandez-vous si vos pièces peuvent attaquer.
+success.ar: بعد [[Kg1]] يأخذ الأسود في g2 مع كش، ويواصل الرخان الكش على الصف الثاني بلا نهاية. قبل أن تدافع بسلبية اسأل نفسك هل تستطيع قطعك أن تهاجم.
+
+[play]
+fen: 8/1R3pk1/6p1/7p/4P2P/r4PP1/6K1/8 b - - 0 1
+goal: draw
+en: Hold the ending from the quiz, with the king already on g7. Keep the rook active behind the pawns, give checks when the king comes out, and exchange pawns, not rooks.
+fr: Tenez la finale du quiz, le roi étant déjà en g7. Gardez la tour active derrière les pions, donnez des échecs quand le roi sort, échangez des pions, pas les tours.
+ar: اصمد في النهاية التي رأيتها في السؤال والملك هنا في g7. أبقِ الرخ نشيطًا خلف البيادق، وأعطِ كشات حين يخرج الملك، وبادل البيادق لا الرخين.
+
+[practice]
+themes: defensiveMove
+rating: 2200
+count: 4
+en: Four positions where only an exact defensive move holds the balance or keeps the advantage. First name the threat.
+fr: Quatre positions où seul un coup défensif précis tient l'équilibre ou garde l'avantage. Nommez d'abord la menace.
+ar: أربع وضعيات لا تنفع فيها إلا نقلة دفاعية دقيقة لحفظ التوازن أو الميزة. سمِّ التهديد أولًا.

@@ -13,7 +13,7 @@ en: The pawn on e4 has no protection. Black takes it without a look at the last 
 fr: Le pion e4 n'est pas protégé. Les Noirs le prennent sans un regard pour la dernière rangée.
 ar: البيدق في e4 بلا حماية. يأخذه الأسود دون أن ينظر إلى الصف الأخير.
 > Rxe4?? Rd8+ {r:d8g8} | The king has nowhere to go: his own pawns on f7, g7 and h7 stand in the way. | Le roi n'a aucune issue : ses propres pions en f7, g7 et h7 lui barrent la route. | لا مهرب للملك: بيادقه في f7 وg7 وh7 تسد عليه الطريق.
-> Re8 Rxe8# | The rook could only throw itself in between. This is the **back-rank mate**. No finish is more common in beginners' games. | La tour ne pouvait que s'interposer. C'est le **mat du couloir**, la fin la plus fréquente dans les parties de débutants. | لم يستطع الرخ إلا أن يعترض الطريق. هذا هو **كش الملك على الصف الأخير**، وهو من أكثر النهايات شيوعًا في مباريات المبتدئين.
+> Re8 Rxe8# | The rook could only throw itself in between. This is the **back-rank mate**. It is one of the most common finishes in beginners' games. | La tour ne pouvait que s'interposer. C'est le **mat du couloir**, l'une des fins les plus fréquentes dans les parties de débutants. | لم يستطع الرخ إلا أن يعترض الطريق. هذا هو **كش الملك على الصف الأخير**، وهو من أكثر النهايات شيوعًا في مباريات المبتدئين.
 
 [squares]
 fen: 3R2k1/5pp1/7p/8/1r6/8/5PPP/6K1 b - - 0 1
@@ -22,7 +22,7 @@ en: The same check, but this time Black's h-pawn has already moved to h6. Tap th
 fr: Le même échec, mais cette fois le pion h des Noirs a déjà avancé en h6. Touchez la case où le roi peut se réfugier.
 ar: الكش نفسه، لكن بيدق الأسود على العمود h تقدم هذه المرة إلى h6. المس المربع الذي يلجأ إليه الملك.
 why.en: The step of the h-pawn opened a window on h7. Players call it **luft**, the German word for air. Give your king some air as soon as you have a quiet moment.
-why.fr: Le petit pas du pion h a ouvert une fenêtre en h7. On dit que le roi a **de l'air**. Donnez-lui en dès que vous avez un moment de calme.
+why.fr: Le petit pas du pion h a ouvert une fenêtre en h7. On dit que le roi a **de l'air**. Donnez-lui-en dès que vous avez un moment de calme.
 why.ar: خطوة البيدق h فتحت نافذة في h7. نقول إن للملك **متنفسًا**. امنح ملكك متنفسًا كلما وجدت لحظة هادئة.
 
 [move]
@@ -76,9 +76,9 @@ solution: Qe8+ Rxe8 Rxe8#
 en: Black attacks your rook and your knight. You have something better than defending. Mate in two.
 fr: Les Noirs attaquent votre tour et votre cavalier. Vous avez mieux que la défense. Mat en deux coups.
 ar: الأسود يهاجم رخك وحصانك. لديك ما هو أفضل من الدفاع. كش ملك في نقلتين.
-success.en: The black bishop had left f8, so nothing could step in between. Material does not count when the king has no air.
-success.fr: Le fou noir avait quitté f8 : plus rien ne pouvait s'interposer. Le matériel ne compte plus quand le roi manque d'air.
-success.ar: كان الفيل الأسود قد ترك f8 فلم يبقَ ما يعترض الطريق. لا قيمة للقطع حين لا يجد الملك متنفسًا.
+success.en: The pawn on g7 shut out the bishop on h6, so nothing could step in between. Material does not count when the king has no air.
+success.fr: Le pion g7 bouchait la vue du fou en h6 : rien ne pouvait s'interposer. Le matériel ne compte plus quand le roi manque d'air.
+success.ar: البيدق في g7 حجب الفيل في h6 فلم يبقَ ما يعترض الطريق. لا قيمة للقطع حين لا يجد الملك متنفسًا.
 
 [move]
 fen: 3r2k1/5ppp/p7/1p1P4/8/4nQPP/PPq5/5RK1 w - - 1 2

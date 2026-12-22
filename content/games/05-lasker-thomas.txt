@@ -1,0 +1,27 @@
+side: white
+white: Edward Lasker | Edward Lasker | إدوارد لاسكر
+black: George Alan Thomas | George Alan Thomas | جورج آلان توماس
+place: London | Londres | لندن
+year: 1912
+result: 1-0
+rating: 1150
+title.en: The king who walked across the board
+title.fr: Le roi qui traversa l'échiquier
+title.ar: الملك الذي عبر الرقعة
+goal.en: Hunt a king with check after check: every move must take away squares, not just say hello.
+goal.fr: Chasser un roi d'échec en échec : chaque coup doit lui enlever des cases, pas seulement le saluer.
+goal.ar: أن تطارد ملكًا بكش بعد كش: يجب أن تسلبه كل نقلة مربعات، لا أن تكتفي بالكش.
+
+[moves]
+> d4 e6 Nf3 f5 Nc3 Nf6 Bg5 Be7 | The Dutch Defence. Black controls e4, but the move f5 also loosens the shelter of the king a little. | La défense hollandaise. Les Noirs contrôlent e4, mais le coup f5 affaiblit aussi un peu l'abri du roi. | الدفاع الهولندي. يسيطر الأسود على e4، لكن دفع بيدق f إلى f5 يُضعف قليلًا مأوى الملك.
+> Bxf6 Bxf6 e4 | White gave a bishop for the knight that guarded e4. Now the centre opens for the better developed side. | Les Blancs ont donné un fou pour le cavalier qui gardait e4. Le centre s'ouvre maintenant pour le camp le mieux développé. | بدّل الأبيض فيلًا بالحصان الذي كان يحرس e4. الآن ينفتح المركز للطرف الأكثر تقدمًا في إخراج القطع.
+> fxe4 Nxe4 b6 Ne5 {g:d3h7} | Two knights in the centre. The pawn on f5 that blocked the diagonal from d3 to h7 has gone: that is where the attack will come from. | Deux cavaliers au centre. Le pion f5 qui fermait la diagonale d3-h7 a disparu : c'est par là que passera l'attaque. | حصانان في المركز. اختفى البيدق f5 الذي كان يسد القطر من d3 إلى h7: من هناك سيأتي الهجوم.
+> O-O Bd3 Bb7?! | Natural, but [[Bxe5]] was the moment: it removes a strong knight before the attack begins. | Naturel, mais c'était le moment de jouer [[Bxe5]] : on élimine un cavalier fort avant que l'attaque commence. | نقلة طبيعية، لكن اللحظة كانت لحظة [[Bxe5]]: يزيل حصانًا قويًا قبل أن يبدأ الهجوم.
+> Qh5 | Queen and bishop meet on h7. The knight on e4 stands in between and is ready to jump away with check. | La dame et le fou se donnent rendez-vous en h7. Le cavalier e4 est entre les deux, prêt à sauter avec échec. | يلتقي الوزير والفيل على h7. والحصان في e4 يقف بينهما مستعدًا للقفز مع كش.
+> Qe7?? | Black protects h7 along the rank, or so it seems, but the pawn on g7 is in the way. Only [[g6]] or [[Bxe5]] kept the game going. | Les Noirs croient protéger h7 par la rangée, mais le pion g7 barre la route. Seuls [[g6]] ou [[Bxe5]] tenaient la partie. | يظن الأسود أنه حمى h7 على طول الصف، لكن البيدق في g7 يسد الطريق. وحدهما [[g6]] و[[Bxe5]] كانتا تُبقيان المباراة قائمة.
+> Qxh7+!! | The queen drags the king into the diagonal of the bishop. | La dame attire le roi sur la diagonale du fou. | يستدرج الوزير الملك إلى قطر الفيل.
+> Kxh7 Nxf6+ {g:d3h7 g:f6h7} | Double check. On [[Kh8]] the other knight mates at once with [[Ng6#]]. | Échec double. Sur [[Kh8]], l'autre cavalier mate tout de suite par [[Ng6#]]. | كش مزدوج. وبعد [[Kh8]] يعطي الحصان الآخر المات فورًا بـ[[Ng6#]].
+> Kh6 Neg4+ | The two knights protect each other and cover h5 and h7, the bishop covers g6. The king has a single square, and it leads forward. | Les deux cavaliers se protègent l'un l'autre et contrôlent h5 et h7, le fou contrôle g6. Le roi n'a qu'une case, et elle mène vers l'avant. | الحصانان يحمي أحدهما الآخر ويغطيان h5 وh7، والفيل يغطي g6. ليس للملك إلا مربع واحد، وهو إلى الأمام.
+> Kg5 h4+ Kf4 g3+ | Pawns can hunt a king too. They cost nothing and take away the squares behind him. | Les pions aussi savent chasser un roi. Ils ne coûtent rien et lui coupent la retraite. | البيادق أيضًا تطارد الملك. لا تكلف شيئًا وتقطع عليه طريق العودة.
+> Kf3 Be2+ | A quiet looking check with the bishop: it drives the king on towards the white rooks. | Un échec de fou presque discret : il pousse le roi vers les tours blanches. | كش هادئ المظهر بالفيل: يسوق الملك نحو رخي الأبيض.
+> Kg2 Rh2+ Kg1 Kd2# {g:a1g1} | The king moves and the rook on a1 gives mate. Castling queenside would have been mate as well. Lesson: in a king hunt, prefer the check that leaves the fewest squares, and count which pieces are not yet helping. | Le roi s'écarte et la tour a1 donne le mat. Le grand roque matait aussi. La leçon : dans une chasse au roi, choisissez l'échec qui laisse le moins de cases et cherchez quelles pièces n'aident pas encore. | يتحرك الملك فيعطي الرخ في a1 المات. التبييت في جناح الوزير كان ماتًا أيضًا. الدرس: في مطاردة الملك اختر الكش الذي يترك أقل عدد من المربعات، وابحث عن القطع التي لا تشارك بعد.

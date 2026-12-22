@@ -1,0 +1,27 @@
+side: black
+white: Samuel Reshevsky | Samuel Reshevsky | صامويل ريشيفسكي
+black: Tigran Petrosian | Tigran Petrossian | تيغران بتروسيان
+place: Zurich, Candidates Tournament | Zurich, tournoi des candidats | زيورخ، بطولة المرشحين
+year: 1953
+result: 1/2-1/2
+rating: 2300
+title.en: A rook for a blockade
+title.fr: Une tour pour un blocage
+title.ar: رخ مقابل حصار
+goal.en: Defend a cramped position with a positional exchange sacrifice: a well placed knight can be worth a rook.
+goal.fr: Défendre une position étroite par un sacrifice positionnel de qualité : un cavalier bien placé peut valoir une tour.
+goal.ar: أن تدافع عن وضعية ضيقة بتضحية موقعية بالجودة: قد يساوي حصان في مكان ممتاز رخًا.
+
+[moves]
+> d4 Nf6 c4 e6 Nc3 Bb4 e3 O-O Bd3 d5 Nf3 c5 O-O Nc6 a3 Bxc3 bxc3 | The main line of the Nimzo-Indian. White has the bishop pair and a broad centre, Black has a healthy pawn structure. | La variante principale de la nimzo-indienne. Les Blancs ont la paire de fous et un large centre, les Noirs une structure de pions saine. | الخط الرئيسي في دفاع نيمزو الهندي. للأبيض زوج الفيلين ومركز عريض، وللأسود بنية بيادق سليمة.
+> b6 cxd5 exd5 Bb2 c4 Bc2 Bg4 | Black gains space on the queenside. The price: White is free to prepare e4, the natural plan in this structure. | Les Noirs gagnent de l'espace à l'aile dame. Le prix : les Blancs peuvent préparer e4, le plan naturel de cette structure. | يكسب الأسود مساحة في جناح الوزير. والثمن: يستطيع الأبيض التحضير لدفع e4، وهي الخطة الطبيعية في هذه البنية.
+> Qe1 Ne4 Nd2 Nxd2 Qxd2 Bh5 f3 Bg6 e4 | White has carried out his plan. The two pawns in the centre want to roll forward. | Les Blancs ont réalisé leur plan. Les deux pions du centre veulent rouler vers l'avant. | نفّذ الأبيض خطته. يريد بيدقا المركز أن يتدحرجا إلى الأمام.
+> Qd7 Rae1 dxe4 fxe4 Rfe8 Qf4 b5 | Black has one trump of his own, the pawn majority on the queenside. But White's play in the centre is faster. | Les Noirs ont un seul atout, leur majorité de pions à l'aile dame. Mais le jeu blanc au centre est plus rapide. | لدى الأسود ورقة رابحة واحدة هي أكثرية البيادق في جناح الوزير. لكن لعب الأبيض في المركز أسرع.
+> Bd1 Re7 Bg4 Qe8 e5 | This is the critical moment. The pawn wants to go on to e6, and d5 will follow. How do you stop two connected pawns? | C'est le moment critique. Le pion veut continuer en e6, puis d5 suivra. Comment arrêter deux pions liés ? | هذه هي اللحظة الحاسمة. يريد البيدق التقدم إلى e6 ثم يتبعه d5. كيف توقف بيدقين متصلين؟
+> a5 Re3 Rd8 Rfe1 Re6! {g:c6e7 g:e7d5} | One of the most famous quiet moves in chess. The rook blocks e6 and clears e7 for the knight, which will go to d5. If White takes the rook, his best bishop disappears. | L'un des coups tranquilles les plus célèbres des échecs. La tour bloque e6 et libère e7 pour le cavalier, qui ira en d5. Si les Blancs prennent la tour, leur meilleur fou disparaît. | من أشهر النقلات الهادئة في الشطرنج. يسدّ الرخ e6 ويُخلي e7 للحصان الذي سيذهب إلى d5. وإذا أخذ الأبيض الرخ اختفى أفضل فيل لديه.
+> a4 Ne7! | No hurry and no regret: the knight on d5 is more important than the exchange. | Ni hâte ni regret : le cavalier en d5 compte plus que la qualité. | لا استعجال ولا ندم: الحصان في d5 أهم من الجودة.
+> Bxe6 fxe6 Qf1 Nd5 {g:g6b1 r:b2c1} | Look at the light squares: they all belong to Black. White's rooks have no open file, his bishop on b2 is shut in by its own pawns. | Regardez les cases blanches : elles appartiennent toutes aux Noirs. Les tours blanches n'ont pas de colonne utile et le fou b2 est enfermé par ses propres pions. | انظر إلى المربعات الفاتحة: كلها للأسود. لا يجد رخا الأبيض عمودًا نافعًا، والفيل في b2 محبوس خلف بيادقه.
+> Rf3 Bd3! | Now the bishop also takes a dominating post. White sees no better way than to give the exchange back. | Le fou prend lui aussi un poste dominant. Les Blancs ne voient rien de mieux que de rendre la qualité. | يحتل الفيل أيضًا موقعًا مسيطرًا. ولا يرى الأبيض أفضل من إعادة الجودة.
+> Rxd3 cxd3 Qxd3 b4! | Material: White has an extra pawn. Black creates a passed pawn of his own before White can use it. | Le matériel : un pion de plus pour les Blancs. Les Noirs créent leur propre pion passé avant que ce pion ne serve. | من حيث المادة لدى الأبيض بيدق زائد. ويصنع الأسود بيدقه الحر قبل أن يستفيد الأبيض منه.
+> cxb4 axb4 a5 Ra8 Ra1 Qc6 Bc1 Qc7 a6 Qb6 | Queen and rook stop the passed a-pawn, and the queen supports her own b-pawn as well. Every passed pawn needs a guard in front of it. | La dame et la tour arrêtent le pion a passé, et la dame soutient aussi son propre pion b. Tout pion passé réclame un gardien devant lui. | يوقف الوزير والرخ البيدق a الحر، ويدعم الوزير أيضًا بيدقه b. لكل بيدق حر حارس يقف أمامه.
+> Bd2 b3 Qc4 h6 h3 b2 Rb1 Kh8 Be1 | Draw agreed. Black was close to being pushed off the board and found peace by giving a rook for a bishop. If your opponent's pawns threaten to roll, ask which square stops them and what you would pay for it. | Nulle par accord mutuel. Presque écrasés, les Noirs ont trouvé la paix en donnant une tour pour un fou. Si les pions adverses menacent de rouler, demandez-vous quelle case les arrête et ce que vous paieriez pour elle. | اتفق الطرفان على التعادل. كاد الأسود يُسحق ثم وجد السلام بإعطاء رخ مقابل فيل. إذا هددت بيادق خصمك بالزحف فاسأل: أي مربع يوقفها، وماذا أدفع ثمنًا له؟

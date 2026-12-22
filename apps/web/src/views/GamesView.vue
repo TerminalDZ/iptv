@@ -4,19 +4,13 @@ import { computed, onMounted, ref } from 'vue'
 import CoachSays from '@/components/CoachSays.vue'
 import ImportPanel from '@/components/ImportPanel.vue'
 import ModalBox from '@/components/ModalBox.vue'
-import { Aborted } from '@/core/engine'
 import { date, number, percent, t, tn } from '@/i18n'
 import { SOURCE_NAMES } from '@/lib/import'
-import { analyseGame } from '@/lib/review'
+import { useBatch } from '@/lib/diagnosis'
 import { openingName } from '@/lib/openings'
-import { toast } from '@/lib/toast'
 import { useGames, type SavedGame } from '@/stores/games'
-import { useProfile } from '@/stores/profile'
-import { useSettings } from '@/stores/settings'
 
 const games = useGames()
-const profile = useProfile()
-const settings = useSettings()
 const importing = ref(false)
 const ready = ref(false)
 const shown = ref(40)
@@ -38,32 +32,8 @@ const filtered = computed(() => {
   })
 })
 
-// Reviews several games in a row so that the diagnosis has something to read.
-const batch = ref<{ done: number; total: number; part: number } | null>(null)
-let job: AbortController | undefined
+const { batch, run, stop } = useBatch()
 const waiting = computed(() => games.mine.filter((g) => !g.reviewed).slice(0, 10))
-async function reviewAll() {
-  const list = [...waiting.value]
-  job = new AbortController()
-  batch.value = { done: 0, total: list.length, part: 0 }
-  try {
-    for (const game of list) {
-      const review = await analyseGame(game, {
-        depth: Math.min(settings.reviewDepth, 13),
-        signal: job.signal,
-        onProgress: (a, b) => batch.value && (batch.value.part = a / b),
-      })
-      await games.saveReview(game, Math.min(settings.reviewDepth, 13), review)
-      batch.value = { ...batch.value, done: batch.value.done + 1, part: 0 }
-    }
-    profile.record({ reviews: list.length }, 'review_game')
-    toast(tn('games.reviewed', list.length))
-  } catch (error) {
-    if (!(error instanceof Aborted)) toast(t('error', { detail: String(error) }), true)
-  } finally {
-    batch.value = null
-  }
-}
 async function remove() {
   await games.remove([removing.value!.id])
   removing.value = null
@@ -86,11 +56,11 @@ async function remove() {
       <div v-if="batch" class="card row wrap batch" role="status">
         <p class="grow">{{ t('games.batch', { n: Math.min(batch.done + 1, batch.total), total: batch.total }) }}</p>
         <div class="bar grow"><i :style="{ width: `${((batch.done + batch.part) / batch.total) * 100}%` }" /></div>
-        <button class="btn small" @click="job?.abort()">{{ t('cancel') }}</button>
+        <button class="btn small" @click="stop">{{ t('cancel') }}</button>
       </div>
       <div v-else-if="waiting.length" class="card row wrap batch">
         <p class="grow">{{ t('games.batchOffer') }}</p>
-        <button class="btn small glaze" @click="reviewAll">{{ tn('games.batchGo', waiting.length) }}</button>
+        <button class="btn small glaze" @click="run(waiting)">{{ tn('games.batchGo', waiting.length) }}</button>
       </div>
 
       <div class="row wrap filters">

@@ -69,7 +69,7 @@ fen: 5rk1/2pb2pp/p2p4/1p1N4/2PP4/1P5P/1P1q1RP1/6K1 w - - 0 2
 solution: Ne7+ Kh8 Rxf8#
 en: Kings defend too. The black king protects the rook on f8. White mates in two.
 fr: Un roi défend aussi. Le roi noir protège la tour en f8. Les Blancs font mat en deux coups.
-ar: الملك يدافع أيضًا. الملك الأسود يحمي الرخ في f8. الأبيض يعطي مات في نقلتين.
+ar: الملك يدافع أيضًا. الملك الأسود يحمي الرخ في f8. يعطي الأبيض ماتًا في نقلتين.
 success.en: The knight check sent the king to the corner and the rook on f8 lost its only defender. Never mind that your own rook was attacked: checks come first.
 success.fr: L'échec du cavalier a envoyé le roi dans le coin, et la tour en f8 a perdu son seul défenseur. Votre tour était attaquée ? Peu importe : les échecs d'abord.
 success.ar: أرسل كش الحصان الملك إلى الزاوية ففقد الرخ في f8 مدافعه الوحيد. لا يهم أن رخك كان مهاجَمًا: الكش أولًا.

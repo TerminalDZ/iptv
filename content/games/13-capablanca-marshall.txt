@@ -1,0 +1,29 @@
+side: white
+white: José Raúl Capablanca | José Raúl Capablanca | خوسيه راؤول كابابلانكا
+black: Frank Marshall | Frank Marshall | فرانك مارشال
+place: New York | New York | نيويورك
+year: 1918
+result: 1-0
+rating: 1750
+title.en: Defending against the Marshall Attack
+title.fr: Se défendre contre l'attaque Marshall
+title.ar: الدفاع ضد هجوم مارشال
+goal.en: Take a pawn, survive the storm with cool moves, then win when the attacker has run out of forces.
+goal.fr: Prendre un pion, survivre à la tempête par des coups lucides, puis gagner contre un attaquant à court de forces.
+goal.ar: أن تأخذ بيدقًا وتنجو من العاصفة بنقلات هادئة، ثم تفوز حين تنفد قوى المهاجم.
+
+[moves]
+> e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 O-O c3 d5 | The Marshall Attack: Black offers the pawn on e5 for quick development. This game made the opening famous. | L'attaque Marshall : les Noirs offrent le pion e5 pour un développement rapide. Cette partie a rendu l'ouverture célèbre. | هجوم مارشال: يعرض الأسود البيدق e5 مقابل إخراج سريع للقطع. هذه المباراة صنعت شهرة الافتتاح.
+> exd5 Nxd5 Nxe5 Nxe5 Rxe5 | Capablanca accepts. If you take a gambit pawn, you must be ready to defend for a while and to give it back at the right time. | Capablanca accepte. Si vous prenez un pion de gambit, soyez prêt à défendre quelque temps et à le rendre au bon moment. | يقبل كابابلانكا. إذا أخذت بيدق الغامبيت فكن مستعدًا للدفاع مدة وإعادته في الوقت المناسب.
+> Nf6 Re1 Bd6 h3 Ng4 {r:d6h2 r:g4h2} | White has no piece on the kingside. Black attacks h2 and f2 and invites White to take the knight. | Les Blancs n'ont aucune pièce à l'aile roi. Les Noirs visent h2 et f2 et invitent à prendre le cavalier. | ليس للأبيض قطعة في جناح الملك. يستهدف الأسود h2 وf2 ويدعو إلى أخذ الحصان.
+> Qf3! | The best defensive piece goes to the best square: the queen protects f2 and attacks a8 and f7. | La meilleure pièce défensive va sur la meilleure case : la dame protège f2 et attaque a8 et f7. | أفضل قطعة دفاعية تذهب إلى أفضل مربع: يحمي الوزير f2 ويهاجم a8 وf7.
+> Qh4 d4! | White does not grab the knight but develops. The pawn opens the way for the bishop on c1. | Les Blancs ne se jettent pas sur le cavalier, ils se développent. Le pion ouvre la voie au fou c1. | لا يندفع الأبيض إلى أخذ الحصان بل يُخرج قطعه. يفتح البيدق الطريق للفيل في c1.
+> Nxf2 Re2! {g:e2f2} | The most precise answer. Taking the knight at once would allow [[Bh2+]] and [[Bg3]] with a dangerous attack. | La réponse la plus précise. Prendre tout de suite le cavalier permettrait [[Bh2+]] puis [[Bg3]] avec une attaque dangereuse. | أدق رد. أخذ الحصان فورًا يسمح بـ[[Bh2+]] ثم [[Bg3]] مع هجوم خطير.
+> Bg4 hxg4 | This piece may be taken, because the rook protects the second rank. After [[Qxf2]] instead, [[Bg3]] would turn the game in Black's favour. | Cette pièce-là peut être prise, car la tour protège la deuxième rangée. En revanche, sur [[Qxf2]], [[Bg3]] donnerait l'avantage aux Noirs. | هذه القطعة يمكن أخذها لأن الرخ يحمي الصف الثاني. أما بعد [[Qxf2]] فإن [[Bg3]] تعطي الأفضلية للأسود.
+> Bh2+ Kf1 Bg3 Rxf2 Qh1+ Ke2 Bxf2 Bd2! | White gives the exchange and brings a piece out. The king is safer in the centre than it looks, because Black has few attackers left. | Les Blancs donnent la qualité et sortent une pièce. Le roi est plus en sécurité au centre qu'il n'y paraît : il reste peu d'attaquants aux Noirs. | يعطي الأبيض الجودة ويُخرج قطعة. الملك في المركز أكثر أمانًا مما يبدو، لأن المهاجمين الباقين للأسود قليلون.
+> Bh4 Qh3 Rae8+ Kd3! Qf1+ Kc2 | The king has reached safety on the queenside by himself. Do not fear a short walk when every step is calculated. | Le roi a gagné tout seul l'abri de l'aile dame. Ne craignez pas une petite marche si chaque pas est calculé. | وصل الملك بنفسه إلى الأمان في جناح الوزير. لا تخف من مشي قصير إذا كانت كل خطوة محسوبة.
+> Bf2 Qf3 Qg1 Bd5! | The bishop takes a dominating post in the centre and shields the king from the rooks. White has two pieces for a rook. | Le fou prend un poste dominant au centre et protège le roi des tours. Les Blancs ont deux pièces pour une tour. | يحتل الفيل موقعًا مسيطرًا في المركز ويحمي الملك من الرخين. لدى الأبيض قطعتان مقابل رخ.
+> c5 dxc5 Bxc5 b4 Bd6 a4! {g:a1a6} | Now White attacks. The sleeping rook on a1 wakes up without moving: the a-file opens. | Maintenant ce sont les Blancs qui attaquent. La tour endormie en a1 se réveille sans bouger : la colonne a s'ouvre. | الآن يهاجم الأبيض. يستيقظ الرخ النائم في a1 من دون أن يتحرك: ينفتح العمود a.
+> a5 axb5 axb4 Ra6 bxc3 Nxc3 | The last piece joins the game. White's b-pawn is passed and supported by everything. | La dernière pièce entre en jeu. Le pion b des Blancs est passé et soutenu par toute l'armée. | تنضم آخر قطعة إلى اللعب. بيدق الأبيض b صار حرًا وتدعمه كل القطع.
+> Bb4 b6! Bxc3 Bxc3 h6 b7 | The passed pawn runs. Black's queen is still on g1, far from the promotion square. | Le pion passé court. La dame noire est toujours en g1, loin de la case de promotion. | ينطلق البيدق الحر. والوزير الأسود ما زال في g1 بعيدًا عن مربع الترقية.
+> Re3 Bxf7+! | Black resigned: after [[Rxf7]] the pawn promotes with check and mate follows. Good defence is not passive. It develops, returns material when useful and counts the attackers. | Les Noirs abandonnent : après [[Rxf7]], le pion se transforme avec échec et le mat suit. Bien défendre n'est pas subir : on se développe, on rend du matériel quand c'est utile et on compte les attaquants. | استسلم الأسود: بعد [[Rxf7]] يترقى البيدق مع كش ثم يأتي المات. الدفاع الجيد ليس سلبيًا: أخرج قطعك، وأعد المادة حين يفيد ذلك، وعُدّ المهاجمين.

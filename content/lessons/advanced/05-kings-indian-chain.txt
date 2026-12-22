@@ -1,0 +1,93 @@
+title.en: The King's Indian pawn chain
+title.fr: La chaîne de la défense est-indienne
+title.ar: سلسلة بيادق الدفاع الهندي الملكي
+goal.en: Play the race on opposite wings: c5 for White, f5 and then g4 for Black.
+goal.fr: Jouer la course sur les ailes opposées : c5 pour les Blancs, f5 puis g4 pour les Noirs.
+goal.ar: أن تخوض السباق على الجناحين: c5 للأبيض وf5 ثم g4 للأسود.
+skill: strategy
+minutes: 14
+
+[text]
+fen: r1bq1rk1/ppp1npbp/3p1np1/3Pp3/2P1P3/2N5/PP2BPPP/R1BQNRK1 b - - 2 9
+arrows: g:c4c5 r:f7f5
+squares: d5 e4 d6 e5
+en: The centre is locked: white pawns on **d5** and **e4** against black pawns on **e5** and **d6**. Each chain points to the wing where its owner should play. White attacks the base of the black chain with a pawn on **c5**. Black attacks the white chain with a pawn on **f5**.
+fr: Le centre est verrouillé : pions blancs en **d5** et **e4** contre pions noirs en **e5** et **d6**. Chaque chaîne montre l'aile où son camp doit jouer. Les Blancs attaquent la base de la chaîne noire avec un pion en **c5**. Les Noirs attaquent la chaîne blanche avec un pion en **f5**.
+ar: المركز مغلق: بيدقا الأبيض في **d5** و**e4** ضد بيدقي الأسود في **e5** و**d6**. تشير كل سلسلة إلى الجناح الذي يجب أن يلعب فيه صاحبها. يهاجم الأبيض قاعدة السلسلة السوداء ببيدق في **c5**. ويهاجم الأسود السلسلة البيضاء ببيدق في **f5**.
+
+[squares]
+fen: r1bq1rk1/pppnn1bp/3p4/3Pp1p1/2P1Pp2/2N2P2/PP2BBPP/R2QNRK1 w - - 0 13
+en: Black's f-pawn has already gone on to f4, and White has supported e4. Tap the two squares where the next pawn strikes will land, one for White and one for Black.
+fr: Le pion f noir est déjà arrivé en f4 et les Blancs ont soutenu e4. Touchez les deux cases où tomberont les prochaines poussées de pion, une pour chaque camp.
+ar: وصل بيدق f الأسود إلى f4 وسند الأبيض e4. المس المربعين اللذين ستقع فيهما الضربتان التاليتان بالبيادق، واحدة لكل طرف.
+answer: c5 g4
+why.en: White opens the c-file with the pawn on c5, Black opens lines against the king with the pawn on g4. Nobody looks at the centre any more, because it cannot be opened.
+why.fr: Les Blancs ouvrent la colonne c avec le pion en c5, les Noirs ouvrent des lignes contre le roi avec le pion en g4. Personne ne regarde plus le centre, car il ne peut plus s'ouvrir.
+why.ar: يفتح الأبيض العمود c بالبيدق في c5، ويفتح الأسود خطوطًا نحو الملك بالبيدق في g4. لا أحد ينظر إلى المركز بعد الآن لأنه لا يمكن فتحه.
+
+[demo]
+fen: r1bq1rk1/ppp3bp/3p1nn1/2PPp1p1/4Pp2/2NN1P2/PP2BBPP/R2Q1RK1 w - - 1 15
+en: The race in full speed. Count who arrives first and notice that both sides find time for one defensive move.
+fr: La course à pleine vitesse. Comptez qui arrive le premier et remarquez que chaque camp prend le temps d'un coup défensif.
+ar: السباق بأقصى سرعة. احسب من يصل أولًا ولاحظ أن كل طرف يجد وقتًا لنقلة دفاعية واحدة.
+> Rc1 Rf7 {g:f7c7} | This rook move is typical. It guards **c7** along the rank, leaves f8 for the bishop and can later swing to the g-file. | Ce coup de tour est typique. Il garde **c7** le long de la rangée, libère f8 pour le fou et permet plus tard de passer sur la colonne g. | نقلة الرخ هذه نموذجية. تحمي **c7** على طول الصف، وتخلي f8 للفيل، وقد ينتقل الرخ لاحقًا إلى العمود g.
+> cxd6 cxd6 Nb5 {g:b5c7 g:b5a7} | The file is open. The knight looks at **c7**, at a7 and at the backward pawn on d6. | La colonne est ouverte. Le cavalier regarde **c7**, a7 et le pion arriéré d6. | العمود مفتوح. ينظر الحصان إلى **c7** وa7 وإلى البيدق المتخلف في d6.
+> g4 | Black does not wait either. The engine calls the position balanced, but for a human it is sharp: one wasted move decides. Before every move ask: **does this speed up my attack or slow down the other one?** If neither, look again. | Les Noirs n'attendent pas non plus. Pour l'ordinateur, c'est équilibré ; pour un humain, c'est très aigu : un seul coup perdu décide. Avant chaque coup, demandez-vous : **est-ce que j'accélère mon attaque ou freine l'autre ?** Sinon, cherchez encore. | الأسود لا ينتظر أيضًا. يرى المحرك الوضعية متوازنة، لكنها حادة للإنسان: نقلة ضائعة واحدة تحسم. قبل كل نقلة اسأل: **هل تسرّع هجومي أم تبطئ هجوم الخصم؟** إن لم تفعل هذا ولا ذاك فابحث من جديد.
+
+[quiz]
+en: In this structure Black wants to attack the king with pawns and pieces. Which minor piece should Black be most careful not to exchange?
+fr: Dans cette structure, les Noirs veulent attaquer le roi avec pions et pièces. Quelle pièce mineure doivent-ils surtout éviter d'échanger ?
+ar: في هذه البنية يريد الأسود مهاجمة الملك بالبيادق والقطع. أي قطعة خفيفة يجب أن يحرص أكثر على عدم مبادلتها؟
+- The bishop on g7 | Le fou g7 | الفيل في g7
+? It is shut in behind its own pawn on e5. It often steps back to f8 only to protect d6. | Il est enfermé derrière son propre pion e5. Souvent, il recule en f8 seulement pour protéger d6. | إنه محبوس خلف بيدقه في e5، وكثيرًا ما يعود إلى f8 ليحمي d6 فقط.
++ The bishop on c8 | Le fou c8 | الفيل في c8
+? Yes. It has not moved and yet it is the key attacker: it supports the pawn on g4 and can sacrifice itself on h3. | Oui. Il n'a pas bougé, et pourtant c'est l'attaquant clé : il soutient le pion g4 et peut se sacrifier en h3. | نعم. لم يتحرك بعد ومع ذلك هو المهاجم الرئيسي: يسند البيدق في g4 ويستطيع أن يضحي بنفسه في h3.
+- The knight on d7 | Le cavalier d7 | الحصان في d7
+? Useful, but replaceable. If it blocks the bishop on c8 for long, the attack even slows down. | Utile, mais remplaçable. S'il gêne longtemps le fou c8, l'attaque ralentit même. | مفيد لكنه قابل للتعويض. وإن سد طريق الفيل في c8 طويلًا فقد يبطئ الهجوم.
+
+[move]
+fen: 2br1bk1/1p6/1N1p2n1/Pp1Pp1qp/1P2Pp2/5Pp1/4Q1PP/2R1BR1K b - - 1 1
+solution: Qh4 h3 Bxh3 gxh3 Qxh3+ Kg1 Nh4
+en: White's knight attacks the bishop on c8 and the c-file is open. But it is your move, and the pawn stands on g3. Use the bishop before it is taken.
+fr: Le cavalier blanc attaque le fou c8 et la colonne c est ouverte. Mais c'est à vous de jouer, et le pion est en g3. Servez-vous du fou avant qu'il ne soit pris.
+ar: حصان الأبيض يهاجم الفيل في c8 والعمود c مفتوح. لكن الدور لك والبيدق في g3. استعمل الفيل قبل أن يؤخذ.
+hint.en: First the queen threatens mate on h2.
+hint.fr: D'abord, la dame menace mat en h2.
+hint.ar: أولًا يهدد الوزير بالمات في h2.
+success.en: The bishop on c8 gave itself for the pawns in front of the king, and the last knight joined with a mate threat on g2. Most King's Indian attacks end this way, so remember the cast: queen, light-squared bishop, pawn on g3, knight.
+success.fr: Le fou c8 s'est donné contre les pions du roi, et le dernier cavalier arrive avec une menace de mat en g2. Bien des attaques est-indiennes finissent ainsi : retenez les acteurs, dame, fou de cases blanches, pion g3 et cavalier.
+success.ar: ضحى الفيل بنفسه مقابل البيادق أمام الملك، ثم التحق الحصان الأخير بتهديد مات في g2. هكذا تنتهي كثير من هجمات الهندي الملكي، فتذكر الأبطال: الوزير وفيل المربعات الفاتحة والبيدق في g3 والحصان.
+
+[move]
+fen: r5k1/ppp3b1/3p2rp/2PPp2q/PP2Pp2/5npN/3BQ3/R1R1NB1K b - - 1 1
+solution: g2+ Bxg2 Qxh3+ Bxh3 Rg1#
+en: White was just too slow on the queenside. Black has a forced mate in three.
+fr: Les Blancs ont été un rien trop lents à l'aile dame. Les Noirs ont un mat forcé en trois coups.
+ar: تأخر الأبيض قليلًا في جناح الوزير. لدى الأسود مات إجباري في ثلاث نقلات.
+hint.en: The rook on g6 wants to see g1. What stands in its way?
+hint.fr: La tour g6 voudrait voir g1. Qu'est-ce qui la gêne ?
+hint.ar: يريد الرخ في g6 أن يرى g1. ما الذي يعترضه؟
+success.en: Pawn and queen both clear the way for the rook, and the knight on f3 covers g1. When all lines point at the king, look at the most forcing moves first, even the strangest ones.
+success.fr: Le pion et la dame ouvrent la voie à la tour, et le cavalier f3 contrôle g1. Quand toutes les lignes visent le roi, regardez d'abord les coups les plus forçants, même les plus étranges.
+success.ar: يفتح البيدق والوزير الطريق للرخ، والحصان في f3 يسيطر على g1. حين تشير كل الخطوط إلى الملك ابدأ بأكثر النقلات إجبارًا ولو بدت غريبة.
+
+[move]
+fen: r1bqnbk1/pp4r1/3p2n1/1N1Pp1pp/P3Pp2/5P1P/1PQBBNP1/2R2RK1 w - - 1 21
+solution: Nxa7 Rc7 Ba5 Rxc2 Bxd8
+en: Now White's side of the race, and the hardest one here. Black has sent almost every piece to the kingside. Take what is offered and find the point against the reply on c7.
+fr: Voici le côté blanc de la course, l'exercice le plus difficile. Les Noirs ont envoyé presque toutes leurs pièces à l'aile roi. Prenez ce qui s'offre et trouvez l'idée contre la réplique en c7.
+ar: الآن جانب الأبيض من السباق، وهو الأصعب هنا. أرسل الأسود معظم قطعه إلى جناح الملك. خذ المعروض واعثر على الفكرة ضد الرد في c7.
+hint.en: Once the rook comes to c7, your queen is attacked and your knight hangs. Which piece can hit that rook at once?
+hint.fr: Une fois la tour en c7, votre dame est attaquée et votre cavalier en prise. Quelle pièce peut attaquer aussitôt cette tour ?
+hint.ar: حين يصل الرخ إلى c7 يصبح وزيرك مهاجمًا وحصانك معلقًا. أي قطعة تستطيع مهاجمة هذا الرخ فورًا؟
+success.en: The bishop counterattacks the rook, and behind the rook stands the queen. White comes out of the exchanges a pawn ahead. On the queenside White wins by precision, not by noise.
+success.fr: Le fou contre-attaque tout simplement, et derrière la tour se trouve la dame. Les Blancs sortent des échanges avec un pion de plus. À l'aile dame, les Blancs gagnent par la précision, non par le bruit.
+success.ar: يهاجم الفيل الرخ هجومًا مضادًا، وخلف الرخ يقف الوزير. يخرج الأبيض من التبادلات ببيدق زائد. في جناح الوزير يكسب الأبيض بالدقة لا بالضجيج.
+
+[practice]
+themes: kingsideAttack
+rating: 1900
+count: 5
+en: Five attacks on a castled king. Look for the sacrifice that opens the last line.
+fr: Cinq attaques contre un roi roqué. Cherchez le sacrifice qui ouvre la dernière ligne.
+ar: خمس هجمات على ملك مُبيَّت. ابحث عن التضحية التي تفتح الخط الأخير.

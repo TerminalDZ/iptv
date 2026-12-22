@@ -42,7 +42,7 @@ fen: 6kr/pp3p2/5ppQ/8/2pP2R1/P5P1/1q4B1/7K w - - 0 2
 solution: Rxg6+ fxg6 Bd5#
 en: Three checks to examine. One of them mates in two.
 fr: Trois échecs à examiner. L'un d'eux fait mat en deux coups.
-ar: ثلاثة كشات للفحص. أحدها يعطي مات في نقلتين.
+ar: ثلاثة كشات للفحص. أحدها يعطي ماتًا في نقلتين.
 hint.en: Which check removes the pawn that blocks your bishop?
 hint.fr: Quel échec fait disparaître le pion qui gêne votre fou ?
 hint.ar: أي كش يزيح البيدق الذي يسد طريق فيلك؟

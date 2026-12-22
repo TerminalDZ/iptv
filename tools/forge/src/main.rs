@@ -4,6 +4,7 @@
 mod content;
 mod games;
 mod lc0;
+mod placement;
 mod puzzles;
 mod source;
 
@@ -55,6 +56,14 @@ fn main() {
                 12,
             ),
         ),
+        ["placement", games, sample, keep, output, nets @ ..] => {
+            let nets: Vec<_> = nets
+                .iter()
+                .map(|p| firzan_maia::format::decode(&read_bytes(p)).unwrap_or_else(|| fail(p)))
+                .collect();
+            let found = placement::candidates(&read(games), &nets, sample.parse().expect("sample"), keep.parse().expect("keep"));
+            write(output, serde_json::to_string(&found).expect("json").as_bytes());
+        }
         ["calibrate", games] => games::calibrate(&read(games)),
         ["puzzles", input, outdir] => {
             for (name, bytes) in puzzles::shards(&read(input)) {

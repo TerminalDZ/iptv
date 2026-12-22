@@ -1,0 +1,29 @@
+side: white
+white: Emanuel Lasker | Emanuel Lasker | إيمانويل لاسكر
+black: Johann Hermann Bauer | Johann Hermann Bauer | يوهان هيرمان باور
+place: Amsterdam | Amsterdam | أمستردام
+year: 1889
+result: 1-0
+rating: 1550
+title.en: The double bishop sacrifice
+title.fr: Le double sacrifice de fous
+title.ar: التضحية بالفيلين
+goal.en: Learn the pattern on h7 and g7, and see that a sacrifice may simply win material in the end.
+goal.fr: Apprendre le schéma en h7 et g7, et voir qu'un sacrifice peut simplement finir par gagner du matériel.
+goal.ar: أن تتعلم نمط التضحية في h7 وg7، وأن ترى أن التضحية قد تنتهي ببساطة إلى كسب المادة.
+
+[moves]
+> f4 d5 e3 Nf6 b3 e6 Bb2 Be7 Bd3 | Bird's Opening. Both white bishops look at the kingside where Black is going to castle: remember these two diagonals. | L'ouverture Bird. Les deux fous blancs regardent l'aile roi où les Noirs vont roquer : retenez ces deux diagonales. | افتتاح بيرد. ينظر الفيلان الأبيضان إلى جناح الملك حيث سيبيّت الأسود: تذكّر هذين القطرين.
+> b6 Nf3 Bb7 Nc3 Nbd7 O-O O-O Ne2 {g:e2g3 g:g3h5} | The knight has nothing to do on c3. It travels to the kingside, where the other pieces are already looking. | Le cavalier n'a rien à faire en c3. Il part vers l'aile roi, là où les autres pièces regardent déjà. | لا عمل للحصان في c3. يرحل إلى جناح الملك حيث تنظر القطع الأخرى منذ الآن.
+> c5 Ng3 Qc7 Ne5 Nxe5 Bxe5 Qc6 Qe2 | The queen keeps an eye on h5. Black should notice that almost every white piece is pointing at his king. | La dame garde un œil sur h5. Les Noirs devraient remarquer que presque toutes les pièces blanches visent leur roi. | يراقب الوزير h5. على الأسود أن يلاحظ أن معظم قطع الأبيض موجهة نحو ملكه.
+> a6? | A slow move on the wrong side. [[g6]] or [[Nd7]] was needed to calm things down near the king. | Un coup lent, du mauvais côté. Il fallait [[g6]] ou [[Nd7]] pour calmer le jeu près du roi. | نقلة بطيئة في الجهة الخطأ. كانت [[g6]] أو [[Nd7]] ضرورية لتهدئة الأمور قرب الملك.
+> Nh5! {g:h5f6} | Apart from the king, only the knight on f6 guards h7 and h5. White offers to exchange it. | À part le roi, seul le cavalier f6 garde h7 et h5. Les Blancs proposent de l'échanger. | ما عدا الملك، لا يحرس h7 وh5 إلا الحصان في f6. يعرض الأبيض تبديله.
+> Nxh5 Bxh7+! | White does not take back at once. After [[Qxh5]] Black would answer [[f5]] and hold. The check comes first. | Les Blancs ne reprennent pas tout de suite. Sur [[Qxh5]], les Noirs répondraient [[f5]] et tiendraient. L'échec d'abord. | لا يستعيد الأبيض القطعة فورًا. بعد [[Qxh5]] يرد الأسود بـ[[f5]] ويصمد. الكش أولًا.
+> Kxh7 Qxh5+ Kg8 Bxg7! | The second bishop follows. If the king could rest behind the g-pawn, one bishop would have been given for nothing. | Le deuxième fou suit. Si le roi pouvait se reposer derrière le pion g, le premier fou aurait été donné pour rien. | يتبعه الفيل الثاني. لو استطاع الملك أن يستريح خلف البيدق g لذهب الفيل الأول سدى.
+> Kxg7 Qg4+ | First take the escape route. The king must not reach f6 and e7, so he is sent to the h-file. | D'abord couper la fuite. Le roi ne doit pas atteindre f6 et e7 : on l'envoie sur la colonne h. | اقطع طريق الهرب أولًا. يجب ألا يصل الملك إلى f6 وe7، لذلك يُساق إلى العمود h.
+> Kh7 Rf3 {g:f3h3} | The rook lifts itself to the third rank and swings to h3. Queen and rook are enough against a bare king. | La tour monte sur la troisième rangée et passe en h3. Dame et tour suffisent contre un roi dénudé. | يصعد الرخ إلى الصف الثالث وينتقل إلى h3. الوزير والرخ يكفيان ضد ملك عارٍ.
+> e5 Rh3+ Qh6 Rxh6+ Kxh6 Qd7! {g:d7e7 g:d7b7} | The real point, which had to be seen before the first sacrifice: the queen forks the two bishops. | La vraie idée, qu'il fallait voir avant le premier sacrifice : la dame attaque les deux fous à la fois. | هذه هي الفكرة الحقيقية التي كان يجب رؤيتها قبل التضحية الأولى: الوزير يهاجم الفيلين معًا.
+> Bf6 Qxb7 Kg7 Rf1 | White has a queen and extra pawns for rook and bishop. The attack goes on, because the last rook comes too. | Les Blancs ont une dame et des pions de plus contre tour et fou. L'attaque continue, car la dernière tour arrive aussi. | لدى الأبيض وزير وبيادق زائدة مقابل رخ وفيل. ويستمر الهجوم لأن الرخ الأخير يصل أيضًا.
+> Rab8 Qd7 Rfd8 Qg4+ Kf8 fxe5 Bg7 e6 | The pawn opens the f-file for the rook. Every white move contains a threat. | Le pion ouvre la colonne f à la tour. Chaque coup blanc contient une menace. | يفتح البيدق العمود f للرخ. كل نقلة للأبيض تحمل تهديدًا.
+> Rb7 Qg6 f6 Rxf6+ Bxf6 Qxf6+ Ke8 Qh8+ Ke7 Qg7+ | A last fork, this time king and rook. | Une dernière fourchette, cette fois sur le roi et la tour. | شوكة أخيرة، وهذه المرة على الملك والرخ.
+> Kxe6 Qxb7 Rd6 Qxa6 d4 exd4 cxd4 h4 d3 Qxd3 | Black resigned: after [[Rxd3]] and [[cxd3]] the passed pawns run. Keep the pattern: two bishops aiming at h7 and g7, the queen ready for h5, a rook that can reach the third rank. | Les Noirs abandonnent : après [[Rxd3]] et [[cxd3]], les pions passés courent. Retenez le schéma : deux fous visant h7 et g7, la dame prête pour h5, une tour qui peut gagner la troisième rangée. | استسلم الأسود: بعد [[Rxd3]] و[[cxd3]] تنطلق البيادق الحرة. احفظ النمط: فيلان يستهدفان h7 وg7، ووزير جاهز لـ h5، ورخ يستطيع بلوغ الصف الثالث.

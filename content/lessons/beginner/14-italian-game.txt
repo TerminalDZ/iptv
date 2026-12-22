@@ -1,0 +1,91 @@
+title.en: Your first opening: the Italian Game
+title.fr: Votre première ouverture : l'italienne
+title.ar: افتتاحك الأول: اللعبة الإيطالية
+goal.en: Play the first six moves of the Italian Game with a plan, whatever Black replies.
+goal.fr: Jouer les six premiers coups de l'italienne avec un plan, quoi que répondent les Noirs.
+goal.ar: أن تلعب النقلات الست الأولى من اللعبة الإيطالية وفق خطة مهما كان رد الأسود.
+skill: openings
+minutes: 11
+
+[demo]
+fen: start
+en: The Italian Game follows every opening rule and is still played by grandmasters.
+fr: L'italienne respecte tous les principes de l'ouverture, et les grands maîtres la jouent encore.
+ar: اللعبة الإيطالية تحترم كل مبادئ الافتتاح، وما زال كبار الأساتذة يلعبونها.
+> e4 e5 Nf3 Nc6 {g:f3e5} | The knight attacks e5, Black protects the pawn. | Le cavalier attaque e5, les Noirs protègent le pion. | يهاجم الحصان e5 فيحمي الأسود البيدق.
+> Bc4 {g:c4f7} | This move gives the opening its name. The bishop aims at f7, and White is ready to castle. | Ce coup donne son nom à l'ouverture. Le fou vise f7 et les Blancs sont prêts à roquer. | هذه النقلة تمنح الافتتاح اسمه. الفيل يصوب نحو f7 والأبيض مستعد للتبييت.
+> Bc5 c3 {b:c3d4 b:c3b4} | The little pawn guards d4 and b4 and prepares a pawn centre with d4. | Le petit pion garde d4 et b4 et prépare un centre de pions avec d4. | البيدق الصغير يحرس d4 وb4 ويمهد لمركز من البيادق بدفع d4.
+> Nf6 d3 | Black attacks e4, and the pawn on d3 protects it. Calm and solid. | Les Noirs attaquent e4, et le pion d3 le protège. Calme et solide. | يهاجم الأسود e4 فيحميه البيدق في d3. لعب هادئ ومتين.
+> d6 O-O O-O | Everyone has castled. Remember White's moves: **knight, bishop, c3, d3, castle**. | Tout le monde a roqué. Retenez les coups blancs : **cavalier, fou, c3, d3, roque**. | الجميع بيّت. تذكر نقلات الأبيض: **حصان، فيل، c3، d3، تبييت**.
+
+[squares]
+fen: r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3
+answer: f7
+en: The bishop on c4 looks at a pawn that only the black king protects. Tap it.
+fr: Le fou en c4 regarde un pion que seul le roi noir protège. Touchez-le.
+ar: ينظر الفيل في c4 إلى بيدق لا يحميه إلا الملك الأسود. المسه.
+why.en: Before castling, f7 is the weakest point in Black's camp, just as f2 is in yours. Many tricks of the Italian Game happen there.
+why.fr: Avant le roque, f7 est le point le plus faible du camp noir, comme f2 dans le vôtre. Bien des ruses de l'italienne s'y jouent.
+why.ar: قبل التبييت يكون f7 أضعف نقطة في معسكر الأسود، كما هو f2 في معسكرك. كثير من حيل اللعبة الإيطالية تحدث هناك.
+
+[quiz]
+fen: r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4
+en: Black often replies with the knight to f6 at once. It attacks your pawn on e4. Which move fits our plan?
+fr: Les Noirs jouent souvent tout de suite le cavalier en f6. Il attaque votre pion e4. Quel coup convient à notre plan ?
+ar: كثيرًا ما يرد الأسود فورًا بالحصان إلى f6 مهاجمًا بيدقك في e4. أي نقلة تناسب خطتنا؟
++ Protect it with [[d3]] | Le protéger par [[d3]] | حمايته بالنقلة [[d3]]
+? The pawn is safe and your bishop on c1 can move. Next come castling and c3: the same position by another road. | Le pion est protégé et le fou en c1 peut sortir. Suivront le roque et c3 : la même position par un autre chemin. | البيدق محمي والفيل في c1 يستطيع الخروج. ثم يأتي التبييت وc3: الوضعية نفسها من طريق آخر.
+- Take on f7 with [[Bxf7+]] | Prendre en f7 par [[Bxf7+]] | الأخذ في f7 بالنقلة [[Bxf7+]]
+? The king takes back, and a bishop for a pawn is a bad trade. Attack f7 only when a second piece helps. | Le roi reprend, et un fou contre un pion est un mauvais échange. N'attaquez f7 qu'avec une deuxième pièce. | يسترد الملك، وفيل مقابل بيدق صفقة خاسرة. لا تهاجم f7 إلا بمساعدة قطعة ثانية.
+- Ignore it with [[h3]] | L'ignorer par [[h3]] | تجاهل الأمر بالنقلة [[h3]]
+? Then the knight takes on e4 and you have lost your centre pawn. | Alors le cavalier prend en e4 et vous avez perdu votre pion central. | عندها يأخذ الحصان في e4 وتكون قد خسرت بيدقك المركزي.
+
+[text]
+fen: r1bq1rk1/ppp2ppp/2np1n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQ1RK1 w - - 2 7
+arrows: b:f1e1 b:b1d2 g:d3d4
+en: What now? The rook goes to e1 and supports e4. The knight comes out through d2, from where it can travel over f1 to g3. When everything is ready, push the pawn from d3 to d4 and take the centre. // There is no hurry: improve one piece with each move.
+fr: Et ensuite ? La tour va en e1 et soutient e4. Le cavalier sort par d2, d'où il peut passer par f1 pour aller en g3. Quand tout est prêt, poussez le pion de d3 en d4 et prenez le centre. // Rien ne presse : améliorez une pièce à chaque coup.
+ar: وماذا بعد؟ يذهب الرخ إلى e1 ويدعم e4. ويخرج الحصان عبر d2، ومنه يستطيع الانتقال عبر f1 إلى g3. وحين يكتمل الاستعداد ادفع البيدق من d3 إلى d4 وخذ المركز. // لا داعي للعجلة: حسّن قطعة في كل نقلة.
+
+[move]
+fen: r1bq1rk1/ppp2ppp/3p1n2/2b1p3/2BnP3/2PP1N2/PP3PPP/RNBQ1RK1 w - - 1 7
+solution: cxd4
+en: Black has just jumped to d4 with the knight. Your little pawn on c3 has been waiting for this.
+fr: Les Noirs viennent de sauter en d4 avec leur cavalier. Votre petit pion c3 n'attendait que cela.
+ar: قفز الأسود للتو بحصانه إلى d4. بيدقك الصغير في c3 كان ينتظر هذه اللحظة.
+success.en: Black gets only a pawn back for the knight. That is what the pawn on c3 is for: no black piece finds a home on d4 or b4.
+success.fr: Les Noirs ne récupèrent qu'un pion pour leur cavalier. Voilà à quoi sert le pion c3 : aucune pièce noire ne peut s'installer en d4 ou en b4.
+success.ar: لا يستعيد الأسود مقابل حصانه إلا بيدقًا. هذه فائدة البيدق في c3: لا تجد أي قطعة سوداء مكانًا لها في d4 أو b4.
+
+[quiz]
+fen: r1bqkbnr/pppp1ppp/8/4p3/2BnP3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4
+en: A popular trap: Black jumps to d4 on move three and offers the pawn on e5. What do you play?
+fr: Un piège répandu : les Noirs sautent en d4 dès le troisième coup et offrent le pion e5. Que jouez-vous ?
+ar: فخ شائع: يقفز الأسود إلى d4 في النقلة الثالثة ويعرض بيدق e5. ماذا تلعب؟
++ Swap knights, [[Nxd4]] | Échanger les cavaliers, [[Nxd4]] | تبادل الحصانين [[Nxd4]]
+? Black takes back with the e-pawn, you castle and have the better game. Black has lost time, you have not. | Les Noirs reprennent du pion e, vous roquez et vous êtes mieux. Ils ont perdu du temps, pas vous. | يسترد الأسود ببيدق e ثم تبيّت أنت ووضعيتك أفضل. هو خسر وقتًا وأنت لم تخسر.
+- Take the pawn, [[Nxe5]] | Prendre le pion, [[Nxe5]] | أخذ البيدق [[Nxe5]]
+? That is the trap: the black queen goes to g5 and attacks your knight and the pawn on g2 together. | C'est le piège : la dame noire va en g5 et attaque à la fois votre cavalier et le pion g2. | هذا هو الفخ: يذهب الوزير الأسود إلى g5 فيهاجم حصانك والبيدق في g2 معًا.
+- Ignore it, [[a3]] | L'ignorer, [[a3]] | تجاهله [[a3]]
+? This wastes a move. When the opponent moves a piece twice, use the time to get ahead. | Ce coup ne sert à rien. Quand l'adversaire joue deux fois la même pièce, profitez-en pour prendre de l'avance. | هذه نقلة ضائعة. حين يحرك الخصم قطعة مرتين استغل الوقت لتتقدم عليه.
+
+[move]
+fen: r1b1k1nr/pppp1ppp/2n5/2b1p3/2B1P2q/3P1N1P/PPP2PP1/RNBQK2R b KQkq - 1 1
+solution: Qxf2#
+en: Now you have Black. White has just attacked your queen with the knight and forgot something. Mate in one.
+fr: Vous avez maintenant les Noirs. Les Blancs viennent d'attaquer votre dame avec le cavalier et ont oublié quelque chose. Mat en un coup.
+ar: أنت الآن تلعب بالأسود. هاجم الأبيض وزيرك للتو بالحصان ونسي شيئًا. كش ملك في نقلة واحدة.
+success.en: What f7 is for Black, f2 is for White. When you play the Italian Game, castle in time and watch the bishop on c5.
+success.fr: Ce que f7 est aux Noirs, f2 l'est aux Blancs. Quand vous jouez l'italienne, roquez à temps et surveillez le fou en c5.
+success.ar: ما يمثله f7 للأسود يمثله f2 للأبيض. حين تلعب اللعبة الإيطالية بيّت في الوقت المناسب وراقب الفيل في c5.
+
+[move]
+fen: start
+solution: e4 e5 Nf3 Nc6 Bc4 Nf6 d3 Be7 O-O O-O c3
+told: yes
+en: Your turn from the first move. King's pawn two squares, knight to f3, bishop to c4, pawn to d3, castle, pawn to c3.
+fr: À vous, dès le premier coup. Pion du roi de deux cases, cavalier en f3, fou en c4, pion en d3, roque, pion en c3.
+ar: دورك من النقلة الأولى. بيدق الملك مربعين، الحصان إلى f3، الفيل إلى c4، البيدق إلى d3، التبييت، ثم البيدق إلى c3.
+success.en: Your first opening stands. The order may change with Black's replies, the setup stays the same. Use it in your next game with White.
+success.fr: Votre première ouverture est en place. L'ordre peut changer selon les réponses des Noirs, le dispositif reste le même. Jouez-la dans votre prochaine partie avec les Blancs.
+success.ar: افتتاحك الأول جاهز. قد يتغير الترتيب حسب ردود الأسود لكن التشكيل يبقى نفسه. استعمله في مباراتك القادمة بالأبيض.

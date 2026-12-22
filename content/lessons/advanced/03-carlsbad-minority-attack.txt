@@ -78,11 +78,11 @@ success.fr: Le pion d5 tenait aussi le cavalier e4. Une fois ce pion parti, la d
 success.ar: كان بيدق d5 يحمي أيضًا الحصان في e4. فلما زال أعطى الوزير كشًا وأخذ الحصان. تحمل السلسلة c6 وd5 ثقلًا كبيرًا، فاختبرها بكل تكتيك.
 
 [text]
-fen: 2rq1rk1/pp2bppp/4pn2/3p4/3P1B2/2PB1N2/PP3PPP/R2Q1RK1 b - - 0 12
-arrows: g:b7b5 g:b5b4 r:c8c3
+fen: 2rq1rk1/pp2bppp/2n1pn2/3p4/3P1B2/2PB1N2/PP3PPP/R2Q1RK1 b - - 0 12
+arrows: g:b7b5 g:b5b4 r:b4c3
 en: The same idea exists with colours reversed. After an exchange in the Caro-Kann, White holds pawns on c3 and d4 and Black has the half-open c-file. Now it is Black who pushes the b-pawn to **b4** to weaken **c3**. // Recognise the structure, not the colour.
 fr: La même idée existe avec les couleurs inversées. Après un échange dans la Caro-Kann, les Blancs ont des pions en c3 et d4, et les Noirs la colonne c semi-ouverte. Ce sont alors les Noirs qui poussent le pion b en **b4** pour affaiblir **c3**. // Reconnaissez la structure, pas la couleur.
-ar: الفكرة نفسها موجودة بالألوان المعكوسة. بعد التبادل في دفاع كارو كان يملك الأبيض بيدقين في c3 وd4 وللأسود العمود c نصف المفتوح. عندها يدفع الأسود بيدق b إلى **b4** ليضعف **c3**. // تعرّف على البنية لا على اللون.
+ar: الفكرة نفسها موجودة بالألوان المعكوسة. بعد التبادل في الدفاع المسمى كارو كان يكون للأبيض بيدقان في c3 وd4 وللأسود العمود c نصف المفتوح. عندها يدفع الأسود بيدق b إلى **b4** ليضعف **c3**. // تعرّف على البنية لا على اللون.
 
 [move]
 fen: 1r4k1/2r2pnp/4p1p1/1B1pNnq1/pP1P4/P1P5/2R1QPPP/2R3K1 b - - 1 1
@@ -93,9 +93,9 @@ ar: ضغط الأسود طويلًا على العمود c، وc3 محمي جي�
 hint.en: Two white rooks stand on the c-file. Your queen and rooks look at the same file.
 hint.fr: Deux tours blanches sont sur la colonne c. Votre dame et vos tours visent la même colonne.
 hint.ar: على العمود c رخان أبيضان. وزيرك ورخاك ينظران إلى العمود نفسه.
-success.en: Once the c-pawn is lured away, both rooks fall for the queen and Black stays a piece ahead. Pressure on a weak pawn often wins somewhere else on the same file.
-success.fr: Une fois le pion c attiré ailleurs, les deux tours tombent contre la dame et il reste une pièce de plus aux Noirs. La pression sur un pion faible gagne souvent ailleurs sur la même colonne.
-success.ar: حين يُستدرج بيدق c يسقط الرخان مقابل الوزير. كثيرًا ما يكسب الضغط على بيدق ضعيف في مكان آخر من العمود نفسه.
+success.en: Once the c-pawn is lured away, both rooks fall and the check on the back rank costs the queen as well. Black stays the exchange ahead. Pressure on a weak pawn often wins somewhere else on the same file.
+success.fr: Une fois le pion c attiré ailleurs, les deux tours tombent et l'échec sur la première rangée coûte aussi la dame. Les Noirs gardent une qualité de plus. La pression sur un pion faible gagne souvent ailleurs sur la même colonne.
+success.ar: حين يُستدرج بيدق c يسقط الرخان، ثم يكلف الكش على الصف الأول الوزير أيضًا، ويبقى الأسود متقدمًا بالجودة. كثيرًا ما يكسب الضغط على بيدق ضعيف في مكان آخر من العمود نفسه.
 
 [practice]
 themes: xRayAttack pin capturingDefender

@@ -273,3 +273,31 @@ export async function importLink(link: string, user: string): Promise<SavedGame[
 export const SOURCE_NAMES: Record<Source, string> = {
   chesscom: 'Chess.com', lichess: 'Lichess', pgn: 'PGN', firzan: 'Firzan',
 }
+
+/**
+ * Puts a rating on the Lichess scale. Chess.com numbers run lower for the same
+ * strength, most of all for beginners and in rapid; near 2500 the two agree.
+ * Published comparisons scatter by about 135 points around such a line.
+ */
+export function onLichessScale(source: Source, speed: string, rating: number): number {
+  if (source !== 'chesscom') return rating
+  const gap = speed === 'rapid' || speed === 'daily' ? 450 : 330
+  return Math.round(rating + Math.max(0, gap * (1 - rating / 2500)))
+}
+
+/** The player's rating on another site, taken from the time control they play most. */
+export async function siteRating(site: 'chesscom' | 'lichess', user: string): Promise<number | null> {
+  const name = encodeURIComponent(user.trim())
+  const top = <T extends { games: number }>(list: T[]) => list.filter((p) => p.games >= 5).sort((a, b) => b.games - a.games)[0]
+  if (site === 'lichess') {
+    const data = (await (await request(`https://lichess.org/api/user/${name}`)).json()) as { perfs?: Record<string, { games: number; rating: number }> }
+    return top(['rapid', 'blitz', 'classical', 'bullet'].flatMap((k) => data.perfs?.[k] ?? []))?.rating ?? null
+  }
+  type Stats = Record<string, { last?: { rating: number }; record?: { win: number; loss: number; draw: number } } | undefined>
+  const data = (await (await request(`https://api.chess.com/pub/player/${name.toLowerCase()}/stats`)).json()) as Stats
+  const best = top(['rapid', 'blitz', 'bullet', 'daily'].flatMap((speed) => {
+    const p = data[`chess_${speed}`]
+    return p?.last && p.record ? [{ speed, rating: p.last.rating, games: p.record.win + p.record.loss + p.record.draw }] : []
+  }))
+  return best ? onLichessScale('chesscom', best.speed, best.rating) : null
+}

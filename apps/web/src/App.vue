@@ -11,7 +11,9 @@ import ModalBox from './components/ModalBox.vue'
 import ToastHost from './components/ToastHost.vue'
 import { has, locale, t } from './i18n'
 import { enterPage, moving, springy } from './lib/motion'
+import { useAwards } from './lib/awards'
 import { applyUpdate, offline } from './lib/offline'
+import { useGames } from './stores/games'
 
 const main = [
   { to: '/', key: 'nav.home', icon: House },
@@ -36,6 +38,7 @@ const own = [
 const tabs = main.slice(0, 4)
 
 const route = useRoute()
+onMounted(() => void useGames().load().then(useAwards().follow))
 const more = ref(false)
 const isOn = (to: string) => (to === '/' ? route.path === '/' : route.path === to || route.path.startsWith(`${to}/`))
 

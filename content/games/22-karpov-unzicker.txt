@@ -1,0 +1,26 @@
+side: white
+white: Anatoly Karpov | Anatoli Karpov | أناتولي كاربوف
+black: Wolfgang Unzicker | Wolfgang Unzicker | فولفغانغ أونتسيكر
+place: Nice, Olympiad | Nice, Olympiade | نيس، الأولمبياد
+year: 1974
+result: 1-0
+rating: 2200
+title.en: The bishop that closed the file
+title.fr: Le fou qui ferma la colonne
+title.ar: الفيل الذي أغلق العمود
+goal.en: Keep your space, prevent every exchange that would free the opponent, and attack on the second wing.
+goal.fr: Conserver son espace, empêcher les échanges libérateurs, puis attaquer sur la seconde aile.
+goal.ar: أن تحافظ على مساحتك وتمنع كل تبادل يحرر خصمك، ثم تهاجم في الجناح الثاني.
+
+[moves]
+> e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O h3 Na5 Bc2 c5 d4 Qc7 Nbd2 | The Chigorin Defence of the Ruy Lopez. The question for White is always the same: exchange in the centre, wait, or close it? | La défense Tchigorine de l'espagnole. Pour les Blancs, la question est toujours la même : échanger au centre, attendre ou le fermer ? | دفاع تشيغورين في الافتتاح الإسباني. سؤال الأبيض دائمًا واحد: أيبدّل في المركز أم ينتظر أم يغلقه؟
+> Nc6 d5 Nd8 a4 | White closes the centre and gains space. Then he touches the queenside at once, where the black pieces are crowded. | Les Blancs ferment le centre et gagnent de l'espace. Puis ils ouvrent tout de suite un front à l'aile dame, où les pièces noires sont à l'étroit. | يغلق الأبيض المركز ويكسب مساحة. ثم يتحرك فورًا في جناح الوزير حيث تزدحم قطع الأسود.
+> Rb8 axb5 axb5 b4! {g:b4a5 g:b4c5} | The pawn takes a5 from the black knight. On b7 it will be a spectator for most of the game. | Le pion prive le cavalier noir de a5. En b7, celui-ci sera spectateur pendant presque toute la partie. | يحرم البيدق الحصان الأسود من a5. وسيبقى في b7 متفرجًا معظم المباراة.
+> Nb7 Nf1 Bd7 Be3 Ra8 Qd2 Rfc8 Bd3 g6 Ng3 Bf8 Ra2 | Black wants to exchange the rooks on the a-file, because every exchange helps the side with less space. White prepares to double, but there is a problem: Black can take first. | Les Noirs veulent échanger les tours sur la colonne a : chaque échange aide le camp qui manque d'espace. Les Blancs préparent le doublement, mais les Noirs peuvent prendre d'abord. | يريد الأسود تبديل الرخاخ على العمود a، فكل تبادل يساعد الطرف الأقل مساحة. يستعد الأبيض لمضاعفة الرخين، لكن الأسود يستطيع الأخذ أولًا.
+> c4 Bb1 Qd8 Ba7! {g:a7a8 r:a8a2} | A move that became a model. The bishop closes the file: no exchange is possible, and behind it White can double his rooks in peace. | Un coup devenu un modèle. Le fou ferme la colonne : aucun échange n'est possible, et derrière lui les Blancs doublent leurs tours en paix. | نقلة صارت مثالًا يُحتذى. يغلق الفيل العمود فلا يمكن أي تبادل، وخلفه يضاعف الأبيض رخيه بسلام.
+> Ne8 Bc2 Nc7 Rea1 | Now the bishop can step back at any moment and open the file for White alone. The threat ties Black down for the rest of the game. | Le fou peut maintenant se retirer à tout moment et ouvrir la colonne pour les seuls Blancs. Cette menace paralyse les Noirs jusqu'à la fin. | يستطيع الفيل الآن أن يبتعد في أي لحظة ويفتح العمود للأبيض وحده. هذا التهديد يقيّد الأسود حتى نهاية المباراة.
+> Qe7 Bb1 Be8 Ne2 Nd8 Nh2 {g:f2f4} | White opens a second front. Because he has more space, his pieces reach the kingside faster than Black's. | Les Blancs ouvrent un second front. Ayant plus d'espace, leurs pièces atteignent l'aile roi plus vite que celles des Noirs. | يفتح الأبيض جبهة ثانية. وبما أن مساحته أكبر تصل قطعه إلى جناح الملك أسرع من قطع الأسود.
+> Bg7 f4 f6 f5 g5 | Black closes the kingside and hopes for peace. But the light squares g6 and h5 will soon be weak. | Les Noirs ferment l'aile roi et espèrent la paix. Mais les cases blanches g6 et h5 seront bientôt faibles. | يغلق الأسود جناح الملك ويأمل الهدوء. لكن المربعين الفاتحين g6 وh5 سيضعفان قريبًا.
+> Bc2 Bf7 Ng3 Nb7 Bd1 h6 Bh5! {g:h5f7} | White exchanges the defender of the light squares, his own bad bishop against Black's good one. After that g6 and h5 will be open doors. | Les Blancs échangent le défenseur des cases blanches : leur mauvais fou contre le bon fou noir. Ensuite, g6 et h5 seront des portes ouvertes. | يبدّل الأبيض المدافع عن المربعات الفاتحة: فيله السيئ مقابل فيل الأسود الجيد. وبعدها ستكون g6 وh5 بابين مفتوحين.
+> Qe8 Qd1 Nd8 Ra3 Kf8 R1a2 Kg8 Ng4 Kf8 Ne3 Kg8 | Karpov takes his time. Black can only move his king to and fro, so White brings every piece to its best square. | Karpov prend son temps. Les Noirs ne peuvent que déplacer leur roi : les Blancs amènent donc chaque pièce sur sa meilleure case. | يأخذ كاربوف وقته. لا يملك الأسود إلا تحريك ملكه ذهابًا وإيابًا، فيضع الأبيض كل قطعة في أفضل مربع.
+> Bxf7+ Nxf7 Qh5 Nd8 Qg6 Kf8 Nh5 | Black resigned without having lost a single pawn. He cannot move, and White will break in where he likes. If you have more space, avoid exchanges, block the files you cannot win yet, and play on both wings. | Les Noirs abandonnent sans avoir perdu un seul pion. Ils ne peuvent plus bouger. Avec plus d'espace, évitez les échanges, bouchez les colonnes que vous ne pouvez pas encore gagner et jouez sur les deux ailes. | استسلم الأسود ولم يخسر بيدقًا واحدًا. لم يعد قادرًا على الحركة. إذا كانت مساحتك أكبر فتجنب التبادل، وسُدّ الأعمدة التي لا تستطيع كسبها بعد، والعب على الجناحين.

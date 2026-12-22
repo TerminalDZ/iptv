@@ -1,0 +1,98 @@
+title.en: Trade when you are ahead
+title.fr: Échanger quand on est devant
+title.ar: بادل حين تكون متقدمًا
+goal.en: Turn extra material into a win by trading pieces and keeping your pawns.
+goal.fr: Transformer un avantage matériel en victoire en échangeant les pièces et en gardant les pions.
+goal.ar: أن تحوّل القطع الزائدة إلى فوز بتبادل القطع والاحتفاظ بالبيادق.
+skill: conversion
+minutes: 10
+
+[demo]
+fen: 3r4/p3kpp1/1p5p/8/8/1P3N2/P4PPP/3R2K1 w - - 0 1
+en: White is a knight ahead. What is the simplest way to win?
+fr: Les Blancs ont un cavalier de plus. Quel est le chemin le plus simple vers la victoire ?
+ar: لدى الأبيض حصان زائد. ما أبسط طريق إلى الفوز؟
+> Rxd8 Kxd8 | The rooks are gone. Before it was two pieces against one, now it is one against **none**. | Les tours ont disparu. C'étaient deux pièces contre une, c'est maintenant une contre **zéro**. | اختفى الرخان. كانت قطعتين مقابل قطعة، وصارت الآن قطعة مقابل **لا شيء**.
+> Ne5 {r:e5f7} | The knight attacks a pawn, and Black has no piece left to protect it. | Le cavalier attaque un pion et les Noirs n'ont plus aucune pièce pour le défendre. | يهاجم الحصان بيدقًا، ولم تبقَ للأسود قطعة تحميه.
+> Kc7 Nxf7 | One pawn after another will fall, and one of the white pawns will become a queen. | Les pions tomberont l'un après l'autre, et un pion blanc deviendra dame. | ستسقط البيادق واحدًا بعد آخر، وسيصير أحد بيادق الأبيض وزيرًا.
+
+[quiz]
+fen: 6k1/5pp1/4p2p/3q4/8/1Q3P2/6PP/2R3K1 w - - 0 1
+en: White is a rook ahead, and the queens attack each other. Which move makes life easiest?
+fr: Les Blancs ont une tour de plus et les dames s'attaquent. Quel coup simplifie le plus la vie ?
+ar: لدى الأبيض رخ زائد والوزيران يهاجم أحدهما الآخر. أي نقلة تجعل الأمر أسهل؟
++ Trade queens, [[Qxd5]] | Échanger les dames, [[Qxd5]] | تبادل الوزيرين [[Qxd5]]
+? Without her queen Black has no checks and no tricks left. The rook wins alone. | Sans leur dame, les Noirs n'ont plus ni échecs ni ruses. La tour gagne toute seule. | بلا وزير لا تبقى للأسود كشات ولا حيل، والرخ يكسب وحده.
+- Keep the queens, [[Qc2]] | Garder les dames, [[Qc2]] | الاحتفاظ بالوزيرين [[Qc2]]
+? This still wins, but a queen can always give a nasty check. Take away your opponent's best piece. | Cela gagne aussi, mais une dame peut toujours donner un échec gênant. Privez l'adversaire de sa meilleure pièce. | هذا يكسب أيضًا، لكن الوزير يستطيع دائمًا إعطاء كش مزعج. احرم خصمك من أفضل قطعة لديه.
+- Attack the queen, [[Rd1]] | Attaquer la dame, [[Rd1]] | مهاجمة الوزير [[Rd1]]
+? Your own queen on b3 is unprotected, and Black takes her first. | Votre propre dame en b3 n'est pas protégée, et les Noirs la prennent d'abord. | وزيرك في b3 بلا حماية، والأسود يأخذه أولًا.
+
+[move]
+fen: 6k1/8/p5q1/8/6Q1/6K1/5P2/8 b - - 1 1
+solution: Qxg4+ Kxg4 a5
+en: You have Black. Each side has a queen and a pawn. Where would the kings stand after a trade?
+fr: Vous avez les Noirs. Chaque camp a une dame et un pion. Où seraient les rois après un échange ?
+ar: أنت تلعب بالأسود. لكل طرف وزير وبيدق. أين سيقف الملكان بعد التبادل؟
+hint.en: A white king on g4 is far away from your a-pawn.
+hint.fr: Un roi blanc en g4 est loin de votre pion a.
+hint.ar: ملك أبيض في g4 بعيد عن بيدقك على العمود a.
+success.en: The trade pulled the white king away, and the a-pawn runs to a1. Before you trade the last pieces, always count the pawn race.
+success.fr: L'échange a éloigné le roi blanc, et le pion a court jusqu'en a1. Avant d'échanger les dernières pièces, comptez toujours la course des pions.
+success.ar: أبعد التبادل الملك الأبيض، وبيدق العمود a يركض إلى a1. قبل أن تبادل آخر القطع احسب دائمًا سباق البيادق.
+
+[text]
+fen: 6k1/5ppp/8/8/8/5B2/5PPP/6K1 w - - 0 1
+en: The rule has two halves. **Ahead: trade pieces, keep pawns.** Behind: trade pawns, keep pieces. // Here White is a bishop ahead and has three pawns. One of them has to become a queen, so every pawn is a winning chance.
+fr: La règle a deux moitiés. **Devant : échangez les pièces, gardez les pions.** Derrière : échangez les pions, gardez les pièces. // Ici, les Blancs ont un fou de plus et trois pions. L'un d'eux doit devenir dame : chaque pion est donc une chance de gain.
+ar: للقاعدة نصفان. **متقدم: بادل القطع واحتفظ بالبيادق.** متأخر: بادل البيادق واحتفظ بالقطع. // هنا لدى الأبيض فيل زائد وثلاثة بيادق. يجب أن يصير أحدها وزيرًا، لذلك كل بيدق فرصة للفوز.
+
+[quiz]
+fen: 4k3/5p2/8/8/8/3B4/5P2/4K3 w - - 0 1
+en: White is a bishop ahead, and each side has one pawn. Should White be happy to trade these last pawns?
+fr: Les Blancs ont un fou de plus et chaque camp a un pion. Doivent-ils se réjouir d'échanger ces derniers pions ?
+ar: لدى الأبيض فيل زائد ولكل طرف بيدق واحد. هل يسعده تبادل هذين البيدقين الأخيرين؟
++ No, then the win is gone | Non, le gain disparaîtrait | لا، سيضيع الفوز
+? King and bishop alone cannot give mate. The white pawn is the only future queen on the board. | Roi et fou seuls ne peuvent pas mater. Le pion blanc est la seule future dame de l'échiquier. | الملك والفيل وحدهما لا يستطيعان إعطاء كش ملك. البيدق الأبيض هو الوزير الوحيد المنتظر على الرقعة.
+- Yes, fewer pieces are always better | Oui, moins il y a de pièces, mieux c'est | نعم، كلما قلّت القطع كان أفضل
+? That is true for pieces, not for pawns. Without a pawn there is nothing left to promote. | C'est vrai pour les pièces, pas pour les pions. Sans pion, plus rien à promouvoir. | هذا صحيح للقطع لا للبيادق. بلا بيدق لا يبقى ما يُرقّى.
+- It makes no difference | Cela ne change rien | لا فرق
+? It makes all the difference: with the pawn White wins, without it the game is a draw. | Cela change tout : avec le pion, les Blancs gagnent ; sans lui, la partie est nulle. | الفرق كبير: مع البيدق يفوز الأبيض، ومن دونه تنتهي المباراة بالتعادل.
+
+[move]
+fen: 1RQ2nk1/3p1pp1/3qp3/7p/P7/8/6PP/6K1 w - - 0 2
+solution: Qxf8+ Qxf8 Rxf8+ Kxf8 a5
+en: Your a-pawn has no opponent on its road. Trade everything that could stop it.
+fr: Votre pion a n'a aucun adversaire sur sa route. Échangez tout ce qui pourrait l'arrêter.
+ar: لا خصم أمام بيدقك على العمود a. بادل كل ما قد يوقفه.
+hint.en: Count the attackers of f8: queen and rook.
+hint.fr: Comptez les attaquants de f8 : dame et tour.
+hint.ar: عُدّ من يهاجم f8: الوزير والرخ.
+success.en: All pieces are gone and the black king comes too late. A passed pawn far from the enemy king becomes stronger with every trade.
+success.fr: Toutes les pièces ont disparu et le roi noir arrive trop tard. Un pion passé loin du roi adverse devient plus fort à chaque échange.
+success.ar: اختفت كل القطع والملك الأسود يصل متأخرًا. البيدق الحر البعيد عن ملك الخصم يزداد قوة مع كل تبادل.
+
+[move]
+fen: 8/R2rk3/4p1p1/6Pp/5K1P/5P2/8/8 w - - 1 2
+solution: Rxd7+ Kxd7 Ke5 Ke7 f4
+en: Material is equal. Compare the kings: whose king is more active once the rooks are gone?
+fr: Le matériel est égal. Comparez les rois : lequel est le plus actif une fois les tours parties ?
+ar: القطع متساوية. قارن الملكين: أيهما أنشط بعد اختفاء الرخين؟
+success.en: Your king stands in the middle and Black has to give way. A trade does not only change the number of pieces, it also decides which king is stronger.
+success.fr: Votre roi est au centre et les Noirs doivent céder. Un échange ne change pas seulement le nombre de pièces, il décide aussi quel roi est le plus fort.
+success.ar: ملكك في الوسط وعلى الأسود أن يفسح الطريق. التبادل لا يغيّر عدد القطع فقط، بل يحدد أيضًا أي الملكين أقوى.
+
+[practice]
+themes: pawnEndgame
+rating: 750
+count: 4
+en: This is what remains after all the trades. Look for the pawn that nobody can catch.
+fr: Voilà ce qui reste après tous les échanges. Cherchez le pion que personne ne peut rattraper.
+ar: هذا ما يبقى بعد كل التبادلات. ابحث عن البيدق الذي لا يستطيع أحد اللحاق به.
+
+[play]
+fen: 2r3k1/pp3pp1/4b2p/8/8/2N2N2/PP3PPP/3RR1K1 w - - 0 1
+goal: win
+en: You have two rooks and two knights against a rook and a bishop. Do not rush: protect your pieces, trade when you can, then push a pawn.
+fr: Vous avez deux tours et deux cavaliers contre une tour et un fou. Sans hâte : protégez vos pièces, échangez dès que possible, puis poussez un pion.
+ar: لديك رخان وحصانان مقابل رخ وفيل. لا تتعجل: احمِ قطعك، وبادل كلما استطعت، ثم ادفع بيدقًا.

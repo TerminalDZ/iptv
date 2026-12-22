@@ -1,0 +1,92 @@
+title.en: Mate with king and queen
+title.fr: Mater avec le roi et la dame
+title.ar: كش ملك بالملك والوزير
+goal.en: Win king and queen against king every time, without a stalemate.
+goal.fr: Gagner à chaque fois roi et dame contre roi, sans tomber dans le pat.
+goal.ar: أن تفوز دائمًا بالملك والوزير ضد الملك وحده دون الوقوع في الجمود.
+skill: checkmates
+minutes: 10
+
+[text]
+fen: 8/8/8/3k4/8/4Q3/8/4K3 w - - 0 1
+arrows: y:e3e8 y:e3a3
+en: Whoever promotes a pawn must be able to win this. The queen stands a **knight's move away** from the black king. She closes the e-file and the third rank, so the king lives in a box. Now we make the box smaller, without giving a single check.
+fr: Qui promeut un pion doit savoir gagner cette position. La dame se place à **un saut de cavalier** du roi noir. Elle ferme la colonne e et la troisième rangée : le roi vit dans une boîte. Il reste à rétrécir cette boîte, sans donner un seul échec.
+ar: من يرقّي بيدقًا يجب أن يعرف كيف يفوز هنا. يقف الوزير على بُعد **قفزة حصان** من الملك الأسود، فيغلق العمود e والصف الثالث ويعيش الملك داخل صندوق. والآن نصغّر الصندوق دون أن نعطي كشًا واحدًا.
+
+[demo]
+fen: 8/8/8/2k5/8/4K3/3Q4/8 w - - 0 1
+en: Watch the queen: after every step of the king she stands a knight's move away from him again.
+fr: Observez la dame : après chaque pas du roi, elle se replace à un saut de cavalier de lui.
+ar: راقب الوزير: بعد كل خطوة للملك يعود إلى بُعد قفزة حصان منه.
+> Qd3 {y:d3d8 y:d3a3} | A knight's move away. The box runs from the a-file to the c-file. | À un saut de cavalier. La boîte va de la colonne a à la colonne c. | على بُعد قفزة حصان. الصندوق يمتد من العمود a إلى العمود c.
+> Kb6 Qd5 Kc7 Qe6 | The king steps back, the queen follows, and the box shrinks each time. | Le roi recule, la dame suit, et la boîte rétrécit à chaque fois. | يتراجع الملك فيتبعه الوزير، ويصغر الصندوق في كل مرة.
+> Kb7 Qd6 Kc8 Qe7 {y:e7a7} | Now the king is shut in on the last rank. **Stop here with the queen.** From now on only your king walks. | Le roi est enfermé sur la dernière rangée. **La dame s'arrête ici.** Désormais, seul votre roi marche. | الملك الآن محبوس على الصف الأخير. **أوقف الوزير هنا.** من الآن يمشي ملكك وحده.
+> Kb8 Kd4 Kc8 Kc5 Kb8 Kb6 | The black king can only go back and forth. Yours has arrived. | Le roi noir ne peut que faire des allers-retours. Le vôtre est arrivé. | لا يستطيع الملك الأسود إلا الذهاب والإياب. وملكك قد وصل.
+> Kc8 Qe8# | King and queen together: mate. | Roi et dame ensemble : mat. | الملك والوزير معًا: كش ملك.
+
+[squares]
+fen: 8/8/4k3/8/8/2Q5/8/4K3 w - - 0 1
+answer: d4
+arrows: b:d5e6
+en: A simple trick: copy the king. He has just stepped from d5 to e6, and the queen makes exactly the same step. Tap her new square.
+fr: Une astuce simple : imiter le roi. Il vient d'aller de d5 en e6, et la dame fait exactement le même pas. Touchez sa nouvelle case.
+ar: حيلة بسيطة: قلّد الملك. انتقل للتو من d5 إلى e6، والوزير يخطو الخطوة نفسها تمامًا. المس مربعه الجديد.
+why.en: One file to the right, one rank up: from c3 to d4. She stands a knight's move from the king again and he has lost more squares.
+why.fr: Une colonne à droite, une rangée plus haut : de c3 à d4. Elle est de nouveau à un saut de cavalier du roi, qui a encore perdu des cases.
+why.ar: عمود إلى اليمين وصف إلى الأعلى: من c3 إلى d4. عاد إلى بُعد قفزة حصان من الملك الذي خسر مربعات أخرى.
+
+[quiz]
+fen: k7/8/3Q4/8/3K4/8/8/8 w - - 0 1
+en: The king is in the corner. White comes closer once more and plays [[Qc7]]. What happens?
+fr: Le roi est dans le coin. Les Blancs se rapprochent une fois de plus et jouent [[Qc7]]. Que se passe-t-il ?
+ar: الملك في الزاوية. يقترب الأبيض مرة أخرى ويلعب [[Qc7]]. ماذا يحدث؟
++ Stalemate, the game is drawn | Pat, la partie est nulle | جمود، وتنتهي المباراة بالتعادل
+? The king is not in check and has no legal move. In the corner the box must not get smaller: always leave him a free square. | Le roi n'est pas en échec et n'a aucun coup légal. Dans le coin, la boîte ne doit plus rétrécir : laissez-lui toujours une case libre. | الملك ليس في كش ولا يملك أي نقلة قانونية. في الزاوية لا تصغّر الصندوق أكثر: اترك له دائمًا مربعًا حرًا.
+- Black is checkmated | Les Noirs sont mat | الأسود كش ملك
+? The queen on c7 does not attack a8. Without check there is no mate. | La dame en c7 n'attaque pas a8. Sans échec, pas de mat. | الوزير في c7 لا يهاجم a8. لا مات بلا كش.
+- Black has to step out to b8 | Les Noirs doivent sortir en b8 | على الأسود أن يخرج إلى b8
+? The square b8 is attacked by the queen on c7, just like a7 and b7. | La case b8 est attaquée par la dame en c7, tout comme a7 et b7. | المربع b8 تحت هجوم الوزير في c7، وكذلك a7 وb7.
+
+[move]
+fen: 1k6/8/1K6/8/8/8/8/5Q2 w - - 0 1
+solution: Qf8#
+en: Your king stands opposite the black king. Finish in one move.
+fr: Votre roi fait face au roi noir. Terminez en un coup.
+ar: ملكك يقف في مواجهة الملك الأسود. أنهِ المباراة بنقلة واحدة.
+success.en: Your king took the squares on the seventh rank, the queen took the eighth. With the kings opposite each other, any safe check along the edge is mate.
+success.fr: Votre roi enlevait les cases de la septième rangée, la dame celles de la huitième. Quand les rois sont face à face, tout échec sûr le long du bord fait mat.
+success.ar: سلب ملكك مربعات الصف السابع، وسلب الوزير مربعات الثامن. حين يتواجه الملكان يكون كل كش آمن على طول الحافة كش ملك.
+
+[move]
+fen: 8/8/8/8/5Q2/k7/8/3K4 w - - 0 1
+solution: Kc2 Ka2 Qa4#
+en: The queen already keeps the king on the edge. Mate in two.
+fr: La dame retient déjà le roi au bord. Mat en deux coups.
+ar: الوزير يحبس الملك على الحافة بالفعل. كش ملك في نقلتين.
+hint.en: The queen is well placed. Who is still missing?
+hint.fr: La dame est bien placée. Qui manque encore ?
+hint.ar: الوزير في مكان جيد. من الذي ما زال غائبًا؟
+success.en: The king walked up and the queen did the rest. When the queen has built the fence, checks are a waste of time: bring the king.
+success.fr: Le roi s'est approché et la dame a fait le reste. Quand la dame a dressé la clôture, les échecs font perdre du temps : amenez le roi.
+success.ar: اقترب الملك وأكمل الوزير الباقي. حين يبني الوزير السياج تصبح الكشات مضيعة للوقت: أحضر الملك.
+
+[move]
+fen: 8/8/8/8/5QK1/8/8/7k w - - 0 1
+solution: Kg3 Kg1 Qc1#
+en: Careful: two queen moves here end the game in a draw. Find the mate in two.
+fr: Attention : ici, deux coups de dame mènent aussitôt à la nullité. Trouvez le mat en deux coups.
+ar: انتبه: نقلتان للوزير هنا تنهيان المباراة بالتعادل. جد كش الملك في نقلتين.
+hint.en: The black king needs a free square, otherwise it is stalemate.
+hint.fr: Le roi noir doit garder une case libre, sinon c'est pat.
+hint.ar: يجب أن يبقى للملك الأسود مربع حر، وإلا كان جمودًا.
+success.en: The queen on g3 or f2 would have been stalemate. Before every quiet move ask: which square does the king still have?
+success.fr: La dame en g3 ou en f2 aurait fait pat. Avant chaque coup tranquille, demandez-vous : quelle case reste-t-il au roi ?
+success.ar: لو ذهب الوزير إلى g3 أو f2 لوقع الجمود. قبل كل نقلة هادئة اسأل: أي مربع بقي للملك؟
+
+[play]
+fen: 8/8/8/4k3/8/8/8/3QK3 w - - 0 1
+goal: mate
+en: Now the whole way. Queen a knight's move from the king, shrink the box, stop when he is on the edge, bring your king, mate.
+fr: À vous de faire tout le chemin. Dame à un saut de cavalier, boîte plus petite, arrêt quand le roi est au bord, votre roi approche, mat.
+ar: الآن الطريق كاملًا. الوزير على بُعد قفزة حصان، صغّر الصندوق، توقف حين يصل الملك إلى الحافة، أحضر ملكك، ثم كش ملك.

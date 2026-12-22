@@ -13,7 +13,7 @@ en: The white queen looks at h7. Alone she can do nothing there: the king would 
 fr: La dame blanche regarde h7. Seule, elle n'y peut rien : le roi la prendrait.
 ar: الوزير الأبيض ينظر إلى h7. لكنه وحده لا يستطيع شيئًا هناك، لأن الملك سيأخذه.
 > Ng5 {g:g5h7 r:d3h7} | Now the knight supports the same square. Queen and knight aim at h7 together. | Le cavalier soutient maintenant la même case. Dame et cavalier visent h7 ensemble. | الآن يدعم الحصان المربع نفسه. الوزير والحصان يصوبان معًا نحو h7.
-> a5?? Qxh7# | Black did not notice; the pawn move [[g6]] was needed. The king cannot take a protected queen, and his own rook blocks f8. | Les Noirs n'ont rien vu ; il fallait le coup de pion [[g6]]. Le roi ne peut pas prendre une dame protégée, et sa propre tour bloque f8. | لم ينتبه الأسود، وكان عليه أن يلعب [[g6]]. لا يستطيع الملك أخذ وزير محمي، ورخه نفسه يسد f8.
+> a5?? Qxh7# | Black did not notice; a move such as [[g6]] was needed. The king cannot take a protected queen, and his own rook blocks f8. | Les Noirs n'ont rien vu ; il fallait un coup comme [[g6]]. Le roi ne peut pas prendre une dame protégée, et sa propre tour bloque f8. | لم ينتبه الأسود، وكان عليه أن يلعب نقلة مثل [[g6]]. لا يستطيع الملك أخذ وزير محمي، ورخه نفسه يسد f8.
 
 [squares]
 fen: 5rk1/5p1p/5PpQ/8/8/8/5PPP/6K1 w - - 0 1
@@ -38,9 +38,9 @@ success.ar: لم يكن هناك حصان أسود في f6. ذلك الحصان 
 [move]
 fen: r4rk1/1b2Bppp/p3p3/1p1qP3/8/8/PPQN1PPP/2R1R1K1 b - - 0 1
 solution: Qxg2#
-en: You have Black. White has just taken a bishop on e7. Do you take back?
-fr: Vous avez les Noirs. Les Blancs viennent de prendre un fou en e7. Reprenez-vous ?
-ar: أنت تلعب بالأسود. أخذ الأبيض للتو فيلًا في e7. هل تسترد القطعة؟
+en: You have Black. White has just captured on e7. Do you take back?
+fr: Vous avez les Noirs. Les Blancs viennent de prendre en e7. Reprenez-vous ?
+ar: أنت تلعب بالأسود. قام الأبيض للتو بأخذ في e7. هل تسترد؟
 hint.en: Queen and bishop stand on the same long diagonal.
 hint.fr: Dame et fou sont sur la même grande diagonale.
 hint.ar: الوزير والفيل على القطر الطويل نفسه.

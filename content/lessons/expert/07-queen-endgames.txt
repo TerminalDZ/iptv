@@ -1,0 +1,112 @@
+title.en: Queen endgames
+title.fr: Finales de dames
+title.ar: نهايات الوزير
+goal.en: Centralise the queen, use or avoid perpetual check, and escort a passed pawn home.
+goal.fr: Centraliser la dame, utiliser ou éviter l'échec perpétuel et accompagner un pion passé.
+goal.ar: أن تضع الوزير في الوسط، وتستعمل الكش الدائم أو تتجنبه، وترافق بيدقًا حرًا حتى الترقية.
+skill: endgames
+minutes: 16
+
+[quiz]
+fen: 8/2k3p1/pp1p1q2/2p2P2/4Q3/1P1P1K2/1PP5/8 w - - 0 1
+en: White's queen on e4 rules the board, Black's queen only guards. White thinks about [[Qe6]], offering the exchange. Good idea?
+fr: La dame blanche en e4 règne sur l'échiquier, la dame noire ne fait que garder. Les Blancs envisagent [[Qe6]] pour échanger. Bonne idée ?
+ar: الوزير الأبيض في e4 يسيطر على الرقعة، والوزير الأسود يكتفي بالحراسة. يفكر الأبيض في [[Qe6]] ليعرض التبادل. هل الفكرة جيدة؟
++ No: a centralised queen is not given for a passive one | Non : on ne donne pas une dame centralisée pour une dame passive | لا: لا يُعطى وزير في الوسط مقابل وزير خامل
+? After [[Qxe6]] [[fxe6]] Black plays [[d5]] and the king wins the lonely e-pawn. With queens on, White holds easily. | Après [[Qxe6]] [[fxe6]], les Noirs jouent [[d5]] et le roi gagne le pion e isolé. Avec les dames, les Blancs tiennent sans peine. | بعد [[Qxe6]] [[fxe6]] يلعب الأسود [[d5]] ويكسب الملك بيدق e الوحيد. مع بقاء الوزيرين يصمد الأبيض بسهولة.
+- Yes: White gets a protected passed pawn on e6 | Oui : les Blancs obtiennent un pion passé protégé en e6 | نعم: يحصل الأبيض على بيدق حر محمي في e6
+? Passed, but not protected. The black king walks to it and eats it. | Passé, mais pas protégé. Le roi noir va le manger. | حر لكنه غير محمي. سيمشي إليه الملك الأسود ويأكله.
+- Yes: pawn endings are easier than queen endings | Oui : les finales de pions sont plus simples | نعم: نهايات البيادق أسهل من نهايات الوزير
+? Easier to lose, too. The exchange must be calculated, and here it fails. | Plus simples à perdre aussi. L'échange doit se calculer, et ici il échoue. | وأسهل خسارةً أيضًا. يجب حساب التبادل، وهو هنا فاشل.
+
+[move]
+fen: 8/5Q2/5p1k/3p1bp1/2p5/5PK1/3q4/8 w - - 12 48
+solution: Qf8+
+en: White is a piece and three pawns down. The pawn on f6 is free. Eat it or check?
+fr: Les Blancs ont une pièce et trois pions de moins. Le pion f6 est à prendre. Le manger ou donner échec ?
+ar: للأبيض قطعة وثلاثة بيادق ناقصة. البيدق في f6 متاح. تأكله أم تعطي كشًا؟
+hint.en: A perpetual needs only two squares. Count the king's shelter after each check.
+hint.fr: Un perpétuel n'a besoin que de deux cases. Comptez les abris du roi après chaque échec.
+hint.ar: يحتاج الكش الدائم إلى مربعين فقط. عُدّ ملاجئ الملك بعد كل كش.
+success.en: The king has to go to g6, and [[Qg8+]] sends it back: a draw. Taking on f6 would have opened a way out for the king and lost. In queen endings the first question is always: is there a perpetual?
+success.fr: Le roi doit aller en g6, et [[Qg8+]] le renvoie : nulle. Prendre en f6 aurait ouvert une sortie au roi et perdu. En finale de dames, la première question est toujours : y a-t-il un perpétuel ?
+success.ar: يضطر الملك إلى g6 ويعيده [[Qg8+]]: تعادل. الأخذ في f6 كان سيفتح للملك مخرجًا ويخسر. في نهايات الوزير السؤال الأول دائمًا: هل هناك كش دائم؟
+
+[move]
+fen: 8/p2PK1q1/4P3/1k6/8/8/P7/8 w - - 1 54
+solution: Ke8 Qg8+ Ke7
+en: Two far-advanced pawns against a queen. Where must the king go?
+fr: Deux pions très avancés contre une dame. Où le roi doit-il aller ?
+ar: بيدقان متقدمان جدًا ضد وزير. إلى أين يذهب الملك؟
+hint.en: Keep the threat to promote. The king may not stand in front of the d-pawn.
+hint.fr: Gardez la menace de promotion. Le roi ne doit pas se mettre devant le pion d.
+hint.ar: أبقِ تهديد الترقية قائمًا. لا يجوز للملك أن يقف أمام بيدق d.
+success.en: Black must give check on every move, otherwise the d-pawn queens. The king simply steps between e7 and e8. A pawn on the seventh rank can hold a whole queen.
+success.fr: Les Noirs doivent donner échec à chaque coup, sinon le pion d fait dame. Le roi va simplement de e7 à e8. Un pion en septième peut tenir toute une dame.
+success.ar: على الأسود أن يعطي كشًا في كل نقلة وإلا ترقّى بيدق d. ينتقل الملك ببساطة بين e7 وe8. بيدق على الصف السابع يستطيع أن يصمد أمام وزير كامل.
+
+[play]
+fen: 8/p2PK3/4P3/1k4q1/8/8/P7/8 w - - 3 56
+goal: draw
+en: Now hold it until the draw is confirmed. Stay close to your pawns, never block the d-pawn, and check before each move whether you can promote.
+fr: Tenez maintenant jusqu'à la nulle. Restez près de vos pions, ne bloquez jamais le pion d, et vérifiez avant chaque coup si vous pouvez promouvoir.
+ar: اصمد الآن حتى يتأكد التعادل. ابقَ قريبًا من بيدقيك، ولا تسد طريق بيدق d أبدًا، وتحقق قبل كل نقلة هل تستطيع الترقية.
+
+[quiz]
+fen: 8/6pk/7p/3P4/3Q4/p3PPPP/6K1/2q5 b - - 0 1
+en: White is two pawns up, but Black's a-pawn is far advanced. How does Black win?
+fr: Les Blancs ont deux pions de plus, mais le pion a noir est très avancé. Comment les Noirs gagnent-ils ?
+ar: للأبيض بيدقان زيادة، لكن بيدق a الأسود متقدم جدًا. كيف يفوز الأسود؟
++ With [[Qb2+]], to force the queens off | Par [[Qb2+]], pour forcer l'échange des dames | بـ [[Qb2+]] لإجبار الخصم على تبادل الوزيرين
+? After [[Qxb2]] [[axb2]] the pawn queens at once. In queen endings, how far the passed pawn has come counts more than how many pawns you own. | Après [[Qxb2]] [[axb2]], le pion fait dame aussitôt. En finale de dames, l'avancée du pion passé compte plus que le nombre de pions. | بعد [[Qxb2]] [[axb2]] يترقى البيدق فورًا. في نهايات الوزير يهم مدى تقدم البيدق الحر أكثر من عدد البيادق.
+- With [[a2]] at once | Par [[a2]] tout de suite | بـ [[a2]] فورًا
+? Too early: [[Qe4+]] starts a perpetual check, for the black king has no shelter. | Trop tôt : [[Qe4+]] lance un échec perpétuel, car le roi noir n'a pas d'abri. | مبكر جدًا: [[Qe4+]] يبدأ كشًا دائمًا، فالملك الأسود بلا مأوى.
+- Not at all: two pawns are two pawns | Pas du tout : deux pions sont deux pions | لا يفوز: بيدقان هما بيدقان
+? White's pawns are slow, Black's needs only two more steps. | Les pions blancs sont lents, le pion noir n'a plus que deux pas à faire. | بيادق الأبيض بطيئة، وبيدق الأسود لا يحتاج إلا إلى خطوتين.
+
+[move]
+fen: 6k1/6p1/4ppp1/8/2P5/p3Q2P/Pq3PP1/6K1 b - - 1 1
+solution: Qxa2 Kh2 Qb2
+en: White's queen attacks a3 and looks at e6 with check. How does Black make the most of the a-pawn?
+fr: La dame blanche attaque a3 et regarde e6 avec échec. Comment les Noirs tirent-ils le meilleur du pion a ?
+ar: يهاجم الوزير الأبيض a3 وينظر إلى e6 مع كش. كيف يستفيد الأسود من بيدق a إلى أقصى حد؟
+hint.en: First remove the blockader. Then give the pawn a protector that also covers the long diagonal.
+hint.fr: Éliminez d'abord le bloqueur. Donnez ensuite au pion un protecteur qui couvre aussi la grande diagonale.
+hint.ar: أزل الحاجز أولًا. ثم أعطِ البيدق حاميًا يغطي القطر الطويل أيضًا.
+success.en: From b2 the queen protects the pawn, controls its promotion square and guards her own king. White may take on e6 with check, but the a-pawn will not be stopped.
+success.fr: En b2, la dame protège le pion, contrôle la case de promotion et garde son propre roi. Les Blancs peuvent prendre en e6 avec échec, mais le pion a ne sera plus arrêté.
+success.ar: من b2 يحمي الوزير البيدق ويسيطر على مربع الترقية ويحرس ملكه. يستطيع الأبيض الأخذ في e6 مع كش، لكن بيدق a لن يوقفه أحد.
+
+[move]
+fen: 6K1/5QP1/8/8/pq6/8/1k6/8 w - - 0 2
+solution: Qf6+ Kb1 Kh8
+en: White's pawn is one step from queening, but every careless move allows endless checks. Where will your king hide?
+fr: Le pion blanc est à un pas de la promotion, mais chaque coup négligent permet des échecs sans fin. Où votre roi va-t-il se cacher ?
+ar: البيدق الأبيض على بعد خطوة من الترقية، لكن كل نقلة مهملة تسمح بكشات لا تنتهي. أين سيختبئ ملكك؟
+hint.en: First a check that centralises the queen, then the corner.
+hint.fr: D'abord un échec qui centralise la dame, puis le coin.
+hint.ar: كش يضع الوزير في الوسط أولًا، ثم الركن.
+success.en: In the corner the king hides behind its own pawn, and any check can be answered by promoting or by the queen on f6. This is the winning method in queen and pawn against queen.
+success.fr: Dans le coin, le roi se cache derrière son propre pion, et tout échec trouve une réponse : la promotion ou la dame f6. C'est la méthode de gain avec dame et pion contre dame.
+success.ar: في الركن يختبئ الملك خلف بيدقه، ولكل كش جواب: الترقية أو الوزير في f6. هذه هي طريقة الفوز بوزير وبيدق ضد وزير.
+
+[move]
+fen: 8/6pk/1P5p/4Qp2/4pP2/6K1/3q2PP/8 b - - 1 1
+solution: Qe3+ Kh4 g5+ fxg5 Qxg5+ Kh3 Qg4#
+en: White's b-pawn is running and White's queen stands proudly on e5. But whose king is in danger?
+fr: Le pion b blanc court et la dame blanche trône en e5. Mais quel roi est en danger ?
+ar: بيدق b الأبيض يركض والوزير الأبيض يقف بفخر في e5. لكن أي ملك في خطر؟
+hint.en: Queen endings are also middlegames: look for checks that drive the king to the edge.
+hint.fr: Une finale de dames est aussi un milieu de jeu : cherchez les échecs qui poussent le roi au bord.
+hint.ar: نهاية الوزير هي أيضًا وسط لعب: ابحث عن الكشات التي تدفع الملك إلى الحافة.
+success.en: Mate with the queen and two pawns. The rule to take along: king safety first, then the passed pawn, and only then the pawn count.
+success.fr: Mat avec la dame et deux pions. La règle à retenir : d'abord la sécurité du roi, ensuite le pion passé, et seulement après le nombre de pions.
+success.ar: مات بالوزير وبيدقين. القاعدة التي تأخذها معك: أمان الملك أولًا، ثم البيدق الحر، وبعدهما فقط عدد البيادق.
+
+[practice]
+themes: queenEndgame
+rating: 2150
+count: 4
+en: Four queen endings. Ask in this order: checks, passed pawns, exchange.
+fr: Quatre finales de dames. Demandez dans cet ordre : échecs, pions passés, échange.
+ar: أربع نهايات وزير. اسأل بهذا الترتيب: الكشات، ثم البيادق الحرة، ثم التبادل.

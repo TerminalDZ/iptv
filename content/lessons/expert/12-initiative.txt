@@ -1,0 +1,99 @@
+title.en: Keep the initiative
+title.fr: Garder l'initiative
+title.ar: حافظ على المبادرة
+goal.en: Keep making threats, bring the last piece and refuse material that costs you time.
+goal.fr: Enchaîner les menaces, amener la dernière pièce et refuser le matériel qui coûte du temps.
+goal.ar: أن تواصل التهديد، وتُدخل آخر قطعة، وترفض المادة التي تكلفك زمنًا.
+skill: strategy
+minutes: 15
+
+[quiz]
+fen: rnb1kb1r/1p3ppp/p2ppn2/6B1/3NPP2/q1N5/P1PQ2PP/1R2KB1R w Kkq - 2 10
+en: The "poisoned pawn" Najdorf: Black's queen has taken on b2 while the other pieces sleep. What does the position ask of White?
+fr: La Najdorf du « pion empoisonné » : la dame noire a pris en b2 pendant que les autres pièces dorment. Que demande la position aux Blancs ?
+ar: نجدورف "البيدق المسموم": أخذ الوزير الأسود في b2 بينما بقية القطع نائمة. ماذا تطلب الوضعية من الأبيض؟
++ To open the centre soon, with f5 or e5 | Ouvrir vite le centre par f5 ou e5 | أن يفتح الوسط سريعًا بـ f5 أو e5
+? White paid a pawn for a lead in development. That is time, and time runs out. Those two pawn moves have been the main tries for decades. | Les Blancs ont payé un pion pour une avance de développement. C'est du temps, et le temps s'épuise. Ces deux coups sont les essais principaux depuis des décennies. | دفع الأبيض بيدقًا مقابل تقدم في التطوير. هذا زمن، والزمن ينفد. هاتان النقلتان هما المحاولتان الرئيسيتان منذ عقود.
+- To finish development calmly and castle | Finir tranquillement le développement et roquer | أن يكمل التطوير بهدوء ثم يبيّت
+? Then Black does the same and is simply a pawn up. | Alors les Noirs font de même et ont simplement un pion de plus. | عندها يفعل الأسود الشيء نفسه ويبقى له بيدق زيادة ببساطة.
+- To win the pawn back at any price | Regagner le pion à tout prix | أن يستعيد البيدق بأي ثمن
+? Hunting a pawn gives the time back. The initiative was the price of that pawn. | Courir après un pion, c'est rendre le temps gagné. L'initiative était le prix de ce pion. | مطاردة البيدق تعيد الزمن إلى الخصم. المبادرة كانت ثمن ذلك البيدق.
+
+[squares]
+fen: r3qr1k/pp3pbp/2pn4/7Q/3pP3/2NB3P/PPP3P1/R4RK1 w - - 0 19
+answer: f5
+en: White wants to play e5 and mate on h7. Tap the square Black's f-pawn must be able to reach to close the diagonal.
+fr: Les Blancs veulent jouer e5 puis mater en h7. Touchez la case que le pion f noir doit pouvoir atteindre pour fermer la diagonale.
+ar: يريد الأبيض أن يلعب e5 ثم يعطي المات في h7. المس المربع الذي يجب أن يصل إليه بيدق f الأسود ليغلق القطر.
+why.en: After an immediate e5 Black answers f5 and lives. So the real question is not how to attack h7, but how to stop f5.
+why.fr: Après e5 tout de suite, les Noirs répondent f5 et survivent. La vraie question n'est donc pas comment attaquer h7, mais comment empêcher f5.
+why.ar: بعد e5 مباشرة يرد الأسود بـ f5 وينجو. إذن السؤال الحقيقي ليس كيف تهاجم h7 بل كيف تمنع f5.
+
+[demo]
+fen: r3qr1k/pp3pbp/2pn4/7Q/3pP3/2NB3P/PPP3P1/R4RK1 w - - 0 19
+en: Fischer against Benko, New York 1963. The knight on c3 is attacked. Most people would move it.
+fr: Fischer contre Benko, New York 1963. Le cavalier c3 est attaqué. La plupart des joueurs le déplaceraient.
+ar: فيشر ضد بينكو، نيويورك 1963. الحصان في c3 مهاجَم. معظم اللاعبين سيحركونه.
+> Rf6! {g:f1f6 r:e4e5} | The rook blocks the f-pawn. The knight stays where it is, and so does the rook: nobody has time to take them. | La tour bloque le pion f. Le cavalier et la tour restent en prise : personne n'a le temps de les manger. | الرخ يسد الطريق على بيدق f. يبقى الحصان والرخ معلقين: لا أحد لديه وقت لأخذهما.
+> Kg8 e5! h6 {g:h5h6} | Now the diagonal is open. If Black takes the rook with the bishop, the queen takes on h6 and mates. | La diagonale est ouverte. Si le fou prend la tour, la dame prend en h6 et mate. | القطر مفتوح الآن. إن أخذ الفيل الرخ أخذ الوزير في h6 وأعطى المات.
+> Ne2! | Only now does the knight move, and Benko resigned. The order of the moves was everything: first the threat, then the housekeeping. | Le cavalier ne bouge que maintenant, et Benko abandonna. Tout était dans l'ordre des coups : d'abord la menace, ensuite le ménage. | الآن فقط يتحرك الحصان، فاستسلم بينكو. كان ترتيب النقلات كل شيء: التهديد أولًا ثم ترتيب البيت.
+
+[move]
+fen: 1k1r4/p1p3p1/1p2Q3/8/3P4/P4Pq1/1P3RBr/2R3K1 b - - 1 1
+solution: Rdh8 Kf1 Rxg2 Rxg2 Rh1+
+en: Black's queen and rook already press on the king. What does the attack still need?
+fr: La dame et une tour noires pressent déjà le roi. Que manque-t-il à l'attaque ?
+ar: الوزير الأسود ورخ يضغطان على الملك. ماذا ينقص الهجوم؟
+hint.en: Count the pieces that are not taking part. There is only one.
+hint.fr: Comptez les pièces qui ne participent pas. Il n'y en a qu'une.
+hint.ar: عُدّ القطع التي لا تشارك. هناك واحدة فقط.
+success.en: One quiet move, no check, and yet White was helpless. When direct blows do not work yet, invite the last piece to the party.
+success.fr: Un coup tranquille, sans échec, et pourtant les Blancs étaient sans défense. Quand les coups directs ne suffisent pas encore, invitez la dernière pièce.
+success.ar: نقلة هادئة بلا كش، ومع ذلك بقي الأبيض عاجزًا. حين لا تنجح الضربات المباشرة بعد، ادعُ آخر قطعة إلى المشاركة.
+
+[move]
+fen: 2q2r1k/2P3b1/2Qp4/1p1Pp3/nP4p1/1B2B1Pp/4N2P/2RR3K b - - 1 1
+solution: Qf5 Nf4 Qe4+ Kg1 Qxe3+
+en: White is far ahead in material and the pawn on c7 is one step from queening. Black has one trump: the move. Use it.
+fr: Les Blancs ont beaucoup de matériel de plus et le pion c7 est à un pas de la promotion. Les Noirs ont un atout : le trait. Servez-vous-en.
+ar: الأبيض متقدم كثيرًا في المادة وبيدق c7 على بعد خطوة من الترقية. للأسود ورقة رابحة واحدة: الدور له. استعملها.
+hint.en: The white king has no squares. Which piece can reach the f-file or the long diagonal first?
+hint.fr: Le roi blanc n'a pas de cases. Quelle pièce peut atteindre la première la colonne f ou la grande diagonale ?
+hint.ar: الملك الأبيض بلا مربعات. أي قطعة تصل أولًا إلى العمود f أو القطر الطويل؟
+success.en: The queen left c8 without even looking at the pawn. White has no time to promote. An initiative against the king can outweigh a rook and more.
+success.fr: La dame a quitté c8 sans même regarder le pion. Les Blancs n'ont pas le temps de promouvoir. Une initiative contre le roi peut peser plus qu'une tour.
+success.ar: ترك الوزير c8 دون أن ينظر حتى إلى البيدق. لا وقت لدى الأبيض للترقية. المبادرة ضد الملك قد ترجح على رخ وأكثر.
+
+[move]
+fen: 1r3rkb/5p1p/4pPpQ/4P3/2ppP1P1/1q1b1R2/1B1R3P/2K5 w - - 0 2
+solution: Rh3 Qc3+ Kd1 Bc2+ Rxc2 Qxh3 Qxh3
+en: The black bishop on d3 can be taken in two ways. Should White take it?
+fr: Le fou noir en d3 peut être pris de deux façons. Les Blancs doivent-ils le prendre ?
+ar: يمكن أخذ الفيل الأسود في d3 بطريقتين. هل على الأبيض أن يأخذه؟
+hint.en: Look at h7 and at your rook on f3. Then make sure that you survive the checks.
+hint.fr: Regardez h7 et votre tour en f3. Puis assurez-vous de survivre aux échecs.
+hint.ar: انظر إلى h7 وإلى رخك في f3. ثم تأكد من أنك ستنجو من الكشات.
+success.en: The threat of mate on h7 was worth more than the bishop. Black could only give back even more. Refusing to grab is part of the initiative.
+success.fr: La menace de mat en h7 valait plus que le fou. Les Noirs n'ont pu que rendre encore davantage. Refuser de se servir fait partie de l'initiative.
+success.ar: كان تهديد المات في h7 أثمن من الفيل. لم يستطع الأسود إلا أن يعيد أكثر من ذلك. رفض الأخذ جزء من المبادرة.
+
+[move]
+fen: R7/5pkp/4p1p1/3pNq2/3P3Q/7P/1rr2PP1/4R1K1 b - - 1 1
+solution: Rxf2 Qg3 Qc2 Kh1 Rxg2
+en: Two black rooks on the second rank. White dreams of counterplay with [[Qd8]]. Keep the tempo on every move.
+fr: Deux tours noires en deuxième rangée. Les Blancs rêvent de contre-jeu par [[Qd8]]. Gardez le tempo à chaque coup.
+ar: رخان أسودان على الصف الثاني. يحلم الأبيض بلعب مضاد عبر [[Qd8]]. حافظ على الزمن في كل نقلة.
+hint.en: First open the second rank, then bring the queen onto it.
+hint.fr: Ouvrez d'abord la deuxième rangée, puis amenez-y la dame.
+hint.ar: افتح الصف الثاني أولًا، ثم أحضر الوزير إليه.
+success.en: Three heavy pieces on one rank and White never got a free move. The rule to take along: threat, reserve, threat, and material only at the end.
+success.fr: Trois pièces lourdes sur une même rangée et les Blancs n'ont jamais eu un coup libre. La règle à retenir : menace, renfort, menace, et le matériel seulement à la fin.
+success.ar: ثلاث قطع ثقيلة على صف واحد ولم يحصل الأبيض على نقلة حرة. القاعدة التي تأخذها معك: تهديد، ثم مدد، ثم تهديد، والمادة في النهاية فقط.
+
+[practice]
+themes: quietMove kingsideAttack
+rating: 2200
+count: 4
+en: Four attacks. If no check works, look for the move that brings one more piece.
+fr: Quatre attaques. Si aucun échec ne marche, cherchez le coup qui amène une pièce de plus.
+ar: أربع هجمات. إن لم ينجح أي كش فابحث عن النقلة التي تُدخل قطعة أخرى.

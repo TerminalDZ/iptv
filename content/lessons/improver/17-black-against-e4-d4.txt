@@ -1,0 +1,122 @@
+title.en: Black against e4 and d4
+title.fr: Les Noirs contre e4 et d4
+title.ar: الأسود ضد e4 وd4
+goal.en: Have a sound, simple answer to both main first moves and know the plan behind it.
+goal.fr: Avoir une réponse saine et simple aux deux grands premiers coups, et en connaître le plan.
+goal.ar: أن يكون لديك رد سليم وبسيط على النقلتين الأوليين الرئيسيتين وتعرف الخطة وراءه.
+skill: openings
+minutes: 15
+
+[quiz]
+fen: rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2
+flip: yes
+en: White opened with the king's pawn, you answered in the same way. Now the knight attacks e5. How do you protect it?
+fr: Les Blancs ont ouvert avec le pion roi, vous avez répondu de même. Le cavalier attaque e5. Comment le protégez-vous ?
+ar: افتتح الأبيض ببيدق الملك وأجبت بالمثل. الآن يهاجم الحصان e5. كيف تحميه؟
+- [[f6]] | [[f6]] | بالبيدق [[f6]]
+? It opens the diagonal to your king and takes the best square from your knight. After [[Nxe5]] White already attacks. | Ce coup ouvre la diagonale vers votre roi et prend la meilleure case du cavalier. Après [[Nxe5]], les Blancs attaquent déjà. | يفتح القطر نحو ملكك ويأخذ أفضل مربع من حصانك. بعد [[Nxe5]] يبدأ الأبيض الهجوم.
+- [[Qe7]] | [[Qe7]] | بالوزير [[Qe7]]
+? It protects the pawn but locks in the bishop on f8. | Le pion est protégé, mais le fou f8 est enfermé. | يحمي البيدق لكنه يحبس الفيل في f8.
++ [[Nc6]] | [[Nc6]] | بالحصان [[Nc6]]
+? One move, two jobs: it protects the pawn and develops a piece. Look for moves like that in every opening. | Un coup, deux tâches : il protège le pion et développe une pièce. Cherchez de tels coups dans chaque ouverture. | نقلة واحدة ومهمتان: تحمي البيدق وتُخرج قطعة. ابحث عن مثلها في كل افتتاح.
+
+[demo]
+fen: start
+flip: yes
+en: Against the king's pawn: take your share of the centre, bring out the pieces, castle. Here is the most common setup.
+fr: Contre le pion roi : prenez votre part du centre, sortez les pièces, roquez. Voici le schéma le plus courant.
+ar: ضد بيدق الملك: خذ نصيبك من المركز وأخرج القطع وبيّت. هذا هو التشكيل الأكثر شيوعًا.
+> e4 e5 Nf3 Nc6 Bc4 Nf6 {g:f6e4} | You develop and attack e4 at the same time. If White attacks f7 with [[Ng5]], hit back at once with [[d5]]. | Vous vous développez en attaquant e4. Si les Blancs visent f7 par [[Ng5]], ripostez aussitôt par [[d5]]. | تُخرج قطعة وتهاجم e4 معًا. إذا هاجم الأبيض f7 بـ[[Ng5]] فاضرب فورًا بـ[[d5]].
+> d3 Bc5 | The bishop goes out before the d-pawn moves, so it is not locked in. | Le fou sort avant que le pion d n'avance : il n'est pas enfermé. | يخرج الفيل قبل أن يتحرك البيدق d، فلا يُحبس.
+> c3 d6 O-O O-O | Everything has a purpose: the pawn on d6 supports e5 and opens the way for the bishop on c8. The king is safe, the game can begin. | Tout a un but : le pion en d6 soutient e5 et ouvre la voie au fou c8. Le roi est à l'abri, la partie peut commencer. | لكل شيء هدف: البيدق في d6 يدعم e5 ويفتح الطريق للفيل في c8. الملك آمن والمباراة تبدأ.
+
+[move]
+fen: r1bqkb1r/pppp1ppp/2n5/4p3/2B1N3/5N2/PPPP1PPP/R1BQK2R b KQkq - 0 5
+solution: d5
+en: You have taken a pawn on e4 with your knight and White has taken the knight. How do you get the piece back?
+fr: Votre cavalier a pris un pion en e4 et les Blancs ont repris. Comment récupérez-vous la pièce ?
+ar: أخذ حصانك بيدقًا في e4 فاستعاد الأبيض. كيف تسترد القطعة؟
+hint.en: Two white pieces stand on the same rank with one square between them.
+hint.fr: Deux pièces blanches se tiennent sur la même rangée, avec une case entre elles.
+hint.ar: قطعتان للأبيض على الصف نفسه وبينهما مربع واحد.
+success.en: The pawn forks bishop and knight, and Black gets a fine centre. Check this idea whenever a bishop stands on c4 and a knight is on c3.
+success.fr: Le pion fait une fourchette sur le fou et le cavalier, et les Noirs obtiennent un beau centre. Pensez-y dès qu'un fou est en c4 et un cavalier en c3.
+success.ar: البيدق يصنع شوكة على الفيل والحصان، ويحصل الأسود على مركز جيد. تحقق من هذه الفكرة كلما وقف فيل في c4 وحصان في c3.
+
+[move]
+fen: r1b1k2r/pppp1ppp/5q2/2bBp3/4P3/2P5/PPQP1PPP/R1B1K1NR b KQkq - 0 1
+solution: Qxf2+ Kd1 Qf1#
+en: White has moved queen and pawns and has not castled. Which square is weak? Mate in two.
+fr: Les Blancs ont joué la dame et des pions sans roquer. Quelle case est faible ? Mat en deux coups.
+ar: حرّك الأبيض الوزير والبيادق ولم يبيّت. أي مربع ضعيف؟ مات في نقلتين.
+success.en: The bishop on c5 looks at f2, just as White's bishop on c4 looks at f7. Black can attack too, when White forgets to castle.
+success.fr: Le fou en c5 vise f2, comme le fou blanc en c4 vise f7. Les Noirs aussi peuvent attaquer quand les Blancs oublient de roquer.
+success.ar: ينظر الفيل من c5 إلى f2 كما ينظر فيل الأبيض من c4 إلى f7. الأسود أيضًا يستطيع الهجوم حين ينسى الأبيض التبييت.
+
+[demo]
+fen: start
+flip: yes
+en: Against the queen's pawn: the **Queen's Gambit Declined**. The idea is the same, a firm pawn in the centre.
+fr: Contre le pion dame : le **gambit dame refusé**. L'idée est la même, un pion solide au centre.
+ar: ضد بيدق الوزير: **غامبيت الوزير المرفوض**. الفكرة نفسها: بيدق ثابت في المركز.
+> d4 d5 c4 e6 {g:e6d5} | White attacks d5 from the side, you support it. If White takes, a pawn takes back and you keep your share of the centre. | Les Blancs attaquent d5 de côté, vous le soutenez. S'ils prennent, un pion reprend et vous gardez votre part du centre. | يهاجم الأبيض d5 من الجانب فتدعمه. إذا أخذ استعاد بيدق واحتفظت بنصيبك من المركز.
+> Nc3 Nf6 Bg5 Be7 | The bishop pins your knight, your own bishop breaks the pin. | Le fou cloue votre cavalier, votre propre fou le décloue. | يسمّر الفيل حصانك، وفيلك يفك التسمير.
+> e3 O-O Nf3 | Five moves, no weakness, king in safety. Only one of your pieces is not happy yet. | Cinq coups, aucune faiblesse, le roi à l'abri. Une seule de vos pièces n'est pas encore heureuse. | خمس نقلات بلا نقطة ضعف والملك آمن. قطعة واحدة فقط ليست سعيدة بعد.
+
+[squares]
+fen: rnbq1rk1/ppp1bppp/4pn2/3p2B1/2PP4/2N1PN2/PP3PPP/R2QKB1R b KQ - 0 6
+flip: yes
+answer: c8
+en: Which of your pieces pays the price for the firm pawn on e6? Tap it.
+fr: Laquelle de vos pièces paie le prix du pion solide en e6 ? Touchez-la.
+ar: أي قطعة من قطعك تدفع ثمن البيدق الثابت في e6؟ المسها.
+why.en: The pawn on e6 shuts in the bishop on c8. The simple cure is a pawn on b6 and the bishop on b7, where it looks along the long diagonal.
+why.fr: Le pion e6 enferme le fou c8. Le remède simple : un pion en b6 et le fou en b7, sur la grande diagonale.
+why.ar: البيدق في e6 يحبس الفيل في c8. العلاج البسيط: بيدق في b6 والفيل في b7 على القطر الطويل.
+
+[quiz]
+fen: r4rk1/p1pnqpp1/1p2b2p/3p4/3P4/3BPN2/PP3PPP/2RQ1RK1 b - - 0 1
+flip: yes
+en: Some moves later. All your minor pieces are out. Which pawn move frees your game?
+fr: Quelques coups plus tard. Vos pièces mineures sont sorties. Quelle poussée de pion libère votre jeu ?
+ar: بعد بضع نقلات. خرجت كل قطعك الخفيفة. أي دفع لبيدق يحرر لعبك؟
+- [[f5]] | [[f5]] | دفع البيدق إلى [[f5]]
+? It gives White's knight the square e5 for good and leaves c7 weak. | Ce coup donne pour toujours la case e5 au cavalier blanc et laisse c7 faible. | يمنح حصان الأبيض المربع e5 إلى الأبد ويترك c7 ضعيفًا.
++ [[c5]] | [[c5]] | دفع البيدق إلى [[c5]]
+? The backward pawn becomes active, attacks d4 and makes room for your rooks. In the Queen's Gambit, always prepare this push. | Le pion arriéré devient actif, attaque d4 et fait de la place à vos tours. Dans le gambit dame, préparez toujours cette poussée. | البيدق المتخلف يصبح نشيطًا ويهاجم d4 ويفسح المجال لرخيك. في غامبيت الوزير جهّز دائمًا هذا الدفع.
+- [[g5]] | [[g5]] | دفع البيدق إلى [[g5]]
+? It attacks nothing important and opens the road to your own king. | Ce coup n'attaque rien d'important et ouvre la route vers votre propre roi. | لا يهاجم شيئًا مهمًا ويفتح الطريق إلى ملكك.
+
+[move]
+fen: r1bqkb1r/pppn1ppp/5n2/3N2B1/3P4/8/PP2PPPP/R2QKBNR b KQkq - 0 6
+solution: Nxd5 Bxd8 Bb4+
+en: White thinks your knight is pinned and has just taken a pawn on d5. Is the knight really pinned?
+fr: Les Blancs croient votre cavalier cloué et viennent de prendre un pion en d5. L'est-il vraiment ?
+ar: يظن الأبيض أن حصانك مسمّر، وقد أخذ للتو بيدقًا في d5. هل هو مسمّر حقًا؟
+hint.en: You may give up the queen if the white king has to pay it back. Look at the diagonal from b4 to e1.
+hint.fr: Vous pouvez donner la dame si le roi blanc doit la rendre. Regardez la diagonale de b4 à e1.
+hint.ar: يمكنك أن تتخلى عن الوزير إذا اضطر ملك الأبيض إلى ردّه. انظر إلى القطر من b4 إلى e1.
+success.en: White has only [[Qd2]] and must give the queen back. In the end Black is a piece up. It is one of the oldest traps in this opening. A pin on the queen does not forbid a move, it only makes it expensive.
+success.fr: Les Blancs n'ont que [[Qd2]] et doivent rendre la dame. À la fin, les Noirs ont une pièce de plus. C'est l'un des plus vieux pièges de cette ouverture. Un clouage sur la dame n'interdit pas un coup, il le rend seulement cher.
+success.ar: ليس للأبيض إلا [[Qd2]] وعليه أن يرد الوزير. وفي النهاية يملك الأسود قطعة زائدة. إنه من أقدم أفخاخ هذا الافتتاح. التسمير على الوزير لا يمنع النقلة، بل يجعلها مكلفة فقط.
+
+[move]
+fen: rn1qkb1r/pp3pp1/4pn2/3p4/3P2bB/2P2N2/PP2BPPP/RN1Q1RK1 b kq - 0 1
+solution: Bxf3 Bxf3 Rxh4
+en: Here Black's rook has an open h-file and White's bishop stands on h4. Taking at once is possible. Is there something better?
+fr: Ici, la tour noire a une colonne h ouverte et le fou blanc est en h4. Prendre tout de suite est possible. Y a-t-il mieux ?
+ar: لرخ الأسود هنا عمود h مفتوح وفيل الأبيض في h4. الأخذ فورًا ممكن. هل هناك أفضل؟
+hint.en: Which white piece protects the bishop on h4?
+hint.fr: Quelle pièce blanche protège le fou en h4 ?
+hint.ar: أي قطعة للأبيض تحمي الفيل في h4؟
+success.en: First the defender, then the bishop. An opening is not only a list of moves: use what you know about tactics from the first move on.
+success.fr: D'abord le défenseur, puis le fou. Une ouverture n'est pas qu'une liste de coups : servez-vous de la tactique dès le premier coup.
+success.ar: المدافع أولًا ثم الفيل. الافتتاح ليس قائمة نقلات فحسب: استعمل ما تعرفه من التكتيك منذ النقلة الأولى.
+
+[practice]
+themes: opening
+rating: 1100
+count: 5
+en: Mistakes from the first moves of real games. Look for loose pieces and for kings that have not castled.
+fr: Des erreurs commises dans l'ouverture de vraies parties. Cherchez les pièces sans défense et les rois qui n'ont pas roqué.
+ar: أخطاء من افتتاحيات مباريات حقيقية. ابحث عن القطع غير المحمية وعن الملوك التي لم تبيّت.

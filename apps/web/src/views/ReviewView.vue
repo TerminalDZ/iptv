@@ -20,6 +20,7 @@ import { copyText } from '@/lib/files'
 import { boardBadge, isError } from '@/lib/grades'
 import { notesText, san } from '@/lib/notes'
 import { openingName } from '@/lib/openings'
+import { learnFromGames } from '@/lib/diagnosis'
 import { analyseGame } from '@/lib/review'
 import { sound } from '@/lib/sound'
 import { toast } from '@/lib/toast'
@@ -61,6 +62,11 @@ onMounted(async () => {
   const saved = await games.review(found.id)
   if (saved) review.value = saved.review
   else await analyse()
+  // The diagnosis links to single moves of a game.
+  if (Number(route.query.ply) > 0) {
+    go(Number(route.query.ply))
+    tab.value = 'moves'
+  }
 })
 onBeforeUnmount(() => job?.abort())
 
@@ -80,6 +86,7 @@ async function analyse() {
     })
     review.value = result
     await games.saveReview(game.value, settings.reviewDepth, result)
+    if (game.value.mine) learnFromGames()
     if (first && game.value.mine) profile.record({ reviews: 1 }, 'review_game')
     sound('success')
   } catch (error) {

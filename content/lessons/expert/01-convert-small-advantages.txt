@@ -1,0 +1,91 @@
+title.en: Convert a small advantage
+title.fr: Convertir un petit avantage
+title.ar: حوّل ميزة صغيرة إلى فوز
+goal.en: Win slightly better positions without hurry: stop counterplay, improve, then strike.
+goal.fr: Gagner sans hâte une position un peu meilleure : freiner le contre-jeu, améliorer, puis frapper.
+goal.ar: أن تفوز بلا عجلة بوضعيات أفضل قليلًا: امنع اللعب المضاد، حسّن قطعك، ثم اضرب.
+skill: conversion
+minutes: 15
+
+[text]
+fen: 8/3bk3/p3p1p1/1p1p1p1p/1P1N1P1P/P3P1P1/4K3/8 w - - 0 1
+squares: a6 b5 d5 e6 f5 g6 h5
+en: White's plus is small but it will not go away: all seven black pawns stand on light squares and block their own bishop. Black has no counterplay at all. When the opponent can only wait, **you have all the time in the world**. Bring every piece to its best square first, then look for a breakthrough.
+fr: L'avantage blanc est petit, mais il est durable : les sept pions noirs sont sur cases claires et gênent leur propre fou. Les Noirs n'ont aucun contre-jeu. Quand l'adversaire ne peut qu'attendre, **vous avez tout votre temps**. Placez d'abord chaque pièce sur sa meilleure case, puis cherchez la percée.
+ar: ميزة الأبيض صغيرة لكنها دائمة: البيادق السوداء السبعة كلها على مربعات فاتحة وتعيق فيلها. لا يملك الأسود أي لعب مضاد. حين لا يستطيع الخصم إلا الانتظار **فالوقت كله لك**. ضع كل قطعة أولًا في أفضل مربع لها، ثم ابحث عن الاختراق.
+
+[squares]
+fen: 8/3b4/p2kp1p1/1p1p1p1p/1P3P1P/P2KPNP1/8/8 w - - 4 3
+answer: e5 d4
+en: White has a knight and a king to improve. Tap the two squares where they dominate the board together.
+fr: Les Blancs ont un cavalier et un roi à améliorer. Touchez les deux cases d'où, ensemble, ils domineront l'échiquier.
+ar: لدى الأبيض حصان وملك يمكن تحسينهما. المس المربعين اللذين يسيطران منهما معًا على الرقعة.
+why.en: The knight on e5 attacks g6 and cannot be chased, the king on d4 watches c5. Both squares are dark, so the black bishop will never disturb them.
+why.fr: Le cavalier en e5 attaque g6 sans pouvoir être chassé, le roi en d4 lorgne c5. Les deux cases sont foncées : le fou noir ne les dérangera jamais.
+why.ar: الحصان في e5 يهاجم g6 ولا يمكن طرده، والملك في d4 يراقب c5. المربعان داكنان، فلن يزعجهما الفيل الأسود أبدًا.
+
+[quiz]
+fen: 4b3/8/p2kp1p1/1p1pNp1p/1P1K1P1P/P3P1P1/8/8 b - - 9 6
+en: White has reached the ideal set-up, and it is Black's move. What has patience brought?
+fr: Les Blancs ont atteint la disposition idéale et les Noirs ont le trait. Qu'a apporté la patience ?
+ar: وصل الأبيض إلى الترتيب المثالي والدور للأسود. ماذا جلب الصبر؟
++ Zugzwang: every black move makes the position worse | Zugzwang : chaque coup noir aggrave la position | زوغزوانغ: كل نقلة للأسود تزيد وضعه سوءًا
+? A king move lets the white king into c5. After [[Bd7]] the knight goes to d3 and c5 and a pawn falls. White threatens nothing, and that is enough. | Un coup de roi ouvre c5 au roi blanc. Après [[Bd7]], le cavalier passe par d3 vers c5 et un pion tombe. Les Blancs ne menacent rien, et cela suffit. | نقلة الملك تفتح c5 للملك الأبيض. وبعد [[Bd7]] ينتقل الحصان إلى d3 ثم c5 فيسقط بيدق. لا يهدد الأبيض بشيء، وهذا يكفي.
+- White threatens to take on g6 | Les Blancs menacent de prendre en g6 | الأبيض يهدد بالأخذ في g6
+? The bishop on e8 protects g6, so there is no threat. | Le fou en e8 protège g6 : il n'y a pas de menace. | الفيل في e8 يحمي g6 فلا تهديد هناك.
+- Nothing: Black simply moves the bishop back and forth | Rien : les Noirs promènent simplement leur fou | لا شيء: يحرك الأسود فيله ذهابًا وإيابًا
+? That worked until now. From e8 there is no safe square left that also keeps g6, a6 and d6 covered. | Cela marchait jusqu'ici. Depuis e8, aucun coup de fou ne maintient toute la défense. | كان ذلك ينجح حتى الآن. من e8 لم تعد أي نقلة للفيل تحافظ على الدفاع كله.
+
+[move]
+fen: 8/p4k2/1p2ppp1/7p/1Kp1PN1r/2P1BP2/P1P3P1/8 w - - 0 2
+solution: Nh3 g5 Bf2 Rxh3 gxh3
+en: Two minor pieces against a rook, and the black rook has gone hunting. Do not chase pawns. Restrict.
+fr: Deux pièces mineures contre une tour, et la tour noire est partie à l'aventure. Ne courez pas après les pions. Restreignez.
+ar: قطعتان خفيفتان ضد رخ، وقد خرج الرخ الأسود للصيد. لا تطارد البيادق، بل قيّد.
+hint.en: How many squares does the rook on h4 really have?
+hint.fr: Combien de cases la tour h4 a-t-elle vraiment ?
+hint.ar: كم مربعًا يملك الرخ في h4 حقًا؟
+success.en: One quiet knight move closed the door, and the bishop came to collect the rook. The pawn on c4 can wait: a restricted piece is worth more than a pawn.
+success.fr: Un coup de cavalier tranquille a fermé la porte, et le fou est venu chercher la tour. Le pion c4 peut attendre : une pièce enfermée vaut plus qu'un pion.
+success.ar: نقلة حصان هادئة أغلقت الباب، ثم جاء الفيل ليأخذ الرخ. بيدق c4 يستطيع الانتظار: القطعة المحبوسة أثمن من بيدق.
+
+[move]
+fen: 1B6/3k1p2/4p1p1/4P3/4K1PP/8/7b/8 w - - 0 2
+solution: h5 Ke8 Bd6 f5+ exf6
+en: Three pawns each and an active white king. Which move creates the decisive passed pawn without letting Black breathe?
+fr: Trois pions partout et un roi blanc actif. Quel coup crée le pion passé décisif sans laisser respirer les Noirs ?
+ar: ثلاثة بيادق لكل طرف وملك أبيض نشيط. أي نقلة تصنع البيدق الحر الحاسم دون أن تدع الأسود يتنفس؟
+hint.en: The pawn on e5 is attacked, but is the threat real?
+hint.fr: Le pion e5 est attaqué, mais la menace est-elle réelle ?
+hint.ar: البيدق في e5 مهاجَم، لكن هل التهديد حقيقي؟
+success.en: White answered the threat with a bigger one, then used the bishop to keep the king from f8 and e7. Strike only when every black reply is bad: that is what the patience was for.
+success.fr: Les Blancs ont répondu à la menace par une plus grande, puis le fou a privé le roi de f8 et e7. Frappez seulement quand toutes les réponses adverses sont mauvaises : la patience servait à cela.
+success.ar: رد الأبيض على التهديد بتهديد أكبر، ثم حرم الفيل الملك من f8 وe7. لا تضرب إلا حين تكون كل ردود الخصم سيئة: لهذا كان الصبر.
+
+[move]
+fen: 8/8/8/7P/R3pk1K/6r1/8/8 b - - 1 1
+solution: Rg1 Kh3 Kf3 Ra3+ e3
+en: One pawn each, but Black's king and rook stand better. Find the quiet way to win.
+fr: Un pion partout, mais le roi et la tour noirs sont mieux placés. Trouvez la voie tranquille vers le gain.
+ar: بيدق لكل طرف، لكن ملك الأسود ورخه في موقع أفضل. جد الطريق الهادئ إلى الفوز.
+hint.en: Leave the pawn alone for a moment. Which square does the rook need behind the white king?
+hint.fr: Laissez le pion un instant. De quelle case la tour a-t-elle besoin derrière le roi blanc ?
+hint.ar: دع البيدق لحظة. أي مربع يحتاجه الرخ خلف الملك الأبيض؟
+success.en: The rook move threatened mate on the h-file and won time for [[Kf3]]. Improving with a threat is the ideal way to improve.
+success.fr: Le coup de tour menaçait mat sur la colonne h et a gagné le temps pour [[Kf3]]. Améliorer avec menace est la meilleure façon d'améliorer.
+success.ar: هددت نقلة الرخ بالمات على العمود h وكسبت الزمن لـ [[Kf3]]. التحسين مع تهديد هو أفضل أنواع التحسين.
+
+[play]
+fen: 8/5b2/p2kp1p1/1pNp1p1p/1P1K1P1P/P3P1P1/8/8 w - - 4 3
+goal: win
+en: Back to our endgame. The zugzwang has done its work: the knight has reached c5. Win against the engine: take the weak pawn, bring the knight back, keep your king active, and never rush.
+fr: Retour à notre finale. Le zugzwang a fait son œuvre : le cavalier est arrivé en c5. Gagnez contre le moteur : prenez le pion faible, ramenez le cavalier, gardez le roi actif et ne vous pressez jamais.
+ar: نعود إلى نهايتنا. أدى الزوغزوانغ عمله: وصل الحصان إلى c5. اكسبها أمام المحرك: خذ البيدق الضعيف، وأعد الحصان، وأبقِ ملكك نشيطًا، ولا تتعجل أبدًا.
+
+[practice]
+themes: zugzwang quietMove
+rating: 2200
+count: 4
+en: Four positions where a calm move wins. Look for restriction before you look for captures.
+fr: Quatre positions où un coup calme gagne. Cherchez la restriction avant les prises.
+ar: أربع وضعيات تفوز فيها نقلة هادئة. ابحث عن التقييد قبل أن تبحث عن الأخذ.

@@ -1,0 +1,95 @@
+title.en: Pawn structure
+title.fr: La structure de pions
+title.ar: بنية البيادق
+goal.en: Read isolated, doubled and backward pawns and chains, and draw a plan from them.
+goal.fr: Lire les pions isolés, doublés, arriérés et les chaînes, et en tirer un plan.
+goal.ar: أن تقرأ البيادق المعزولة والمزدوجة والمتخلفة والسلاسل وتستخرج منها خطة.
+skill: strategy
+minutes: 13
+
+[squares]
+fen: r4rk1/pp1q1ppp/2n1pn2/8/3P4/2NQ1N2/PP3PPP/2R2RK1 b - - 0 1
+answer: d4
+en: Pawns cannot go back, so their weaknesses stay. A pawn is **isolated** when no friendly pawn stands on the files next to it. Tap the isolated pawn.
+fr: Les pions ne reculent pas : leurs faiblesses restent. Un pion est **isolé** quand aucun pion ami ne se trouve sur les colonnes voisines. Touchez le pion isolé.
+ar: البيادق لا ترجع إلى الخلف، فنقاط ضعفها تبقى. يكون البيدق **معزولًا** حين لا يوجد بيدق صديق على العمودين المجاورين. المس البيدق المعزول.
+why.en: White has no c-pawn and no e-pawn, so only pieces can protect d4. The square in front of it, d5, is an ideal post for a black knight, because no pawn can drive it away.
+why.fr: Les Blancs n'ont ni pion c ni pion e : seules des pièces peuvent protéger d4. La case devant lui, d5, est un poste idéal pour un cavalier noir, car aucun pion ne peut l'en chasser.
+why.ar: ليس للأبيض بيدق c ولا بيدق e، فلا يحمي d4 إلا القطع. والمربع أمامه d5 مكان مثالي لحصان أسود لأن أي بيدق لا يستطيع طرده.
+
+[demo]
+fen: 3r2k1/pp1q1pp1/3r3p/3p4/8/1Q2P3/PP1R1PPP/3R2K1 w - - 0 1
+en: How do you play **against** an isolated pawn? Three steps: block it, attack it, then hit it with a pawn.
+fr: Comment jouer **contre** un pion isolé ? En trois temps : le bloquer, l'attaquer, puis le frapper avec un pion.
+ar: كيف تلعب **ضد** بيدق معزول؟ في ثلاث خطوات: أوقفه، هاجمه، ثم اضربه ببيدق.
+> Rd4! {g:d1d4 r:d4d5} | The rook stands right in front of the pawn. A blocked pawn cannot run away. | La tour se place juste devant le pion. Un pion bloqué ne peut pas s'enfuir. | يقف الرخ أمام البيدق مباشرة. البيدق الموقوف لا يستطيع الهرب.
+> b6 e4! {r:e4d5} | The pawn on d5 may not take. It would open the file, and Black's rook and queen stand on it. | Le pion d5 ne peut pas prendre : il ouvrirait la colonne, où se trouvent la tour et la dame noires. | لا يستطيع البيدق في d5 الأخذ: سيفتح العمود الذي يقف عليه رخ الأسود ووزيره.
+> Re8 exd5 | White has won the pawn. Trades help the side that plays against an isolated pawn, because fewer defenders remain. | Les Blancs ont gagné le pion. Les échanges aident celui qui joue contre le pion isolé, car il reste moins de défenseurs. | كسب الأبيض البيدق. التبادلات تساعد من يلعب ضد البيدق المعزول لأن المدافعين يقلّون.
+
+[quiz]
+fen: r4rk1/pp1q1ppp/2n1pn2/8/3P4/2NQ1N2/PP3PPP/2R2RK1 w - - 0 1
+en: Now you **own** the isolated pawn on d4. What is the right attitude?
+fr: Maintenant, c'est **vous** qui avez le pion isolé en d4. Quelle est la bonne attitude ?
+ar: الآن البيدق المعزول في d4 **لك أنت**. ما الموقف الصحيح؟
+- Trade as many pieces as possible | Échanger le plus de pièces possible | تبادل أكبر عدد من القطع
+? In the endgame the pawn is only a weakness. That is what your opponent wants. | En finale, le pion n'est plus qu'une faiblesse. C'est ce que veut votre adversaire. | في النهاية لا يبقى البيدق إلا نقطة ضعف. وهذا ما يريده خصمك.
++ Keep the pieces and play actively | Garder les pièces et jouer activement | الاحتفاظ بالقطع واللعب بنشاط
+? The pawn gives you space, open files for the rooks and the square e5 for a knight. The advance to d5 is often a strong threat. | Le pion vous donne de l'espace, des colonnes ouvertes pour les tours et la case e5 pour un cavalier. La poussée en d5 est souvent une forte menace. | يمنحك البيدق مساحة وأعمدة مفتوحة للرخين والمربع e5 لحصان. وكثيرًا ما يكون دفعه إلى d5 تهديدًا قويًا.
+- Protect the pawn with every piece | Protéger le pion avec toutes les pièces | حماية البيدق بكل القطع
+? Then all your pieces become passive. Activity is the best protection. | Toutes vos pièces deviennent alors passives. L'activité est la meilleure protection. | عندها تصبح كل قطعك خاملة. النشاط أفضل حماية.
+
+[squares]
+fen: r2q1rk1/pp2b1pp/2n1pn2/3p1p2/3P4/2N1PN2/PP2BPPP/R2Q1RK1 w - - 0 1
+answer: e6
+en: A **backward** pawn has been left behind: its neighbours have moved on and can no longer protect it. Tap Black's backward pawn.
+fr: Un pion **arriéré** est resté derrière : ses voisins ont avancé et ne peuvent plus le protéger. Touchez le pion arriéré des Noirs.
+ar: البيدق **المتخلف** بقي في الخلف: تقدم جاراه ولم يعودا قادرين على حمايته. المس بيدق الأسود المتخلف.
+why.en: The pawns on d5 and f5 have passed e6. White will aim at e6, and the square e5 in front of it is an outpost for a knight.
+why.fr: Les pions d5 et f5 ont dépassé e6. Les Blancs viseront e6, et la case e5 devant lui est un avant-poste pour un cavalier.
+why.ar: تجاوز البيدقان في d5 وf5 المربع e6. سيستهدف الأبيض e6، والمربع e5 أمامه موقع متقدم لحصان.
+
+[quiz]
+fen: r4rk1/ppp2ppp/2pbb3/4p3/4P3/2N1B3/PPP2PPP/R4RK1 w - - 0 1
+en: Black has **doubled** pawns on the c-file. Yet his position is good. What did he get in return?
+fr: Les Noirs ont des pions **doublés** sur la colonne c. Pourtant, leur position est bonne. Qu'ont-ils reçu en échange ?
+ar: للأسود بيدقان **مزدوجان** على العمود c. ومع ذلك وضعيته جيدة. ماذا نال في المقابل؟
+- An extra pawn | Un pion de plus | بيدقًا زائدًا
+? Count again: seven pawns each. | Recomptez : sept pions de chaque côté. | عُدّ ثانية: سبعة بيادق لكل طرف.
++ Two bishops on an open board | Deux fous sur un échiquier ouvert | فيلين على رقعة مفتوحة
+? Doubled pawns are slow and hard to protect, but the capture that made them often opens lines. Always look at what the other side got for the damage. | Des pions doublés sont lents et difficiles à défendre, mais la prise qui les a créés ouvre souvent des lignes. Regardez toujours ce que l'autre a reçu en échange. | البيادق المزدوجة بطيئة وصعبة الحماية، لكن الأخذ الذي صنعها كثيرًا ما يفتح الخطوط. انظر دائمًا ماذا نال الطرف الآخر في المقابل.
+- A passed pawn | Un pion passé | بيدقًا حرًا
+? White's pawns on b2 and c2 stand ahead of the black c-pawns. | Les pions blancs b2 et c2 sont devant les pions c des Noirs. | بيدقا الأبيض في b2 وc2 يقفان أمام بيدقي الأسود على العمود c.
+
+[demo]
+fen: start
+en: A **pawn chain** protects itself, link by link. Only its base has no pawn behind it. So attack the base.
+fr: Une **chaîne de pions** se protège maillon par maillon. Seule sa base n'a pas de pion derrière elle. Attaquez donc la base.
+ar: **سلسلة البيادق** يحمي بعضها بعضًا حلقة بعد حلقة. قاعدتها وحدها لا بيدق خلفها. فهاجم القاعدة.
+> e4 e6 d4 d5 e5 {g:d4e5} | The French Defence. White's chain runs from d4 to e5, and its base is d4. | La défense française. La chaîne blanche va de d4 à e5, et sa base est d4. | الدفاع الفرنسي. تمتد سلسلة الأبيض من d4 إلى e5، وقاعدتها d4.
+> c5! {r:c5d4} | Black attacks the base at once. | Les Noirs attaquent aussitôt la base. | يهاجم الأسود القاعدة فورًا.
+> c3 Nc6 Nf3 Qb6 {r:b6d4 r:c6d4} | Pawn, knight and queen all look at d4. The plan comes straight from the pawns: read the chain and you know where to play. | Pion, cavalier et dame visent tous d4. Le plan vient directement des pions : lisez la chaîne et vous saurez où jouer. | البيدق والحصان والوزير ينظرون جميعًا إلى d4. الخطة تأتي من البيادق مباشرة: اقرأ السلسلة تعرف أين تلعب.
+
+[quiz]
+fen: r1bq1rk1/pppnn1bp/3p4/3Pp1p1/2P1Pp2/2N2P2/PP2BBPP/R2QNRK1 w - - 0 13
+en: The centre is closed. White's chain points from e4 to d5, towards the queenside. Where should White attack?
+fr: Le centre est fermé. La chaîne blanche va de e4 à d5, vers l'aile dame. Où les Blancs doivent-ils attaquer ?
+ar: المركز مغلق. تتجه سلسلة الأبيض من e4 إلى d5 نحو جناح الوزير. أين يجب أن يهاجم الأبيض؟
+- On the kingside, with the pawn to g4 | À l'aile roi, avec le pion en g4 | في جناح الملك بدفع البيدق إلى g4
+? That is where Black is stronger: his chain points at your king. | C'est là que les Noirs sont plus forts : leur chaîne vise votre roi. | هناك الأسود أقوى: سلسلته تتجه نحو ملكك.
+- In the centre, on the e-file | Au centre, sur la colonne e | في المركز على العمود e
+? The centre is locked, there is no open file to use. | Le centre est bloqué, il n'y a pas de colonne ouverte à exploiter. | المركز مغلق، ولا يوجد عمود مفتوح تستفيد منه.
++ On the queenside, with the pawn to c5 | À l'aile dame, avec le pion en c5 | في جناح الوزير بدفع البيدق إلى c5
+? Play where your chain points. The pawn on c5 hits d6 and opens the c-file for your rooks. | Jouez du côté où pointe votre chaîne. Le pion en c5 frappe d6 et ouvre la colonne c à vos tours. | العب حيث تشير سلسلتك. البيدق في c5 يضرب d6 ويفتح العمود c لرخيك.
+
+[move]
+fen: r1bq1rk1/4nppp/p1n1p3/1p6/1PBpP3/P1Q2N2/1B3PPP/R2R2K1 w - - 0 2
+solution: Nxd4 Nxd4 Rxd4
+en: Black has just pushed his pawn to d4, where it attacks your queen. No black pawn protects it. Count attackers and defenders.
+fr: Les Noirs viennent d'avancer leur pion en d4, où il attaque votre dame. Aucun pion noir ne le protège. Comptez les attaquants et les défenseurs.
+ar: دفع الأسود للتو بيدقه إلى d4 حيث يهاجم وزيرك. لا يحميه أي بيدق أسود. عُدّ المهاجمين والمدافعين.
+hint.en: Do not forget the rook on d1 and the bishop behind your queen.
+hint.fr: N'oubliez pas la tour en d1 et le fou derrière votre dame.
+hint.ar: لا تنسَ الرخ في d1 والفيل خلف وزيرك.
+success.en: Four attackers against two defenders: the pawn had to fall. Before you push a pawn, ask who will protect it on its new square.
+success.fr: Quatre attaquants contre deux défenseurs : le pion devait tomber. Avant d'avancer un pion, demandez-vous qui le protégera sur sa nouvelle case.
+success.ar: أربعة مهاجمين ضد مدافعَين: كان لا بد أن يسقط البيدق. قبل أن تدفع بيدقًا اسأل: من سيحميه في مربعه الجديد؟

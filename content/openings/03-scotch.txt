@@ -1,0 +1,128 @@
+side: white
+rating: 900
+moves: e4 e5 Nf3 Nc6 d4
+title.en: Scotch Game
+title.fr: Partie écossaise
+title.ar: اللعبة الاسكتلندية
+goal.en: Open the centre on move three and get free play for all your pieces. For players who like open, clear positions.
+goal.fr: Ouvrir le centre dès le troisième coup et donner du jeu à toutes les pièces. Pour ceux qui aiment les positions ouvertes et claires.
+goal.ar: افتح المركز في النقلة الثالثة وامنح كل قطعك حرية الحركة. لمن يحب المواقف المفتوحة الواضحة.
+
+[plan]
+fen: r1bqkbnr/pppp1ppp/2n5/8/3NP3/8/PPP2PPP/RNBQKB1R b KQkq - 0 4
+arrows: g:c1g5 g:f1c4 b:d4f5 b:d4c6
+squares: d4 e4
+title.en: Free lines for everyone
+title.fr: Des lignes ouvertes pour tous
+title.ar: خطوط مفتوحة لكل القطع
+en: After three quick exchanges in the centre your **e4** pawn controls **d5** and **f5**, and both bishops can come out at once. Black has given up the pawn on **e5** and has less space. Use the freedom: develop fast, castle, and put the rooks on the d-file and the e-file.
+fr: Le centre s'est ouvert : votre pion **e4** contrôle **d5** et **f5**, et vos deux fous peuvent sortir tout de suite. Les Noirs ont abandonné leur pion **e5** et ont moins d'espace. Profitez-en : développez vite, roquez et placez les tours sur les colonnes d et e.
+ar: انفتح المركز: بيدقك في **e4** يسيطر على **d5** و**f5**، ويستطيع الفيلان الخروج فورًا. فقد الأسود بيدقه في **e5** ومساحته أقل. استثمر هذه الحرية: طوّر بسرعة، وبيّت، وضع الرخين على العمودين d وe.
+
+[plan]
+fen: r1bqk1nr/pppp1ppp/2n5/2b5/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 1 5
+arrows: g:c1e3 r:d4c6 r:e3c5
+squares: c5
+title.en: The hidden attack on c5
+title.fr: L'attaque cachée sur c5
+title.ar: الهجوم المخفي على c5
+en: [[Be3]] looks like a quiet move, but it carries a threat. If the knight takes on **c6**, the bishop on **e3** suddenly attacks **c5**. Black needs two answers at once and has only one move. Count these two attacks whenever a black bishop stands on **c5**.
+fr: [[Be3]] a l'air d'un coup tranquille, mais il porte une menace. Si le cavalier prend en **c6**, le fou **e3** attaque soudain **c5**. Les Noirs doivent répondre à deux attaques avec un seul coup. Pensez à cette double menace dès qu'un fou noir se trouve en **c5**.
+ar: تبدو [[Be3]] نقلة هادئة لكنها تحمل تهديدًا. إذا أخذ الحصان في **c6** هاجم الفيل في **e3** فجأة المربع **c5**، فيحتاج الأسود إلى ردّين وليس لديه إلا نقلة واحدة. تذكّر هذا الهجوم المزدوج كلما وقف فيل أسود في **c5**.
+
+[plan]
+fen: r1bq1rk1/ppp1bppp/3p1n2/6B1/3QP3/2N5/PPP2PPP/2KR1B1R w - - 6 9
+arrows: g:f2f4 g:e4e5 b:d1d6
+title.en: Queen in the centre, king on the queen's side
+title.fr: Dame au centre, roi à l'aile dame
+title.ar: الوزير في المركز والملك في جناح الوزير
+en: When Black trades knights on **d4**, your queen stands in the middle and no knight is ready to chase her away. Castle on the queen's side, so that the rook joins on **d1**, and then prepare [[e5]] with [[f4]]. Black's king comes under fire first.
+fr: Quand les Noirs échangent les cavaliers en **d4**, votre dame trône au centre et aucun cavalier n'est prêt à la chasser. Faites le grand roque pour amener la tour en **d1**, puis préparez [[e5]] par [[f4]]. Le roi noir sera attaqué le premier.
+ar: حين يبادل الأسود الحصانين في **d4** يقف وزيرك في الوسط ولا يوجد حصان جاهز لطرده. بيّت في جناح الوزير لينضم الرخ إلى **d1**، ثم جهّز [[e5]] بنقلة [[f4]]. هكذا يتعرض ملك الأسود للهجوم أولًا.
+
+[line]
+title.en: The classical main line
+title.fr: La ligne classique
+title.ar: الخط الكلاسيكي الرئيسي
+> e4 e5 Nf3 Nc6
+> d4 exd4 | Open the centre at once. Black has to take, or **e5** falls into trouble. | Ouvrez le centre tout de suite. Les Noirs doivent prendre, sinon **e5** est en difficulté. | افتح المركز فورًا. على الأسود أن يأخذ وإلا وقع **e5** في ورطة.
+> Nxd4 Bc5
+> Be3 Qf6 | You threaten to take on **c6** and then on **c5**. Black protects and attacks **d4** a third time. | Vous menacez de prendre en **c6**, puis en **c5**. Les Noirs protègent et attaquent **d4** une troisième fois. | تهدد بالأخذ في **c6** ثم في **c5**. يدافع الأسود ويهاجم **d4** للمرة الثالثة.
+> c3 Nge7 | Now **d4** stands firm. | **d4** tient maintenant solidement. | الآن **d4** ثابت.
+> Bc4 Ne5
+> Be2 Qg6 | One step back, but the knight on **e5** can be chased later with [[f4]]. | Un pas en arrière, mais le cavalier **e5** pourra être chassé plus tard par [[f4]]. | خطوة إلى الخلف، لكن الحصان في **e5** يمكن طرده لاحقًا بنقلة [[f4]].
+> O-O d6 | King first. If the queen grabs **e4**, you gain a lot of time by attacking her. | Le roi d'abord. Si la dame prend **e4**, vous gagnez beaucoup de temps en l'attaquant. | الملك أولًا. وإذا خطف الوزير البيدق **e4** كسبت وقتًا كثيرًا بمهاجمته.
+> f3 O-O
+> Nd2 | A healthy position: the pawn on **e4** is protected, all minor pieces are out, and you have a little more space. Next put the queen's rook on an open file. | Une position saine : le pion **e4** est protégé, toutes les pièces légères sont sorties et vous avez un peu plus d'espace. Amenez ensuite la tour dame sur une colonne ouverte. | موقف سليم: البيدق **e4** محمي، والقطع الخفيفة كلها خرجت، ومساحتك أكبر قليلًا. انقل بعد ذلك رخ جناح الوزير إلى عمود مفتوح.
+
+[line]
+title.en: Black attacks e4 with the knight
+title.fr: Le cavalier noir attaque e4
+title.ar: حصان الأسود يهاجم e4
+> e4 e5 Nf3 Nc6 d4 exd4
+> Nxd4 Nf6 | Black hits **e4** and gets ready to castle. | Les Noirs visent **e4** et préparent le roque. | يستهدف الأسود **e4** ويستعد للتبييت.
+> Nc3 Bb4 | You protect, Black pins the defender. | Vous protégez, les Noirs clouent le défenseur. | تحمي البيدق فيسمّر الأسود الحصان المدافع.
+> Nxc6 bxc6 | Trade first: otherwise **d4** and **e4** are both under attack. | Échangez d'abord : sinon **d4** et **e4** sont attaqués en même temps. | بادل أولًا، وإلا بقي **d4** و**e4** تحت الهجوم معًا.
+> Bd3 d5 | Black must break the centre before you become stronger there. | Les Noirs doivent casser le centre avant que vous n'y deveniez plus fort. | على الأسود أن يكسر المركز قبل أن تزداد قوة فيه.
+> exd5 cxd5
+> O-O O-O
+> Bg5 c6 | Now you pin a defender yourself. | À vous maintenant de clouer un défenseur. | الآن تسمّر أنت قطعة مدافعة.
+> Qf3 | The queen increases the pressure on **f6**. Bring the rooks to **d1** and **e1**; your pieces are active, and **c6** and **d5** need care from Black for a long time. | La dame augmente la pression sur **f6**. Amenez les tours en **d1** et **e1** ; vos pièces sont actives, et les Noirs devront longtemps veiller sur **c6** et **d5**. | يزيد الوزير الضغط على **f6**. انقل الرخين إلى **d1** و**e1**: قطعك نشيطة، وسيبقى الأسود مشغولًا طويلًا بحماية **c6** و**d5**.
+
+[line]
+title.en: The early queen on h4
+title.fr: La dame précoce en h4
+title.ar: الوزير المبكر في h4
+> e4 e5 Nf3 Nc6 d4 exd4 Nxd4
+> Qh4?! | The queen attacks **e4** at once. It often works against careless players. | La dame attaque **e4** tout de suite. Cela marche souvent contre les joueurs distraits. | يهاجم الوزير **e4** فورًا. تنجح هذه الفكرة كثيرًا ضد اللاعب غير المنتبه.
+> Nc3 Bb4
+> Be2 Qxe4 | Let the pawn go. Your development counts more. | Laissez partir le pion. Votre développement compte davantage. | دع البيدق يذهب، فتطوير قطعك أهم.
+> Nb5 Bxc3+ | The knight threatens to take on **c7** with a fork. | Le cavalier menace de prendre en **c7** avec une fourchette. | يهدد الحصان بالأخذ في **c7** مع شوكة.
+> bxc3 Kd8 | The king has to protect **c7** itself and may never castle now. | Le roi doit protéger **c7** lui-même et ne pourra plus roquer. | يضطر الملك إلى حماية **c7** بنفسه، ولن يستطيع التبييت بعد الآن.
+> O-O | You are a pawn down, but you have two bishops, open files and a black king in the centre. Attack the queen with [[Bf3]] or [[Re1]] and keep the lines open. | Vous avez un pion de moins, mais aussi les deux fous, des colonnes ouvertes et un roi noir au centre. Attaquez la dame par [[Bf3]] ou [[Re1]] et gardez les lignes ouvertes. | ينقصك بيدق، لكن لديك الفيلين وأعمدة مفتوحة وملكًا أسود عالقًا في المركز. هاجم الوزير بنقلة [[Bf3]] أو [[Re1]] وأبقِ الخطوط مفتوحة.
+
+[line]
+title.en: Black trades knights on d4
+title.fr: Les Noirs échangent les cavaliers en d4
+title.ar: الأسود يبادل الحصانين في d4
+> e4 e5 Nf3 Nc6 d4 exd4
+> Nxd4 Nxd4 | The most common mistake of principle at club level: Black trades the only developed piece. | L'erreur de principe la plus fréquente en club : les Noirs échangent leur seule pièce développée. | أكثر الأخطاء شيوعًا في الأندية: يبادل الأسود قطعته الوحيدة التي خرجت.
+> Qxd4 d6 | Normally a queen in the centre is chased by a knight from **c6**. That knight is gone. | D'habitude, un cavalier en **c6** chasse la dame du centre. Ce cavalier n'est plus là. | عادة يطرد الحصان من **c6** الوزير الواقف في المركز، لكن ذلك الحصان لم يعد موجودًا.
+> Nc3 Nf6
+> Bg5 Be7
+> O-O-O O-O | The rook joins on the d-file. | La tour entre en jeu sur la colonne d. | ينضم الرخ إلى اللعب على العمود d.
+> f4 | You have more space and all your pieces are ready. The break [[e5]] is in the air, and pawns on the king's side can follow. | Vous avez plus d'espace et toutes vos pièces sont prêtes. La poussée [[e5]] est dans l'air, et les pions de l'aile roi peuvent suivre. | مساحتك أكبر وقطعك كلها جاهزة. الدفعة [[e5]] تلوح في الأفق، ويمكن أن تتبعها بيادق جناح الملك.
+
+[line]
+title.en: The hidden attack wins a piece
+title.fr: L'attaque cachée gagne une pièce
+title.ar: الهجوم المخفي يكسب قطعة
+> e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5
+> Be3 Nf6? | Black develops without seeing the threat. The best reply is [[Qf6]]. | Les Noirs se développent sans voir la menace. La meilleure réponse est [[Qf6]]. | طوّر الأسود قطعة ولم ير التهديد. أفضل رد هو [[Qf6]].
+> Nxc6 bxc6 | The knight takes, and at the same time the bishop looks at **c5**. | Le cavalier prend et, en même temps, le fou attaque **c5**. | يأخذ الحصان، وفي اللحظة نفسها يهاجم الفيل **c5**.
+> Bxc5 Nxe4 | Black takes a pawn and attacks your bishop on **c5**. Do not move it in a hurry. | Les Noirs prennent un pion et attaquent votre fou **c5**. Ne le retirez pas dans la précipitation. | يأخذ الأسود بيدقًا ويهاجم فيلك في **c5**. لا تتسرع في تحريكه.
+> Qe2 | The last trick fails too: the knight is pinned to its king and your bishop can retreat next. You are a clear piece ahead. Before every quiet move of the opponent, ask what it uncovers. | La dernière ruse échoue aussi : le cavalier est cloué devant son roi et votre fou pourra reculer. Vous avez une pièce de plus. À chaque coup tranquille de l'adversaire, demandez-vous ce qu'il découvre. | تفشل الحيلة الأخيرة أيضًا: الحصان مسمّر أمام ملكه، وفيلك يستطيع التراجع في النقلة التالية. لديك قطعة كاملة زائدة. أمام كل نقلة هادئة للخصم اسأل نفسك: ماذا تكشف؟
+
+[line]
+title.en: The check on b4
+title.fr: L'échec en b4
+title.ar: الكش في b4
+> e4 e5 Nf3 Nc6 d4 exd4 Nxd4
+> Bb4+ c3 | The check helps you: the pawn protects **d4** for free. | L'échec vous aide : le pion protège **d4** gratuitement. | هذا الكش يساعدك: فالبيدق يحمي **d4** مجانًا.
+> Bc5 Be3 | The same threat as always: capture on **c6**, then on **c5**. | Toujours la même menace : prise en **c6**, puis en **c5**. | التهديد نفسه دائمًا: أخذ في **c6** ثم في **c5**.
+> Bb6 Nf5 | The knight jumps to its dream square and attacks **g7**. | Le cavalier saute sur sa case de rêve et attaque **g7**. | يقفز الحصان إلى مربعه المثالي ويهاجم **g7**.
+> Bxe3 Nxe3 | Every exchange leaves you with the better centre. | Chaque échange vous laisse le meilleur centre. | كل تبادل يترك لك مركزًا أفضل.
+> Nf6 f3 | The pawn on **e4** is safe and the knight on **e3** holds **d5**. Continue with [[c4]] and the knight to **c3**: Black will find it hard to breathe. | Le pion **e4** est en sécurité et le cavalier **e3** contrôle **d5**. Continuez par [[c4]] et le cavalier en **c3** : les Noirs auront du mal à respirer. | البيدق **e4** آمن والحصان في **e3** يسيطر على **d5**. تابع بنقلة [[c4]] ثم الحصان إلى **c3**، وسيصعب على الأسود أن يتنفس.
+
+[line]
+title.en: Black holds the centre with d6
+title.fr: Les Noirs tiennent le centre avec d6
+title.ar: الأسود يدعم المركز بنقلة d6
+> e4 e5 Nf3 Nc6
+> d4 d6?! | Black avoids the exchange, but now you can choose a comfortable endgame. | Les Noirs évitent l'échange, mais vous pouvez choisir une finale agréable. | يتجنب الأسود التبادل، لكنك تستطيع الآن أن تختار نهاية مريحة.
+> dxe5 Nxe5
+> Nxe5 dxe5
+> Qxd8+ Kxd8 | The black king is forced to the centre and cannot castle. | Le roi noir est attiré au centre et ne peut plus roquer. | يُجبر ملك الأسود على البقاء في المركز ويفقد حق التبييت.
+> Bc4 Be6? | You attack **f7**. Black offers a trade that ruins the pawns; [[Nf6]] or [[f6]] was better. | Vous attaquez **f7**. Les Noirs proposent un échange qui abîme leurs pions ; [[Nf6]] ou [[f6]] valait mieux. | تهاجم **f7**. يعرض الأسود تبادلًا يفسد بيادقه، وكان الأفضل [[Nf6]] أو [[f6]].
+> Bxe6 fxe6
+> Be3 | Black has two isolated pawns on the e-file, and you have none. Bring out the knight, castle on the queen's side, and play against those weak pawns to the end of the game. | Les Noirs ont deux pions isolés sur la colonne e, vous n'en avez aucun. Sortez le cavalier, faites le grand roque et jouez contre ces faiblesses jusqu'à la fin. | لدى الأسود بيدقان معزولان على العمود e وليس لديك أي ضعف. أخرج الحصان، وبيّت في جناح الوزير، والعب ضد هذين البيدقين حتى نهاية المباراة.

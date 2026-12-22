@@ -1,0 +1,103 @@
+title.en: Stop the threat
+title.fr: Parer la menace
+title.ar: صدّ التهديد
+goal.en: Answer a threat with the best of five defences instead of the first one you see.
+goal.fr: Répondre à une menace par la meilleure des cinq défenses, et non par la première venue.
+goal.ar: أن ترد على التهديد بأفضل وسائل الدفاع الخمس لا بأول ما يخطر لك.
+skill: tactics
+minutes: 9
+
+[text]
+fen: 4r1k1/pp3ppp/8/8/4N3/3P4/PP3PPP/6K1 w - - 0 1
+arrows: r:e8e4 g:d3e4
+en: A threat is no reason to panic. You have five tools: // **capture** the attacker, **move** away, **protect**, **block** the line, or **counterattack** with something bigger. // Here the rook attacks the knight, but the pawn on d3 already protects it: nothing to do.
+fr: Une menace n'est pas une raison de paniquer. Vous avez cinq outils : // **prendre** l'attaquant, **partir**, **protéger**, **s'interposer** ou **contre-attaquer** plus fort. // Ici, la tour attaque le cavalier, mais le pion d3 le protège déjà : rien à faire.
+ar: التهديد ليس سببًا للذعر. لديك خمس وسائل: // **أخذ** المهاجم، أو **الابتعاد**، أو **الحماية**، أو **سد** الطريق، أو **الهجوم المضاد** بشيء أكبر. // هنا يهاجم الرخ الحصان، لكن البيدق في d3 يحميه بالفعل: لا حاجة إلى شيء.
+
+[squares]
+fen: 6k1/5ppp/8/8/8/5N2/3B1PPP/1r4K1 w - - 0 1
+answer: c1 e1
+en: The black rook gives check. Tap every square where a white piece can step in between.
+fr: La tour noire donne échec. Touchez toutes les cases où une pièce blanche peut s'interposer.
+ar: الرخ الأسود يعطي كشًا. المس كل مربع تستطيع قطعة بيضاء أن تعترض فيه.
+why.en: The bishop reaches c1 and e1, the knight reaches e1. On d1 and f1 nobody can help. On e1 the two pieces protect each other, so that is the square to choose.
+why.fr: Le fou atteint c1 et e1, le cavalier atteint e1. En d1 et f1, personne ne peut aider. En e1, les deux pièces se protègent : c'est la case à choisir.
+why.ar: الفيل يصل إلى c1 وe1، والحصان يصل إلى e1. لا أحد يستطيع المساعدة في d1 أو f1. في e1 تحمي القطعتان إحداهما الأخرى، فهو المربع الذي تختاره.
+
+[quiz]
+fen: rnbqk1nr/pppp1ppp/4p3/8/1b1PP3/8/PPP2PPP/RNBQKBNR w KQkq - 1 3
+en: An early check from the bishop. Which answer gains time?
+fr: Un échec précoce du fou. Quelle réponse gagne du temps ?
+ar: كش مبكر من الفيل. أي رد يكسب الوقت؟
++ Block with the pawn, [[c3]] | S'interposer avec le pion, [[c3]] | السد بالبيدق [[c3]]
+? The pawn stops the check and attacks the bishop at the same time. Now Black has to react. | Le pion pare l'échec et attaque le fou en même temps. C'est aux Noirs de réagir. | البيدق يوقف الكش ويهاجم الفيل في الوقت نفسه. الآن على الأسود أن يرد.
+- Move the king, [[Ke2]] | Jouer le roi, [[Ke2]] | تحريك الملك [[Ke2]]
+? The check is over, but you can no longer castle and the king blocks his own pieces. | L'échec est paré, mais vous ne pouvez plus roquer et le roi gêne ses propres pièces. | انتهى الكش، لكنك لم تعد قادرًا على التبييت والملك يعيق قطعه.
+- Block with the queen, [[Qd2]] | S'interposer avec la dame, [[Qd2]] | السد بالوزير [[Qd2]]
+? The bishop takes her. You get only a bishop back for your queen. | Le fou la prend. Vous ne récupérez qu'un fou pour votre dame. | يأخذه الفيل، ولا تستعيد مقابل وزيرك إلا فيلًا.
+
+[move]
+fen: 8/1P3pp1/6kp/1r6/8/R7/1K6/8 w - - 1 2
+solution: Rb3 Rxb7 Rxb7
+en: The rook gives check and also attacks your pawn on b7. Find the answer that solves both problems.
+fr: La tour donne échec et attaque aussi votre pion b7. Trouvez la réponse qui règle les deux problèmes.
+ar: الرخ يعطي كشًا ويهاجم أيضًا بيدقك في b7. جد الرد الذي يحل المشكلتين.
+hint.en: Block, but with a piece that looks up the b-file.
+hint.fr: Interposez-vous, mais avec une pièce qui regarde la colonne b.
+hint.ar: سُدّ الطريق، لكن بقطعة تنظر على طول العمود b.
+success.en: The rook stopped the check and guarded the pawn from behind. When you have several defences, take the one that does a second job.
+success.fr: La tour a paré l'échec et protégé le pion par derrière. Entre plusieurs défenses, choisissez celle qui remplit une deuxième tâche.
+success.ar: أوقف الرخ الكش وحمى البيدق من الخلف. حين تكون أمامك عدة دفاعات اختر الدفاع الذي يؤدي مهمة ثانية.
+
+[quiz]
+fen: r4rk1/pb3ppp/1p2p3/3q4/8/2P1B3/PP3PPP/R2Q1RK1 w - - 0 1
+en: Black's queen and bishop threaten mate on g2. Which move stops it for good?
+fr: La dame et le fou noirs menacent mat en g2. Quel coup règle vraiment le problème ?
+ar: الوزير والفيل الأسودان يهددان بكش ملك في g2. أي نقلة توقف ذلك حقًا؟
++ Capture the attacker, [[Qxd5]] | Prendre l'attaquante, [[Qxd5]] | أخذ المهاجم [[Qxd5]]
+? The attacker disappears and only a trade of queens is left. Always look at this defence first. | L'attaquante disparaît, il ne reste qu'un échange de dames. Regardez toujours cette défense en premier. | يختفي المهاجم ولا يبقى إلا تبادل الوزيرين. انظر دائمًا إلى هذا الدفاع أولًا.
+- Close with the pawn, [[g3]] | Fermer avec le pion, [[g3]] | الإغلاق بالبيدق [[g3]]
+? The long diagonal stays open, and the queen gives mate on g2 or h1. | La grande diagonale reste ouverte et la dame fait mat en g2 ou en h1. | يبقى القطر الطويل مفتوحًا فيعطي الوزير كش ملك في g2 أو h1.
+- Give air, [[h3]] | Donner de l'air, [[h3]] | فتح متنفس [[h3]]
+? That helps against a back-rank mate, not here: the queen on g2 would also cover h2. | C'est utile contre le mat du couloir, pas ici : la dame en g2 contrôlerait aussi h2. | هذا ينفع ضد المات على الصف الأخير لا هنا: الوزير في g2 يسيطر أيضًا على h2.
+
+[move]
+fen: 2b2r2/p3Q1kp/1q3pp1/8/1r1p4/1P3P2/P3BKPP/R6R b - - 1 1
+solution: Rf7 Qxf7+ Kxf7
+en: You have Black. The white queen gives check and attacks your rook on f8 and your rook on b4. One defence saves everything.
+fr: Vous avez les Noirs. La dame blanche donne échec et attaque vos tours en f8 et en b4. Une seule défense sauve tout.
+ar: أنت تلعب بالأسود. الوزير الأبيض يعطي كشًا ويهاجم رخيك في f8 وb4. دفاع واحد ينقذ كل شيء.
+success.en: The rook blocked the check and attacked the queen. A protected piece in the way, with a threat of its own, is the dream of every defender.
+success.fr: La tour a paré l'échec et attaqué la dame. Une pièce protégée qui s'interpose en menaçant : le rêve de tout défenseur.
+success.ar: سد الرخ طريق الكش وهاجم الوزير. قطعة محمية تعترض الطريق وتهدد في الوقت نفسه: حلم كل مدافع.
+
+[move]
+fen: 1k6/2Rp1p2/1P2p1p1/2K1P2p/5P2/6P1/7P/2r5 w - - 1 2
+solution: Kd6 Rd1+ Ke7
+en: Check again. Your rook on c7 and your pawn on b6 stand well. Where does the king go?
+fr: Encore un échec. Votre tour en c7 et votre pion b6 sont bien placés. Où va le roi ?
+ar: كش من جديد. رخك في c7 وبيدقك في b6 في مكان جيد. إلى أين يذهب الملك؟
+hint.en: The king must keep an eye on the rook on c7.
+hint.fr: Le roi doit garder un œil sur la tour en c7.
+hint.ar: يجب أن يبقى الملك قريبًا من الرخ في c7.
+success.en: The king walked forward, protected the rook and found shelter among the enemy pawns. Moving away does not have to mean moving back.
+success.fr: Le roi a avancé, protégé la tour et trouvé un abri parmi les pions adverses. Partir ne veut pas toujours dire reculer.
+success.ar: تقدم الملك وحمى الرخ ووجد مأوى بين بيادق الخصم. الابتعاد لا يعني التراجع دائمًا.
+
+[move]
+fen: 8/5k2/5n1r/3pQ1P1/3P4/7P/7K/8 b - - 0 1
+solution: Ng4+ Kg3 Nxe5
+en: You have Black. A pawn attacks your knight and your rook. Do not choose between them, strike back.
+fr: Vous avez les Noirs. Un pion attaque votre cavalier et votre tour. Ne choisissez pas entre eux, contre-attaquez.
+ar: أنت تلعب بالأسود. بيدق يهاجم حصانك ورخك. لا تختر بينهما، بل رد بهجوم مضاد.
+success.en: A knight check with an attack on the queen is bigger than any pawn threat. When something of yours is attacked, look at your own checks before you retreat.
+success.fr: Un échec de cavalier qui attaque la dame pèse plus que toute menace de pion. Quand une de vos pièces est attaquée, regardez vos propres échecs avant de reculer.
+success.ar: كش بالحصان مع هجوم على الوزير أكبر من أي تهديد لبيدق. حين تُهاجَم قطعة لك انظر إلى كشاتك قبل أن تتراجع.
+
+[practice]
+themes: defensiveMove
+rating: 800
+count: 5
+en: Five positions under fire. Name the threat first, then go through the five tools.
+fr: Cinq positions sous le feu. Nommez d'abord la menace, puis passez en revue les cinq outils.
+ar: خمس وضعيات تحت النار. حدد التهديد أولًا ثم راجع الوسائل الخمس.

@@ -4,8 +4,10 @@ import { computed, ref } from 'vue'
 import { app } from './app'
 import { coach } from './coach'
 import { features } from './features'
+import { growth } from './growth'
 import { library } from './library'
 import { study } from './study'
+import { toolbox } from './toolbox'
 
 export const LOCALES = ['en', 'fr', 'ar'] as const
 export type Locale = (typeof LOCALES)[number]
@@ -13,7 +15,7 @@ export type Triple = readonly [en: string, fr: string, ar: string]
 /** Text authored per language, as in the lesson files. */
 export type Localized = Record<Locale, string>
 
-const messages = { ...app, ...features, ...study, ...library, ...coach }
+const messages = { ...app, ...features, ...study, ...library, ...growth, ...toolbox, ...coach }
 export type MessageKey = keyof typeof messages
 export type Params = Record<string, string | number>
 

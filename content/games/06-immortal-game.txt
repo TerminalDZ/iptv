@@ -1,0 +1,27 @@
+side: white
+white: Adolf Anderssen | Adolf Anderssen | أدولف أندرسن
+black: Lionel Kieseritzky | Lionel Kieseritzky | ليونيل كيسريتسكي
+place: London, casual game | Londres, partie amicale | لندن، مباراة ودية
+year: 1851
+result: 1-0
+rating: 1250
+title.en: The Immortal Game
+title.fr: L'Immortelle
+title.ar: المباراة الخالدة
+goal.en: Active pieces against captured material: three minor pieces give mate while the black army stands at home.
+goal.fr: L'activité contre le matériel : trois pièces mineures matent pendant que l'armée noire reste chez elle.
+goal.ar: القطع النشطة في مواجهة المادة: ثلاث قطع خفيفة تعطي المات بينما جيش الأسود في بيته.
+
+[moves]
+> e4 e5 f4 exf4 Bc4 | The King's Gambit: a pawn for the centre and for open lines towards f7. Attacking chess of the nineteenth century at its purest. | Le gambit du roi : un pion pour le centre et des lignes ouvertes vers f7. Le jeu d'attaque du dix-neuvième siècle à l'état pur. | غامبيت الملك: بيدق مقابل المركز وخطوط مفتوحة نحو f7. إنه شطرنج الهجوم في القرن التاسع عشر بأنقى صوره.
+> Qh4+ Kf1 b5 Bxb5 Nf6 Nf3 | White has lost the right to castle, but the black queen must move again and again. Each time White brings out a piece with tempo. | Les Blancs ont perdu le droit de roquer, mais la dame noire doit bouger encore et encore. À chaque fois, les Blancs sortent une pièce avec gain de temps. | فقد الأبيض حق التبييت، لكن على الوزير الأسود أن يتحرك مرة بعد مرة. وفي كل مرة يُخرج الأبيض قطعة بكسب نقلة.
+> Qh6 d3 Nh5 Nh4 Qg5 Nf5 | The knight has found its dream square. On f5 no black pawn can chase it without weakening the king. | Le cavalier a trouvé sa case de rêve. En f5, aucun pion noir ne peut le chasser sans affaiblir le roi. | وجد الحصان مربع أحلامه. في f5 لا يستطيع بيدق أسود أن يطرده من دون إضعاف الملك.
+> c6 g4 Nf6 Rg1! | The bishop on b5 hangs, and Anderssen lets it go. He would rather catch the queen, which is running out of squares. | Le fou b5 est en prise et Anderssen le laisse. Il préfère traquer la dame, qui n'a presque plus de cases. | الفيل في b5 معرّض للأخذ وأندرسن يتركه. يفضّل مطاردة الوزير الذي توشك مربعاته أن تنفد.
+> cxb5?! h4! Qg6 h5! Qg5 Qf3 {g:c1g5} | The point: next [[Bxf4]] would trap the queen in the middle of the board. | L'idée : ensuite, [[Bxf4]] enfermerait la dame au milieu de l'échiquier. | الفكرة: بعد ذلك ستحبس [[Bxf4]] الوزير في وسط الرقعة.
+> Ng8 Bxf4 Qf6 Nc3 | Look at the board: every black piece except the queen is on its first square. White has four pieces in the attack. | Regardez l'échiquier : à part la dame, toutes les pièces noires sont sur leur case de départ. Les Blancs ont quatre pièces à l'attaque. | انظر إلى الرقعة: كل قطع الأسود ما عدا الوزير في مربعاتها الأولى. ولدى الأبيض أربع قطع في الهجوم.
+> Bc5 Nd5 Qxb2 Bd6?! | The most famous move of the game offers both rooks. It is beautiful but not the best: the calm [[Re1]] or [[d4]] kept a clear advantage. | Le coup le plus célèbre de la partie offre les deux tours. Il est beau, mais pas le meilleur : les calmes [[Re1]] ou [[d4]] gardaient un net avantage. | أشهر نقلة في المباراة تعرض الرخين معًا. إنها جميلة لكنها ليست الأفضل: كانت [[Re1]] أو [[d4]] الهادئة تحفظ تفوقًا واضحًا.
+> Bxg1? | Black takes with the wrong piece. First [[Qxa1+]] and then the rook on g1 would have turned the game around, because the queen comes back in time. | Les Noirs prennent avec la mauvaise pièce. D'abord [[Qxa1+]], puis la tour g1, aurait renversé la partie, car la dame revient à temps. | أخذ الأسود بالقطعة الخطأ. لو بدأ بـ[[Qxa1+]] ثم أخذ الرخ في g1 لانقلبت المباراة، لأن الوزير يعود في الوقت المناسب.
+> e5! {r:b2g7} | The key move. The pawn closes the long diagonal: the black queen can no longer defend g7 and f6. | Le coup clé. Le pion ferme la grande diagonale : la dame noire ne peut plus défendre g7 et f6. | النقلة المفتاح. يغلق البيدق القطر الطويل فلا يستطيع الوزير الأسود بعدها الدفاع عن g7 وf6.
+> Qxa1+ Ke2 Na6? | Black covers c7 and overlooks the real danger. [[Ba6]] was the toughest defence. | Les Noirs contrôlent c7 et ne voient pas le vrai danger. [[Ba6]] était la défense la plus tenace. | يغطي الأسود c7 ويغفل عن الخطر الحقيقي. كانت [[Ba6]] أصلب دفاع.
+> Nxg7+ Kd8 Qf6+!! | The last sacrifice. It pulls the knight on g8 away from the square e7. | Le dernier sacrifice. Il arrache le cavalier g8 à la surveillance de la case e7. | التضحية الأخيرة. تجرّ الحصان في g8 بعيدًا عن حراسة المربع e7.
+> Nxf6 Be7# | White has given a bishop, both rooks and the queen, and mates with what is left. Pieces that take part in the fight count; the others are only spectators. | Les Blancs ont donné un fou, les deux tours et la dame, et ils matent avec le reste. Seules comptent les pièces qui participent au combat ; les autres sont spectatrices. | أعطى الأبيض فيلًا والرخين والوزير، ثم أعطى المات بما بقي. القطع التي تشارك في المعركة هي التي تُحسب، وما عداها متفرجون.

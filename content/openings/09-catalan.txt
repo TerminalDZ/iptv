@@ -1,0 +1,137 @@
+side: white
+rating: 1900
+moves: d4 Nf6 c4 e6 g3
+title.en: Catalan Opening
+title.fr: Ouverture catalane
+title.ar: الافتتاح الكتالوني
+goal.en: The bishop on g2 presses on the queen's side for the whole game. For players who win by small, lasting advantages.
+goal.fr: Le fou en g2 pèse sur l'aile dame pendant toute la partie. Pour ceux qui gagnent par de petits avantages durables.
+goal.ar: الفيل في g2 يضغط على جناح الوزير طوال المباراة. لمن يفوز بميزات صغيرة ودائمة.
+
+[plan]
+fen: rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/6P1/PP2PPBP/RNBQK1NR b KQkq - 1 4
+arrows: g:g2b7 b:g2a8 r:c4d5
+squares: b7 d5
+title.en: The Catalan bishop
+title.fr: Le fou catalan
+title.ar: الفيل الكتالوني
+en: From **g2** the bishop looks through **d5** to **b7** and **a8**. As long as the diagonal is closed, Black is safe. Every exchange in the centre opens it. So your plan is simple: keep the pressure on **d5**, and be ready for the moment when a black pawn leaves the diagonal.
+fr: Depuis **g2**, le fou regarde à travers **d5** vers **b7** et **a8**. Tant que la diagonale est fermée, les Noirs sont tranquilles. Chaque échange au centre l'ouvre. Votre plan est donc simple : maintenez la pression sur **d5** et soyez prêt quand un pion noir quitte la diagonale.
+ar: من **g2** ينظر الفيل عبر **d5** إلى **b7** و**a8**. ما دام القطر مغلقًا فالأسود آمن، وكل تبادل في المركز يفتحه. خطتك إذن بسيطة: حافظ على الضغط على **d5**، وكن جاهزًا للحظة التي يغادر فيها بيدق أسود هذا القطر.
+
+[plan]
+fen: rnbq1rk1/ppp1bppp/4pn2/8/2pP4/5NP1/PPQ1PPBP/RNB2RK1 b - - 1 7
+arrows: g:c2c4 b:a2a4 r:b7b5
+squares: b5 c4
+title.en: Winning the c4 pawn back
+title.fr: Récupérer le pion c4
+title.ar: استرداد البيدق c4
+en: When Black takes on **c4**, you do not hurry. The queen on **c2** attacks the pawn, and if Black prepares [[b5]] with [[a6]], you answer [[a4]]. Black gets no queen's side play, and after the pawn is regained your bishop is stronger than before.
+fr: Quand les Noirs prennent en **c4**, ne vous pressez pas. La dame en **c2** attaque le pion, et si les Noirs préparent [[b5]] par [[a6]], répondez [[a4]]. Les Noirs n'obtiennent aucun jeu à l'aile dame et, une fois le pion repris, votre fou est plus fort qu'avant.
+ar: حين يأخذ الأسود في **c4** لا تتعجل. الوزير في **c2** يهاجم البيدق، وإذا جهّز الأسود [[b5]] بنقلة [[a6]] فأجب بنقلة [[a4]]. لا يحصل الأسود على لعب في جناح الوزير، وبعد استرداد البيدق يصبح فيلك أقوى مما كان.
+
+[plan]
+fen: r1bq1rk1/p2nbppp/1pp1pn2/3p4/2PP4/5NP1/PPQNPPBP/R1B2RK1 w - - 0 9
+arrows: g:e2e4 g:e4e5 b:f1d1
+squares: e4
+title.en: The push e4 in the closed Catalan
+title.fr: La poussée e4 dans la catalane fermée
+title.ar: دفع e4 في الكتالوني المغلق
+en: If Black keeps the wall **c6**, **d5**, **e6**, use your extra space. The knight on **d2** and the queen on **c2** support [[e4]]. If Black takes, the centre opens for your bishop. If not, the pawn goes on to **e5**, drives the knight from **f6**, and the black king loses a defender.
+fr: Si les Noirs gardent le mur **c6**, **d5**, **e6**, utilisez votre espace. Le cavalier **d2** et la dame **c2** soutiennent [[e4]]. Si les Noirs prennent, le centre s'ouvre pour votre fou. Sinon, le pion avance en **e5**, chasse le cavalier **f6**, et le roi noir perd un défenseur.
+ar: إذا حافظ الأسود على الجدار **c6** و**d5** و**e6** فاستعمل مساحتك الإضافية. الحصان في **d2** والوزير في **c2** يدعمان [[e4]]. إذا أخذ الأسود انفتح المركز لفيلك، وإلا تقدم البيدق إلى **e5** وطرد الحصان من **f6** ففقد ملك الأسود مدافعًا.
+
+[line]
+title.en: The open Catalan
+title.fr: La catalane ouverte
+title.ar: الكتالوني المفتوح
+> d4 Nf6 c4 e6
+> g3 d5 | The bishop goes to **g2** and will press on **d5** from there. | Le fou va en **g2**, d'où il pèsera sur **d5**. | يذهب الفيل إلى **g2** ليضغط من هناك على **d5**.
+> Bg2 Be7
+> Nf3 O-O
+> O-O dxc4 | Black opens your diagonal and hopes to free himself while you regain the pawn. | Les Noirs ouvrent votre diagonale et espèrent se libérer pendant que vous récupérez le pion. | يفتح الأسود قطرك ويأمل أن يتحرر بينما تسترد البيدق.
+> Qc2 a6
+> a4 Bd7 | Stop [[b5]] first; the pawn on **c4** cannot run away. | Empêchez d'abord [[b5]] : le pion **c4** ne peut pas s'enfuir. | امنع [[b5]] أولًا، فالبيدق في **c4** لا يستطيع الهرب.
+> Qxc4 Bc6 | Black opposes your bishop on its own diagonal. | Les Noirs s'opposent à votre fou sur sa propre diagonale. | يواجه الأسود فيلك على قطره نفسه.
+> Bg5 | You fight for **d5** and **e4**: once the knight on **f6** is traded, Black has less hold on the long diagonal. The queen's knight comes to **c3**. | Vous luttez pour **d5** et **e4** : une fois le cavalier **f6** échangé, les Noirs tiennent moins bien la grande diagonale. Le cavalier dame vient en **c3**. | تنازع على **d5** و**e4**: بعد مبادلة الحصان في **f6** تضعف قبضة الأسود على القطر الطويل. وينتقل حصان جناح الوزير إلى **c3**.
+
+[line]
+title.en: The closed Catalan
+title.fr: La catalane fermée
+title.ar: الكتالوني المغلق
+> d4 Nf6 c4 e6 g3 d5 Bg2 Be7
+> Nf3 O-O
+> O-O c6 | A solid wall, but the bishop on **c8** has no future behind it. | Un mur solide, mais le fou **c8** n'a guère d'avenir derrière lui. | جدار متين، لكن الفيل في **c8** بلا مستقبل خلفه.
+> Qc2 Nbd7 | The queen protects **c4** and supports [[e4]]. | La dame protège **c4** et soutient [[e4]]. | يحمي الوزير **c4** ويدعم [[e4]].
+> Nbd2 b6
+> e4 Bb7
+> e5 Ne8 | The push gains space and takes **f6** from the knight. | La poussée gagne de l'espace et prive le cavalier de **f6**. | تكسب الدفعة مساحة وتحرم الحصان من **f6**.
+> cxd5 cxd5
+> Re1 | The centre is closed, and the king's side is yours. The knight goes from **d2** through **f1** towards **g4** or **e3**, and the h-pawn may advance. | Le centre est fermé et l'aile roi est à vous. Le cavalier va de **d2** par **f1** vers **e3** ou **g4**, et le pion h peut avancer. | المركز مغلق وجناح الملك لك. ينتقل الحصان من **d2** عبر **f1** نحو **e3** أو **g4**، ويمكن لبيدق h أن يتقدم.
+
+[line]
+title.en: The check on b4 in the closed Catalan
+title.fr: L'échec en b4 dans la catalane fermée
+title.ar: الكش في b4 ضمن الكتالوني المغلق
+> d4 Nf6 c4 e6 g3 d5
+> Bg2 Bb4+ | Black lures your bishop to **d2**, where it stands less well than on **c1**. | Les Noirs attirent votre fou en **d2**, où il est moins bien qu'en **c1**. | يستدرج الأسود فيلك إلى **d2** حيث موقعه أقل فائدة من **c1**.
+> Bd2 Be7
+> Nf3 O-O
+> O-O c6
+> Qc2 Nbd7
+> Rd1 b6 | Place the rook opposite the black queen before the centre opens. | Placez la tour face à la dame noire avant l'ouverture du centre. | ضع الرخ في مواجهة وزير الأسود قبل أن ينفتح المركز.
+> Bf4 Bb7 | The bishop finds a better square, so Black's little trick did no harm. | Le fou trouve une meilleure case : la petite ruse noire n'a rien abîmé. | يجد الفيل مربعًا أفضل، فلم تضرّك حيلة الأسود الصغيرة.
+> Nc3 | Every piece is developed and all of them look at the centre. If Black takes on **c4**, the long diagonal opens and you gain a mobile centre with [[e4]]. | Toutes vos pièces sont développées et regardent le centre. Si les Noirs prennent en **c4**, la grande diagonale s'ouvre et vous obtenez un centre mobile avec [[e4]]. | كل قطعك خرجت وتنظر إلى المركز. إذا أخذ الأسود في **c4** انفتح القطر الطويل وحصلت على مركز متحرك بنقلة [[e4]].
+
+[line]
+title.en: Black takes and strikes with c5
+title.fr: Les Noirs prennent puis frappent par c5
+title.ar: الأسود يأخذ ثم يضرب بنقلة c5
+> d4 Nf6 c4 e6 g3 d5
+> Bg2 dxc4
+> Nf3 c5 | Black returns the pawn to break your centre. | Les Noirs rendent le pion pour casser votre centre. | يعيد الأسود البيدق ليكسر مركزك.
+> O-O Nc6
+> Qa4 Bd7 | You pin the knight and attack **c4**. Black breaks the pin. | Vous clouez le cavalier et attaquez **c4**. Les Noirs se libèrent du clouage. | تسمّر الحصان وتهاجم **c4**، فيتخلص الأسود من التسمير.
+> Qxc4 b5
+> Qd3 Rc8 | The queen keeps an eye on **b5** and on the d-file. | La dame garde un œil sur **b5** et sur la colonne d. | يراقب الوزير **b5** والعمود d.
+> dxc5 Bxc5
+> Nc3 | Black is active, but the pawns on **a7** and **b5** have lost their neighbour on the c-file and become targets. Put a rook on **d1** and trade pieces: in the endgame your structure is better. | Les Noirs sont actifs, mais les pions **a7** et **b5** ont perdu leur voisin de la colonne c et deviennent des cibles. Placez une tour en **d1** et échangez : en finale, votre structure est meilleure. | الأسود نشيط، لكن البيدقين في **a7** و**b5** فقدا جارهما على العمود c وصارا هدفين. ضع رخًا في **d1** وبادل القطع، فبنية بيادقك أفضل في النهايات.
+
+[line]
+title.en: Black clings to the pawn
+title.fr: Les Noirs s'accrochent au pion
+title.ar: الأسود يتمسك بالبيدق
+> d4 Nf6 c4 e6 g3 d5
+> Bg2 dxc4
+> Nf3 b5?! | Greedy, and exactly on the diagonal of your bishop. | C'est gourmand, et juste sous le regard de votre fou. | طمع، وتحت نظر فيلك تمامًا.
+> a4 c6 | Attack the chain at its base at once. | Attaquez aussitôt la base de la chaîne. | هاجم قاعدة السلسلة فورًا.
+> axb5 cxb5
+> Ne5 Nd5 | The knight opens the diagonal and hits **a8** through **d5**. Black must block. | Le cavalier ouvre la diagonale et vise **a8** à travers **d5**. Les Noirs doivent la fermer. | يفتح الحصان القطر ويصوّب الفيل نحو **a8**، فعلى الأسود أن يسدّه.
+> O-O | You are a pawn down, but the black king is still in the centre and the pawns on **b5** and **c4** will be undermined with [[b3]] and [[e4]]. Keep the pressure; there is no need to win the pawn back quickly. | Vous avez un pion de moins, mais le roi noir est encore au centre, et les pions **b5** et **c4** seront minés par [[b3]] et [[e4]]. Gardez la pression : inutile de reprendre vite le pion. | ينقصك بيدق، لكن ملك الأسود ما زال في المركز، وستهدم البيدقين **b5** و**c4** بنقلتي [[b3]] و[[e4]]. حافظ على الضغط ولا تتعجل استرداد البيدق.
+
+[line]
+title.en: The early check and the trade on d2
+title.fr: L'échec immédiat et l'échange en d2
+title.ar: الكش المبكر والتبادل في d2
+> d4 Nf6 c4 e6
+> g3 Bb4+
+> Bd2 Bxd2+ | Black trades a bishop to ease the defence. | Les Noirs échangent un fou pour alléger leur jeu. | يبادل الأسود فيلًا ليخفف الضغط عن نفسه.
+> Qxd2 O-O | Take with the queen: the knight belongs on **c3**. | Reprenez de la dame : la place du cavalier est en **c3**. | استرد بالوزير، فمكان الحصان هو **c3**.
+> Bg2 d5 | Black's pawns stand on light squares, so the bishop on **c8** stays shut in. | Les pions noirs sont sur des cases blanches : le fou **c8** reste enfermé. | بيادق الأسود تقف على المربعات الفاتحة، فيبقى الفيل في **c8** محبوسًا.
+> Nf3 Nbd7
+> O-O c6
+> Rd1 | Black's remaining bishop is shut in by its own pawns on **c6**, **d5** and **e6**, while yours is free. Play [[Nc3]], [[Qc2]] and prepare [[e4]]. | Le fou noir restant est enfermé par ses propres pions **c6**, **d5** et **e6**, le vôtre est libre. Jouez [[Nc3]], [[Qc2]] et préparez [[e4]]. | الفيل الباقي للأسود محبوس خلف بيادقه في **c6** و**d5** و**e6**، أما فيلك فحر. العب [[Nc3]] ثم [[Qc2]] وجهّز [[e4]].
+
+[line]
+title.en: Black turns to the Benoni
+title.fr: Les Noirs passent à la Benoni
+title.ar: الأسود ينتقل إلى بينوني
+> d4 Nf6 c4 e6
+> g3 c5 | Black avoids the Catalan and attacks the centre from the side. | Les Noirs évitent la catalane et attaquent le centre par le côté. | يتجنب الأسود الكتالوني ويهاجم المركز من الجانب.
+> d5 exd5 | Gain space. The pawn on **d5** cramps the whole black camp. | Gagnez de l'espace. Le pion **d5** gêne tout le camp noir. | اكسب المساحة. البيدق في **d5** يضيّق على معسكر الأسود كله.
+> cxd5 d6
+> Nc3 g6
+> Bg2 Bg7 | The bishop is behind the pawn now, but it makes **d5** very firm and guards your king. | Le fou est maintenant derrière son pion, mais il rend **d5** très solide et protège votre roi. | صار الفيل خلف البيدق، لكنه يثبّت **d5** بقوة ويحرس ملكك.
+> Nf3 O-O
+> O-O Re8
+> Bf4 | Look at the weak pawn on **d6**. The knight goes from **f3** through **d2** to **c4** and attacks it again. Black's play is on the queen's side with [[b5]], so answer in time with [[a4]]. | Regardez le pion faible **d6**. Le cavalier va de **f3** par **d2** en **c4** et l'attaque à son tour. Les Noirs joueront [[b5]] à l'aile dame : répondez à temps par [[a4]]. | انظر إلى البيدق الضعيف **d6**. ينتقل الحصان من **f3** عبر **d2** إلى **c4** ويهاجمه مرة أخرى. لعب الأسود في جناح الوزير بنقلة [[b5]]، فأجب في الوقت المناسب بنقلة [[a4]].

@@ -1,0 +1,29 @@
+side: white
+white: José Raúl Capablanca | José Raúl Capablanca | خوسيه راؤول كابابلانكا
+black: Savielly Tartakower | Savielly Tartakover | سافيلي تارتاكوفر
+place: New York | New York | نيويورك
+year: 1924
+result: 1-0
+rating: 1700
+title.en: The king walks to f6
+title.fr: Le roi marche jusqu'en f6
+title.ar: الملك يمشي إلى f6
+goal.en: In a rook ending activity is worth more than pawns: rook on the seventh rank, king in front, passed pawn.
+goal.fr: En finale de tours, l'activité vaut plus que les pions : tour en septième, roi devant, pion passé.
+goal.ar: في نهاية الرخين النشاط أثمن من البيادق: رخ على الصف السابع وملك متقدم وبيدق حر.
+
+[moves]
+> d4 e6 Nf3 f5 c4 Nf6 Bg5 Be7 Nc3 O-O e3 b6 Bd3 Bb7 O-O Qe8 Qe2 Ne4 Bxe7 Nxc3 bxc3 | White accepts doubled pawns. They control the centre, and the b-file is open for a rook. | Les Blancs acceptent des pions doublés. Ils contrôlent le centre, et la colonne b s'ouvre pour une tour. | يقبل الأبيض بيدقين مزدوجين. إنهما يسيطران على المركز، والعمود b ينفتح للرخ.
+> Qxe7 a4 Bxf3 Qxf3 Nc6 Rfb1 | With the rooks on a1 and b1, White can attack b6 with a5. Black must always reckon with it. | Avec les tours en a1 et b1, les Blancs peuvent attaquer b6 par a5. Les Noirs doivent toujours en tenir compte. | مع وجود الرخين في a1 وb1 يستطيع الأبيض مهاجمة b6 بدفع a5، وعلى الأسود أن يحسب حساب ذلك دائمًا.
+> Rae8 Qh3 Rf6 f4 Na5 Qf3 d6 Re1 Qd7 e4 | The knight on a5 is far from the centre, so White opens the e-file now. | Le cavalier a5 est loin du centre : les Blancs ouvrent donc la colonne e maintenant. | الحصان في a5 بعيد عن المركز، لذلك يفتح الأبيض العمود e الآن.
+> fxe4 Qxe4 g6 g3 Kf8 Kg2 Rf7 h4! {g:h4h5 g:h5h6} | A plan for the endgame while the queens are still on: h5 will open the h-file, and the rook gets a road to h7. | Un plan de finale alors que les dames sont encore là : h5 ouvrira la colonne h, et la tour aura une route vers h7. | خطة للنهاية والوزيران ما زالا على الرقعة: سيفتح h5 العمود h ويصبح للرخ طريق إلى h7.
+> d5 cxd5 exd5 Qxe8+ Qxe8 Rxe8+ Kxe8 h5 | After the exchanges both sides have a rook and a minor piece. White's rook will be the first to reach the open file. | Après les échanges, chaque camp garde une tour et une pièce mineure. C'est la tour blanche qui prendra la première la colonne ouverte. | بعد التبادلات بقي لكل طرف رخ وقطعة خفيفة. ورخ الأبيض هو الذي سيصل أولًا إلى العمود المفتوح.
+> Rf6 hxg6 hxg6 Rh1! | First the open file, then the seventh rank. That is where a rook belongs, not beside a weak pawn like c3. | D'abord la colonne ouverte, puis la septième rangée. C'est là qu'est la place d'une tour, pas à côté d'un pion faible comme c3. | العمود المفتوح أولًا ثم الصف السابع. هناك مكان الرخ، لا بجانب بيدق ضعيف مثل c3.
+> Kf8 Rh7 Rc6 g4 Nc4 g5 | The black king is cut off on the back rank, and g6 is fixed as a target. | Le roi noir est coupé sur la dernière rangée, et g6 est fixé comme cible. | الملك الأسود محصور على الصف الأخير، والبيدق g6 صار هدفًا ثابتًا.
+> Ne3+ Kf3 Nf5 Bxf5! gxf5 | White gives his bishop for the knight, because the g-pawn becomes passed. | Les Blancs donnent leur fou pour le cavalier, car leur pion g devient passé. | يبدّل الأبيض فيله بالحصان لأن بيدقه على العمود g يصبح حرًا.
+> Kg3! {g:g3h4 g:h4g5 g:g5f6} | The famous move. White lets the pawns on c3 and f4 fall, with check even, because the king wants to go to h4, g5 and f6. | Le coup célèbre. Les Blancs laissent tomber les pions c3 et f4, même avec échec, car le roi veut aller en h4, g5 et f6. | النقلة الشهيرة. يترك الأبيض البيدقين في c3 وf4 يسقطان، حتى مع كش، لأن الملك يريد الذهاب إلى h4 وg5 وf6.
+> Rxc3+ Kh4 Rf3 g6! | Pawns behind the king do not matter now. The passed pawn on g6 and the rook on h7 build a cage. | Les pions derrière le roi ne comptent plus. Le pion passé g6 et la tour h7 construisent une cage. | البيادق خلف الملك لا تهم الآن. يبني البيدق الحر في g6 والرخ في h7 قفصًا.
+> Rxf4+ Kg5 Re4 Kf6! | White does not take on f5: the black pawn shields his king from checks from behind. | Les Blancs ne prennent pas en f5 : le pion noir abrite leur roi des échecs par derrière. | لا يأخذ الأبيض في f5: البيدق الأسود يحمي الملك من الكشات من الخلف.
+> Kg8 Rg7+ Kh8 Rxc7 | Only now, with the mate threats alive, does White collect the pawns. The black rook must run back to defend. | C'est seulement maintenant, avec des menaces de mat, que les Blancs ramassent les pions. La tour noire doit revenir défendre. | الآن فقط، والتهديد بالمات قائم، يجمع الأبيض البيادق. وعلى الرخ الأسود أن يعود إلى الدفاع.
+> Re8 Kxf5 Re4 Kf6 Rf4+ Ke5 Rg4 g7+ Kg8 Rxa7 Rg1 Kxd5 | White has won back everything with interest. The passed d-pawn will decide. | Les Blancs ont tout récupéré avec les intérêts. Le pion d passé décidera. | استعاد الأبيض كل شيء مع الفوائد. والبيدق الحر d سيحسم.
+> Rc1 Kd6 Rc2 d5 Rc1 Rc7 Ra1 Kc6 Rxa4 d6 | Black resigned. In rook endings ask first: how active are my rook and my king? A pawn or two is a fair price for a king on f6. | Les Noirs abandonnent. En finale de tours, demandez-vous d'abord : ma tour et mon roi sont-ils actifs ? Un ou deux pions sont un prix honnête pour un roi en f6. | استسلم الأسود. في نهايات الرخ اسأل أولًا: ما مدى نشاط رخي وملكي؟ بيدق أو بيدقان ثمن عادل لملك في f6.

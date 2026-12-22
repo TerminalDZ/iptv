@@ -45,8 +45,8 @@ fr: Les Blancs ont un pion passé en a4 et veulent le soutenir pendant tout le v
 ar: للأبيض بيدق حر في a4 ويريد دعمه طوال الرحلة. أين مكان الرخ؟
 - On d4, beside the pawn | En d4, à côté du pion | في d4 بجانب البيدق
 ? From the side the rook protects the pawn only for one square, then it must move again. | De côté, la tour ne protège le pion que sur une case, puis elle doit rejouer. | من الجانب يحمي الرخ البيدق في مربع واحد فقط، ثم عليه أن يتحرك من جديد.
-- On d8, in front of the pawn's path | En d8, devant le chemin du pion | في d8 أمام طريق البيدق
-? The black rook on b8 would take it. And a rook in front of its own pawn gets in the way. | La tour noire en b8 la prendrait. Et une tour devant son propre pion le gêne. | رخ الأسود في b8 سيأخذه. والرخ أمام بيدقه يعيق طريقه.
+- On d7, on the seventh rank | En d7, en septième rangée | في d7 على الصف السابع
+? An active square, but Black attacks the pawn with [[Ra8]] and your rook has to come back to defend it. | Une case active, mais les Noirs attaquent le pion par [[Ra8]] et votre tour doit revenir le défendre. | مربع نشيط، لكن الأسود يهاجم البيدق بـ[[Ra8]] فيضطر رخك إلى الرجوع للدفاع عنه.
 + On a1, behind the pawn | En a1, derrière le pion | في a1 خلف البيدق
 ? From behind, the rook gains a square with every step of the pawn. **Rooks belong behind passed pawns**, your own and the enemy's. | De derrière, la tour gagne une case à chaque pas du pion. **Les tours se placent derrière les pions passés**, les vôtres comme ceux de l'adversaire. | من الخلف يكسب الرخ مربعًا مع كل خطوة للبيدق. **مكان الرخ خلف البيادق الحرة**، بيادقك وبيادق خصمك.
 
@@ -82,7 +82,7 @@ hint.en: Push until the bishop has to guard the promotion square. Then your king
 hint.fr: Avancez jusqu'à ce que le fou doive garder la case de promotion. Votre roi est alors libre.
 hint.ar: ادفع حتى يضطر الفيل إلى حراسة مربع الترقية. عندها يصبح ملكك حرًا.
 success.en: The bishop is tied to d8, and the king goes to work on the other side. A passed pawn need not queen to win: it keeps a piece busy.
-success.fr: Le fou est cloué à la garde de d8, et le roi va travailler de l'autre côté. Un pion passé n'a pas besoin de faire dame pour gagner : il occupe une pièce.
+success.fr: Le fou est condamné à garder d8, et le roi va travailler de l'autre côté. Un pion passé n'a pas besoin de faire dame pour gagner : il occupe une pièce.
 success.ar: صار الفيل مرتبطًا بحراسة d8، والملك يعمل في الجهة الأخرى. لا يحتاج البيدق الحر إلى الترقية كي يكسب: يكفي أن يشغل قطعة.
 
 [practice]

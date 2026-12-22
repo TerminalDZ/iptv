@@ -1,0 +1,104 @@
+title.en: The London System for White
+title.fr: Le système de Londres pour les Blancs
+title.ar: نظام لندن للأبيض
+goal.en: Play one solid setup with White, know its plan, its typical tricks and its two dangers.
+goal.fr: Jouer un schéma solide avec les Blancs, connaître son plan, ses astuces typiques et ses deux dangers.
+goal.ar: أن تلعب تشكيلًا متينًا بالأبيض وتعرف خطته وضرباته المعتادة وخطرين فيه.
+skill: openings
+minutes: 14
+
+[demo]
+fen: start
+en: One setup against almost everything: pawns on **d4**, **e3** and **c3**, bishops on **f4** and **d3**, knights on **f3** and **d2**.
+fr: Un schéma contre presque tout : pions en **d4**, **e3** et **c3**, fous en **f4** et **d3**, cavaliers en **f3** et **d2**.
+ar: تشكيل واحد ضد كل شيء تقريبًا: البيادق في **d4** و**e3** و**c3**، والفيلان في **f4** و**d3**، والحصانان في **f3** و**d2**.
+> d4 d5 Bf4 | First the bishop, then the pawn to e3. In the other order the bishop would stay locked in. | D'abord le fou, ensuite le pion en e3. Dans l'autre ordre, le fou resterait enfermé. | الفيل أولًا ثم البيدق إلى e3. بالترتيب العكسي يبقى الفيل محبوسًا.
+> Nf6 e3 e6 Nf3 Bd6 Bg3 | Black offers a trade. You keep the tension: if Black takes on g3, the h-pawn takes back and the rook on h1 gets an open file. | Les Noirs proposent un échange. Gardez la tension : s'ils prennent en g3, le pion h reprend et la tour h1 obtient une colonne ouverte. | يعرض الأسود التبادل. حافظ على التوتر: إذا أخذ في g3 استعاد البيدق h وحصل الرخ في h1 على عمود مفتوح.
+> O-O Bd3 {g:d3h7} | The second bishop looks at h7, next to the black king. | Le second fou vise h7, à côté du roi noir. | ينظر الفيل الثاني إلى h7 بجوار ملك الأسود.
+> c5 c3 Nc6 Nbd2 {g:c3d4 g:e3d4} | The pawns c3, d4 and e3 form a pyramid. If Black takes on d4, a pawn takes back and the centre holds. | Les pions c3, d4 et e3 forment une pyramide. Si les Noirs prennent en d4, un pion reprend et le centre tient. | تشكل البيادق c3 وd4 وe3 هرمًا. إذا أخذ الأسود في d4 استعاد بيدق، فيبقى المركز ثابتًا.
+
+[squares]
+fen: r1bq1rk1/p4ppp/1pnbpn2/2pp4/3P4/2PBPNB1/PP1N1PPP/R2QK2R w KQ - 0 9
+answer: e5
+en: The setup stands, now the plan begins. Your knight on f3 has one ideal post in the centre. Tap it.
+fr: Le schéma est en place, le plan commence. Votre cavalier en f3 a un poste idéal au centre. Touchez-le.
+ar: اكتمل التشكيل وتبدأ الخطة. للحصان في f3 مكان مثالي في المركز. المسه.
+why.en: On e5 the knight is protected by the pawn on d4 and the bishop on g3, and it looks at f7. Every attack in the London starts there.
+why.fr: En e5, le cavalier est protégé par le pion d4 et le fou g3, et il vise f7. Dans le Londres, l'attaque part presque toujours de là.
+why.ar: في e5 يحمي الحصانَ البيدقُ في d4 والفيل في g3، وهو ينظر إلى f7. من هنا يبدأ الهجوم في نظام لندن في أغلب الأحيان.
+
+[demo]
+fen: r1bq1rk1/p4ppp/1pnbpn2/2pp4/3P4/2PBPNB1/PP1N1PPP/R2QK2R w KQ - 0 9
+en: The plan on the kingside, in three moves.
+fr: Le plan à l'aile roi, en trois coups.
+ar: الخطة في جناح الملك في ثلاث نقلات.
+> Ne5 Bb7 f4 {g:f4e5} | The f-pawn holds the knight. If Black takes on e5, a pawn takes back and drives the knight away from f6. | Le pion f soutient le cavalier. Si les Noirs prennent en e5, un pion reprend et chasse le cavalier de f6. | يثبّت البيدق f الحصان. إذا أخذ الأسود في e5 استعاد بيدق وطرد الحصان من f6.
+> Rc8 Qf3 {g:f3h3 g:d3h7} | The queen comes next, often to h3. Knight, bishop and queen then aim at the same king. | La dame suit, souvent vers h3. Cavalier, fou et dame visent alors le même roi. | ثم يأتي الوزير، غالبًا إلى h3. عندها يصوّب الحصان والفيل والوزير نحو الملك نفسه.
+
+[move]
+fen: rn1qk1nr/pbpp2pp/1p1bpp2/4N3/3P1B2/2P1P3/PP3PPP/RN1QKB1R w KQkq - 0 2
+solution: Qh5+ g6 Nxg6 hxg6 Qxh8
+en: Black has just attacked your knight with the f-pawn. Does it have to go back?
+fr: Les Noirs viennent d'attaquer votre cavalier avec le pion f. Doit-il reculer ?
+ar: هاجم الأسود للتو حصانك بالبيدق f. هل عليه أن يتراجع؟
+hint.en: The f-pawn no longer protects the diagonal to the king.
+hint.fr: Le pion f ne protège plus la diagonale qui mène au roi.
+hint.ar: لم يعد البيدق f يحمي القطر المؤدي إلى الملك.
+success.en: By taking on g6 the h-pawn uncovered its own rook. When the f-pawn moves early, look at the check on h5.
+success.fr: En prenant en g6, le pion h a découvert sa propre tour. Quand le pion f avance tôt, regardez l'échec en h5.
+success.ar: حين أخذ البيدق h في g6 كشف رخه. إذا تقدم البيدق f مبكرًا فانظر إلى الكش من h5.
+
+[quiz]
+fen: r1b1kbnr/pp2pppp/1qn5/2pp4/3P1B2/2P1P3/PP3PPP/RN1QKBNR w KQkq - 1 5
+en: First danger. Your bishop has left the queenside and Black's queen attacks b2. What do you play?
+fr: Premier danger. Votre fou a quitté l'aile dame et la dame noire attaque b2. Que jouez-vous ?
+ar: الخطر الأول. ترك فيلك جناح الوزير، ووزير الأسود يهاجم b2. ماذا تلعب؟
+- [[Bc1]], back home | [[Bc1]], retour à la maison | العودة إلى البيت بـ[[Bc1]]
+? It protects b2, but you lose two moves with the bishop. | Cela protège b2, mais votre fou a perdu deux coups. | يحمي b2، لكنك تخسر نقلتين بالفيل.
++ [[Qb3]], protecting and offering a trade | [[Qb3]], qui protège et propose l'échange | [[Qb3]] للحماية وعرض التبادل
+? If Black takes on b3, the a-pawn takes back and your rook on a1 gets an open file. Remember the pair: black queen to b6, white queen to b3. | Si les Noirs prennent en b3, le pion a reprend et votre tour a1 obtient une colonne ouverte. Retenez la paire : dame noire en b6, dame blanche en b3. | إذا أخذ الأسود في b3 استعاد البيدق a وحصل رخك في a1 على عمود مفتوح. تذكر الثنائي: وزير الأسود إلى b6 ووزير الأبيض إلى b3.
+- [[Nd2]], ignoring the threat | [[Nd2]], sans voir la menace | [[Nd2]] مع تجاهل التهديد
+? After [[Qxb2]] a pawn is gone. Why give it away when a good move protects it? | Après [[Qxb2]], un pion a disparu. Pourquoi le donner quand un bon coup le protège ? | بعد [[Qxb2]] يضيع بيدق. لماذا تعطيه ونقلة جيدة تحميه؟
+
+[quiz]
+fen: 2k1qb1r/pp3ppp/2r1pn2/2ppNb2/Q2P1B2/2P1P3/PP1N1PPP/R3K2R w KQ - 0 1
+en: Second danger: greed. Would you take the pawn on a7 with the queen?
+fr: Second danger : la gourmandise. Prendriez-vous le pion a7 avec la dame ?
+ar: الخطر الثاني: الطمع. هل تأخذ البيدق في a7 بالوزير؟
+- Yes, a free pawn next to the king | Oui, un pion gratuit à côté du roi | نعم، بيدق مجاني بجانب الملك
+? In the real game White took it. Look at the rook on c6 once more. | Dans la vraie partie, les Blancs l'ont pris. Regardez encore la tour en c6. | في المباراة الحقيقية أخذه الأبيض. انظر مرة أخرى إلى الرخ في c6.
+- No, because of [[b6]] | Non, à cause de [[b6]] | لا، بسبب [[b6]]
+? That move cuts off the way back, but it opens the way forward: check on a8. | Ce coup coupe la retraite, mais il laisse le chemin en avant : échec en a8. | تقطع هذه النقلة طريق العودة، لكنها تترك الطريق إلى الأمام: كش في a8.
++ No, because of [[Ra6]] | Non, à cause de [[Ra6]] | لا، بسبب [[Ra6]]
+? The rook traps the queen. White should take that rook first: [[Nxc6]]. Before your queen eats a pawn, look for her way out. | La tour enferme la dame. Les Blancs devraient d'abord prendre cette tour : [[Nxc6]]. Avant que votre dame ne mange un pion, cherchez sa sortie. | يحاصر الرخ الوزير. على الأبيض أن يأخذ ذلك الرخ أولًا: [[Nxc6]]. قبل أن يلتهم وزيرك بيدقًا ابحث عن طريق خروجه.
+
+[move]
+fen: r3qk1r/pbp1p1b1/1pnp1nQ1/6Np/3P1B2/2P1P3/PP1N1PPP/R4RK1 w - - 1 2
+solution: Ne6+ Kg8 Qxg7#
+en: Your queen has reached g6, your knight g5. Mate in two.
+fr: Votre dame est arrivée en g6, votre cavalier en g5. Mat en deux coups.
+ar: وصل وزيرك إلى g6 وحصانك إلى g5. مات في نقلتين.
+success.en: Without a pawn on f7 the square e6 was free for the knight, and from there it protects g7. Two pieces near the king are enough when his pawns have moved.
+success.fr: Sans pion en f7, la case e6 était libre pour le cavalier, qui y protège g7. Deux pièces près du roi suffisent quand ses pions ont bougé.
+success.ar: من دون بيدق في f7 كان المربع e6 متاحًا للحصان، ومنه يحمي g7. تكفي قطعتان قرب الملك حين تكون بيادقه قد تحركت.
+
+[move]
+fen: r1b1q1k1/pppn4/2nbprNQ/3p1p2/3P4/2PBP3/PP1N1PPP/R3K2R w KQ - 1 2
+solution: Qh8+ Kf7 Qh7#
+en: Queen on the h-file, knight on g6: the pieces of the London plan have arrived. Mate in two.
+fr: Dame sur la colonne h, cavalier en g6 : les pièces du plan de Londres sont arrivées. Mat en deux coups.
+ar: الوزير على العمود h والحصان في g6: وصلت قطع خطة لندن. مات في نقلتين.
+hint.en: Which squares around the king does your knight guard? Drive the king towards them.
+hint.fr: Quelles cases autour du roi votre cavalier garde-t-il ? Poussez le roi vers elles.
+hint.ar: أي المربعات حول الملك يحرسها حصانك؟ ادفع الملك نحوها.
+success.en: The knight guarded e7 and f8 and was itself protected by the queen. Before you check, count the squares your other pieces already take away.
+success.fr: Le cavalier gardait e7 et f8, et la dame le protégeait. Avant de donner échec, comptez les cases que vos autres pièces contrôlent déjà.
+success.ar: كان الحصان يحرس e7 وf8 والوزير يحميه. قبل أن تعطي كشًا عُدّ المربعات التي تسيطر عليها قطعك الأخرى.
+
+[practice]
+themes: kingsideAttack
+rating: 1150
+count: 4
+en: Attacks on the castled king, as in the London. Look at h7, g7 and f7, and count the pieces that join in.
+fr: Attaques contre le roi roqué, comme dans le Londres. Regardez h7, g7 et f7, et comptez les pièces qui participent.
+ar: هجمات على الملك المبيّت كما في نظام لندن. انظر إلى h7 وg7 وf7 وعُدّ القطع المشاركة.

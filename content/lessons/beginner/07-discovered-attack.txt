@@ -10,7 +10,7 @@ minutes: 9
 [demo]
 fen: r1b1kbnr/pp3ppp/1qn1p3/3pP3/3P4/3B1N2/PP3PPP/RNBQK2R b KQkq - 0 7
 en: A trap from the French Defence. Black attacks the pawn on d4 with the queen and the knight, and it looks free.
-fr: Un piège de la Défense française. Les Noirs attaquent le pion d4 avec la dame et le cavalier, et il semble gratuit.
+fr: Un piège de la défense française. Les Noirs attaquent le pion d4 avec la dame et le cavalier, et il semble gratuit.
 ar: فخ من الدفاع الفرنسي. يهاجم الأسود البيدق في d4 بالوزير والحصان، ويبدو أنه بلا ثمن.
 > Nxd4?? Nxd4 Qxd4 {b:d1d4} | Black has a pawn more for the moment. But look at the d-file: between the two queens there is only the white bishop. | Les Noirs ont pour l'instant un pion de plus. Mais regardez la colonne d : entre les deux dames, il n'y a que le fou blanc. | عند الأسود بيدق زائد الآن. لكن انظر إلى العمود d: لا يفصل بين الوزيرين إلا الفيل الأبيض.
 > Bb5+ {r:b5e8 r:d1d4} | The bishop steps aside **with check**, and the queen behind it attacks the queen on d4. | Le fou s'écarte **avec échec**, et la dame derrière lui attaque celle de d4. | يبتعد الفيل **مع كش**، فيهاجم الوزير الذي خلفه الوزير في d4.

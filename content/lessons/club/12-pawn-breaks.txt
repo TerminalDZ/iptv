@@ -1,0 +1,99 @@
+title.en: Pawn breaks
+title.fr: Les percées de pions
+title.ar: اختراقات البيادق
+goal.en: Know which pawn move opens the game for your pieces, and choose the right moment.
+goal.fr: Savoir quel coup de pion ouvre le jeu pour vos pièces et choisir le bon moment.
+goal.ar: أن تعرف أي نقلة بيدق تفتح اللعب لقطعك وأن تختار اللحظة المناسبة.
+skill: strategy
+minutes: 14
+
+[text]
+fen: r1bq1rk1/pp1n1ppp/2pbpn2/3p4/2PP4/2NBPN2/PP3PPP/R1BQ1RK1 w - - 5 8
+arrows: g:e3e4 b:c1h6
+squares: d5
+en: Both armies are developed and the pawns face each other. Pieces alone cannot get through. A **break** is a pawn move that attacks the enemy chain and forces it to open. Here it is [[e4]]: it hits d5 and frees the bishop on c1, still shut in by its own pawn.
+fr: Les deux armées sont développées et les pions se font face. Les pièces seules ne passent pas. Une **percée** est un coup de pion qui attaque la chaîne adverse et la force à s'ouvrir. Ici, c'est [[e4]] : il frappe d5 et libère le fou c1, enfermé par son propre pion.
+ar: طوّر الجيشان قطعهما والبيادق متقابلة. القطع وحدها لا تستطيع العبور. **الاختراق** نقلة بيدق تهاجم سلسلة الخصم وتجبرها على الانفتاح. هنا هي [[e4]]: تضرب d5 وتحرر الفيل في c1 الذي يحبسه بيدقه.
+
+[demo]
+fen: r1bq1rk1/pp1n1ppp/2pbpn2/3p4/2PP4/2NBPN2/PP3PPP/R1BQ1RK1 w - - 5 8
+en: Watch both sides fight for open lines.
+fr: Regardez les deux camps lutter pour les lignes ouvertes.
+ar: شاهد الطرفين يتصارعان على الخطوط المفتوحة.
+> e4 {g:e4d5 y:e4e5} | White breaks in the centre and also threatens a fork with [[e5]]. | Les Blancs percent au centre et menacent aussi une fourchette par [[e5]]. | يخترق الأبيض في المركز ويهدد أيضًا بشوكة بالنقلة [[e5]].
+> dxe4 Nxe4 Nxe4 Bxe4 | The bishops come alive: one looks at h7, the other at the whole c1-h6 diagonal. | Les fous se réveillent : l'un regarde h7, l'autre toute la diagonale c1-h6. | دبت الحياة في الفيلين: أحدهما ينظر إلى h7 والآخر إلى القطر c1-h6 كله.
+> e5 {r:e5d4} | Black must not wait. His own break frees the bishop on c8. If you let the opponent break and never do it yourself, you stay cramped. | Les Noirs ne doivent pas attendre. Leur propre percée libère le fou c8. Celui qui laisse percer sans jamais répondre reste à l'étroit. | يجب ألا ينتظر الأسود. اختراقه هو يحرر الفيل في c8. من يترك خصمه يخترق ولا يرد يبقى محشورًا.
+
+[squares]
+fen: rnbq1rk1/1p2bppp/p2p1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQ1RK1 w - - 4 9
+answer: d5
+flip: yes
+en: A Sicilian, you have Black. Your d-pawn is backward, but it has a dream. Tap the square where it would solve all your problems.
+fr: Une Sicilienne, vous avez les Noirs. Votre pion d est arriéré, mais il a un rêve. Touchez la case où il résoudrait tous vos problèmes.
+ar: دفاع صقلي وأنت بالأسود. بيدق d متخلف لكن له حلمًا. المس المربع الذي لو وصل إليه لحل كل مشاكلك.
+why.en: If [[d5]] comes safely, the weak pawn is exchanged and all the black pieces are free. That is why both sides count attackers and defenders of d5 on every move.
+why.fr: Si [[d5]] passe sans dommage, le pion faible s'échange et toutes les pièces noires sont libres. Voilà pourquoi les deux camps comptent à chaque coup les attaquants et les défenseurs de d5.
+why.ar: إذا لُعبت [[d5]] بأمان تم تبادل البيدق الضعيف وتحررت كل قطع الأسود. لذلك يعد الطرفان في كل نقلة المهاجمين والمدافعين عن d5.
+
+[quiz]
+fen: r1bqr1k1/pp1nbppp/2p2n2/3p2B1/3P4/2NBP3/PP2NPPP/R2Q1RK1 w - - 0 10
+en: White dreams of [[e4]]. What should he do now?
+fr: Les Blancs rêvent de [[e4]]. Que doivent-ils faire maintenant ?
+ar: يحلم الأبيض بنقلة [[e4]]. ماذا عليه أن يفعل الآن؟
++ Prepare it with [[f3]] | La préparer par [[f3]] | يحضّرها بنقلة [[f3]]
+? The f-pawn will support e4 and take back there. A break needs enough support, otherwise it is only a lost pawn. | Le pion f soutiendra e4 et pourra y reprendre. Une percée a besoin d'appuis, sinon ce n'est qu'un pion perdu. | بيدق f سيدعم e4 ويستطيع الاسترداد هناك. الاختراق يحتاج إلى دعم كافٍ، وإلا فهو بيدق ضائع.
+- Play [[e4]] at once | Jouer [[e4]] tout de suite | يلعب [[e4]] فورًا
+? After [[dxe4]] Black attacks the bishops on d3 and g5, and White is worse. The idea is right, the moment is wrong. | Après [[dxe4]], les Noirs attaquent les fous d3 et g5, et les Blancs sont moins bien. L'idée est bonne, le moment ne l'est pas. | بعد [[dxe4]] يهاجم الأسود الفيلين في d3 وg5 ويصبح الأبيض أسوأ. الفكرة صحيحة والتوقيت خاطئ.
+- Play [[g4]] to gain space | Jouer [[g4]] pour gagner de l'espace | يلعب [[g4]] ليكسب مساحة
+? This loses a pawn to [[Nxg4]] and opens White's own king. It attacks no black pawn, so it is not a break. | Cela perd un pion après [[Nxg4]] et découvre le roi blanc. Aucun pion noir n'est attaqué : ce n'est pas une percée. | يضيع بيدقًا بعد [[Nxg4]] ويكشف ملك الأبيض. لا يهاجم أي بيدق أسود، فهو ليس اختراقًا.
+
+[move]
+fen: r1bq1r1k/1p2bp1p/p1np4/7Q/2P1Pp2/N1NB4/PP3P1P/R3K2R w KQ - 0 2
+solution: e5 f5 exf6
+en: Your queen looks at h7, but one of your own pawns stands in the way of the bishop.
+fr: Votre dame regarde h7, mais un de vos propres pions barre la route du fou.
+ar: وزيرك ينظر إلى h7، لكن أحد بيادقك يسد طريق الفيل.
+success.en: The break opens the diagonal and threatens mate on h7. Black's only defence, the f-pawn, can be captured en passant, and the diagonal opens again.
+success.fr: La percée ouvre la diagonale et menace mat en h7. La seule défense, le pion f, peut être prise en passant, et la diagonale s'ouvre de nouveau.
+success.ar: الاختراق يفتح القطر ويهدد بالمات في h7. الدفاع الوحيد هو بيدق f، لكن يمكن أخذه بالمرور فيُفتح القطر من جديد.
+
+[move]
+fen: r4rk1/1pp2ppp/3p4/p3p3/2PbP2q/5Q1P/PP2B1P1/1RB1RK2 b - - 0 1
+solution: f5 g3 Qxh3+ Qg2 fxe4+
+en: White's king and queen stand on the same file. Which pawn can open it for your rook?
+fr: Le roi et la dame blancs sont sur la même colonne. Quel pion peut l'ouvrir pour votre tour ?
+ar: ملك الأبيض ووزيره على عمود واحد. أي بيدق يستطيع فتحه لرخك؟
+hint.en: If White captures that pawn, your rook captures and attacks the queen.
+hint.fr: Si les Blancs prennent ce pion, votre tour reprend et attaque la dame.
+hint.ar: إذا أخذ الأبيض ذلك البيدق استرد رخك وهاجم الوزير.
+success.en: The rook on f8 looked useless, one pawn move later it decides the game. Before you break, ask which of your pieces will use the open line.
+success.fr: La tour f8 semblait inutile, un coup de pion plus tard elle décide de la partie. Avant de percer, demandez-vous laquelle de vos pièces profitera de la ligne ouverte.
+success.ar: بدا الرخ في f8 بلا فائدة، وبعد نقلة بيدق واحدة صار يحسم المباراة. قبل أن تخترق اسأل: أي قطعة من قطعك ستستفيد من الخط المفتوح؟
+
+[move]
+fen: 8/8/4k1p1/1pK2p2/1P3Pp1/P5P1/8/8 b - - 1 1
+solution: g5 fxg5 f4 gxf4 g3
+en: Breaks decide endgames too. White's king is about to win a pawn. Yours cannot stop that, but your pawns can be faster.
+fr: Les percées décident aussi les finales. Le roi blanc va gagner un pion. Le vôtre ne peut l'empêcher, mais vos pions peuvent être plus rapides.
+ar: الاختراقات تحسم النهايات أيضًا. ملك الأبيض يوشك أن يكسب بيدقًا. ملكك لا يستطيع منعه، لكن بيادقك قد تكون أسرع.
+hint.en: You may give two pawns if the third one gets a free road.
+hint.fr: Vous pouvez donner deux pions si le troisième obtient la voie libre.
+hint.ar: يمكنك التضحية ببيدقين إذا حصل الثالث على طريق مفتوح.
+success.en: Two pawns are gone, but the third one cannot be caught: White's king is outside its square. In the endgame a break creates a passed pawn.
+success.fr: Deux pions ont disparu, mais le troisième ne peut plus être rattrapé : le roi blanc est hors du carré. En finale, une percée crée un pion passé.
+success.ar: ذهب بيدقان، لكن الثالث لا يمكن اللحاق به: ملك الأبيض خارج مربعه. في النهاية يصنع الاختراق بيدقًا سالكًا.
+
+[play]
+fen: 8/p7/4p3/1pp1P3/3p1P2/3K2k1/PP6/8 w - - 0 2
+goal: win
+en: Black's king attacks your f-pawn. Do not defend it, find the break, then win with your new queen.
+fr: Le roi noir attaque votre pion f. Ne le défendez pas, trouvez la percée, puis gagnez avec votre nouvelle dame.
+ar: الملك الأسود يهاجم بيدق f. لا تدافع عنه، بل جد الاختراق ثم اكسب بوزيرك الجديد.
+
+[practice]
+themes: advancedPawn
+rating: 1550
+count: 5
+en: Five positions where a pawn move decides. Look at the pawns first, for once.
+fr: Cinq positions où un coup de pion décide. Pour une fois, regardez d'abord les pions.
+ar: خمس وضعيات تحسمها نقلة بيدق. هذه المرة انظر إلى البيادق أولًا.

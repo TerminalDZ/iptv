@@ -1,0 +1,130 @@
+side: black
+rating: 1300
+moves: d4 d5 c4 c6
+title.en: Slav Defence
+title.fr: Défense slave
+title.ar: الدفاع السلافي
+goal.en: Support d5 with the c-pawn and keep the road open for your light-squared bishop. Solid, but with sharp chances.
+goal.fr: Soutenir d5 avec le pion c et garder la route libre pour votre fou de cases blanches. Solide, mais avec des chances tranchantes.
+goal.ar: ادعم d5 ببيدق c وأبقِ الطريق مفتوحًا لفيل المربعات الفاتحة. دفاع متين مع فرص حادة.
+
+[plan]
+fen: rnbqkb1r/pp2pppp/2p2n2/3p4/2PP4/4PN2/PP3PPP/RNBQKB1R b KQkq - 0 4
+flip: yes
+arrows: g:c8f5 b:e7e6
+squares: f5
+title.en: Bishop out, door closed
+title.fr: Le fou dehors, la porte fermée
+title.ar: أخرج الفيل ثم أغلق الباب
+en: Compare with the Queen's Gambit Declined: there the bishop on **c8** suffers for a long time. Here **d5** is protected by the c-pawn, so the bishop can leave first with [[Bf5]] or [[Bg4]]. Only then comes e6. Check **b7** every time the bishop leaves: a queen on **b3** will look at it.
+fr: Comparez avec le gambit dame refusé : là-bas, le fou **c8** souffre longtemps. Ici, **d5** est protégé par le pion c, et le fou peut sortir d'abord par [[Bf5]] ou [[Bg4]]. Ensuite seulement vient e6. Vérifiez **b7** chaque fois que le fou s'en va : une dame en **b3** le visera.
+ar: قارن مع غامبيت الوزير المرفوض: هناك يعاني الفيل في **c8** طويلًا. هنا يحمي بيدق c المربع **d5**، فيستطيع الفيل الخروج أولًا بنقلة [[Bf5]] أو [[Bg4]]، وبعدها فقط تأتي e6. افحص **b7** كلما غادر الفيل، فالوزير في **b3** سيهاجمه.
+
+[plan]
+fen: rn1qkb1r/pp3ppp/2p1pn2/5b2/P1BP4/2N1PN2/1P3PPP/R1BQK2R b KQkq - 0 7
+flip: yes
+arrows: g:f8b4 r:b4c3 b:f6e4
+squares: b4 e4
+title.en: The gift of a4: the square b4
+title.fr: Le cadeau de a4 : la case b4
+title.ar: هدية a4: المربع b4
+en: White stopped [[b5]] with the a-pawn, but no pawn can guard **b4** any more. Your bishop goes there with [[Bb4]], attacks the knight on **c3** and so fights for **e4**. As long as you control **e4**, White cannot build a full centre.
+fr: Les Blancs ont empêché [[b5]] avec le pion a, mais plus aucun pion ne peut garder **b4**. Votre fou s'y installe par [[Bb4]], attaque le cavalier **c3** et lutte ainsi pour **e4**. Tant que vous contrôlez **e4**, les Blancs ne peuvent pas bâtir un centre complet.
+ar: منع الأبيض [[b5]] ببيدق a، لكن لم يعد أي بيدق يحرس **b4**. يستقر فيلك هناك بنقلة [[Bb4]] ويهاجم الحصان في **c3**، وبذلك ينازع على **e4**. وما دمت تسيطر على **e4** فلن يبني الأبيض مركزًا كاملًا.
+
+[plan]
+fen: r2q1rk1/pp1n1ppp/2p1pnb1/8/Pb1PP3/2NB1N2/1P2QPPP/R1B2RK1 b - - 2 11
+flip: yes
+arrows: g:g6h5 r:h5f3 g:e6e5 b:c6c5
+squares: d4 e5
+title.en: Challenge the big centre
+title.fr: Contester le grand centre
+title.ar: تحدَّ المركز الكبير
+en: If White gets pawns on **d4** and **e4**, press on **d4**. Pin the knight with [[Bh5]], then strike with [[e5]] or [[c5]]. Choose the break that hits a pawn White cannot protect enough. If White pushes past you, your knight gets the strong square **d5**.
+fr: Si les Blancs obtiennent les pions **d4** et **e4**, pressez **d4**. Clouez le cavalier par [[Bh5]], puis frappez par [[e5]] ou [[c5]]. Choisissez la poussée qui attaque un pion mal protégé. Si les Blancs avancent, votre cavalier obtient la forte case **d5**.
+ar: إذا حصل الأبيض على بيدقين في **d4** و**e4** فاضغط على **d4**. سمّر الحصان بنقلة [[Bh5]] ثم اضرب بنقلة [[e5]] أو [[c5]]. اختر الدفعة التي تهاجم بيدقًا ضعيف الحماية. وإذا تقدم الأبيض حصل حصانك على المربع القوي **d5**.
+
+[line]
+title.en: The classical main line
+title.fr: La ligne classique
+title.ar: الخط الكلاسيكي الرئيسي
+> d4 d5 c4 c6 | Protect **d5** and leave the bishop's diagonal open. | Protégez **d5** et laissez ouverte la diagonale du fou. | احمِ **d5** واترك قطر الفيل مفتوحًا.
+> Nf3 Nf6
+> Nc3 dxc4 | Now you threaten to keep the pawn with [[b5]]. White must spend a move. | Vous menacez maintenant de garder le pion par [[b5]]. Les Blancs doivent dépenser un coup. | تهدد الآن بالاحتفاظ بالبيدق بنقلة [[b5]]. على الأبيض أن ينفق نقلة.
+> a4 Bf5 | Give the pawn back and develop your problem bishop. It also guards **e4**. | Rendez le pion et développez le fou à problème. Il contrôle aussi **e4**. | أعد البيدق وطوّر فيلك الصعب، وهو يراقب **e4** أيضًا.
+> e3 e6
+> Bxc4 Bb4 | Use the hole that the a-pawn has left. | Utilisez le trou laissé par le pion a. | استغل الثغرة التي تركها بيدق a.
+> O-O O-O
+> Qe2 Nbd7 | Let White have **e4**, but be ready to attack the centre. | Laissez **e4** aux Blancs, mais soyez prêt à attaquer le centre. | اترك **e4** للأبيض، لكن كن مستعدًا لمهاجمة المركز.
+> e4 Bg6 | The bishop still looks at **e4**. Next comes the pin [[Bh5]], and later [[e5]] or [[c5]]. | Le fou regarde toujours **e4**. Ensuite viennent le clouage [[Bh5]], puis [[e5]] ou [[c5]]. | ما زال الفيل ينظر إلى **e4**. بعد ذلك يأتي التسمير [[Bh5]] ثم [[e5]] أو [[c5]].
+
+[line]
+title.en: White's knight jumps to e5
+title.fr: Le cavalier blanc saute en e5
+title.ar: حصان الأبيض يقفز إلى e5
+> d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4 a4 Bf5
+> Ne5 Nbd7 | White plans f3 and a big centre. Question the knight at once. | Les Blancs préparent f3 et un grand centre. Interrogez tout de suite le cavalier. | يخطط الأبيض لنقلة f3 ومركز كبير. تحدَّ الحصان فورًا.
+> Nxc4 Qc7 | Prepare [[e5]]. The queen gives it the support it needs. | Préparez [[e5]]. La dame lui donne le soutien nécessaire. | جهّز [[e5]]، فالوزير يمنحها الدعم اللازم.
+> g3 e5 | White wants the bishop on **f4**. Open the centre first. | Les Blancs veulent le fou en **f4**. Ouvrez d'abord le centre. | يريد الأبيض الفيل في **f4**. افتح المركز أولًا.
+> dxe5 Nxe5
+> Bf4 Nfd7 | Your knight on **e5** is pinned to the queen, so protect it a second time. | Votre cavalier **e5** est cloué sur la dame : protégez-le une deuxième fois. | حصانك في **e5** مسمّر على الوزير، فاحمه بقطعة ثانية.
+> Bg2 f6 | A firm fortress around **e5**. Continue with [[Be6]] and a rook on **d8**. White is slightly freer, but you have no weak pawn. | Une forteresse autour de **e5**. Continuez par [[Be6]] et une tour en **d8**. Les Blancs sont un peu plus libres, mais vous n'avez aucun pion faible. | حصن متين حول **e5**. تابع بنقلة [[Be6]] ورخ في **d8**. الأبيض أكثر حرية قليلًا، لكن ليس لديك بيدق ضعيف.
+
+[line]
+title.en: The Exchange Variation
+title.fr: La variante d'échange
+title.ar: تفريعة التبادل
+> d4 d5 c4 c6
+> cxd5 cxd5 | The position is symmetrical, but White is still one move ahead. Develop carefully. | La position est symétrique, mais les Blancs gardent un temps d'avance. Développez-vous avec soin. | الموقف متناظر، لكن الأبيض يسبقك بنقلة. طوّر بعناية.
+> Nc3 Nf6
+> Nf3 Nc6
+> Bf4 Bf5 | The bishop goes out before the e-pawn moves. | Le fou sort avant que le pion e ne joue. | يخرج الفيل قبل أن يتحرك بيدق e.
+> e3 e6
+> Bd3 Bxd3
+> Qxd3 Bd6 | Trade the second pair too. In such positions the side with fewer worries is happy. | Échangez aussi la deuxième paire : plus il y a d'échanges, moins le temps d'avance des Blancs compte. | بادل الزوج الثاني أيضًا: كلما زادت التبادلات قلّت قيمة النقلة التي يسبقك بها الأبيض.
+> Bxd6 Qxd6 | Fully equal. Castle, put a rook on **c8**, and look for a knight outpost on **c4** or **e4**. | Égalité complète. Roquez, placez une tour en **c8** et cherchez un avant-poste de cavalier en **c4** ou **e4**. | تعادل تام. بيّت وضع رخًا في **c8**، وابحث لحصانك عن موقع متقدم في **c4** أو **e4**.
+
+[line]
+title.en: White hunts the bishop
+title.fr: Les Blancs chassent le fou
+title.ar: الأبيض يطارد الفيل
+> d4 d5 c4 c6 Nf3 Nf6
+> e3 Bf5 | White's bishop on **c1** is shut in, yours is free. | Le fou blanc **c1** est enfermé, le vôtre est libre. | فيل الأبيض في **c1** محبوس، وفيلك حر.
+> Nc3 e6
+> Nh4 Bg6 | Let White take here: every recapture helps your rook. | Laissez les Blancs prendre ici : la reprise aide votre tour. | دع الأبيض يأخذ هنا، فالاسترداد يفيد رخك.
+> Nxg6 hxg6 | Take towards the centre. White has two bishops, but you have the open h-file and a very solid wall. | Reprenez vers le centre. Les Blancs ont les deux fous, mais vous avez la colonne h ouverte et un mur très solide. | استرد نحو المركز. للأبيض فيلان، ولك العمود h المفتوح وجدار متين جدًا.
+> Bd3 Nbd7
+> O-O Bd6 | The bishop looks at **h2**, and so does your rook on **h8**. Do not hurry to castle short: White must watch the h-file. | Le fou regarde **h2**, comme votre tour **h8**. Ne vous pressez pas de faire le petit roque : les Blancs doivent surveiller la colonne h. | ينظر الفيل إلى **h2** وكذلك رخك في **h8**. لا تستعجل التبييت القصير، فعلى الأبيض أن يراقب العمود h.
+
+[line]
+title.en: An early queen attack on b7
+title.fr: Une attaque précoce de la dame sur b7
+title.ar: هجوم مبكر بالوزير على b7
+> d4 d5 c4 c6 Nf3 Nf6 e3 Bf5
+> Qb3 Qb6 | The usual question when the bishop has left: who guards **b7**? Your queen does, and she offers a trade. | La question habituelle quand le fou est parti : qui garde **b7** ? Votre dame, et elle propose l'échange. | السؤال المعتاد حين يغادر الفيل: من يحرس **b7**؟ وزيرك، وهو يعرض التبادل أيضًا.
+> cxd5 Qxb3 | Trade first. White's a- and b-pawns end up doubled on the b-file. | Échangez d'abord. Les Blancs obtiennent des pions doublés sur la colonne b. | بادل أولًا. تصبح بيادق الأبيض مضاعفة على العمود b.
+> axb3 Nxd5 | Take with the knight, because it can then use **b4**, where no pawn can chase it. | Prenez avec le cavalier : il pourra utiliser **b4**, où aucun pion ne le chasse. | خذ بالحصان، فبإمكانه بعد ذلك استعمال **b4** حيث لا يطرده أي بيدق.
+> Nc3 Nb4 | The knight threatens to jump to **c2** with a fork of king and rook. White has to react, and the endgame is comfortable for you. | Le cavalier menace de sauter en **c2** avec une fourchette sur le roi et la tour. Les Blancs doivent réagir, et la finale est confortable pour vous. | يهدد الحصان بالقفز إلى **c2** بشوكة على الملك والرخ. على الأبيض أن يرد، والنهاية مريحة لك.
+
+[line]
+title.en: The Geller Gambit
+title.fr: Le gambit Geller
+title.ar: غامبيت غيلر
+> d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4
+> e4 b5 | White gives a pawn for the centre. Accept it, and keep it. | Les Blancs donnent un pion pour le centre. Acceptez-le et gardez-le. | يعطي الأبيض بيدقًا مقابل المركز. اقبله واحتفظ به.
+> e5 Nd5 | The knight has a wonderful square: no white pawn can chase it. | Le cavalier a une case magnifique : aucun pion blanc ne peut le chasser. | للحصان مربع رائع لا يستطيع أي بيدق أبيض طرده منه.
+> a4 e6 | Protect the knight and open a line for the king's bishop. | Protégez le cavalier et ouvrez une ligne au fou roi. | احمِ الحصان وافتح خطًا لفيل جناح الملك.
+> axb5 Nxc3
+> bxc3 cxb5
+> Ng5 Bb7 | White threatened [[Qf3]] against **a8** and **f7**. The bishop answers it with development, and you have a healthy extra pawn. Stay alert: White will attack your king. | Les Blancs menaçaient [[Qf3]] contre **a8** et **f7**. Le fou répond en se développant, et vous avez un pion sain de plus. Restez vigilant : les Blancs attaqueront votre roi. | كان الأبيض يهدد بنقلة [[Qf3]] ضد **a8** و**f7**. يرد الفيل بالتطوير، ولديك بيدق زائد سليم. ابق متيقظًا، فالأبيض سيهاجم ملكك.
+
+[line]
+title.en: White wants the pawn back slowly
+title.fr: Les Blancs reprennent le pion sans hâte
+title.ar: الأبيض يستعيد البيدق ببطء
+> d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4
+> e3 b5 | White did not stop this move, so play it. | Les Blancs n'ont pas empêché ce coup : jouez-le. | لم يمنع الأبيض هذه النقلة، فالعبها.
+> a4 b4 | Not a passive defence of **b5**: the pawn attacks the knight. | Pas de défense passive de **b5** : le pion attaque le cavalier. | لا دفاع سلبيًا عن **b5**: البيدق يهاجم الحصان.
+> Nb1 Ba6 | Hold **c4** one more moment and aim at White's bishop. | Tenez encore un instant **c4** et visez le fou blanc. | احتفظ بالبيدق **c4** لحظة أخرى واستهدف فيل الأبيض.
+> Be2 e6
+> O-O Be7 | White will win **c4** back, but that costs time. After castling, strike with [[c5]] and your position is free. | Les Blancs reprendront **c4**, mais cela leur coûte du temps. Après le roque, frappez par [[c5]] : votre position est libre. | سيستعيد الأبيض **c4** لكن ذلك يكلّفه وقتًا. بعد التبييت اضرب بنقلة [[c5]] فيتحرر موقفك.

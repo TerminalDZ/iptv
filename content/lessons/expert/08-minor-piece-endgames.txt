@@ -1,0 +1,114 @@
+title.en: Minor-piece endgames
+title.fr: Finales de pièces mineures
+title.ar: نهايات القطع الخفيفة
+goal.en: Use the wrong rook pawn, the outside pawn and the bad bishop to win or to save half a point.
+goal.fr: Exploiter le mauvais pion tour, le pion éloigné et le mauvais fou pour gagner ou sauver la nulle.
+goal.ar: أن تستغل بيدق الرخ الخطأ والبيدق البعيد والفيل السيئ لتفوز أو لتنقذ نصف نقطة.
+skill: endgames
+minutes: 16
+
+[text]
+fen: k7/8/1K6/P7/3B4/8/8/8 w - - 0 1
+squares: a8
+en: A bishop and a pawn ahead, and still a draw. The pawn must promote on **a8**, a light square, and the bishop runs on dark squares. It can never drive the king out of the corner. This is the **wrong rook pawn**, the defender's best friend.
+fr: Un fou et un pion de plus, et pourtant nulle. Le pion doit aller à dame en **a8**, une case claire, et le fou est de cases foncées. Il ne chassera jamais le roi du coin. C'est le **mauvais pion tour**, le meilleur ami du défenseur.
+ar: فيل وبيدق زيادة، ومع ذلك تعادل. على البيدق أن يترقى في **a8** وهو مربع فاتح، والفيل يسير على المربعات الداكنة فلا يستطيع أبدًا أن يطرد الملك من الركن. هذا هو **بيدق الرخ الخطأ**، أفضل صديق للمدافع.
+
+[move]
+fen: 1k6/8/8/PP6/1K1B4/2n5/8/8 b - - 0 1
+solution: Nxb5
+en: Black's knight is attacked twice and two pawns are ready to run. Save the game.
+fr: Le cavalier noir est attaqué deux fois et deux pions sont prêts à avancer. Sauvez la partie.
+ar: الحصان الأسود مهاجَم مرتين وبيدقان مستعدان للتقدم. أنقذ المباراة.
+hint.en: Which of the two white pawns would you like to face alone?
+hint.fr: Lequel des deux pions blancs aimeriez-vous affronter seul ?
+hint.ar: أي البيدقين الأبيضين تفضل أن تواجهه وحده؟
+success.en: After the recapture White is left with bishop and a-pawn, and the bishop has the wrong colour. The black king simply sits in a8. Always ask what remains on the board after a sacrifice.
+success.fr: Après la reprise, il reste aux Blancs le fou et le pion a, et le fou n'est pas de la bonne couleur. Le roi noir s'installe en a8. Demandez-vous toujours ce qui reste sur l'échiquier après un sacrifice.
+success.ar: بعد إعادة الأخذ يبقى للأبيض فيل وبيدق a، والفيل من اللون الخطأ. يجلس الملك الأسود في a8 وينتهي الأمر. اسأل دائمًا ماذا يبقى على الرقعة بعد التضحية.
+
+[move]
+fen: 8/8/8/6K1/3n3P/8/8/6k1 w - - 1 2
+solution: Kf6 Nb3 h5 Nc5 h6
+en: Knight endings are close relatives of pawn endings: one tempo decides, and the rook pawn is the knight's worst enemy. Win.
+fr: Les finales de cavaliers sont proches des finales de pions : un temps décide, et le pion tour est le pire ennemi du cavalier. Gagnez.
+ar: نهايات الأحصنة قريبة جدًا من نهايات البيادق: زمن واحد يحسم، وبيدق الرخ أسوأ عدو للحصان. اكسب.
+hint.en: If you push at once, the knight arrives in time. Which squares does it need?
+hint.fr: Si vous poussez tout de suite, le cavalier arrive à temps. De quelles cases a-t-il besoin ?
+hint.ar: إن دفعت البيدق فورًا وصل الحصان في الوقت المناسب. أي مربعات يحتاج إليها؟
+success.en: The king took e6 and f5 away before the pawn moved. Restrict the knight first, then run: that order wins many endings.
+success.fr: Le roi a enlevé e6 et f5 avant que le pion n'avance. D'abord restreindre le cavalier, ensuite courir : cet ordre gagne bien des finales.
+success.ar: أخذ الملك e6 وf5 قبل أن يتحرك البيدق. قيّد الحصان أولًا ثم اركض: هذا الترتيب يكسب نهايات كثيرة.
+
+[quiz]
+fen: K7/P1k5/8/4N3/8/8/8/8 w - - 0 1
+en: Black's king shuttles between c7 and c8 and locks White in. White is to move and the knight is free. Can White win?
+fr: Le roi noir fait la navette entre c7 et c8 et enferme les Blancs. Les Blancs ont le trait et le cavalier est libre. Peuvent-ils gagner ?
+ar: الملك الأسود يتنقل بين c7 وc8 ويحبس الأبيض. الدور للأبيض والحصان حر. هل يستطيع الأبيض أن يفوز؟
++ No, the knight always arrives at the wrong moment | Non, le cavalier arrive toujours au mauvais moment | لا، يصل الحصان دائمًا في اللحظة الخطأ
+? A knight changes colour with every move, exactly like the black king here. It can never lose a tempo, so the rhythm never shifts. With the knight on e4 instead of e5, White would win. | Un cavalier change de couleur à chaque coup, exactement comme le roi noir ici. Il ne peut jamais perdre un temps. Avec le cavalier en e4 au lieu de e5, les Blancs gagneraient. | يغيّر الحصان لون مربعه في كل نقلة، تمامًا كالملك الأسود هنا، فلا يستطيع أبدًا أن يضيع زمنًا. لو كان الحصان في e4 بدل e5 لفاز الأبيض.
+- Yes, by bringing the knight to d6 | Oui, en amenant le cavalier en d6 | نعم، بنقل الحصان إلى d6
+? d6 is the right square, but the knight reaches it only when the king stands on c8, and the check just sends it back to c7. | d6 est la bonne case, mais le cavalier n'y arrive que lorsque le roi est en c8, et l'échec le renvoie simplement en c7. | d6 هو المربع المناسب، لكن الحصان لا يصل إليه إلا والملك في c8، فيعيده الكش ببساطة إلى c7.
+- Yes, by waiting one move with the knight | Oui, en perdant un temps avec le cavalier | نعم، بإضاعة نقلة بالحصان
+? That is the one thing a knight cannot do. A king, a bishop, a rook or a queen can lose a move; a knight cannot. | C'est la seule chose qu'un cavalier ne sait pas faire. Roi, fou, tour ou dame peuvent perdre un temps, pas lui. | هذا هو الشيء الوحيد الذي لا يستطيعه الحصان. الملك والفيل والرخ والوزير يستطيعون إضاعة نقلة، أما هو فلا.
+
+[move]
+fen: 8/p7/2pk4/4p2P/5p2/3KN1n1/8/8 w - - 0 2
+solution: h6 fxe3 h7 e2 Kd2
+en: White's knight is attacked and Black is three pawns up. Find the winning idea.
+fr: Le cavalier blanc est attaqué et les Noirs ont trois pions de plus. Trouvez l'idée gagnante.
+ar: الحصان الأبيض مهاجَم وللأسود ثلاثة بيادق زيادة. جد الفكرة الرابحة.
+hint.en: Count the moves your only pawn needs.
+hint.fr: Comptez les coups dont votre unique pion a besoin.
+hint.ar: احسب النقلات التي يحتاجها بيدقك الوحيد.
+success.en: The knight on g3 stands close to the pawn and still cannot stop it. White gives a whole piece for two free moves, and the king has time to hold the runner on the e-file.
+success.fr: Le cavalier en g3 est tout près du pion et ne peut pourtant pas l'arrêter. Les Blancs donnent une pièce entière pour deux coups libres, et le roi a le temps d'arrêter le pion e.
+success.ar: الحصان في g3 قريب من البيدق ومع ذلك لا يستطيع إيقافه. يعطي الأبيض قطعة كاملة مقابل نقلتين حرتين، ويجد الملك وقتًا لإيقاف البيدق على العمود e.
+
+[move]
+fen: 4b3/8/p2k2p1/1p1p1p1p/1P1K1P1P/P4BP1/8/8 b - - 0 1
+solution: Bf7
+alts: Bc6
+en: Now bishops. All six black pawns stand on the colour of their own bishop: that is a **bad bishop**. White attacks d5. Hold the position with one quiet move.
+fr: Passons aux fous. Les six pions noirs sont sur la couleur de leur propre fou : c'est un **mauvais fou**. Les Blancs attaquent d5. Tenez la position d'un coup tranquille.
+ar: الآن الفيلة. البيادق السوداء الستة كلها على لون فيلها: هذا هو **الفيل السيئ**. الأبيض يهاجم d5. حافظ على الوضعية بنقلة هادئة.
+hint.en: Who guards c5 and e5? That piece must not move.
+hint.fr: Qui garde c5 et e5 ? Cette pièce ne doit pas bouger.
+hint.ar: من يحرس c5 وe5؟ تلك القطعة يجب ألا تتحرك.
+success.en: The bishop defends, the king keeps the white king out. Black survives because White has only one target, d5. When you defend, never offer a second one.
+success.fr: Le fou défend, le roi barre la route au roi blanc. Les Noirs survivent parce que les Blancs n'ont qu'une cible, d5. En défense, n'en offrez jamais une deuxième.
+success.ar: الفيل يدافع والملك يسد الطريق على الملك الأبيض. ينجو الأسود لأن للأبيض هدفًا واحدًا فقط هو d5. حين تدافع لا تعرض هدفًا ثانيًا أبدًا.
+
+[move]
+fen: 5k2/4b1p1/4K1P1/2p1PP2/2B5/p7/8/8 w - - 1 2
+solution: f6 Bd8 Kd7
+en: Bishops of opposite colours are drawish only while the pawns can be blocked. Do not let that happen.
+fr: Les fous de couleurs opposées ne mènent à la nulle que si les pions peuvent être bloqués. Ne laissez pas faire.
+ar: الفيلان من لونين مختلفين يقودان إلى التعادل فقط ما دام إيقاف البيادق ممكنًا. لا تسمح بذلك.
+hint.en: Black would love to play a quiet move here. Break before the blockade is ready.
+hint.fr: Les Noirs aimeraient bien jouer un coup tranquille. Percez avant que le blocus soit prêt.
+hint.ar: يتمنى الأسود أن يلعب نقلة هادئة. اخترق قبل أن يكتمل الحصار.
+success.en: One pawn is offered so that the others cannot be stopped. With opposite bishops, activity and passed pawns count for more than the number of pawns.
+success.fr: On offre un pion pour que les autres deviennent irrésistibles. Avec des fous opposés, l'activité et les pions passés comptent plus que le nombre de pions.
+success.ar: يُعطى بيدق كي لا يمكن إيقاف الباقي. مع الفيلين المختلفين تهم الفاعلية والبيادق الحرة أكثر من عدد البيادق.
+
+[move]
+fen: 6k1/8/8/PPB1p3/5b2/8/2P3p1/1K5b w - - 0 2
+solution: Bg1 e4 a6 Kf7 a7
+en: Both sides have dangerous passed pawns. Find the right move order.
+fr: Les deux camps ont des pions passés dangereux. Trouvez le bon ordre de coups.
+ar: للطرفين بيادق حرة خطيرة. جد الترتيب الصحيح للنقلات.
+hint.en: Before you run, look at what your opponent threatens this very move.
+hint.fr: Avant de courir, regardez ce que l'adversaire menace tout de suite.
+hint.ar: قبل أن تركض انظر إلى ما يهدد به خصمك الآن.
+success.en: The bishop stops the enemy pawn for good and at the same time watches a7. One square, two jobs: that is what you look for in every bishop ending.
+success.fr: Le fou arrête définitivement le pion adverse et surveille en même temps a7. Une case, deux missions : c'est ce qu'il faut chercher dans toute finale de fous.
+success.ar: يوقف الفيل بيدق الخصم نهائيًا ويراقب في الوقت نفسه a7. مربع واحد ومهمتان: هذا ما تبحث عنه في كل نهاية فيلة.
+
+[practice]
+themes: knightEndgame bishopEndgame
+rating: 2200
+count: 4
+en: Four endings with minor pieces. Before each first move, name the pawn that decides the game.
+fr: Quatre finales de pièces mineures. Avant le premier coup, nommez le pion qui décide de la partie.
+ar: أربع نهايات بقطع خفيفة. قبل النقلة الأولى سمِّ البيدق الذي يحسم المباراة.

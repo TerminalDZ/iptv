@@ -1,0 +1,27 @@
+side: white
+white: Akiba Rubinstein | Akiba Rubinstein | أكيبا روبنشتاين
+black: Emanuel Lasker | Emanuel Lasker | إيمانويل لاسكر
+place: Saint Petersburg | Saint-Pétersbourg | سانت بطرسبورغ
+year: 1909
+result: 1-0
+rating: 2100
+title.en: From a quiet move to a won rook ending
+title.fr: D'un coup tranquille à une finale de tours gagnée
+title.ar: من نقلة هادئة إلى نهاية رخ رابحة
+goal.en: Refute activity with an exact tactic, keep one extra pawn and win the rook ending without giving counterplay.
+goal.fr: Réfuter l'activité par une tactique exacte, garder un pion de plus et gagner la finale de tours sans contre-jeu.
+goal.ar: أن تدحض النشاط بتكتيك دقيق، وتحتفظ ببيدق زائد، وتربح نهاية الرخ من دون لعب مضاد للخصم.
+
+[moves]
+> d4 d5 Nf3 Nf6 c4 e6 Bg5 c5 cxd5 exd5 Nc3 cxd4 Nxd4 Nc6 e3 Be7 Bb5 | Black has an isolated pawn on d5. White attacks the pieces that protect it: first the knight on c6. | Les Noirs ont un pion isolé en d5. Les Blancs s'en prennent aux pièces qui le protègent : d'abord le cavalier c6. | لدى الأسود بيدق معزول في d5. يهاجم الأبيض القطع التي تحميه: الحصان في c6 أولًا.
+> Bd7 Bxf6 Bxf6 Nxd5 Bxd4 exd4 Qg5 | White wins the pawn, but Black gets activity: the queen attacks b5, d5 and g2 at once. | Les Blancs gagnent le pion, mais les Noirs obtiennent de l'activité : la dame attaque à la fois b5, d5 et g2. | يكسب الأبيض البيدق، لكن الأسود يحصل على نشاط: يهاجم الوزير b5 وd5 وg2 في وقت واحد.
+> Bxc6 Bxc6 Ne3 | The knight guards g2 and d5 and stands between the king and the enemy rooks. White keeps his extra pawn. | Le cavalier garde g2 et d5 et se place entre le roi et les tours adverses. Les Blancs conservent leur pion de plus. | يحرس الحصان g2 وd5 ويقف بين الملك ورخي الخصم. ويحتفظ الأبيض ببيدقه الزائد.
+> O-O-O O-O Rhe8 {r:e8e3 r:d8d4} | Black threatens to take on e3 and has d4 in his sights as well. His activity seems to be worth more than a pawn. | Les Noirs menacent de prendre en e3 et visent aussi d4. Leur activité semble valoir plus qu'un pion. | يهدد الأسود بالأخذ في e3 ويضغط أيضًا على d4. يبدو أن نشاطه أثمن من بيدق.
+> Rc1! | The quiet move that decides the game. White does not defend. He places the rook opposite the black king and has seen what follows. | Le coup tranquille qui décide la partie. Les Blancs ne défendent pas : ils placent la tour face au roi noir et ont vu la suite. | النقلة الهادئة التي تحسم المباراة. لا يدافع الأبيض بل يضع الرخ مقابل الملك الأسود وقد رأى ما سيأتي.
+> Rxe3 Rxc6+! bxc6 Qc1! {g:c1e3 g:c1c6} | The point: the queen attacks the rook on e3 and the pawn on c6 with check. One of them must fall. | L'idée : la dame attaque la tour e3 et le pion c6 avec échec. L'un des deux tombera. | الفكرة: يهاجم الوزير الرخ في e3 ويستهدف البيدق c6 مع كش. لا بد أن يسقط أحدهما.
+> Rxd4 fxe3 Rd7 Qxc6+ Kd8 Rf4! | The rook joins the attack on the open king along the fourth rank. From f4 it can swing to any open file. | La tour rejoint l'attaque contre le roi dénudé par la quatrième rangée. De f4, elle peut gagner n'importe quelle colonne ouverte. | ينضم الرخ إلى الهجوم على الملك المكشوف عبر الصف الرابع. ومن f4 يستطيع الوصول إلى أي عمود مفتوح.
+> f5 Qc5 Qe7 Qxe7+ Kxe7 Rxf5 | White could keep the queens on, but he takes the safe road: a rook ending in which he will stay a pawn up. | Les Blancs pourraient garder les dames, mais ils prennent la route sûre : une finale de tours où ils conserveront un pion de plus. | كان الأبيض يستطيع الاحتفاظ بالوزيرين، لكنه يختار الطريق الآمن: نهاية رخ يبقى فيها متقدمًا ببيدق.
+> Rd1+ Kf2 Rd2+ Kf3 Rxb2 Ra5! | Black has won one pawn back. But now the rook attacks a7, and to protect it Black's rook must become passive. | Les Noirs ont regagné un pion. Mais la tour attaque maintenant a7, et pour le protéger la tour noire doit devenir passive. | استعاد الأسود بيدقًا واحدًا. لكن الرخ يهاجم الآن a7، ولحمايته يجب أن يصبح رخ الأسود سلبيًا.
+> Rb7 Ra6! | This rook does two jobs: it ties the black rook to a7 and cuts the king off from the sixth rank. | Cette tour fait deux choses : elle lie la tour noire au pion a7 et coupe le roi de la sixième rangée. | يقوم هذا الرخ بمهمتين: يقيّد الرخ الأسود بحماية a7، ويمنع الملك من بلوغ الصف السادس.
+> Kf8 e4 Rc7 h4 Kf7 g4 Kf8 Kf4 Ke7 h5 | Nothing is hurried. The pawns advance side by side and the king follows. Black can only wait. | Rien n'est précipité. Les pions avancent côte à côte et le roi les suit. Les Noirs ne peuvent qu'attendre. | لا استعجال. تتقدم البيادق جنبًا إلى جنب ويتبعها الملك. ولا يملك الأسود إلا الانتظار.
+> h6 Kf5 Kf7 e5 Rb7 Rd6 Ke7 Ra6 Kf7 Rd6 Kf8 Rc6 Kf7 a3! | Black resigned: he is in zugzwang, and every move lets the white king or rook in. In rook endings with an extra pawn, first make the enemy rook passive, then take your time. | Les Noirs abandonnent : ils sont en zugzwang, et chaque coup laisse entrer le roi ou la tour des Blancs. En finale de tours avec un pion de plus, rendez d'abord passive la tour adverse, puis prenez votre temps. | استسلم الأسود: إنه في زوغزوانغ، وكل نقلة تفتح الطريق لملك الأبيض أو رخه. في نهاية الرخ مع بيدق زائد اجعل رخ الخصم سلبيًا أولًا ثم خذ وقتك.

@@ -35,7 +35,7 @@ pub fn rows(text: &str) -> impl ParallelIterator<Item = Row<'_>> {
 }
 
 /// Fast mainline reader for clean, machine-written movetext.
-fn mainline(text: &str, limit: usize) -> Vec<Move> {
+pub fn mainline(text: &str, limit: usize) -> Vec<Move> {
     let mut pos = Chess::default();
     let mut out = Vec::new();
     let mut in_comment = false;
