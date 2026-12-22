@@ -25,6 +25,10 @@ const GLYPHS: Record<Grade, string> = {
   blunder: text('??', 54),
 }
 
+/** The grade behind a sign such as `?!` in annotated moves. */
+export const gradeOf = (mark?: string): Grade | undefined =>
+  ({ '!!': 'brilliant', '!': 'great', '?!': 'inaccuracy', '?': 'mistake', '??': 'blunder' } as Record<string, Grade>)[mark ?? '']
+
 /** A round badge; also drawn on the board next to the piece that moved. */
 export const gradeSvg = (grade: Grade) =>
   `<circle cx="50" cy="50" r="46" fill="var(--g-${grade})"/>${GLYPHS[grade]}`

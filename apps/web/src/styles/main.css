@@ -217,3 +217,15 @@ textarea.input { min-height: 130px; line-height: 1.5; resize: vertical; }
 @media (max-width: 860px) { :root { --nav: 0px; --tabbar: calc(64px + env(safe-area-inset-bottom, 0px)); } .page { padding-top: 18px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
 @media print { nav, .btn { display: none !important; } }
+
+/* The next thing to do, at the top of a section. */
+.banner { display: flex; align-items: center; gap: 20px; padding: 18px 24px; border-radius: 20px; background: var(--clay); color: var(--on-clay); text-decoration: none; }
+.banner:hover { background: color-mix(in oklab, var(--clay), #fff 12%); }
+.banner small, .banner b { display: block; }
+.banner small { font-size: 14px; font-weight: 600; }
+.banner b { font: 800 25px/1.3 var(--display); }
+.banner .btn { background: var(--on-clay); color: var(--clay); box-shadow: none; }
+@media (max-width: 560px) { .banner { flex-wrap: wrap; padding: 15px; gap: 12px; } .banner b { font-size: 21px; } .banner .btn { width: 100%; } }
+
+/* A growing button in a wrapping row takes its own line rather than squeeze its words. */
+.btn.grow { min-width: max-content; }

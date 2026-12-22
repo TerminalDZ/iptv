@@ -14,9 +14,11 @@ export interface StudyCard {
   rating?: number
   /** Set for puzzles made from the user's own mistakes. */
   own?: Puzzle
-  /** Opening cards: the position, the move to find and the line it is from. */
+  /** Opening cards: the position, the moves that count, and the line it is from. */
   fen?: string
   answer?: string
+  /** The move that led to the position. */
+  last?: string
   deck?: string
 }
 

@@ -38,7 +38,8 @@ const comment = ref<string | null>(null)
 
 onMounted(async () => {
   void loadOpenings().then((x) => (table.value = x))
-  const { fen, game, ply, moves, color } = route.query as Record<string, string | undefined>
+  const { fen, game, ply, moves, color, tab: open } = route.query as Record<string, string | undefined>
+  if (open === 'book') tab.value = 'book'
   if (color === 'black') orientation.value = 'black'
   if (game) {
     await games.load()

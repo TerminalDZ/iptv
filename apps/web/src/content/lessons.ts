@@ -1,5 +1,6 @@
 import type { Localized } from '@/i18n'
 import type { Skill } from '@/core/types'
+import type { EndgameSet, ModelInfo, OpeningInfo } from './library'
 
 export interface LessonInfo {
   id: string
@@ -40,14 +41,31 @@ async function json<T>(path: string): Promise<T> {
   return (await response.json()) as T
 }
 
-let index: Promise<LessonInfo[]> | undefined
-export function lessonIndex(): Promise<LessonInfo[]> {
-  return (index ??= json<{ lessons: LessonInfo[] }>('index.json')
-    .then((i) => i.lessons)
-    .catch((error) => {
-      index = undefined
-      throw error
-    }))
+interface ContentIndex {
+  lessons: LessonInfo[]
+  endgames: EndgameSet[]
+  openings: OpeningInfo[]
+  games: ModelInfo[]
 }
-export const loadLesson = (id: string) => json<Lesson>(`lessons/${id}.json`)
+let index: Promise<ContentIndex> | undefined
+export function contentIndex(): Promise<ContentIndex> {
+  return (index ??= json<ContentIndex>('index.json').catch((error) => {
+    index = undefined
+    throw error
+  }))
+}
+export const lessonIndex = async () => (await contentIndex()).lessons
+/** The source lists the right answer first; the learner must not see that. */
+function shuffled<T>(list: T[]): T[] {
+  const out = [...list]
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[out[i], out[j]] = [out[j]!, out[i]!]
+  }
+  return out
+}
+export async function loadLesson(id: string): Promise<Lesson> {
+  const lesson = await json<Lesson>(`lessons/${id}.json`)
+  return { ...lesson, steps: lesson.steps.map((s) => (s.type === 'quiz' ? { ...s, options: shuffled(s.options) } : s)) }
+}
 export { json as contentJson }
