@@ -108,18 +108,7 @@ const solve: { [K in LessonStep['type']]: (app: App, step: Extract<LessonStep, {
     for (let i = 0; i < step.count; i++) await puzzle(app)
   },
   async play(app) {
-    for (let i = 0; i < 80 && !(await next(app).isVisible()); i++) {
-      const back = app.button('play.takeBack')
-      if (await back.isVisible()) {
-        await back.click()
-        continue
-      }
-      await expect(app.page.getByText(t('play.yourMove')).or(next(app)).or(back).first()).toBeVisible()
-      if (!(await app.page.getByText(t('play.yourMove')).isVisible())) continue
-      const before = await app.fen()
-      await app.move(await app.best(15))
-      await expect.poll(() => app.fen()).not.toBe(before)
-    }
+    expect((await app.playOut(next(app))).length, 'best moves judged as slips').toBeLessThan(3)
   },
 }
 

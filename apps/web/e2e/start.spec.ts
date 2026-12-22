@@ -24,6 +24,7 @@ test('the level test ends with a rating and a plan', async ({ app, page }) => {
       continue
     }
     while ((await steps.getAttribute('aria-valuenow')) === String(done) && (await app.button('test.unknown').isEnabled())) {
+      await app.turn()
       const fen = await app.fen()
       const uci = done > 10 ? await app.best(6) : await app.best(12)
       expect(Object.keys(info(fen).dests)).toContain(uci.slice(0, 2))

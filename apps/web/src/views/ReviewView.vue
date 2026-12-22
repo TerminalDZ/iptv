@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Copy, GraduationCap, Lightbulb, Microscope, RotateCcw, Undo2 } from '@lucide/vue'
+import { Copy, ExternalLink, GraduationCap, Lightbulb, Microscope, RotateCcw, Undo2 } from '@lucide/vue'
 import { computed, onBeforeUnmount, onMounted, ref, shallowRef } from 'vue'
 import { useRoute } from 'vue-router'
 import BoardControls from '@/components/BoardControls.vue'
@@ -21,6 +21,7 @@ import { boardBadge, isError } from '@/lib/grades'
 import { notesText, san } from '@/lib/notes'
 import { openingName } from '@/lib/openings'
 import { learnFromGames } from '@/lib/diagnosis'
+import { SOURCE_NAMES } from '@/lib/import'
 import { analyseGame } from '@/lib/review'
 import { sound } from '@/lib/sound'
 import { toast } from '@/lib/toast'
@@ -348,6 +349,7 @@ useKeys({
           <RouterLink class="btn small" :to="{ path: '/analysis', query: { game: game.id, ply } }"><Microscope :size="18" />{{ t('nav.analysis') }}</RouterLink>
           <button class="btn small" @click="copyPgn"><Copy :size="18" />PGN</button>
           <button class="btn small" @click="analyse"><RotateCcw :size="18" />{{ t('review.again') }}</button>
+          <a v-if="game.url" class="btn small" :href="game.url" target="_blank" rel="noopener"><ExternalLink :size="18" />{{ t('games.open', { site: SOURCE_NAMES[game.source] }) }}</a>
         </div>
       </template>
       <button v-else-if="failure" class="btn" @click="analyse">{{ t('retry') }}</button>

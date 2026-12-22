@@ -118,6 +118,7 @@ small { color: var(--ink-3); font-size: 13.5px; font-weight: 400; }
 @media (max-width: 720px) {
   li a:first-child { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 10px; }
   .result { order: 2; justify-self: end; padding-inline: 12px; } .who { order: 1; } .what { order: 3; } .acc { order: 4; justify-self: end; }
-  li .icon-btn { display: none; }
+  li { padding-inline-end: 2px; }
+  li a.icon-btn { display: none; } /* the review links to the site, too */
 }
 </style>

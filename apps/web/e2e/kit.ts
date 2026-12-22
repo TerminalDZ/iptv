@@ -1,5 +1,5 @@
 // What a person at the board can do: look, tap squares, press buttons.
-import { test as base, expect, type Page } from '@playwright/test'
+import { test as base, expect, type Locator, type Page } from '@playwright/test'
 import { setLocale, t, type Locale } from '../src/i18n'
 
 export { expect, t }
@@ -80,19 +80,63 @@ export class App {
     if (uci[4]) await this.page.locator('.promo button').nth('qnrb'.indexOf(uci[4])).click({ timeout: 5000 })
   }
 
-  /** The strongest move of the position on the board that has not been tried in vain. */
-  async best(depth = 14, tried: string[] = []): Promise<string> {
+  /**
+   * The strongest move of the position on the board that has not been tried in vain.
+   * `way` is the position with the moves that led to it, for exercises where a
+   * third repetition counts.
+   */
+  async best(depth = 14, tried: string[] = [], way?: string): Promise<string> {
     this.engine ??= new chess.Engine()
-    const found = await this.engine!.search(await this.fen(), { depth, lines: tried.length + 1 })
+    const found = await this.engine!.search(way ?? (await this.fen()), { depth, lines: tried.length + 1 })
     return found.map((x) => x.pv.split(' ')[0]!).find((m) => !tried.includes(m))!
   }
 
+  /** Plays an exercise against the engine until `done` shows; returns the best moves that were refused. */
+  async playOut(done: Locator, depth = 16): Promise<string[]> {
+    const yours = this.page.getByText(t('play.yourMove'), { exact: true })
+    const back = this.button('play.takeBack')
+    const start = await this.fen()
+    const way: string[] = []
+    const tried: Record<string, string[]> = {}
+    const slips: string[] = []
+    let now = start
+    for (let i = 0; i < 90 && !(await done.isVisible()); i++) {
+      await expect(yours.or(done).or(back).first()).toBeVisible()
+      if (await back.isVisible()) {
+        await back.click()
+        await expect(yours).toBeVisible()
+        now = await this.fen()
+        const last = way.pop()!
+        ;(tried[now] ??= []).push(last)
+        slips.push(`${last} in ${now}`)
+      }
+      if (!(await yours.isVisible())) continue
+      const fen = await this.fen()
+      if (fen !== now) {
+        const replies = Object.entries(info(now).dests).flatMap(([from, to]) => to.flatMap((x) => [`${from}${x}`, ...'qnrb'.split('').map((p) => `${from}${x}${p}`)]))
+        way.push(replies.find((uci) => {
+          try {
+            return line(now, uci)[0]?.fen === fen
+          } catch {
+            return false
+          }
+        })!)
+      }
+      const move = await this.best(depth, tried[fen], `${start} moves ${way.join(' ')}`)
+      await this.move(move)
+      way.push(move)
+      now = line(fen, move)[0]!.fen
+      await expect.poll(() => this.fen()).not.toBe(fen)
+    }
+    return slips
+  }
+
   async fits() {
-    const wide = await this.page.evaluate(() => {
+    // Something may slide in for a moment; what counts is that it all fits then.
+    await expect.poll(() => this.page.evaluate(() => {
       const root = document.documentElement
-      return root.scrollWidth > root.clientWidth ? `${root.scrollWidth} > ${root.clientWidth}` : ''
-    })
-    expect(wide, `${this.page.url()} scrolls sideways`).toBe('')
+      return Math.max(0, root.scrollWidth - root.clientWidth)
+    }), `${this.page.url()} scrolls sideways`).toBe(0)
   }
   close() {
     this.engine?.quit()

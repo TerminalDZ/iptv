@@ -6,7 +6,7 @@ test('coordinates count hits and misses', async ({ app, page }) => {
   await page.locator('aside .btn.primary').click()
   const points = page.locator('.points')
   for (let i = 0; i < 4; i++) {
-    await app.square((await page.locator('.target, .now').first().innerText()).trim())
+    await app.square((await page.locator('.call b').innerText()).trim())
     await expect(points).toHaveText(String(i + 1))
   }
   await app.fits()

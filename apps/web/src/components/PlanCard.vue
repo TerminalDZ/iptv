@@ -51,11 +51,11 @@ function title(task: PlanTask & { lesson?: { title: Record<'en' | 'fr' | 'ar', s
       </li>
     </ol>
     <RouterLink v-if="next" :to="next.route" class="btn primary big">{{ t(tasks.some((x) => x.done) ? 'continue' : 'start') }}</RouterLink>
-    <dl>
-      <RouterLink to="/profile"><dt>{{ t('home.level') }}</dt><dd><b class="num">{{ number(profile.level) }}</b> {{ pick(stage.name) }}</dd></RouterLink>
-      <RouterLink to="/profile"><dt>{{ t('home.streak') }}</dt><dd><Flame :size="20" aria-hidden="true" /> <b class="num">{{ tn('days', profile.streak) }}</b></dd></RouterLink>
-      <div v-if="next"><dt class="sr">{{ t('home.today') }}</dt><dd class="muted">{{ t('home.left', { time: tn('minutes', minutesLeft) }) }}</dd></div>
-    </dl>
+    <div class="facts">
+      <RouterLink to="/profile"><span>{{ t('home.level') }}</span><span><b class="num">{{ number(profile.level) }}</b> {{ pick(stage.name) }}</span></RouterLink>
+      <RouterLink to="/profile"><span>{{ t('home.streak') }}</span><span><Flame :size="20" aria-hidden="true" /> <b class="num">{{ tn('days', profile.streak) }}</b></span></RouterLink>
+      <p v-if="next" class="muted">{{ t('home.left', { time: tn('minutes', minutesLeft) }) }}</p>
+    </div>
   </div>
 </template>
 
@@ -72,11 +72,12 @@ li a.now { background: var(--panel-3); }
 .now .dot { background: var(--clay); color: var(--on-clay); }
 .done .dot { background: var(--good); color: #06281a; }
 .done .grow { color: var(--ink-3); }
-dl { display: flex; flex-wrap: wrap; gap: 8px 30px; margin: 0; }
-dl > * { text-decoration: none; }
-dl > div { align-self: end; }
-dt { font-size: 14px; color: var(--ink-3); }
-dd { margin: 0; display: flex; align-items: center; gap: 7px; font-weight: 500; }
-dd b { font: 700 21px var(--display); }
-dd svg { color: var(--clay); }
+.now .faint { color: var(--ink-2); }
+.facts { display: flex; flex-wrap: wrap; gap: 8px 30px; }
+.facts > * { text-decoration: none; min-height: 44px; }
+.facts p { align-self: end; min-height: 0; margin: 0; }
+.facts span { display: flex; align-items: center; gap: 7px; font-weight: 500; }
+.facts span:first-child { font-size: 14px; font-weight: 400; color: var(--ink-3); }
+.facts b { font: 700 21px var(--display); }
+.facts svg { color: var(--clay); }
 </style>

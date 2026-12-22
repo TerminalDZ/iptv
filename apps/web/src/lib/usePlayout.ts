@@ -32,6 +32,7 @@ export function usePlayout(onEnd?: (won: boolean, clean: boolean) => void) {
   })
   let start = ''
   let fens: string[] = []
+  let moves: string[] = []
   let undo: { fen: string; last: string | null }[] = []
   let needMate = false
   let abort = new AbortController()
@@ -63,17 +64,24 @@ export function usePlayout(onEnd?: (won: boolean, clean: boolean) => void) {
       phase: 'yours', goal, fen, last: null, side: info(fen).turn, moves: 0, slips: 0, error: '', status: null, better: null, hint: null,
     })
     fens = [fen]
+    moves = []
     undo = []
     lines = new Map()
     // With a decisive material lead only mate proves the technique.
     needMate = goal === 'mate' || lead(fen) >= 5
   }
 
-  async function best(fen: string): Promise<EngineLine | undefined> {
-    const known = lines.get(fen)
+  /**
+   * The best move now, or one move earlier. The engine gets the whole way here:
+   * it must know which positions have been on the board to avoid repeating them.
+   */
+  async function best(back = 0): Promise<EngineLine | undefined> {
+    const path = back ? moves.slice(0, -back) : [...moves]
+    const key = path.join(' ')
+    const known = lines.get(key)
     if (known) return known
-    const result = await engine().search({ fen, movetime: 450, depth: 24, signal: abort.signal })
-    if (result.lines[0]) lines.set(fen, result.lines[0])
+    const result = await engine().search({ fen: start, moves: path, movetime: 450, depth: 24, signal: abort.signal })
+    if (result.lines[0]) lines.set(key, result.lines[0])
     depth = result.depth
     return result.lines[0]
   }
@@ -87,9 +95,9 @@ export function usePlayout(onEnd?: (won: boolean, clean: boolean) => void) {
   async function sure(first: EngineLine): Promise<EngineLine> {
     if (holds(first) || (first.mate != null && mine(first) === 0)) return first
     const { lines: found } = await engine().search({
-      fen: s.fen, movetime: 5000, depth: 40, signal: abort.signal, until: (r) => r.depth > depth && holds(r.lines[0]!),
+      fen: start, moves: [...moves], movetime: 5000, depth: 40, signal: abort.signal, until: (r) => r.depth > depth && holds(r.lines[0]!),
     })
-    if (found[0]) lines.set(s.fen, found[0])
+    if (found[0]) lines.set(moves.join(' '), found[0])
     return found[0] ?? first
   }
 
@@ -112,6 +120,7 @@ export function usePlayout(onEnd?: (won: boolean, clean: boolean) => void) {
     s.fen = ply.fen
     s.last = ply.uci
     fens.push(ply.fen)
+    moves.push(ply.uci)
     moveSound(ply)
   }
 
@@ -127,12 +136,12 @@ export function usePlayout(onEnd?: (won: boolean, clean: boolean) => void) {
       apply(ply)
       s.moves++
       if (over(ply, true)) return
-      const first = await best(s.fen)
+      const first = await best()
       if (!first) return
       const reply = await sure(first)
       const chance = mine(reply)
       if (!holds(reply)) {
-        s.better = (await best(before.fen))?.pv.split(' ')[0] ?? null
+        s.better = (await best(1))?.pv.split(' ')[0] ?? null
         s.slips++
         s.phase = 'slipped'
         sound('fail')
@@ -158,13 +167,14 @@ export function usePlayout(onEnd?: (won: boolean, clean: boolean) => void) {
     if (!back || s.phase === 'thinking') return
     const at = fens.lastIndexOf(back.fen)
     fens = fens.slice(0, at + 1)
+    moves = moves.slice(0, at)
     Object.assign(s, back, { phase: 'yours', moves: Math.max(0, s.moves - 1), status: null })
   }
 
   async function hint() {
     if (s.phase !== 'yours') return
     const fen = s.fen
-    const found = await best(fen).catch(() => undefined)
+    const found = await best().catch(() => undefined)
     if (found && s.fen === fen) s.hint = found.pv.split(' ')[0]!
     if (s.slips === 0) s.slips = 1
   }

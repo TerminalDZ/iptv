@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { expect, info, settle, t, test } from './kit'
+import { expect, info, settle, test } from './kit'
 
 const data = (path: string) => JSON.parse(readFileSync(join(import.meta.dirname, '../dist/data/content', path), 'utf8'))
 
@@ -55,28 +55,10 @@ for (const id of chosen) {
     await settle(app)
     await app.open(`/endgames/${id}`)
     const verdict = page.locator('.verdict')
-    const yours = page.getByText(t('play.yourMove'))
-    const back = app.button('play.takeBack')
-    const tried: Record<string, string[]> = {}
-    let last = ''
-    for (let i = 0; i < 90 && !(await verdict.isVisible()); i++) {
-      await expect(yours.or(verdict).or(back).first()).toBeVisible()
-      if (await back.isVisible()) {
-        await back.click()
-        await expect(yours).toBeVisible()
-        const fen = await app.fen()
-        ;(tried[fen] ??= []).push(last)
-        test.info().annotations.push({ type: 'slip', description: `${last} in ${fen}` })
-      }
-      if (await yours.isVisible()) {
-        const fen = await app.fen()
-        last = await app.best(16, tried[fen])
-        await app.move(last)
-        await expect.poll(async () => (await app.fen()) !== fen).toBe(true)
-      }
-    }
+    const slips = await app.playOut(verdict)
+    if (slips.length) console.log(id, slips.join(' | '))
     await expect(verdict).toBeVisible()
-    expect(test.info().annotations.length, 'best moves judged as slips').toBeLessThan(3)
+    expect(slips.length, 'best moves judged as slips').toBeLessThan(3)
   })
 }
 
