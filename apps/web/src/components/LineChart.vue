@@ -1,15 +1,18 @@
 <script setup lang="ts">
-import { computed, ref, useTemplateRef, onMounted, onBeforeUnmount } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, useTemplateRef } from 'vue'
 import { date, number } from '@/i18n'
+import { drawPath } from '@/lib/motion'
 
 // One series over time. Time runs left to right in every language.
 const props = defineProps<{ points: { x: number; y: number }[]; label: string }>()
 const H = 190
 const PAD = { top: 14, right: 12, bottom: 26, left: 44 }
 const box = useTemplateRef<HTMLElement>('box')
+const line = useTemplateRef<SVGPathElement>('line')
 const width = ref(600)
 let observer: ResizeObserver | undefined
 onMounted(() => {
+  void nextTick(() => drawPath(line.value))
   observer = new ResizeObserver(([e]) => (width.value = Math.max(240, e!.contentRect.width)))
   observer.observe(box.value!)
 })
@@ -48,7 +51,7 @@ function locate(event: PointerEvent) {
       </g>
       <text :x="PAD.left" :y="H - 6">{{ date(first, { day: 'numeric', month: 'short' }) }}</text>
       <text :x="width - PAD.right" :y="H - 6" text-anchor="end">{{ date(points.at(-1)!.x, { day: 'numeric', month: 'short' }) }}</text>
-      <path :d="path" fill="none" stroke="var(--glaze)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+      <path ref="line" :d="path" fill="none" stroke="var(--glaze)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
       <line v-if="hover !== null" :x1="px(focus.x)" :x2="px(focus.x)" :y1="PAD.top" :y2="H - PAD.bottom" stroke="var(--line-strong)" />
       <circle :cx="px(focus.x)" :cy="py(focus.y)" r="5" fill="var(--glaze)" stroke="var(--panel)" stroke-width="2" />
     </svg>

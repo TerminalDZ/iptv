@@ -3,12 +3,14 @@ import {
   BookOpen, ChartNoAxesColumn, CircleHelp, Crown, GraduationCap, House, Library, Menu, Puzzle, ScanSearch,
   Settings, Stethoscope, Swords, TrendingUp, Wrench,
 } from '@lucide/vue'
-import { ref, watch } from 'vue'
+import { animate } from 'animejs'
+import { nextTick, onMounted, ref, useTemplateRef, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import BrandMark from './components/BrandMark.vue'
 import ModalBox from './components/ModalBox.vue'
 import ToastHost from './components/ToastHost.vue'
 import { has, locale, t } from './i18n'
+import { enterPage, moving, springy } from './lib/motion'
 import { applyUpdate, offline } from './lib/offline'
 
 const main = [
@@ -46,11 +48,33 @@ watch(
   },
   { immediate: true },
 )
+
+// The highlight of the side menu glides to the page that is open.
+const side = useTemplateRef<HTMLElement>('side')
+const pill = useTemplateRef<HTMLElement>('pill')
+function glide(jump = false) {
+  const on = side.value?.querySelector<HTMLElement>('a.on')
+  if (!pill.value) return
+  pill.value.style.opacity = on ? '1' : '0'
+  if (!on || !on.offsetHeight) return
+  const box = side.value!
+  const to = { y: on.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop, height: on.offsetHeight }
+  if (jump || !moving()) Object.assign(pill.value.style, { transform: `translateY(${to.y}px)`, height: `${to.height}px` })
+  else animate(pill.value, { translateY: to.y, height: to.height, ease: springy(0.3, 380) })
+}
+onMounted(() => {
+  glide(true)
+  void document.fonts?.ready.then(() => glide(true))
+})
+watch(() => route.path, () => void nextTick(glide))
+watch(locale, () => void nextTick(() => glide(true)))
+const content = useTemplateRef<HTMLElement>('content')
 </script>
 
 <template>
-  <a class="skip" href="#main" @click.prevent="($refs.content as HTMLElement).focus()">{{ t('nav.skip') }}</a>
-  <nav class="side" :aria-label="t('nav.main')">
+  <a class="skip" href="#main" @click.prevent="content?.focus()">{{ t('nav.skip') }}</a>
+  <nav ref="side" class="side" :aria-label="t('nav.main')">
+    <i ref="pill" class="pill" aria-hidden="true" />
     <RouterLink to="/" class="brand"><BrandMark /><span>{{ t('name') }}</span></RouterLink>
     <ul v-for="(group, i) in [main, study, own]" :key="i" :class="{ last: i === 2 }">
       <li v-for="item in group" :key="item.to">
@@ -66,7 +90,7 @@ watch(
       <span>{{ t('update.ready') }}</span>
       <button class="btn small primary" @click="applyUpdate">{{ t('update.apply') }}</button>
     </div>
-    <RouterView :key="$route.path" />
+    <RouterView v-slot="{ Component }"><component :is="Component" :key="$route.path" @vue:mounted="content && enterPage(content)" /></RouterView>
   </main>
 
   <nav class="tabs" :aria-label="t('nav.main')">
@@ -101,7 +125,12 @@ main { margin-inline-start: var(--nav); min-height: 100dvh; padding-bottom: var(
 .side ul.last { margin-top: auto; }
 .side li a { display: flex; align-items: center; gap: 12px; min-height: 43px; padding: 8px 12px; border-radius: 11px; color: var(--ink-2); text-decoration: none; font-weight: 500; font-size: 15.5px; line-height: 1.3; }
 .side li a:hover { background: var(--panel); color: var(--ink); }
-.side li a.on { background: var(--glaze-soft); color: var(--ink); }
+.side li a.on { color: var(--ink); }
+.side li a.on:hover { background: none; }
+.side li a svg { transition: transform 0.3s cubic-bezier(0.3, 1.9, 0.5, 1); }
+.side li a:hover svg { transform: scale(1.14) rotate(-5deg); }
+.pill { position: absolute; top: 0; inset-inline: 12px; height: 43px; border-radius: 11px; background: var(--glaze-soft); }
+.side > :not(.pill) { position: relative; }
 .side li a.on svg { color: var(--glaze); }
 .tabs { display: none; }
 .update { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 16px; padding: 10px 16px; background: var(--glaze-soft); font-weight: 500; }
@@ -114,6 +143,8 @@ main { margin-inline-start: var(--nav); min-height: 100dvh; padding-bottom: var(
   .tabs { position: fixed; z-index: 50; inset-inline: 0; bottom: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); height: var(--tabbar); padding-bottom: env(safe-area-inset-bottom, 0px); background: var(--bg-deep); border-top: 1px solid var(--line); }
   .tabs > * { display: grid; place-content: center; justify-items: center; gap: 2px; color: var(--ink-3); text-decoration: none; font-size: 12px; font-weight: 500; line-height: 1.3; }
   .tabs .on { color: var(--glaze); }
+  .tabs svg { transition: transform 0.35s cubic-bezier(0.3, 1.9, 0.5, 1); }
+  .tabs .on svg { transform: translateY(-2px) scale(1.12); }
   .tabs span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; }
 }
 </style>

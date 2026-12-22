@@ -1,8 +1,10 @@
 <script setup lang="ts">
+import { celebrate, vPop } from '@/lib/motion'
 import { Heart, SkipForward, Trophy } from '@lucide/vue'
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import { useRoute } from 'vue-router'
 import CoachSays from '@/components/CoachSays.vue'
+import CountUp from '@/components/CountUp.vue'
 import PuzzleBoard from '@/components/PuzzleBoard.vue'
 import { puzzles } from '@/core/chess'
 import type { Puzzle } from '@/core/types'
@@ -100,6 +102,7 @@ function finish() {
   record.value = profile.best(mode.value as Best, score.value)
   profile.record({ puzzles: score.value + missed.value.length, solved: score.value })
   sound(record.value ? 'fanfare' : 'success')
+  if (record.value) celebrate()
 }
 onMounted(() => void puzzles().catch((e) => (failure.value = String(e))))
 onBeforeUnmount(() => {
@@ -120,7 +123,7 @@ const time = computed(() => `${Math.floor(left.value / 60)}:${String(Math.floor(
         <p class="muted">{{ t('puzzle.best', { n: profile.bests[mode] }) }}</p>
       </template>
       <template v-else-if="state === 'on'">
-        <p class="score num" aria-live="polite">{{ number(score) }}</p>
+        <p v-pop="score" class="score num" aria-live="polite">{{ number(score) }}</p>
         <div class="row between">
           <p class="hearts ltr" role="img" :aria-label="tn('puzzle.lives', lives)"><Heart v-for="i in rules.lives" :key="i" :size="28" :class="{ gone: i > lives }" /></p>
           <time v-if="rules.seconds" class="num ltr" :class="{ low: left < 20 }">{{ time }}</time>
@@ -130,7 +133,7 @@ const time = computed(() => `${Math.floor(left.value / 60)}:${String(Math.floor(
       </template>
       <template v-else>
         <CoachSays :mood="record ? 'proud' : 'happy'" :text="record ? t('puzzle.newBest') : t('puzzle.runOver')" />
-        <p class="score num"><Trophy v-if="record" :size="44" />{{ number(score) }}</p>
+        <p class="score num"><Trophy v-if="record" v-pop :size="44" /><CountUp :value="score" /></p>
         <button class="btn primary" @click="begin">{{ t('puzzle.again') }}</button>
         <template v-if="missed.length">
           <p class="muted">{{ t('puzzle.missedNote') }}</p>

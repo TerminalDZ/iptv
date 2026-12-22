@@ -7,6 +7,7 @@ import BoardWithBar from '@/components/BoardWithBar.vue'
 import BotAvatar from '@/components/BotAvatar.vue'
 import ChessBoard, { type Arrow } from '@/components/ChessBoard.vue'
 import CoachSays from '@/components/CoachSays.vue'
+import CountUp from '@/components/CountUp.vue'
 import MiniBoard from '@/components/MiniBoard.vue'
 import ModalBox from '@/components/ModalBox.vue'
 import PlayerStrip from '@/components/PlayerStrip.vue'
@@ -17,6 +18,7 @@ import { explain, info, loadOpenings, START_FEN, winPercent } from '@/core/chess
 import { engine } from '@/core/engine'
 import type { Color, OpeningMatch } from '@/core/types'
 import { number, pick, t } from '@/i18n'
+import { celebrate, vPop } from '@/lib/motion'
 import { notesText } from '@/lib/notes'
 import { openingName } from '@/lib/openings'
 import { useGame } from '@/lib/useGame'
@@ -164,6 +166,7 @@ async function save() {
     profile.gameResult(b.elo, outcome.value)
     change.value = Math.round(profile.play!.rating) - before
   }
+  if (outcome.value === 1) celebrate()
   if (outcome.value === 1 && !s.helped && !profile.botsBeaten.includes(b.id)) profile.botsBeaten.push(b.id)
   profile.record({ games: 1 }, 'play')
 }
@@ -242,7 +245,7 @@ useKeys({ ArrowLeft: () => s.phase !== 'setup' && go(at.value - 1), ArrowRight: 
         <BotAvatar :bot="bot" :size="54" /><div class="grow"><b>{{ pick(bot.name) }}</b><p class="muted small">{{ opening ? openingName(opening.name) : pick(bot.style) }}</p></div>
       </div>
       <CoachSays :text="speech" small :mood="s.phase === 'over' ? (outcome === 1 ? 'proud' : outcome ? 'calm' : 'worried') : advice ? 'worried' : hint ? 'think' : 'calm'">
-        <p v-if="change !== null" class="num">{{ t('play.rating') }} <b>{{ number(profile.play!.rating) }}</b> <span class="ltr" :class="change >= 0 ? 'up' : 'down'">{{ change >= 0 ? '+' : '−' }}{{ Math.abs(change) }}</span></p>
+        <p v-if="change !== null" class="num">{{ t('play.rating') }} <b><CountUp :value="profile.play!.rating" :from="profile.play!.rating - change" /></b> <span v-pop class="ltr" :class="change >= 0 ? 'up' : 'down'">{{ change >= 0 ? '+' : '−' }}{{ Math.abs(change) }}</span></p>
       </CoachSays>
       <div v-if="s.phase === 'playing'" class="row wrap actions">
         <button class="btn" :class="{ glaze: advice }" :disabled="s.plies.length < 2 && !(s.plies.length && side === 'white')" @click="takeBack"><Undo2 :size="19" />{{ t('play.takeBack') }}</button>
@@ -270,6 +273,8 @@ useKeys({ ArrowLeft: () => s.phase !== 'setup' && go(at.value - 1), ArrowRight: 
 .bots { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); }
 .bots button { position: relative; display: grid; justify-items: center; gap: 2px; padding: 14px 8px 11px; border-radius: 16px; background: var(--panel); border: 2px solid transparent; }
 .bots button:hover { background: var(--panel-2); }
+.bots button > svg { transition: transform 0.35s cubic-bezier(0.3, 1.8, 0.5, 1); transform-origin: 50% 90%; }
+.bots button:hover > svg, .bots .on > svg { transform: scale(1.13); }
 .bots .on { border-color: var(--clay); background: var(--panel-2); }
 .bots span { color: var(--ink-3); font-size: 14.5px; }
 .beaten { position: absolute; top: 9px; inset-inline-end: 9px; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; background: var(--good); color: #06240f; }

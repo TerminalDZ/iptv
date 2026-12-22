@@ -9,7 +9,7 @@ cg-board {
 cg-board square { position: absolute; top: 0; left: 0; width: 12.5%; height: 12.5%; pointer-events: none; }
 cg-board square.last-move { background: color-mix(in srgb, var(--sun), transparent 52%); will-change: transform; }
 cg-board square.selected { background: color-mix(in srgb, var(--clay), transparent 45%); }
-cg-board square.check { background: radial-gradient(circle, #ff3b30 0%, #e0301f 28%, transparent 78%); }
+cg-board square.check { animation: alarm 0.9s ease-in-out 2 alternate; background: radial-gradient(circle, #ff3b30 0%, #e0301f 28%, transparent 78%); }
 cg-board square.move-dest { background: radial-gradient(circle, rgb(9 26 28 / 0.42) 22%, transparent 23%); pointer-events: auto; }
 cg-board square.oc.move-dest { background: radial-gradient(circle, transparent 0 78%, rgb(9 26 28 / 0.42) 79%); }
 cg-board square.premove-dest { background: radial-gradient(circle, rgb(36 104 184 / 0.5) 22%, transparent 23%); }
@@ -18,6 +18,7 @@ cg-board square.current-premove { background: rgb(36 104 184 / 0.5) !important; 
 cg-board square.hl-good { background: color-mix(in srgb, #38b26f, transparent 38%); }
 cg-board square.hl-bad { background: color-mix(in srgb, #f2574b, transparent 32%); }
 cg-board square.hl-focus { background: color-mix(in srgb, #ff8552, transparent 38%); }
+cg-board square.hl-line { background: color-mix(in srgb, #ff8552, transparent 72%); }
 cg-board square.hl-star::after { content: ''; position: absolute; inset: 24%; background: var(--sun); clip-path: polygon(50% 0, 62% 21%, 85% 15%, 79% 38%, 100% 50%, 79% 62%, 85% 85%, 62% 79%, 50% 100%, 38% 79%, 15% 85%, 21% 62%, 0 50%, 21% 38%, 15% 15%, 38% 21%); filter: drop-shadow(0 1px 1px rgb(0 0 0 / 0.45)); }
 .cg-wrap piece {
   position: absolute; top: 0; left: 0; width: 12.5%; height: 12.5%; background-size: cover; z-index: 2; will-change: transform; pointer-events: none;
@@ -30,8 +31,8 @@ cg-board square.hl-star::after { content: ''; position: absolute; inset: 24%; ba
 .cg-wrap svg.cg-shapes { opacity: 0.8; z-index: 9; }
 .cg-wrap svg.cg-custom-svgs { z-index: 10; overflow: visible; }
 .cg-custom-svgs svg { overflow: visible; }
-.cg-wrap coords { position: absolute; display: flex; pointer-events: none; font: 600 clamp(8.5px, 1.5cqw, 13px) / 1 var(--font); z-index: 1; }
-.cg-wrap coords.ranks { left: 3px; top: 0; height: 100%; width: 12px; flex-flow: column-reverse; }
+.cg-wrap coords { position: absolute; display: flex; pointer-events: none; font: 700 clamp(10.5px, 2.1cqw, 15px) / 1 var(--font); z-index: 1; }
+.cg-wrap coords.ranks { left: 3px; top: 0; height: 100%; width: 14px; flex-flow: column-reverse; }
 .cg-wrap coords.ranks.black { flex-flow: column; }
 .cg-wrap coords.ranks coord { flex: 1 1 auto; padding-top: 4px; }
 .cg-wrap coords.files { bottom: 3px; left: 0; width: 100%; flex-flow: row; text-align: right; }
@@ -41,3 +42,13 @@ cg-board square.hl-star::after { content: ''; position: absolute; inset: 24%; ba
 /* A coordinate takes the colour of the squares its own square is not. */
 .cg-wrap coords coord:nth-child(odd), .cg-wrap coords.black coord:nth-child(even) { color: var(--light); }
 .cg-wrap coords coord:nth-child(even), .cg-wrap coords.black coord:nth-child(odd) { color: var(--dark); }
+
+@keyframes alarm { from { opacity: 0.45; } to { opacity: 1; } }
+cg-board square.hl-star::after { animation: twinkle 1.7s ease-in-out infinite; }
+@keyframes twinkle { 50% { transform: rotate(45deg) scale(0.86); } }
+/* Review badges stamp themselves on the board. */
+.cg-custom-svgs > g > g { transform-box: fill-box; transform-origin: 50% 50%; }
+.cg-custom-svgs svg > g { transform-box: fill-box; transform-origin: 50% 50%; animation: stamp 0.42s cubic-bezier(0.3, 1.7, 0.5, 1) backwards; }
+@keyframes stamp { from { scale: 0; opacity: 0; } }
+.cg-shapes > g { animation: appear 0.22s ease-out; }
+@keyframes appear { from { opacity: 0; } }

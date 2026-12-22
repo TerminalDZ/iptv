@@ -14,10 +14,12 @@ const id = useId()
         <path d="M32 6V0m0 58v6M6 32H0m58 0h6M13.6 13.6 0 0m50.4 13.6L64 0M13.6 50.4 0 64m50.4-13.6L64 64" stroke="currentColor" stroke-width="1.5" />
       </pattern>
     </defs>
-    <rect width="100%" height="100%" :fill="`url(#${id})`" />
+    <rect class="drift" x="-64" y="-64" width="calc(100% + 128px)" height="calc(100% + 128px)" :fill="`url(#${id})`" />
   </svg>
 </template>
 
 <style scoped>
 .zellige { position: absolute; inset: 0; width: 100%; height: 100%; color: var(--glaze); opacity: 0.13; pointer-events: none; }
+.drift { animation: drift 26s linear infinite; will-change: transform; }
+@keyframes drift { to { transform: translate(64px, 64px); } }
 </style>

@@ -1,10 +1,11 @@
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
 import CoachFigure from '@/components/CoachFigure.vue'
+import BotAvatar from '@/components/BotAvatar.vue'
 import BrandMark from '@/components/BrandMark.vue'
 import DailyPuzzle from '@/components/DailyPuzzle.vue'
 import GradeIcon from '@/components/GradeIcon.vue'
-import MiniBoard from '@/components/MiniBoard.vue'
+import LiveBoard from '@/components/LiveBoard.vue'
 import PlanCard from '@/components/PlanCard.vue'
 import ZelligeBand from '@/components/ZelligeBand.vue'
 import { BOTS } from '@/content/bots'
@@ -54,7 +55,7 @@ const faq = ['free', 'server', 'offline', 'level', 'master'] as const
           </ol>
         </RouterLink>
         <RouterLink to="/puzzles" class="card puzzles">
-          <MiniBoard fen="6k1/5ppp/8/3q4/8/2N5/5PPP/3R2K1 w - - 0 1" />
+          <LiveBoard fen="4r1k1/5ppp/1p6/p3N3/3PnQ2/6P1/5PKP/Bq6 w - - 0 2" :moves="['f4f7', 'g8h8', 'f7e8']" />
           <h3>{{ t('nav.puzzles') }}</h3><p>{{ t('home.puzzles', { n: PUZZLES }) }}</p>
         </RouterLink>
         <RouterLink to="/games" class="card review">
@@ -62,16 +63,16 @@ const faq = ['free', 'server', 'offline', 'level', 'master'] as const
           <h3>{{ t('nav.games') }}</h3><p>{{ t('home.review') }}</p>
         </RouterLink>
         <RouterLink to="/play" class="card play">
-          <div class="faces" aria-hidden="true"><i v-for="b in BOTS.slice(0, 10)" :key="b.id" :style="{ background: b.color }">{{ b.elo }}</i></div>
+          <div class="faces" aria-hidden="true"><BotAvatar v-for="(b, i) in BOTS" :key="b.id" :bot="b" :size="58" :style="{ '--i': i }" /></div>
           <h3>{{ t('nav.play') }}</h3><p>{{ t('home.play') }}</p>
         </RouterLink>
         <RouterLink to="/openings" class="card openings">
           <div><h3>{{ t('nav.openings') }}</h3><p>{{ t('home.openings') }}</p></div>
-          <MiniBoard fen="r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3" last="f1b5" />
+          <LiveBoard fen="rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1" :moves="['e2e4', 'e7e5', 'g1f3', 'b8c6', 'f1b5', 'a7a6', 'b5a4', 'g8f6', 'e1g1', 'f8e7']" :pace="800" />
         </RouterLink>
         <RouterLink to="/endgames" class="card endgames">
           <div><h3>{{ t('nav.endgames') }}</h3><p>{{ t('home.endgames') }}</p></div>
-          <MiniBoard fen="1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1" />
+          <LiveBoard fen="1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1" :moves="['c1d1', 'd8e7', 'd1d4', 'a2a1', 'b8c7', 'a1c1', 'c7b6', 'c1b1', 'b6c6', 'b1c1', 'c6b5', 'c1b1', 'd4b4']" :pace="900" />
         </RouterLink>
         <RouterLink to="/insights" class="card insights">
           <h3>{{ t('nav.insights') }}</h3><p>{{ t('home.insights') }}</p>
@@ -123,8 +124,17 @@ h1 { font-size: clamp(33px, 4.3vw, 56px); font-weight: 800; }
 .review, .play { justify-content: end; }
 .grades { display: flex; gap: 7px; margin-bottom: auto; padding-bottom: 18px; direction: ltr; }
 .faces { display: flex; gap: 5px; overflow: hidden; margin-bottom: auto; padding-bottom: 18px; direction: ltr; }
-.faces i { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; font: 700 12.5px var(--font); color: #0b1a1c; flex: none; }
+.faces { padding-top: 8px; }
+.faces .bot { transition: transform 0.4s cubic-bezier(0.3, 1.9, 0.5, 1); transition-delay: calc(var(--i) * 28ms); }
+.play:hover .faces .bot { transform: translateY(-7px); }
+.grades svg { transition: transform 0.4s cubic-bezier(0.3, 1.9, 0.5, 1); }
+.review:hover .grades svg:nth-child(odd) { transform: translateY(-6px) rotate(-8deg); }
+.review:hover .grades svg:nth-child(even) { transform: translateY(4px) rotate(8deg); }
 .ladder { display: flex; align-items: end; gap: 6px; height: 128px; margin-top: 14px; }
+.ladder li { animation: grow 0.8s cubic-bezier(0.2, 1.2, 0.4, 1) backwards; transform-origin: bottom; }
+.ladder li:nth-child(2) { animation-delay: 0.07s; } .ladder li:nth-child(3) { animation-delay: 0.14s; } .ladder li:nth-child(4) { animation-delay: 0.21s; }
+.ladder li:nth-child(5) { animation-delay: 0.28s; } .ladder li:nth-child(6) { animation-delay: 0.35s; } .ladder li:nth-child(7) { animation-delay: 0.42s; }
+@keyframes grow { from { transform: scaleY(0); } }
 .ladder li { flex: 1; min-width: 0; border-radius: 8px 8px 3px 3px; background: var(--panel-3); display: flex; align-items: end; justify-content: center; padding: 7px 3px; font-size: 13px; font-weight: 500; line-height: 1.25; text-align: center; color: var(--ink-2); }
 .ladder li:nth-child(n + 4) { background: color-mix(in oklab, var(--glaze), var(--panel) 62%); color: var(--ink); }
 .ladder li:last-child { background: var(--glaze); color: var(--on-glaze); }

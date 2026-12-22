@@ -1,9 +1,11 @@
 <script setup lang="ts">
+import { CircleHelp } from '@lucide/vue'
 import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import { line } from '@/core/chess'
 import { Aborted, engine, formatScore, type EngineLine } from '@/core/engine'
 import type { Ply } from '@/core/types'
 import { t } from '@/i18n'
+import ReadingGuide from './ReadingGuide.vue'
 import SanText from './SanText.vue'
 
 /** Live engine output for a position. */
@@ -14,6 +16,7 @@ const emit = defineEmits<{ update: [lines: EngineLine[]]; play: [uci: string] }>
 const output = ref<(EngineLine & { plies: Ply[] })[]>([])
 const depth = ref(0)
 const failed = ref('')
+const guide = ref(false)
 let running: AbortController | undefined
 
 function stop() {
@@ -64,7 +67,9 @@ const prefix = (i: number): string => {
         <b>Stockfish 19</b><span v-if="on && depth" class="faint small num">{{ t('analysis.depth', { n: depth }) }}</span>
       </label>
       <slot />
+      <button class="icon-btn" :aria-label="t('guide.engineHelp')" :title="t('guide.engineHelp')" @click="guide = true"><CircleHelp :size="20" /></button>
     </header>
+    <ReadingGuide v-if="guide" start="engine" @close="guide = false" />
     <p v-if="failed" role="alert" class="small">{{ t('error', { detail: failed }) }}</p>
     <ul v-if="on" :style="{ minHeight: finished ? 0 : `${lines * 38}px` }" class="ltr">
       <li v-for="(l, i) in output" :key="i">

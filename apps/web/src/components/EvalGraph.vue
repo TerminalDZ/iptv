@@ -34,7 +34,7 @@ function locate(event: PointerEvent): number {
     class="graph" role="slider" tabindex="0" :aria-label="t('review.graph')" aria-valuemin="0" :aria-valuemax="n" :aria-valuenow="at"
     @pointermove="hover = locate($event)" @pointerleave="hover = null" @pointerdown="emit('go', locate($event))"
   >
-    <svg :viewBox="`0 0 ${W} ${H}`" preserveAspectRatio="none" aria-hidden="true">
+    <svg class="unroll" :viewBox="`0 0 ${W} ${H}`" preserveAspectRatio="none" aria-hidden="true">
       <rect :width="W" :height="H" fill="#1c3a3f" />
       <path :d="`${path}L${W} ${H}L0 ${H}Z`" fill="#f0e6d2" />
       <line x1="0" :x2="W" :y1="H / 2" :y2="H / 2" stroke="#86a19d" stroke-width="1" vector-effect="non-scaling-stroke" opacity=".6" />
@@ -52,6 +52,10 @@ function locate(event: PointerEvent): number {
 <style scoped>
 .graph { position: relative; height: 92px; border-radius: 10px; cursor: pointer; direction: ltr; touch-action: pan-y; }
 svg { width: 100%; height: 100%; border-radius: 10px; }
+.unroll { animation: unroll 0.9s cubic-bezier(0.65, 0, 0.2, 1) backwards; }
+@keyframes unroll { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+i { animation: dot 0.35s 0.75s backwards; }
+@keyframes dot { from { scale: 0; } }
 i { position: absolute; width: 11px; height: 11px; border-radius: 50%; transform: translate(-50%, -50%); box-shadow: 0 0 0 2px #1c3a3f; pointer-events: none; }
 .tip { position: absolute; bottom: calc(100% + 6px); transform: translateX(-50%); background: var(--ink); color: var(--bg); font-size: 13px; line-height: 1.4; padding: 6px 10px; border-radius: 8px; white-space: nowrap; pointer-events: none; z-index: 5; text-align: center; }
 </style>

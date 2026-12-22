@@ -7,6 +7,7 @@ import { computed, nextTick, onBeforeUnmount, onMounted, ref, shallowRef, useTem
 import { info } from '@/core/chess'
 import type { Color, PositionInfo } from '@/core/types'
 import { t } from '@/i18n'
+import { burst, moving, shake } from '@/lib/motion'
 import { pieceUrl, useSettings } from '@/stores/settings'
 import MoveInput from './MoveInput.vue'
 
@@ -96,6 +97,54 @@ function sync() {
   })
 }
 
+// --- effects: they decorate what has just happened and never block a move ----
+const box = useTemplateRef<HTMLElement>('box')
+function centre(square: string): [number, number] {
+  const size = box.value!.clientWidth / 8
+  const [x, y] = [square.charCodeAt(0) - 97, Number(square[1]) - 1]
+  return props.orientation === 'white' ? [(x + 0.5) * size, (7.5 - y) * size] : [(7.5 - x) * size, (y + 0.5) * size]
+}
+const men = (fen: string) => fen.split(' ')[0]!.replace(/[\d/]/g, '').length
+
+/** The pieces of a new board spring up, from the middle outwards. */
+function assemble() {
+  if (!moving() || !el.value) return
+  const middle = box.value!.clientWidth / 2
+  for (const piece of el.value.querySelectorAll<HTMLElement & { cgKey?: string }>('piece')) {
+    if (!piece.cgKey) continue
+    const [x, y] = centre(piece.cgKey)
+    const delay = (Math.hypot(x - middle, y - middle) / middle) * 170
+    piece.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 160, delay, fill: 'backwards' })
+    // Added to the transform with which chessground places the piece.
+    piece.animate([{ transform: 'scale(0.2)' }, { transform: 'scale(1.12)', offset: 0.65 }, { transform: 'scale(1)' }], { duration: 360, delay, composite: 'add', easing: 'ease-out', fill: 'backwards' })
+  }
+}
+
+/** A mated king topples. */
+let fallen: Animation | undefined
+function topple() {
+  fallen?.cancel()
+  fallen = undefined
+  const p = position.value
+  if (p?.status !== 'checkmate' || !moving()) return
+  fallen = el.value!.querySelector(`piece.king.${p.turn}`)?.animate(
+    [{ transform: 'rotate(0)' }, { transform: 'rotate(-9deg)', offset: 0.2 }, { transform: 'rotate(98deg)', offset: 0.7 }, { transform: 'rotate(86deg)', offset: 0.85 }, { transform: 'rotate(90deg)' }],
+    { duration: 720, delay: 260, composite: 'add', easing: 'ease-in', fill: 'forwards' },
+  )
+}
+watch(() => props.fen, (fen, before) => {
+  const last = props.lastMove
+  if (last && men(before) - men(fen) === 1) burst(box.value!, ...centre(last.slice(2, 4)), 7, box.value!.clientWidth / 11)
+  if (!men(before)) requestAnimationFrame(assemble)
+  requestAnimationFrame(topple)
+}, { flush: 'post' })
+watch(() => Object.entries(props.marks ?? {}).filter(([, c]) => /hl-(good|bad|star)/.test(c)).map((x) => x.join()), (now, before) => {
+  const fresh = now.filter((m) => !before.includes(m))
+  if (fresh.some((m) => m.includes('hl-bad'))) shake(box.value)
+  const good = [...fresh.filter((m) => m.includes('hl-good')), ...before.filter((m) => m.includes('hl-star') && !now.includes(m))]
+  if (good.length < 3) for (const m of good) burst(box.value!, ...centre(m.slice(0, 2)), 10, box.value!.clientWidth / 9)
+})
+
 function moved(from: string, to: string) {
   if (position.value?.promotions.includes(from + to)) {
     if (!settings.autoQueen) {
@@ -134,6 +183,8 @@ const choices = computed(() => {
 
 onMounted(() => {
   api.value = Chessground(el.value!, {
+    fen: props.fen,
+    orientation: props.orientation,
     disableContextMenu: true,
     movable: { events: { after: moved } },
     draggable: { showGhost: true },
@@ -141,6 +192,9 @@ onMounted(() => {
     events: { select: (key) => props.pickSquares && emit('square', key) },
   })
   sync()
+  // The library draws in the next frame; run right after it.
+  requestAnimationFrame(assemble)
+  requestAnimationFrame(topple)
 })
 onBeforeUnmount(() => api.value?.destroy())
 
@@ -158,7 +212,7 @@ watch(shapes, (s) => api.value?.setAutoShapes(s))
 </script>
 
 <template>
-  <div class="board-box" :class="{ still: !movable && !pickSquares }">
+  <div ref="box" class="board-box" :class="{ still: !movable && !pickSquares }">
     <div ref="el" class="cg-wrap" role="img" :aria-label="label ?? t('board.label', { fen })" />
     <div v-if="promoting" class="promo" role="dialog" :aria-label="t('board.promotion')" @click.self="cancelPromotion" @keydown.esc="cancelPromotion">
       <button v-for="(c, i) in choices" :key="c.role" :style="c.style" :autofocus="i === 0" :aria-label="t(`piece.${c.role}` as 'piece.q')" @click="done(promoting.from + promoting.to + c.role)">

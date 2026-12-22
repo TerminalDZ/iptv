@@ -21,7 +21,7 @@ const label = computed(() => formatScore(props))
 
 <style scoped>
 .eval { position: relative; width: 26px; flex: none; border-radius: 6px; overflow: hidden; background: #1c3a3f; box-shadow: inset 0 0 0 1px var(--line); }
-.eval i { position: absolute; inset-inline: 0; bottom: 0; background: #f7efdf; transition: height 0.4s ease; }
+.eval i { position: absolute; inset-inline: 0; bottom: 0; background: #f7efdf; transition: height 0.55s cubic-bezier(0.3, 1.35, 0.5, 1); }
 .flipped i { bottom: auto; top: 0; }
 span { position: absolute; inset-inline: 0; text-align: center; font-size: 11px; font-weight: 700; line-height: 20px; }
 .w { bottom: 0; color: #14292c; }

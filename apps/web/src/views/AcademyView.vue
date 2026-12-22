@@ -5,6 +5,7 @@ import CoachFigure from '@/components/CoachFigure.vue'
 import { lessonIndex, type LessonInfo } from '@/content/lessons'
 import { STAGES } from '@/content/stages'
 import { number, pick, t, tn } from '@/i18n'
+import { vRise } from '@/lib/motion'
 import { nextLesson } from '@/lib/plan'
 import { useProfile } from '@/stores/profile'
 import { pieceUrl, useSettings } from '@/stores/settings'
@@ -56,7 +57,7 @@ const found = computed(() => {
         <span class="btn">{{ t(begun ? 'academy.resume' : 'start') }}<ArrowRight :size="19" class="flip" /></span>
       </RouterLink>
 
-      <ol class="stages">
+      <ol v-if="lessons.length" v-rise class="stages">
         <li v-for="st in stages" :key="st.id" :class="{ current: st.i === profile.stage, full: st.list.length > 0 && st.finished === st.list.length }">
           <details :open="st.i === profile.stage">
             <summary>

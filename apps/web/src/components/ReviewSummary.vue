@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import type { Phase, Review } from '@/core/types'
-import { number, percent, t } from '@/i18n'
+import { percent, t } from '@/i18n'
 import { GRADES } from '@/lib/grades'
+import { vRise } from '@/lib/motion'
+import CountUp from './CountUp.vue'
 import GradeIcon from './GradeIcon.vue'
 
 const props = defineProps<{ review: Review; white: string; black: string }>()
@@ -14,9 +16,9 @@ const phases = computed(() => (['opening', 'middlegame', 'endgame'] as Phase[]).
 <template>
   <table class="summary">
     <thead><tr><th scope="col"><bdi>{{ white }}</bdi></th><td /><th scope="col"><bdi>{{ black }}</bdi></th></tr></thead>
-    <tbody>
-      <tr class="big"><td class="num">{{ percent(sides[0]!.accuracy, 1) }}</td><th scope="row">{{ t('accuracy') }}</th><td class="num">{{ percent(sides[1]!.accuracy, 1) }}</td></tr>
-      <tr><td class="num"><b>{{ number(sides[0]!.performance) }}</b></td><th scope="row">{{ t('review.playedLike') }}</th><td class="num"><b>{{ number(sides[1]!.performance) }}</b></td></tr>
+    <tbody v-rise>
+      <tr class="big"><td class="num"><CountUp :value="sides[0]!.accuracy" :format="(n) => percent(n, 1)" /></td><th scope="row">{{ t('accuracy') }}</th><td class="num"><CountUp :value="sides[1]!.accuracy" :format="(n) => percent(n, 1)" /></td></tr>
+      <tr><td class="num"><b><CountUp :value="sides[0]!.performance" /></b></td><th scope="row">{{ t('review.playedLike') }}</th><td class="num"><b><CountUp :value="sides[1]!.performance" /></b></td></tr>
       <tr v-for="p in phases" :key="p">
         <td class="num">{{ sides[0]!.phases[p] === undefined ? '–' : percent(sides[0]!.phases[p]!) }}</td><th scope="row">{{ t(`phase.${p}`) }}</th><td class="num">{{ sides[1]!.phases[p] === undefined ? '–' : percent(sides[1]!.phases[p]!) }}</td>
       </tr>

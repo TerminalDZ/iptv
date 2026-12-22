@@ -3,11 +3,13 @@ import { ArrowRight, ExternalLink, Eye, Lightbulb, Microscope } from '@lucide/vu
 import { computed, onMounted, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import CoachSays from '@/components/CoachSays.vue'
+import CountUp from '@/components/CountUp.vue'
 import PuzzleBoard from '@/components/PuzzleBoard.vue'
 import { isTheme, themeAbout, themeName, THEME_GROUPS } from '@/content/themes'
 import { describe, puzzles } from '@/core/chess'
 import type { Puzzle } from '@/core/types'
 import { locale, number, t, tn } from '@/i18n'
+import { celebrate, vPop } from '@/lib/motion'
 import { notesText } from '@/lib/notes'
 import { skillsOf } from '@/lib/skills'
 import { useKeys } from '@/lib/useKeys'
@@ -60,6 +62,7 @@ const s = run.state
 
 function complete() {
   finished.value = true
+  if (done.value.filter(Boolean).length * 2 >= done.value.length) celebrate()
   profile.record({}, props.review ? 'review_puzzles' : route.query.plan ? 'puzzles' : undefined)
 }
 
@@ -138,7 +141,7 @@ useKeys({ Enter: () => over.value && void next(), h: run.hint })
           <h1>{{ review ? t('puzzle.review') : themes.length === 1 ? themeName(themes[0]!) : t('puzzle.train') }}</h1>
           <p v-if="themes.length > 1" class="muted small">{{ themes.map(themeName).join(' · ') }}</p>
         </div>
-        <p v-if="!review" class="score"><b class="num">{{ number(profile.puzzle.rating) }}</b><span v-if="change !== null" class="num ltr" :class="change >= 0 ? 'up' : 'down'">{{ change >= 0 ? '+' : '−' }}{{ Math.abs(change) }}</span></p>
+        <p v-if="!review" class="score"><b><CountUp :value="profile.puzzle.rating" :from="profile.puzzle.rating" /></b><span v-if="change !== null" v-pop class="num ltr" :class="change >= 0 ? 'up' : 'down'">{{ change >= 0 ? '+' : '−' }}{{ Math.abs(change) }}</span></p>
         <p v-else-if="study.duePuzzles.length" class="muted">{{ tn('puzzle.due', study.duePuzzles.length) }}</p>
       </header>
 
@@ -158,7 +161,7 @@ useKeys({ Enter: () => over.value && void next(), h: run.hint })
       <RouterLink v-else to="/puzzles" class="btn primary">{{ t('puzzle.more') }}</RouterLink>
 
       <ol v-if="done.length" class="dots ltr" :aria-label="t('puzzle.solvedOf', { solved: done.filter(Boolean).length, tried: done.length })">
-        <li v-for="(ok, i) in done.slice(-24)" :key="i" :class="ok ? 'ok' : 'no'" />
+        <li v-for="(ok, i) in done.slice(-24)" :key="i" v-pop :class="ok ? 'ok' : 'no'" />
         <li v-for="i in Math.max(0, goal - done.length)" :key="`t${i}`" />
       </ol>
 

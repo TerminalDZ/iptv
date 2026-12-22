@@ -17,6 +17,7 @@
     "@fontsource-variable/readex-pro": "^5.3.1",
     "@lichess-org/chessground": "^10.1.1",
     "@lucide/vue": "^1.95.0",
+    "animejs": "^5.1.0",
     "pinia": "^4.1.1",
     "vue": "^3.5.48",
     "vue-router": "^5.7.6"

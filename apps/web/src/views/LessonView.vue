@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ArrowLeft, ArrowRight, Check, Eye, Lightbulb, RotateCcw, X } from '@lucide/vue'
-import { computed, onMounted, ref, shallowRef } from 'vue'
+import { computed, effectScope, onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import ChessBoard, { type Arrow } from '@/components/ChessBoard.vue'
 import CoachSays from '@/components/CoachSays.vue'
@@ -9,9 +9,9 @@ import RichText from '@/components/RichText.vue'
 import { lessonIndex, loadLesson, type LessonInfo } from '@/content/lessons'
 import { STAGES } from '@/content/stages'
 import { list, percent, pick, t } from '@/i18n'
+import { celebrate, vPop, vRise } from '@/lib/motion'
 import { useKeys } from '@/lib/useKeys'
 import { isExercise, useLesson } from '@/lib/useLesson'
-import { effectScope, onBeforeUnmount } from 'vue'
 import { useStudy } from '@/stores/study'
 
 const route = useRoute()
@@ -39,6 +39,7 @@ const s = computed(() => run.value!.state)
 const step = computed(() => run.value?.step.value)
 const kind = computed(() => step.value?.type)
 const finished = computed(() => run.value?.finished.value ?? false)
+watch(finished, (yes) => yes && celebrate())
 const stage = computed(() => STAGES.find((x) => x.id === run.value?.lesson.stage))
 
 /** One board serves every kind of step. */
@@ -104,7 +105,7 @@ useKeys({ Enter: main, ArrowRight: () => kind.value === 'demo' && !s.value.ready
     <CoachSays :text="verdict" mood="proud" />
     <h1><Check :size="34" :stroke-width="3" />{{ t('lesson.done') }}</h1>
     <p class="muted big-title">{{ pick(run.lesson.title) }}</p>
-    <ol class="steps ltr" aria-hidden="true">
+    <ol v-rise class="steps ltr" aria-hidden="true">
       <li v-for="(ok, i) in run.results" :key="i" :class="ok ? 'ok' : 'no'" />
     </ol>
     <div class="row wrap center">
@@ -133,10 +134,10 @@ useKeys({ Enter: main, ArrowRight: () => kind.value === 'demo' && !s.value.ready
         <CoachSays v-else :text="speech" :mood="mood" />
         <p v-if="s.error" role="alert" class="small">{{ t('error', { detail: s.error }) }}</p>
 
-        <ul v-if="step.type === 'quiz'" class="options">
+        <ul v-if="step.type === 'quiz'" v-rise="run.index.value" class="options">
           <li v-for="(o, i) in step.options" :key="i">
             <button :disabled="s.ready || s.chosen.includes(i)" :class="{ right: s.chosen.includes(i) && o.correct, bad: s.chosen.includes(i) && !o.correct }" @click="run.choose(i)">
-              <RichText :text="pick(o.text)" /><Check v-if="s.chosen.includes(i) && o.correct" :size="20" :stroke-width="3" /><X v-else-if="s.chosen.includes(i)" :size="20" :stroke-width="3" />
+              <RichText :text="pick(o.text)" /><Check v-if="s.chosen.includes(i) && o.correct" v-pop :size="20" :stroke-width="3" /><X v-else-if="s.chosen.includes(i)" v-pop :size="20" :stroke-width="3" />
             </button>
           </li>
         </ul>
@@ -164,7 +165,8 @@ useKeys({ Enter: main, ArrowRight: () => kind.value === 'demo' && !s.value.ready
 .lesson > header { gap: 14px; max-width: 1240px; margin-inline: auto; padding: 14px clamp(12px, 2vw, 28px) 0; }
 .steps { display: flex; gap: 5px; flex: 1; padding: 0; margin: 0; list-style: none; }
 [dir='rtl'] .steps { direction: rtl; }
-.steps li { flex: 1; height: 9px; border-radius: 5px; background: var(--panel-3); }
+.steps li { flex: 1; height: 9px; border-radius: 5px; background: var(--panel-3); transition: background 0.35s, scale 0.35s cubic-bezier(0.3, 1.8, 0.5, 1); }
+.lesson .steps .now { scale: 1 1.45; }
 .steps .past { background: var(--glaze); }
 .steps .now { background: var(--clay); }
 .steps .past.no { background: color-mix(in oklab, var(--glaze), var(--panel-3) 60%); }
@@ -176,6 +178,8 @@ useKeys({ Enter: main, ArrowRight: () => kind.value === 'demo' && !s.value.ready
 .options button:hover:not(:disabled) { background: var(--panel-2); border-color: var(--glaze); }
 .options button:disabled { opacity: 1; cursor: default; }
 .options .right { border-color: var(--good); background: color-mix(in oklab, var(--good), var(--panel) 82%); }
+.options .bad { animation: shake 0.34s; }
+@keyframes shake { 20% { translate: -7px; } 45% { translate: 6px; } 70% { translate: -3px; } }
 .options .bad { border-color: var(--bad); background: color-mix(in oklab, var(--bad), var(--panel) 86%); }
 .options svg { flex: none; }
 [dir='rtl'] .flip { transform: scaleX(-1); }

@@ -1,7 +1,10 @@
 <script setup lang="ts">
-import { ArrowUpDown, ChevronFirst, ChevronLast, ChevronLeft, ChevronRight } from '@lucide/vue'
+import { ArrowUpDown, ChevronFirst, ChevronLast, ChevronLeft, ChevronRight, CircleHelp } from '@lucide/vue'
+import { ref } from 'vue'
 import { t } from '@/i18n'
+import ReadingGuide from './ReadingGuide.vue'
 
+const guide = ref(false)
 defineProps<{ atStart?: boolean; atEnd?: boolean; noFlip?: boolean }>()
 defineEmits<{ first: []; back: []; forward: []; last: []; flip: [] }>()
 </script>
@@ -14,8 +17,10 @@ defineEmits<{ first: []; back: []; forward: []; last: []; flip: [] }>()
     <button class="icon-btn" :disabled="atEnd" :aria-label="t('next')" @click="$emit('forward')"><ChevronRight /></button>
     <button class="icon-btn" :disabled="atEnd" :aria-label="t('board.last')" @click="$emit('last')"><ChevronLast /></button>
     <button v-if="!noFlip" class="icon-btn" :aria-label="t('flip')" :title="t('flip')" @click="$emit('flip')"><ArrowUpDown :size="21" /></button>
+    <button class="icon-btn" :aria-label="t('guide.title')" :title="t('guide.title')" @click="guide = true"><CircleHelp :size="21" /></button>
     <slot />
   </div>
+  <ReadingGuide v-if="guide" @close="guide = false" />
 </template>
 
 <style scoped>
