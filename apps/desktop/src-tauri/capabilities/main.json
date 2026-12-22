@@ -1,7 +1,0 @@
-{
-  "$schema": "../gen/schemas/desktop-schema.json",
-  "identifier": "main",
-  "description": "What the page may ask of the desktop shell",
-  "windows": ["main"],
-  "permissions": ["core:default", "opener:default"]
-}
