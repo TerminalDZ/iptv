@@ -16,7 +16,7 @@ name.en: Philidor's third rank
 name.fr: La troisième rangée de Philidor
 name.ar: صف فيليدور الثالث
 en: Few positions save as many half points as this one. While the pawn stands on the fifth rank, keep your rook on the sixth, your own third rank: go to a6 and then move only along that rank. The white king cannot come forward. Once the pawn steps to e6, he has lost his shelter: drop the rook to the first rank and check from behind.
-fr: Peu de positions sauvent autant de demi-points que celle-ci. Tant que le pion est sur la cinquième rangée, gardez la tour sur la sixième, votre troisième à vous : allez en a6, puis ne bougez que le long de cette rangée. Le roi blanc ne peut plus avancer. Dès que le pion va en e6, son roi perd son abri : ramenez la tour sur la première rangée et donnez échec par derrière.
+fr: Peu de positions sauvent autant de demi-points. Tant que le pion est sur la cinquième rangée, gardez la tour sur la sixième : allez en a6, puis ne bougez que le long de cette rangée. Le roi blanc ne peut plus avancer. Dès que le pion va en e6, il perd son abri : ramenez la tour sur la première rangée et donnez échec par-derrière.
 ar: قلّما أنقذ وضع آخر هذا العدد من أنصاف النقاط. ما دام البيدق على الصف الخامس فأبقِ رخك على الصف السادس، أي صفك الثالث: اذهب إلى a6 ثم تحرك على هذا الصف فقط، فلا يستطيع الملك الأبيض التقدم. وحين يتقدم البيدق إلى e6 يفقد ملكه مأواه: انزل بالرخ إلى الصف الأول وأعطِ الكش من الخلف.
 
 [drill]
@@ -29,7 +29,7 @@ name.en: Lucena: building the bridge
 name.fr: Lucena : construire le pont
 name.ar: لوسينا: بناء الجسر
 en: Your king stands in front of the pawn and cannot get out, so build a bridge. First drive the black king away with a check on d1, then put the rook on the fourth rank, on d4. Now your king comes out over c7. When the checks from behind start, walk down towards your rook until it can step between on b4.
-fr: Votre roi est devant le pion et ne peut pas sortir : construisez un pont. Chassez d'abord le roi noir par un échec en d1, puis placez la tour sur la quatrième rangée, en d4. Votre roi sort alors par c7. Quand les échecs par derrière commencent, descendez vers votre tour jusqu'à ce qu'elle puisse s'interposer en b4.
+fr: Votre roi est devant le pion et ne peut pas sortir : construisez un pont. Chassez d'abord le roi noir par un échec en d1, puis placez la tour sur la quatrième rangée, en d4. Votre roi sort alors par c7. Quand les échecs par-derrière commencent, descendez vers votre tour jusqu'à ce qu'elle puisse s'interposer en b4.
 ar: ملكك أمام البيدق ولا يستطيع الخروج، فابنِ جسرًا. أبعد الملك الأسود أولًا بكش على d1، ثم ضع الرخ على الصف الرابع في d4. الآن يخرج ملكك عبر c7. وحين تبدأ الكشات من الخلف، انزل بملكك نحو رخك حتى يستطيع الرخ أن يتوسط على b4.
 
 [drill]
@@ -55,7 +55,7 @@ name.en: Pawn against rook: the shoulder
 name.fr: Pion contre tour : l'épaule
 name.ar: البيدق ضد الرخ: صدّ الملك بالكتف
 en: You have only a pawn against a rook, but the white king is not there yet. Keep it that way. Do not push first: use your king as a shoulder. On e4 it guards f3, f4 and f5 and stays beside the pawn. Only then does the pawn go on, with your king next to it, and White has to give up the rook or let it queen.
-fr: Vous n'avez qu'un pion contre une tour, mais le roi blanc n'est pas encore là. Faites en sorte que cela dure. Ne poussez pas tout de suite : jouez de l'épaule. En e4, votre roi garde f3, f4 et f5 et reste près du pion. Ensuite seulement le pion avance, votre roi à côté de lui, et les Blancs doivent donner la tour ou le laisser aller à dame.
+fr: Vous n'avez qu'un pion contre une tour, mais le roi blanc n'est pas encore là. Tenez-le à distance. Ne poussez pas tout de suite : jouez de l'épaule. En e4, votre roi garde f3, f4 et f5 et reste près du pion. Ensuite seulement le pion avance, votre roi à côté de lui, et les Blancs doivent donner la tour ou le laisser aller à dame.
 ar: ليس لديك سوى بيدق أمام رخ، لكن الملك الأبيض لم يصل بعد، فأبقه بعيدًا. لا تدفع البيدق أولًا، بل صُدّ الملك بكتف ملكك. من e4 يحرس ملكك f3 وf4 وf5 ويبقى قرب البيدق. بعد ذلك فقط يتقدم البيدق وملكك إلى جانبه، فيضطر الأبيض إلى التضحية بالرخ أو يترقى البيدق.
 
 [drill]
@@ -147,5 +147,5 @@ name.en: Four pawns against three
 name.fr: Quatre pions contre trois
 name.ar: أربعة بيادق ضد ثلاثة
 en: With all pawns on one side and rooks on the board, one pawn more is normally not enough. Keep the formation f7, g6 and h5, and leave your rook active behind White's lines. Welcome every exchange of pawns, but never exchange the rooks: the pawn ending would be lost. When White pushes forward, attack what he leaves behind.
-fr: Quand tous les pions sont du même côté et que les tours restent, un pion de plus ne suffit normalement pas. Gardez la formation f7, g6 et h5, et laissez votre tour active derrière les lignes blanches. Acceptez chaque échange de pions, mais n'échangez jamais les tours : la finale de pions serait perdue. Quand les Blancs avancent, attaquez ce qu'ils laissent derrière eux.
+fr: Avec tous les pions du même côté et les tours en jeu, un pion de plus ne suffit normalement pas. Gardez la formation f7, g6 et h5, et une tour active derrière les lignes blanches. Acceptez les échanges de pions, jamais celui des tours : la finale de pions serait perdue. Quand les Blancs avancent, attaquez ce qu'ils laissent derrière.
 ar: حين تكون كل البيادق في جناح واحد والرخاخ على الرقعة، لا يكفي عادةً بيدق زائد للفوز. حافظ على التشكيل f7 وg6 وh5، وأبقِ رخك نشيطًا خلف خطوط الأبيض. رحّب بكل تبادل للبيادق، لكن لا تبادل الرخين أبدًا، فنهاية البيادق خاسرة. وحين يتقدم الأبيض هاجم ما يتركه خلفه.

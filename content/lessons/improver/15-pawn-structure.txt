@@ -49,7 +49,7 @@ why.fr: Les pions d5 et f5 ont dépassé e6. Les Blancs viseront e6, et la case 
 why.ar: تجاوز البيدقان في d5 وf5 المربع e6. سيستهدف الأبيض e6، والمربع e5 أمامه موقع متقدم لحصان.
 
 [quiz]
-fen: r4rk1/ppp2ppp/2pbb3/4p3/4P3/2N1B3/PPP2PPP/R4RK1 w - - 0 1
+fen: r4rk1/ppp2ppp/2pbb3/8/4P3/2N1B3/PPP2PPP/R4RK1 w - - 0 1
 en: Black has **doubled** pawns on the c-file. Yet his position is good. What did he get in return?
 fr: Les Noirs ont des pions **doublés** sur la colonne c. Pourtant, leur position est bonne. Qu'ont-ils reçu en échange ?
 ar: للأسود بيدقان **مزدوجان** على العمود c. ومع ذلك وضعيته جيدة. ماذا نال في المقابل؟

@@ -3,7 +3,7 @@ title.en: Bishop and knight endings
 title.fr: Finales de fous et de cavaliers
 title.ar: نهايات الفيل والحصان
 intro.en: The bishop sees far but knows only one colour, the knight reaches every square but takes its time. These endings show when each of them is the better piece, and when even two extra pawns are not enough.
-intro.fr: Le fou voit loin mais ne connaît qu'une couleur, le cavalier atteint toutes les cases mais prend son temps. Ces finales montrent quand chacun est le plus fort, et quand même deux pions de plus ne suffisent pas.
+intro.fr: Le fou voit loin mais ne connaît qu'une couleur, le cavalier atteint toutes les cases mais prend son temps. Ces finales montrent quand l'un ou l'autre est le plus fort, et pourquoi même deux pions de plus ne suffisent pas toujours.
 intro.ar: الفيل يرى بعيدًا لكنه لا يعرف إلا لونًا واحدًا، والحصان يبلغ كل المربعات لكنه بطيء. تبيّن هذه النهايات متى يكون كل منهما الأقوى، ومتى لا يكفي حتى بيدقان زائدان.
 
 [drill]
@@ -14,7 +14,7 @@ goal: draw
 squares: h8
 arrows: g:d5e6 g:e6f7 g:f7g8
 name.en: The wrong bishop
-name.fr: Le mauvais coin pour le fou
+name.fr: Le fou de la mauvaise couleur
 name.ar: الفيل الخاطئ
 en: White's bishop moves on light squares, but the pawn queens on h8, a dark square. The bishop can never drive you out of that corner. So leave everything else and run to h8, over e6, f7 and g8. Once you are there, step back and forth between h8 and g8: White can only repeat moves or stalemate you.
 fr: Le fou blanc est sur les cases claires, mais le pion va à dame en h8, une case foncée. Le fou ne pourra jamais vous chasser de ce coin. Laissez donc tout le reste et courez vers h8, par e6, f7 et g8. Une fois arrivé, faites la navette entre h8 et g8 : les Blancs ne peuvent que répéter les coups ou vous mettre pat.
@@ -42,7 +42,7 @@ name.en: A knight ending like a pawn ending
 name.fr: Une finale de cavaliers comme une finale de pions
 name.ar: نهاية أحصنة كنهاية البيادق
 en: Knight endings follow the rules of pawn endings: an outside passed pawn usually decides. So ask what happens without the knights. Here the answer is simple: your a-pawn lures the black king away, and yours takes the kingside pawns. Offer the exchange with a check on e4, then play the pawn ending.
-fr: Les finales de cavaliers suivent les règles des finales de pions : un pion passé éloigné décide le plus souvent. Demandez-vous donc ce qui se passe sans les cavaliers. Ici, la réponse est simple : votre pion a attire le roi noir au loin, et le vôtre prend les pions de l'aile roi. Proposez l'échange par un échec en e4, puis jouez la finale de pions.
+fr: Les finales de cavaliers suivent les règles des finales de pions : un pion passé éloigné décide le plus souvent. Que se passe-t-il sans les cavaliers ? Ici, c'est simple : le roi noir doit courir après votre pion a, pendant que votre roi prend les pions de l'aile roi. Proposez l'échange par un échec en e4, puis jouez la finale de pions.
 ar: تتبع نهايات الأحصنة قواعد نهايات البيادق: البيدق الحر البعيد يحسم غالبًا. اسأل نفسك إذن: ماذا يحدث من دون الحصانين؟ الجواب هنا بسيط: بيدقك a يستدرج الملك الأسود بعيدًا، وملكك يأخذ بيادق جناح الملك. اعرض التبادل بكش على e4، ثم العب نهاية البيادق.
 
 [drill]
@@ -68,7 +68,7 @@ name.en: Opposite bishops: two fronts
 name.fr: Fous de couleurs opposées : deux fronts
 name.ar: فيلان مختلفا اللون: جبهتان
 en: With opposite-coloured bishops not the number of extra pawns counts, but the distance between them. Black's king must stop one pawn, his bishop the other. First protect b5 with your king, or the win is gone. Then go where his king is not: over d5 and e6 to the f-pawn, while your bishop looks after the b-pawn from c6.
-fr: Avec des fous de couleurs opposées, ce n'est pas le nombre de pions en plus qui compte, mais la distance entre eux. Le roi noir doit arrêter un pion, son fou l'autre. Protégez d'abord b5 avec votre roi, sinon le gain s'envole. Allez ensuite là où son roi n'est pas : par d5 et e6 vers le pion f, pendant que votre fou garde le pion b depuis c6.
+fr: Avec des fous de couleurs opposées, la distance entre les pions compte plus que leur nombre. Le roi noir doit arrêter un pion, son fou l'autre. Protégez d'abord b5 avec votre roi, sinon le gain s'envole. Allez ensuite là où son roi n'est pas : par d5 et e6 vers le pion f, pendant que votre fou garde le pion b depuis c6.
 ar: مع فيلين مختلفي اللون لا يهم عدد البيادق الزائدة بل المسافة بينها. على الملك الأسود أن يوقف بيدقًا وعلى فيله أن يوقف الآخر. احمِ b5 بملكك أولًا وإلا ضاع الفوز. ثم اذهب إلى حيث لا يوجد ملكه: عبر d5 وe6 نحو البيدق f، بينما يحرس فيلك البيدق b من c6.
 
 [drill]
@@ -81,7 +81,7 @@ name.en: Bishop against knight on both wings
 name.fr: Fou contre cavalier sur deux ailes
 name.ar: الفيل ضد الحصان في الجناحين
 en: With pawns on both wings the bishop is stronger: it works on both sides at once, the knight only on one. Begin with the king: on c4 it joins the attack on c5, and from b5 it supports your outside a-pawn. Black has to use everything against that pawn. Then your bishop and king turn to his other pawns.
-fr: Avec des pions sur les deux ailes, le fou est plus fort : il agit des deux côtés à la fois, le cavalier d'un seul. Commencez par le roi : en c4, il se joint à l'attaque de c5, et depuis b5 il soutient votre pion a éloigné. Les Noirs doivent tout engager contre ce pion. Votre fou et votre roi se tournent alors vers les autres pions.
+fr: Avec des pions sur les deux ailes, le fou est plus fort : il agit des deux côtés à la fois, le cavalier d'un seul. Commencez par le roi : en c4, il se joint à l'attaque de c5, et depuis b5 il soutient votre pion passé en a4. Les Noirs doivent tout engager contre ce pion. Votre fou et votre roi se tournent alors vers les autres pions.
 ar: حين تكون البيادق في الجناحين يكون الفيل أقوى: فهو يعمل في الجهتين معًا، والحصان في جهة واحدة فقط. ابدأ بالملك: من c4 ينضم إلى الهجوم على c5، ومن b5 يدعم بيدقك البعيد a. يضطر الأسود إلى حشد كل قواه ضد هذا البيدق، وعندها يلتفت فيلك وملكك إلى بيادقه الأخرى.
 
 [drill]
@@ -95,7 +95,7 @@ name.en: Good bishop against bad bishop
 name.fr: Bon fou contre mauvais fou
 name.ar: الفيل الجيد ضد الفيل السيئ
 en: All of Black's pawns stand on light squares, so his bishop is walled in and guards no dark square. That is your way in: the king goes to g5. Now g6 is attacked twice and protected only by the king, so your bishop takes it. If you wait one move, the king goes to g7, the bishop to e8, and the door is closed.
-fr: Tous les pions noirs sont sur des cases claires : leur fou est emmuré et ne garde aucune case foncée. C'est là que vous entrez : le roi va en g5. Le pion g6 est alors attaqué deux fois et protégé par le seul roi, et votre fou le prend. Si vous attendez un coup, le roi va en g7, le fou en e8, et la porte se ferme.
+fr: Tous les pions noirs sont sur des cases claires : leur fou est emmuré et ne garde aucune case foncée. C'est là que vous entrez : le roi va en g5. Le pion g6 est alors attaqué deux fois et protégé par le seul roi, et votre fou le prend. Si vous attendez un coup, le roi noir va en g7, son fou en e8, et la porte se ferme.
 ar: كل بيادق الأسود على مربعات فاتحة، ففيله محاصر بها ولا يحرس أي مربع داكن. من هنا تدخل: يذهب ملكك إلى g5. عندها يكون g6 مهاجمًا مرتين ولا يحميه سوى الملك، فيأخذه فيلك. أما إذا انتظرت نقلة واحدة فيذهب الملك إلى g7 والفيل إلى e8 ويُغلق الباب.
 
 [drill]
@@ -108,5 +108,5 @@ name.en: Centurini: driving the bishop off
 name.fr: Centurini : chasser le fou
 name.ar: سنتوريني: طرد الفيل
 en: Black's bishop guards b8 along the diagonal from h2. Drive it away: go to f2, then to a7 and b8, and it has to leave. Now it can guard b8 only from a7. Bring your bishop back and attack it there from the other side, for example from f2. From a7 to b8 there is no other square for it, so it must leave or be exchanged, and your pawn queens.
-fr: Le fou noir garde b8 depuis la diagonale de h2. Chassez-le : allez en f2, puis en a7 et en b8, et il doit partir. Il ne peut plus garder b8 que depuis a7. Ramenez votre fou et attaquez-le là par l'autre côté, par exemple depuis f2. De a7 à b8, la diagonale ne lui offre aucune autre case : il doit partir ou se laisser échanger, et votre pion va à dame.
+fr: Le fou noir garde b8 depuis la diagonale de h2. Chassez-le : allez en f2, puis en a7 et en b8, et il doit partir. Il ne peut plus garder b8 que depuis a7. Ramenez votre fou et attaquez-le là par l'autre côté, par exemple depuis f2. De a7 à b8, il n'a pas d'autre case : il doit partir ou s'échanger, et votre pion va à dame.
 ar: يحرس الفيل الأسود b8 على القطر القادم من h2. اطرده: اذهب إلى f2 ثم إلى a7 وb8 فيضطر إلى المغادرة. الآن لا يستطيع حراسة b8 إلا من a7. أعد فيلك وهاجمه هناك من الجهة الأخرى، من f2 مثلًا. القطر من a7 إلى b8 لا يترك له مربعًا آخر، فعليه أن يغادر أو يقبل التبادل، ويترقى بيدقك.

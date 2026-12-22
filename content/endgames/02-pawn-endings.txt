@@ -42,7 +42,7 @@ name.fr: Prendre l'opposition
 name.ar: أخذ التقابل
 en: When the kings face each other with one square between them, the side that does not have to move has the opposition: the other king must give way. Take it now. When Black steps aside, go forward on the other side of the pawn's file. The pawn waits until your king has reached the sixth rank.
 fr: Quand les rois se font face à une case d'intervalle, le camp qui n'a pas le trait a l'opposition : l'autre roi doit céder le passage. Prenez-la maintenant. Quand le roi noir s'écarte, avancez de l'autre côté de la colonne du pion. Le pion attend que votre roi ait atteint la sixième rangée.
-ar: حين يتواجه الملكان وبينهما مربع واحد، يملك التقابلَ من ليس عليه الدور، وعلى الملك الآخر أن يفسح الطريق. خذ التقابل الآن. وحين يتنحى الملك الأسود جانبًا، تقدّم أنت من الجهة الأخرى. أما البيدق فينتظر حتى يبلغ ملكك الصف السادس.
+ar: حين يتواجه الملكان وبينهما مربع واحد، يكون التقابل لمن ليس عليه الدور، وعلى الملك الآخر أن يفسح الطريق. خذ التقابل الآن. وحين يتنحى الملك الأسود جانبًا، تقدّم أنت من الجهة الأخرى. أما البيدق فينتظر حتى يبلغ ملكك الصف السادس.
 
 [drill]
 id: rook-pawn-corner
@@ -85,14 +85,14 @@ ar: الملك يتقدم والبيدق يتبعه. المربعات المفت
 [drill]
 id: breakthrough
 rating: 1200
-fen: 6k1/ppp5/8/PPP5/8/8/8/6K1 w - - 0 1
+fen: 8/ppp3k1/8/PPP5/8/8/6K1/8 w - - 0 1
 goal: win
 name.en: The breakthrough
 name.fr: La percée
 name.ar: الاختراق
-en: Three pawns against three, and both kings are far away. Open with the middle pawn: whichever pawn takes it, push your pawn on the opposite side. You give up two pawns and the third one queens. It has to be now: once Black plays his own pawn to b6, the chance is gone.
-fr: Trois pions contre trois, et les deux rois sont loin. Commencez par le pion du milieu : quel que soit le pion qui le prend, poussez votre pion du côté opposé. Vous donnez deux pions et le troisième va à dame. C'est maintenant ou jamais : dès que les Noirs jouent leur pion en b6, l'occasion est passée.
-ar: ثلاثة بيادق ضد ثلاثة والملكان بعيدان. ابدأ بالبيدق الأوسط: أيًا كان البيدق الذي يأخذه، ادفع بيدقك في الجهة المقابلة. تتخلى عن بيدقين ويترقى الثالث. الآن أو أبدًا: إذا نقل الأسود بيدقه إلى b6 ضاعت الفرصة.
+en: Three pawns against three, and both kings are far away. Open with the middle pawn: whichever pawn takes it, push your pawn on the opposite side. You give up two pawns and the third one queens. It has to be now: after one quiet move the black king is back in time, and the win is gone.
+fr: Trois pions contre trois, et les deux rois sont loin. Commencez par le pion du milieu : quel que soit le pion qui le prend, poussez votre pion du côté opposé. Vous donnez deux pions et le troisième va à dame. C'est maintenant ou jamais : après un seul coup tranquille, le roi noir revient à temps et le gain s'envole.
+ar: ثلاثة بيادق ضد ثلاثة والملكان بعيدان. ابدأ بالبيدق الأوسط: أيًا كان البيدق الذي يأخذه، ادفع بيدقك في الجهة المقابلة. تتخلى عن بيدقين ويترقى الثالث. الآن أو أبدًا: نقلة هادئة واحدة تكفي ليعود الملك الأسود في الوقت المناسب ويضيع الفوز.
 
 [drill]
 id: outside-passer
@@ -176,12 +176,12 @@ ar: يفوز بيدق b3 متى بلغ ملكك a5 أو b5 أو c5. الطريق
 [drill]
 id: mined-squares
 rating: 2300
-fen: 2k5/8/3p4/p2P1p2/P2P1P2/8/2K5/8 w - - 0 1
+fen: 3k4/8/3p4/p2P1p2/P2P1P2/8/1K6/8 w - - 0 1
 goal: win
 squares: c4 b6 c3 b7 d3 c7
 name.en: Corresponding squares
 name.fr: Les cases conjuguées
 name.ar: المربعات المتقابلة
-en: You threaten to enter at b5 and, along the third rank, at g5. Black holds only if he can answer c4 with b6, c3 with b7 and d3 with c7. In these pairs the side to move has to give way. So do not rush: approach along the second rank and step onto c3 or d3 when he cannot answer with the partner square.
-fr: Vous menacez d'entrer en b5 et, par la troisième rangée, en g5. Les Noirs ne tiennent que s'ils répondent à c4 par b6, à c3 par b7 et à d3 par c7. Dans ces paires, le camp au trait doit céder. Pas de hâte : approchez par la deuxième rangée et n'entrez en c3 ou en d3 que s'il ne peut pas répondre par la case jumelle.
-ar: تهدد بالدخول عبر b5، وكذلك على امتداد الصف الثالث نحو g5. لا يصمد الأسود إلا إذا ردّ على c4 بـ b6 وعلى c3 بـ b7 وعلى d3 بـ c7. وفي هذه الأزواج على صاحب الدور أن يتراجع. لا تتعجل إذن: اقترب على الصف الثاني، ولا تدخل c3 أو d3 إلا حين يعجز عن الرد بالمربع المقابل.
+en: You threaten to enter at b5 and, along the third rank, at g5. Black holds only if he can answer c4 with b6, c3 with b7 and d3 with c7. In these pairs the side to move has to give way. So before every step onto c3 or d3 ask whether he can answer with the partner square. If he can, wait on the second rank.
+fr: Vous menacez d'entrer en b5 et, par la troisième rangée, en g5. Les Noirs ne tiennent que s'ils répondent à c4 par b6, à c3 par b7 et à d3 par c7. Dans ces paires, le camp au trait doit céder. Avant d'entrer en c3 ou en d3, demandez-vous donc si le roi noir peut répondre par la case jumelle. Si oui, attendez sur la deuxième rangée.
+ar: تهدد بالدخول عبر b5، وكذلك على امتداد الصف الثالث نحو g5. لا يصمد الأسود إلا إذا ردّ على c4 بـ b6 وعلى c3 بـ b7 وعلى d3 بـ c7. وفي هذه الأزواج على صاحب الدور أن يتراجع. لذلك اسأل نفسك قبل دخول c3 أو d3: هل يستطيع الرد بالمربع المقابل؟ إن كان يستطيع فانتظر على الصف الثاني.
