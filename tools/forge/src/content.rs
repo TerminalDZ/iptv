@@ -436,6 +436,183 @@ impl Checker<'_> {
             out.insert("intro".into(), intro);
         }
     }
+
+    /// Reports keys that nothing has read.
+    fn done(&mut self, b: &Block) {
+        let name = if b.kind.is_empty() { "the header".to_string() } else { format!("[{}]", b.kind) };
+        for (key, line) in b.unknown() {
+            self.report.error(line, format!("{name} has no `{key}`"));
+        }
+    }
+
+    fn number(&mut self, b: &Block, key: &str, range: std::ops::RangeInclusive<u32>) -> u32 {
+        let n = b.get(key).and_then(|v| v.parse().ok()).unwrap_or(0);
+        if !range.contains(&n) {
+            self.report.error(b.line_of(key), format!("`{key}` must be {} to {}", range.start(), range.end()));
+        }
+        n
+    }
+
+    /// A family of endgames: positions to win or to hold against the engine.
+    fn endgames(&mut self, id: &str, blocks: &[Block], known: &mut HashSet<String>) -> Value {
+        let head = &blocks[0];
+        let title = self.localized(head, "title.", 46, true);
+        let intro = self.localized(head, "intro.", 260, true);
+        let icon = head.get("icon").unwrap_or_default();
+        if !matches!(icon, "K" | "Q" | "R" | "B" | "N" | "P") {
+            self.report.error(head.line_of("icon"), "`icon` is one of K Q R B N P");
+        }
+        self.done(head);
+        let mut drills = vec![];
+        for b in &blocks[1..] {
+            if b.kind != "drill" {
+                self.report.error(b.line, "only [drill] blocks belong here");
+                continue;
+            }
+            let name = b.get("id").unwrap_or_default();
+            if name.is_empty() || !known.insert(name.into()) {
+                self.report.error(b.line_of("id"), format!("a drill needs its own id, not `{name}`"));
+            }
+            let (fen, pos) = self.position(b, None);
+            let goal = b.get("goal").unwrap_or_default();
+            if !["win", "draw", "mate"].contains(&goal) || pos.as_ref().is_none_or(|p| p.is_game_over()) {
+                self.report.error(b.line, "a drill needs a playable position and the goal win, draw or mate");
+            }
+            let text = self.localized(b, "", 340, true);
+            self.mentions(b.line, text.as_ref(), pos.as_slice());
+            let mut out = Map::new();
+            self.marks(b, &mut out);
+            out.insert("id".into(), name.into());
+            out.insert("rating".into(), self.number(b, "rating", 400..=2700).into());
+            out.insert("fen".into(), fen.into());
+            out.insert("goal".into(), goal.into());
+            out.insert("name".into(), self.localized(b, "name.", 60, true).into());
+            out.insert("text".into(), text.into());
+            self.done(b);
+            drills.push(Value::from(out));
+        }
+        json!({ "id": id, "icon": icon, "title": title, "intro": intro, "drills": drills })
+    }
+
+    /// An opening for one side: its plans, then lines to learn by heart.
+    fn opening(&mut self, id: &str, blocks: &[Block]) -> (Value, Value) {
+        let head = &blocks[0];
+        let side = head.get("side").unwrap_or_default();
+        if !["white", "black"].contains(&side) {
+            self.report.error(head.line_of("side"), "`side` is white or black");
+        }
+        let start = Chess::default();
+        let first = self.line(head.line_of("moves"), &start, head.get("moves").unwrap_or_default());
+        let fen = first.last().map_or_else(|| START_FEN.to_string(), |(p, _)| position::fen_of(p));
+        let info = json!({
+            "id": id, "side": side, "fen": fen,
+            "moves": first.iter().map(|(_, p)| p.uci.clone()).collect::<Vec<_>>(),
+            "rating": self.number(head, "rating", 400..=2700),
+            "title": self.localized(head, "title.", 46, true),
+            "goal": self.localized(head, "goal.", 160, true),
+        });
+        self.done(head);
+        let (mut plans, mut lines) = (vec![], vec![]);
+        for b in &blocks[1..] {
+            match b.kind.as_str() {
+                "plan" => {
+                    let (fen, pos) = self.position(b, None);
+                    let text = self.localized(b, "", 340, true);
+                    self.mentions(b.line, text.as_ref(), pos.as_slice());
+                    let mut out = Map::new();
+                    self.marks(b, &mut out);
+                    out.insert("title".into(), self.localized(b, "title.", 60, true).into());
+                    out.insert("fen".into(), fen.into());
+                    out.insert("text".into(), text.into());
+                    plans.push(Value::from(out));
+                }
+                "line" => {
+                    let mut out = Map::new();
+                    out.insert("title".into(), self.localized(b, "title.", 60, true).into());
+                    self.demo_step(b, &mut out);
+                    let moves = out["moves"].as_array().map_or(0, Vec::len);
+                    if !(6..=30).contains(&moves) {
+                        self.report.error(b.line, format!("a line has 6 to 30 moves of both sides, not {moves}"));
+                    }
+                    if out["fen"] != START_FEN {
+                        self.report.error(b.line, "lines begin at the start of the game");
+                    }
+                    lines.push(Value::from(out));
+                }
+                other => self.report.error(b.line, format!("unknown block [{other}]")),
+            }
+            self.done(b);
+        }
+        if plans.is_empty() || lines.len() < 2 {
+            self.report.error(1, "an opening needs a [plan] and at least two [line] blocks");
+        }
+        let mut entry = info.clone();
+        entry["lines"] = lines.len().into();
+        let mut full = info;
+        full["plans"] = plans.into();
+        full["lines"] = lines.into();
+        (entry, full)
+    }
+
+    /// A famous game with comments; the learner guesses the moves of `side`.
+    fn game(&mut self, id: &str, blocks: &[Block]) -> (Value, Value) {
+        let head = &blocks[0];
+        let side = head.get("side").unwrap_or_default().to_string();
+        if !["white", "black"].contains(&side.as_str()) {
+            self.report.error(head.line_of("side"), "`side` is white or black");
+        }
+        let result = head.get("result").unwrap_or_default().to_string();
+        if !["1-0", "0-1", "1/2-1/2"].contains(&result.as_str()) {
+            self.report.error(head.line_of("result"), "`result` is 1-0, 0-1 or 1/2-1/2");
+        }
+        for key in ["white", "black", "place"] {
+            if head.get(key).is_none() {
+                self.report.error(1, format!("the header needs `{key}`"));
+            }
+        }
+        let players = ["white", "black"].map(|k| self.triple(head.line_of(k), k, head.get(k).unwrap_or_default(), 40));
+        let info = json!({
+            "id": id, "side": side, "result": result, "white": players[0], "black": players[1],
+            "place": self.triple(head.line_of("place"), "place", head.get("place").unwrap_or_default(), 60),
+            "year": self.number(head, "year", 1400..=2026),
+            "rating": self.number(head, "rating", 400..=2700),
+            "title": self.localized(head, "title.", 60, true),
+            "goal": self.localized(head, "goal.", 200, true),
+        });
+        self.done(head);
+        let mut body = Map::new();
+        // The final position illustrates the list.
+        let mut last = Chess::default();
+        match &blocks[1..] {
+            [b] if b.kind == "moves" => {
+                self.demo_step(b, &mut body);
+                self.done(b);
+                // The moves must agree with the result.
+                for m in body["moves"].as_array().into_iter().flatten() {
+                    if let Ok(m) = position::parse_move(&last, m["uci"].as_str().unwrap_or_default()) {
+                        last = position::play(&last, m).0;
+                    }
+                }
+                let mated = last.is_checkmate().then(|| if last.turn().is_white() { "0-1" } else { "1-0" });
+                if mated.is_some_and(|r| r != result) {
+                    self.report.error(b.line, format!("the game ends in checkmate, so the result is not {result}"));
+                }
+                let notes = body["moves"].as_array().into_iter().flatten().filter(|m| !m["note"].is_null()).count();
+                if notes < 6 {
+                    self.report.error(b.line, "comment on at least 6 moves");
+                }
+            }
+            _ => self.report.error(1, "a game has exactly one block, [moves]"),
+        }
+        let mut entry = info.clone();
+        entry["fen"] = position::fen_of(&last).into();
+        entry["length"] = body.get("moves").and_then(Value::as_array).map_or(0, |m| m.len().div_ceil(2)).into();
+        let mut full = info;
+        for (k, v) in body {
+            full[k.as_str()] = v;
+        }
+        (entry, full)
+    }
 }
 
 fn localize([en, fr, ar]: [&str; 3]) -> Value {
@@ -488,6 +665,23 @@ fn files(dir: &Path) -> Vec<std::path::PathBuf> {
     list
 }
 
+/// Reads one file; its name without the leading number is its id.
+fn open(path: &Path, ids: &mut HashSet<String>, report: &mut Report) -> Option<(String, Vec<Block>)> {
+    let name = path.file_stem()?.to_string_lossy().to_string();
+    report.file = path.display().to_string();
+    let id = name.split_once('-').map_or(name.as_str(), |x| x.1).to_string();
+    if !ids.insert(id.clone()) {
+        report.error(1, format!("the id `{id}` is taken"));
+    }
+    match source::parse(&fs::read_to_string(path).unwrap_or_default()) {
+        Ok(blocks) => Some((id, blocks)),
+        Err((line, message)) => {
+            report.error(line, message);
+            None
+        }
+    }
+}
+
 pub struct Output {
     pub files: Vec<(String, Value)>,
     pub report: Report,
@@ -502,20 +696,7 @@ pub fn build(dir: &Path, only: &[&str]) -> Output {
 
     for stage in STAGES.into_iter().filter(|s| only.is_empty() || only.contains(s)) {
         for path in files(&dir.join("lessons").join(stage)) {
-            let name = path.file_stem().unwrap_or_default().to_string_lossy().to_string();
-            report.file = path.display().to_string();
-            let id = name.split_once('-').map_or(name.as_str(), |x| x.1).to_string();
-            if !ids.insert(id.clone()) {
-                report.error(1, format!("the id `{id}` is taken"));
-            }
-            let src = fs::read_to_string(&path).unwrap_or_default();
-            let blocks = match source::parse(&src) {
-                Ok(b) => b,
-                Err((line, message)) => {
-                    report.error(line, message);
-                    continue;
-                }
-            };
+            let Some((id, blocks)) = open(&path, &mut ids, &mut report) else { continue };
             let mut c = Checker { report: &mut report };
             let head = &blocks[0];
             let title = c.localized(head, "title.", 46, true);
@@ -528,9 +709,7 @@ pub fn build(dir: &Path, only: &[&str]) -> Output {
             if !(2..=30).contains(&minutes) {
                 c.report.error(head.line_of("minutes"), "`minutes` must be 2 to 30");
             }
-            for (key, line) in head.unknown() {
-                c.report.error(line, format!("the header has no `{key}`"));
-            }
+            c.done(head);
             let steps: Vec<Value> = blocks[1..].iter().map(|b| c.step(b)).collect();
             let active = steps.iter().filter(|s| !["text", "demo"].contains(&s["type"].as_str().unwrap_or(""))).count();
             if steps.len() < 4 || active * 5 < steps.len() * 2 {
@@ -545,6 +724,33 @@ pub fn build(dir: &Path, only: &[&str]) -> Output {
             out.push((format!("lessons/{id}.json"), lesson));
         }
     }
-    out.push(("index.json".into(), json!({ "lessons": index })));
+    let wanted = |part: &str| only.is_empty() || only.contains(&part);
+    let mut endgames = vec![];
+    if wanted("endgames") {
+        let mut drills = HashSet::new();
+        for path in files(&dir.join("endgames")) {
+            let Some((id, blocks)) = open(&path, &mut ids, &mut report) else { continue };
+            endgames.push(Checker { report: &mut report }.endgames(&id, &blocks, &mut drills));
+        }
+    }
+    let mut openings = vec![];
+    if wanted("openings") {
+        for path in files(&dir.join("openings")) {
+            let Some((id, blocks)) = open(&path, &mut ids, &mut report) else { continue };
+            let (entry, full) = Checker { report: &mut report }.opening(&id, &blocks);
+            openings.push(entry);
+            out.push((format!("openings/{id}.json"), full));
+        }
+    }
+    let mut games = vec![];
+    if wanted("games") {
+        for path in files(&dir.join("games")) {
+            let Some((id, blocks)) = open(&path, &mut ids, &mut report) else { continue };
+            let (entry, full) = Checker { report: &mut report }.game(&id, &blocks);
+            games.push(entry);
+            out.push((format!("games/{id}.json"), full));
+        }
+    }
+    out.push(("index.json".into(), json!({ "lessons": index, "endgames": endgames, "openings": openings, "games": games })));
     Output { files: out, report }
 }

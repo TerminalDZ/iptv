@@ -137,3 +137,34 @@ node scripts/verify-content.mjs apps/web/public/data/content rook
 
 Errors stop the build. Look at every warning: a move that cannot be played in
 the positions shown is usually a mistake in the text.
+
+## Endgames: `content/endgames/NN-family.txt`
+
+One file per family. Header: `icon` (K Q R B N P), `title.*` (46), `intro.*` (260). Then `[drill]` blocks:
+
+- `id`: short, unique among all drills, such as `lucena`;
+- `rating`: 400 to 2700, the strength at which the drill makes sense;
+- `fen`: the learner has the move and plays this side;
+- `goal`: `mate` (elementary mates), `win` (the app stops once the win is beyond doubt) or `draw` (hold for 12 moves);
+- `name.*` (60) and `en`/`fr`/`ar` (340): the method in a few sentences, exact enough to be followed. No bare variations: say what to do and why;
+- optional `arrows`, `squares`.
+
+The learner plays against Stockfish at full strength, so the goal must really be reachable from the position.
+
+## Openings: `content/openings/NN-id.txt`
+
+Header: `side` (white or black, the learner's side), `rating`, `moves` (the moves that define the opening, in SAN), `title.*` (46), `goal.*` (160: the idea and who it suits). Then:
+
+- `[plan]`: `title.*` (60), `fen`, text (340), `arrows`/`squares`: typical plans, pawn structures and tricks for the learner's side;
+- `[line]`: `title.*` (60) and a list like the one of `[demo]`, always from the start of the game, 6 to 30 moves counted for both sides, ending with a note. The learner has to play every move of their own side from memory, so these must be good moves; mistakes are for the opponent, marked `?`.
+
+Lines of one opening should agree with each other: in the same position the learner always plays the same move.
+
+## Model games: `content/games/NN-id.txt`
+
+Header: `side` (whose moves the learner guesses, normally the winner), `white`, `black`, `place` as `en | fr | ar`, `year`, `result`, `rating`, `title.*` (60), `goal.*` (200: what this game teaches). Then one `[moves]` block with the complete game as a list like the one of `[demo]`, at least 6 notes, the last move with a note that sums up the lesson. Marks `!` and `?` are checked against the engine.
+
+Checking works as for lessons, with the part instead of the stage:
+
+    ./target/lab/bin/forge content content target/lab/endgames endgames
+    JOBS=1 node scripts/verify-content.mjs target/lab/endgames <id>
