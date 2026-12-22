@@ -191,6 +191,9 @@ fn skill_for(m: &MoveFacts, in_trouble: bool) -> Skill {
     }
 }
 
+/// The cost of the mistakes behind one skill, and each of them with its game and ply.
+type Bucket = (f64, Vec<(f64, String, usize)>);
+
 pub fn report(games: &[GameFacts]) -> Report {
     let mut total = Record::default();
     let (mut as_white, mut as_black) = (Record::default(), Record::default());
@@ -198,7 +201,7 @@ pub fn report(games: &[GameFacts]) -> Report {
     let mut phases: BTreeMap<String, (f64, u32)> = BTreeMap::new();
     let mut openings: BTreeMap<(String, bool), Record> = BTreeMap::new();
     let mut causes: BTreeMap<String, u32> = BTreeMap::new();
-    let mut buckets: BTreeMap<Skill, (f64, Vec<(f64, String, usize)>)> = BTreeMap::new();
+    let mut buckets: BTreeMap<Skill, Bucket> = BTreeMap::new();
     let (mut errors, mut trouble_errors) = (0u32, 0u32);
     let (mut err_time, mut err_n, mut ok_time, mut ok_n) = (0.0, 0u32, 0.0, 0u32);
     let (mut winning, mut converted, mut lost, mut saved) = (0u32, 0.0, 0u32, 0.0);
@@ -285,7 +288,7 @@ pub fn report(games: &[GameFacts]) -> Report {
         .into_iter()
         .map(|((name, white), record)| OpeningRecord { name, white, record: record.finish() })
         .collect();
-    openings.sort_by(|a, b| b.record.games.cmp(&a.record.games));
+    openings.sort_by_key(|o| std::cmp::Reverse(o.record.games));
 
     let ratings: Vec<f64> = games.iter().filter_map(|g| g.rating).collect();
     let total = total.finish();

@@ -2,7 +2,7 @@
 
 /// Every move the policy head can express, seen from the side to move, with the
 /// flattened index (`plane * 64 + square`) of the output that scores it.
-pub const MOVES: [(&str, u16); 1858] = [
+pub static MOVES: [(&str, u16); 1858] = [
     ("a1b1", 896), ("a1c1", 960), ("a1d1", 1024), ("a1e1", 1088), ("a1f1", 1152), ("a1g1", 1216),
     ("a1h1", 1280), ("a1a2", 0), ("a1b2", 448), ("a1c2", 3648), ("a1a3", 64), ("a1b3", 3584),
     ("a1c3", 512), ("a1a4", 128), ("a1d4", 576), ("a1a5", 192), ("a1e5", 640), ("a1a6", 256),

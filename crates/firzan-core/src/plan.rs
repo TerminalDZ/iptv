@@ -146,7 +146,7 @@ pub fn daily(state: &State) -> Vec<Task> {
     if state.unreviewed_games > 0 && session.left >= 8 {
         session.add(Task::ReviewGame { minutes: 8 });
     }
-    if level >= 1 && state.day % 3 == 0 && session.left >= 6 {
+    if level >= 1 && state.day.is_multiple_of(3) && session.left >= 6 {
         session.add(Task::Endgame { minutes: 5 });
     }
     if session.left >= 8 {

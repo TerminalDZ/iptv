@@ -558,7 +558,7 @@ fn write_line(level: &[WriteNode], ply: u32, mut number: bool, out: &mut String)
 
 /// Writes one move and tells whether the next one needs its move number.
 fn write_move(node: &WriteNode, ply: u32, number: bool, out: &mut String) -> bool {
-    if ply % 2 == 0 {
+    if ply.is_multiple_of(2) {
         out.push_str(&format!("{}. ", ply / 2 + 1));
     } else if number {
         out.push_str(&format!("{}... ", ply / 2 + 1));

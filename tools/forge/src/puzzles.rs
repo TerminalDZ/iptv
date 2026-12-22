@@ -50,7 +50,7 @@ fn verify(id: &str, rating: u16, fen: &str, moves: &str, themes: &str) -> Option
         return None;
     }
     let mask = names.iter().filter_map(|t| theme_bit(t)).fold(0, |a, b| a | b);
-    (list.len() >= 2 && list.len() % 2 == 0).then(|| Source {
+    (list.len() >= 2 && list.len().is_multiple_of(2)).then(|| Source {
         id: id.into(),
         rating,
         themes: mask,

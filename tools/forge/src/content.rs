@@ -330,7 +330,7 @@ impl Checker<'_> {
         if let Some(pos) = &pos {
             let line = b.line_of("solution");
             let plies = self.line(line, pos, b.get("solution").unwrap_or_default());
-            if plies.len() % 2 == 0 {
+            if plies.len().is_multiple_of(2) {
                 self.report.error(line, "the solution must start and end with the learner's move");
             }
             let alts: Vec<String> = b

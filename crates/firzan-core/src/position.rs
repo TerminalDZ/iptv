@@ -3,7 +3,7 @@
 use crate::{Error, Result};
 use serde::Serialize;
 use shakmaty::{
-    CastlingMode, Chess, Color, EnPassantMode, File, Move, Piece, Position, PositionErrorKinds,
+    CastlingMode, Chess, Color, EnPassantMode, Move, Piece, Position, PositionErrorKinds,
     Rank, Role, Square, fen::Fen, san::SanPlus, uci::UciMove,
 };
 use std::collections::BTreeMap;
@@ -15,6 +15,7 @@ pub const START_FEN: &str = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq 
 /// Sloppy input is common in the wild (missing counters, stale castling rights
 /// or en-passant squares), so those defects are repaired; positions that cannot
 /// occur at all, such as one without a king, are refused.
+#[allow(clippy::result_large_err)] // The library's own error type, repaired or translated right here.
 pub fn parse_fen(fen: &str) -> Result<Chess> {
     let fen = fen.trim();
     let parsed: Fen = fen.parse().map_err(|_| Error::new("fen_syntax", fen))?;
@@ -327,7 +328,7 @@ pub fn free_moves(board_fen: &str, sq: Square) -> Result<Vec<String>> {
 }
 
 pub fn is_light(sq: Square) -> bool {
-    (u32::from(File::from(sq.file())) + u32::from(sq.rank())) % 2 == 1
+    (u32::from(sq.file()) + u32::from(sq.rank())) % 2 == 1
 }
 
 #[cfg(test)]
