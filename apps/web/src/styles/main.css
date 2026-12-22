@@ -22,6 +22,8 @@
   --glaze-soft: #143f41;
   --on-glaze: #04201f;
   --sun: #f2c14e;
+  /* The last move on the board, the same in both themes. */
+  --mark: #f2c14e;
   --good: #5ecb8b;
   --bad: #ff6b5e;
   --info: #6fb7ff;

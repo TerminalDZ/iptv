@@ -36,6 +36,7 @@ export function usePlayout(onEnd?: (won: boolean, clean: boolean) => void) {
   let needMate = false
   let abort = new AbortController()
   let lines: Map<string, EngineLine> = new Map()
+  let depth = 0
 
   const mine = (l: { cp?: number | null; mate?: number | null }) => {
     const white = l.mate != null ? (l.mate > 0 ? 100 : 0) : winPercent(l.cp ?? 0)
@@ -73,7 +74,23 @@ export function usePlayout(onEnd?: (won: boolean, clean: boolean) => void) {
     if (known) return known
     const result = await engine().search({ fen, movetime: 450, depth: 24, signal: abort.signal })
     if (result.lines[0]) lines.set(fen, result.lines[0])
+    depth = result.depth
     return result.lines[0]
+  }
+
+  const holds = (l: EngineLine) => (s.goal === 'draw' ? mine(l) >= 22 : mine(l) >= enough(s.fen))
+
+  /**
+   * A short search misses slow wins: a cut-off king, a bad bishop, a waiting
+   * game. So nobody hears that a move was wrong before a long second look.
+   */
+  async function sure(first: EngineLine): Promise<EngineLine> {
+    if (holds(first) || (first.mate != null && mine(first) === 0)) return first
+    const { lines: found } = await engine().search({
+      fen: s.fen, movetime: 5000, depth: 40, signal: abort.signal, until: (r) => r.depth > depth && holds(r.lines[0]!),
+    })
+    if (found[0]) lines.set(s.fen, found[0])
+    return found[0] ?? first
   }
 
   function end(won: boolean) {
@@ -110,10 +127,11 @@ export function usePlayout(onEnd?: (won: boolean, clean: boolean) => void) {
       apply(ply)
       s.moves++
       if (over(ply, true)) return
-      const reply = await best(s.fen)
-      if (!reply) return
+      const first = await best(s.fen)
+      if (!first) return
+      const reply = await sure(first)
       const chance = mine(reply)
-      if (s.goal === 'draw' ? chance < 22 : chance < enough(s.fen)) {
+      if (!holds(reply)) {
         s.better = (await best(before.fen))?.pv.split(' ')[0] ?? null
         s.slips++
         s.phase = 'slipped'

@@ -80,7 +80,7 @@ onBeforeUnmount(() => {
 
 <template>
   <svg ref="el" class="mini" viewBox="0 0 8 8" aria-hidden="true">
-    <rect v-for="sq in last" :key="sq" :x="place(sq)[0]" :y="place(sq)[1]" width="1" height="1" fill="var(--sun)" opacity=".5" />
+    <rect v-for="sq in last" :key="sq" :x="place(sq)[0]" :y="place(sq)[1]" width="1" height="1" fill="var(--mark)" opacity=".5" />
     <template v-for="m in men" :key="m.id"><image v-show="!m.gone" :data-id="m.id" :x="place(m.home)[0]" :y="place(m.home)[1]" width="1" height="1" :href="pieceUrl(m.code, settings.pieces)" /></template>
   </svg>
 </template>

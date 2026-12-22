@@ -35,7 +35,7 @@ const marks = computed(() => {
 
 <template>
   <svg class="mini" viewBox="0 0 8 8" aria-hidden="true">
-    <rect v-for="(m, i) in marks" :key="`m${i}`" :x="m.x" :y="m.y" width="1" height="1" fill="var(--sun)" opacity=".5" />
+    <rect v-for="(m, i) in marks" :key="`m${i}`" :x="m.x" :y="m.y" width="1" height="1" fill="var(--mark)" opacity=".5" />
     <image v-for="(p, i) in pieces" :key="i" :x="p.x" :y="p.y" width="1" height="1" :href="p.url" />
   </svg>
 </template>

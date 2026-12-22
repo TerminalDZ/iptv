@@ -90,7 +90,10 @@ const queue = [...jobs]
 await Promise.all(
   Array.from({ length: Number(process.env.JOBS) || Math.min(4, availableParallelism()) }, async () => {
     const engine = new Engine()
-    for (let job; (job = queue.shift()); ) await check(engine, job).catch((e) => say(job, `failed: ${e}`))
+    for (let job; (job = queue.shift()); ) {
+      engine.forget()
+      await check(engine, job).catch((e) => say(job, `failed: ${e}`))
+    }
     engine.quit()
   }),
 )

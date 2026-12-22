@@ -25,6 +25,8 @@ export interface SearchOptions {
   /** Limits playing strength; Stockfish supports 1320–3190. */
   elo?: number
   onUpdate?: (result: EngineResult) => void
+  /** Ends the search early once the result answers the question. */
+  until?: (result: EngineResult) => boolean
   signal?: AbortSignal
 }
 
@@ -121,7 +123,10 @@ export class Engine {
           }
           result.depth = Number(field('depth') ?? 0)
           result.nps = Number(field('nps') ?? 0)
-          if (index + 1 === result.lines.length) o.onUpdate?.({ ...result, lines: [...result.lines] })
+          if (index + 1 === result.lines.length) {
+            o.onUpdate?.({ ...result, lines: [...result.lines] })
+            if (o.until?.(result)) stop()
+          }
         } else if (line.startsWith('bestmove')) {
           this.listener = null
           o.signal?.removeEventListener('abort', stop)

@@ -53,6 +53,11 @@ export class Engine {
     })
   }
 
+  /** Forgets what earlier positions taught, so that results can be repeated. */
+  forget() {
+    this.child.stdin.write('ucinewgame\n')
+  }
+
   quit() {
     this.child.stdin.end('quit\n')
   }

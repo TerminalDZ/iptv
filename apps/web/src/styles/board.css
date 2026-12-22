@@ -7,8 +7,8 @@ cg-board {
 }
 .manipulable cg-board { cursor: pointer; }
 cg-board square { position: absolute; top: 0; left: 0; width: 12.5%; height: 12.5%; pointer-events: none; }
-cg-board square.last-move { background: color-mix(in srgb, var(--sun), transparent 52%); will-change: transform; }
-cg-board square.selected { background: color-mix(in srgb, var(--clay), transparent 45%); }
+cg-board square.last-move { background: color-mix(in srgb, var(--mark), transparent 52%); will-change: transform; }
+cg-board square.selected { background: color-mix(in srgb, #ff8552, transparent 45%); }
 cg-board square.check { animation: alarm 0.9s ease-in-out 2 alternate; background: radial-gradient(circle, #ff3b30 0%, #e0301f 28%, transparent 78%); }
 cg-board square.move-dest { background: radial-gradient(circle, rgb(9 26 28 / 0.42) 22%, transparent 23%); pointer-events: auto; }
 cg-board square.oc.move-dest { background: radial-gradient(circle, transparent 0 78%, rgb(9 26 28 / 0.42) 79%); }
@@ -19,7 +19,7 @@ cg-board square.hl-good { background: color-mix(in srgb, #38b26f, transparent 38
 cg-board square.hl-bad { background: color-mix(in srgb, #f2574b, transparent 32%); }
 cg-board square.hl-focus { background: color-mix(in srgb, #ff8552, transparent 38%); }
 cg-board square.hl-line { background: color-mix(in srgb, #ff8552, transparent 72%); }
-cg-board square.hl-star::after { content: ''; position: absolute; inset: 24%; background: var(--sun); clip-path: polygon(50% 0, 62% 21%, 85% 15%, 79% 38%, 100% 50%, 79% 62%, 85% 85%, 62% 79%, 50% 100%, 38% 79%, 15% 85%, 21% 62%, 0 50%, 21% 38%, 15% 15%, 38% 21%); filter: drop-shadow(0 1px 1px rgb(0 0 0 / 0.45)); }
+cg-board square.hl-star::after { content: ''; position: absolute; inset: 24%; background: var(--mark); clip-path: polygon(50% 0, 62% 21%, 85% 15%, 79% 38%, 100% 50%, 79% 62%, 85% 85%, 62% 79%, 50% 100%, 38% 79%, 15% 85%, 21% 62%, 0 50%, 21% 38%, 15% 15%, 38% 21%); filter: drop-shadow(0 1px 1px rgb(0 0 0 / 0.45)); }
 .cg-wrap piece {
   position: absolute; top: 0; left: 0; width: 12.5%; height: 12.5%; background-size: cover; z-index: 2; will-change: transform; pointer-events: none;
 }

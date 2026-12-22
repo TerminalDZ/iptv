@@ -26,6 +26,7 @@
     "@playwright/test": "^1.63.0",
     "@types/node": "^26.6.12",
     "@vitejs/plugin-vue": "^6.1.2",
+    "axe-core": "^4.14.1",
     "binaryen": "^132.0.0",
     "fake-indexeddb": "^6.2.9",
     "typescript": "5.9",

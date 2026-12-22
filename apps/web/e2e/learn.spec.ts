@@ -115,7 +115,10 @@ const solve: { [K in LessonStep['type']]: (app: App, step: Extract<LessonStep, {
         continue
       }
       await expect(app.page.getByText(t('play.yourMove')).or(next(app)).or(back).first()).toBeVisible()
-      if (await app.page.getByText(t('play.yourMove')).isVisible()) await app.move(await app.best(15))
+      if (!(await app.page.getByText(t('play.yourMove')).isVisible())) continue
+      const before = await app.fen()
+      await app.move(await app.best(15))
+      await expect.poll(() => app.fen()).not.toBe(before)
     }
   },
 }

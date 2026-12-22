@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs'
+import { createRequire } from 'node:module'
 import { LOCALES, setLocale, t } from '../src/i18n'
 import { expect, settle, test } from './kit'
 
@@ -25,6 +27,27 @@ for (const lang of LOCALES) {
         // A key instead of its translation, a hole or a value that is not one.
         expect(text, path).not.toMatch(/\b(nav|home|puzzle|play|lesson|open|end|model|tools|dia|me|award|hi|test|settings|plan|skill|grade)\.[a-z]\w*\b|\{\w+\}|\bundefined\b|\bNaN\b|\[object/)
       })
+    }
+  })
+}
+
+const axe = readFileSync(createRequire(import.meta.url).resolve('axe-core/axe.min.js'), 'utf8')
+for (const theme of ['dark', 'light'] as const) {
+  test(`every page meets the accessibility rules in the ${theme} theme`, async ({ app, page }) => {
+    test.setTimeout(150_000)
+    await page.emulateMedia({ reducedMotion: 'reduce' })
+    await settle(app)
+    await app.open('/settings')
+    await app.button(`settings.theme.${theme}`).click()
+    for (const path of PAGES) {
+      await app.open(path)
+      await expect(page.locator('h1').first()).toBeVisible()
+      // Text that is still fading in would count as too pale.
+      await page.waitForTimeout(500)
+      // Past the content security policy, as a tool of the browser and not of the page.
+      const found = await page.evaluate(`${axe};axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'best-practice'] }).then((r) => r.violations.flatMap((v) => v.nodes.map((n) => v.id + ': ' + n.html.slice(0, 160))))`) as string[]
+      // The large squares behind the heading of the tools are only decoration.
+      expect.soft(found.filter((x) => !(path === '/tools' && /^color-contrast: <b [^>]*--i/.test(x))), path).toEqual([])
     }
   })
 }

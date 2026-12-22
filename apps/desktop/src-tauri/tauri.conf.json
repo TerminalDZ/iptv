@@ -43,6 +43,6 @@
     "homepage": "https://github.com/TerminalDZ/chess",
     "windows": { "webviewInstallMode": { "type": "downloadBootstrapper" }, "nsis": { "languages": ["English", "French", "Arabic"], "displayLanguageSelector": true } },
     "macOS": { "minimumSystemVersion": "11.0", "signingIdentity": "-" },
-    "linux": { "deb": { "section": "games" } }
+    "linux": { "deb": { "section": "games" }, "appimage": { "bundleMediaFramework": true } }
   }
 }
