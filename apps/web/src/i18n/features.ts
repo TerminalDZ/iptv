@@ -75,7 +75,7 @@ export const features = {
   'import.nothingNew': ['You already have these games.', 'Vous avez déjà ces parties.', 'هذه المباريات موجودة لديك.'],
   'import.error.user': ['Nobody has that username. Check the spelling.', "Ce pseudo n'existe pas. Vérifiez l'orthographe.", 'لا يوجد مستخدم بهذا الاسم. تحقق من الكتابة.'],
   'import.error.limit': ['The site asks to slow down. Wait a minute and try again.', 'Le site demande de ralentir. Attendez une minute puis réessayez.', 'يطلب الموقع التمهل. انتظر دقيقة ثم أعد المحاولة.'],
-  'import.error.network': ['The site could not be reached. Check your connection.', "Le site est injoignable. Vérifiez votre connexion.", 'تعذر الوصول إلى الموقع. تحقق من الاتصال.'],
+  'import.error.network': ['The site could not be reached. Check your connection, or download your games there and open the file here.', "Le site est injoignable. Vérifiez votre connexion, ou téléchargez vos parties là-bas puis ouvrez le fichier ici.", 'تعذر الوصول إلى الموقع. تحقق من الاتصال، أو نزّل مبارياتك من هناك ثم افتح الملف هنا.'],
   'import.error.empty': ['No games were found there.', "Aucune partie n'a été trouvée.", 'لم يُعثر على مباريات.'],
   'import.error.link': ['That is not the address of a Lichess game or study. For Chess.com, import by username.', "Ce n'est pas l'adresse d'une partie ou étude Lichess. Pour Chess.com, importez avec votre pseudo.", 'هذا ليس رابط مباراة أو دراسة على Lichess. لموقع Chess.com استورد باسم المستخدم.'],
   'import.error.private': ['This game or study is private.', 'Cette partie ou étude est privée.', 'هذه المباراة أو الدراسة خاصة.'],

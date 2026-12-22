@@ -95,6 +95,30 @@ test('games come in from Chess.com and Lichess', async ({ app, page }) => {
   await app.fits()
 })
 
+test('a Lichess address works in both fields', async ({ app, page }) => {
+  await settle(app)
+  await sites(app)
+  await app.open('/games')
+  await app.button('import.other').click()
+  await page.locator('textarea').fill(' https://lichess.org/q7ZvsdUF/black#12 ')
+  await page.locator('textarea').locator('xpath=ancestor::form').getByRole('button').click()
+  const rows = page.locator('.list li')
+  await expect(rows).toHaveCount(1)
+  await expect(rows.first()).toContainText('someone')
+
+  await app.button('import.title').click()
+  await app.button('import.other').click()
+  const link = page.locator('input[inputmode=url]')
+  await link.fill('https://www.chess.com/game/live/123456')
+  await link.press('Enter')
+  await expect(page.getByRole('alert')).toHaveText(t('import.error.link'))
+  await link.fill('lichess.org/q7ZvsdUF')
+  await link.press('Enter')
+  await expect(page.getByRole('alert')).toHaveCount(0)
+  // The same game is not kept twice.
+  await expect(rows).toHaveCount(1)
+})
+
 test('an unknown player gets a clear answer', async ({ app, page }) => {
   await settle(app)
   await page.route('https://api.chess.com/**', (route) => route.fulfill({ status: 404, json: {}, headers: { 'access-control-allow-origin': '*', 'cross-origin-resource-policy': 'cross-origin' } }))

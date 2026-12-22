@@ -250,12 +250,12 @@ export async function importLichess(user: string, o: ImportOptions): Promise<Sav
 
 /** A Lichess game, study or study chapter from its address. */
 export async function importLink(link: string, user: string): Promise<SavedGame[]> {
-  const url = URL.parse(link.trim())
-  if (!url?.hostname.endsWith('lichess.org')) throw new ImportError('link')
-  const parts = url.pathname.split('/').filter(Boolean)
+  const path = /^(?:https?:\/\/)?(?:www\.)?lichess\.org\/([^?#]+)/.exec(link.trim())?.[1]
+  if (!path) throw new ImportError('link')
+  const parts = path.split('/').filter(Boolean)
   if (parts[0] === 'study' && parts[1]) {
-    const path = parts.slice(1, 3).join('/')
-    const pgn = await (await request(`https://lichess.org/api/study/${path}.pgn`)).text()
+    const study = parts.slice(1, 3).join('/')
+    const pgn = await (await request(`https://lichess.org/api/study/${study}.pgn`)).text()
     return importPgn(pgn, [user])
   }
   const id = parts.find((p) => /^\w{8}(\w{4})?$/.test(p))?.slice(0, 8)

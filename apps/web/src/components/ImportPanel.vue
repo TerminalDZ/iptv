@@ -53,7 +53,9 @@ const account = () => {
   void run((signal) => load(user, { max: max.value, speeds: speeds.value, signal, onProgress: (n) => (found.value = n) }))
 }
 const names = () => [profile.name, settings.chesscom, settings.lichess]
-const text = () => void run(() => importPgn(pgn.value, names()))
+const isLink = (s: string) => /^\s*(https?:\/\/|lichess\.org\/)\S+\s*$/.test(s)
+/** People paste addresses into the field for moves, too. */
+const text = () => void run(() => (isLink(pgn.value) ? importLink(pgn.value, settings.lichess) : importPgn(pgn.value, names())))
 const fromLink = () => void run(() => importLink(link.value, settings.lichess))
 async function files(list?: FileList | null) {
   over.value = false
@@ -101,7 +103,7 @@ async function files(list?: FileList | null) {
       </form>
       <form class="field" @submit.prevent="fromLink">
         <span id="link">{{ t('import.link') }}</span>
-        <div class="row"><input v-model="link" class="input" dir="ltr" type="url" aria-labelledby="link" placeholder="https://lichess.org/study/…" /><button class="btn" :disabled="busy || !link.trim()">{{ t('import.go') }}</button></div>
+        <div class="row"><input v-model="link" class="input" dir="ltr" inputmode="url" aria-labelledby="link" placeholder="https://lichess.org/study/…" /><button class="btn" :disabled="busy || !link.trim()">{{ t('import.go') }}</button></div>
       </form>
     </template>
     <p v-if="failure" class="bad" role="alert">{{ failure }}</p>

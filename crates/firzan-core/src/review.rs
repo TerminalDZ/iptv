@@ -150,38 +150,47 @@ fn std_dev(values: &[f64]) -> f64 {
     (values.iter().map(|v| (v - mean).powi(2)).sum::<f64>() / values.len() as f64).sqrt()
 }
 
-/// Mean of the volatility-weighted and harmonic means of move accuracies.
-/// `wins` holds White's winning chances for every position, start included.
-pub fn game_accuracy(wins: &[f64], start: Color) -> (Option<f64>, Option<f64>) {
+/// The accuracy of every move and its weight: moves count for more where the
+/// chances of the game were swinging. `wins` holds White's winning chances for
+/// every position, start included.
+fn weigh(wins: &[f64], start: Color) -> Vec<(f64, f64)> {
     if wins.len() < 2 {
-        return (None, None);
+        return vec![];
     }
     let window = ((wins.len() - 1) / 10).clamp(2, 8);
     let mut windows: Vec<&[f64]> =
         vec![&wins[..window.min(wins.len())]; window.min(wins.len()) - 2];
     windows.extend(wins.windows(window));
     let weights = windows.iter().map(|w| std_dev(w).clamp(0.5, 12.0));
-    let mut sides: [Vec<(f64, f64)>; 2] = [vec![], vec![]];
-    for (i, (pair, weight)) in wins.windows(2).zip(weights).enumerate() {
-        let white = (i % 2 == 0) == start.is_white();
-        let accuracy = if white {
+    let accuracy = |i: usize, pair: &[f64]| {
+        if i.is_multiple_of(2) == start.is_white() {
             move_accuracy(pair[0], pair[1])
         } else {
             move_accuracy(100.0 - pair[0], 100.0 - pair[1])
-        };
-        sides[usize::from(!white)].push((accuracy, weight));
-    }
-    let side = |moves: &[(f64, f64)]| {
-        if moves.is_empty() {
-            return None;
         }
-        let total: f64 = moves.iter().map(|(_, w)| w).sum();
-        let weighted = moves.iter().map(|(a, w)| a * w).sum::<f64>() / total;
-        let harmonic =
-            moves.len() as f64 / moves.iter().map(|(a, _)| 1.0 / a.max(1.0)).sum::<f64>();
-        Some((weighted + harmonic) / 2.0)
     };
-    (side(&sides[0]), side(&sides[1]))
+    wins.windows(2).zip(weights).enumerate().map(|(i, (p, w))| (accuracy(i, p), w)).collect()
+}
+
+/// Mean of the volatility-weighted and harmonic means of move accuracies.
+fn combine(moves: impl Iterator<Item = (f64, f64)> + Clone) -> Option<f64> {
+    let count = moves.clone().count();
+    if count == 0 {
+        return None;
+    }
+    let total: f64 = moves.clone().map(|(_, w)| w).sum();
+    let weighted = moves.clone().map(|(a, w)| a * w).sum::<f64>() / total;
+    let harmonic = count as f64 / moves.map(|(a, _)| 1.0 / a.max(1.0)).sum::<f64>();
+    Some((weighted + harmonic) / 2.0)
+}
+
+/// Accuracy of both sides in percent, computed like on Lichess:
+/// <https://lichess.org/page/accuracy>.
+pub fn game_accuracy(wins: &[f64], start: Color) -> (Option<f64>, Option<f64>) {
+    let all = weigh(wins, start);
+    let first = combine(all.iter().copied().step_by(2));
+    let second = combine(all.iter().copied().skip(1).step_by(2));
+    start.fold_wb((first, second), (second, first))
 }
 
 /// Where the middlegame and the endgame begin, following Lichess's `Divider`.
@@ -450,6 +459,7 @@ pub fn review(input: &Input) -> Result<Review> {
     }
 
     let (white_acc, black_acc) = game_accuracy(&wins, start.turn());
+    let weighed = weigh(&wins, start.turn());
     let side = |color: Color, accuracy: Option<f64>| {
         let name = color_name(color);
         let own: Vec<&ReviewedMove> = moves.iter().filter(|m| m.color == name).collect();
@@ -473,10 +483,11 @@ pub fn review(input: &Input) -> Result<Review> {
             (Phase::Middlegame, "middlegame"),
             (Phase::Endgame, "endgame"),
         ] {
-            let scores: Vec<f64> =
-                own.iter().filter(|m| m.phase == phase).map(|m| m.accuracy).collect();
-            if scores.len() >= 3 {
-                report.phases.insert(key, scores.iter().sum::<f64>() / scores.len() as f64);
+            // The same formula as for the whole game, so that the numbers compare.
+            let part: Vec<(f64, f64)> =
+                own.iter().filter(|m| m.phase == phase).map(|m| weighed[m.ply - 1]).collect();
+            if part.len() >= 3 {
+                report.phases.extend(combine(part.iter().copied()).map(|a| (key, a)));
             }
         }
         report
@@ -511,6 +522,15 @@ mod tests {
         // Ten points lost are worth 63.6 % plus the one-point uncertainty bonus.
         assert!((move_accuracy(60.0, 50.0) - 64.6).abs() < 0.1);
         assert_eq!(move_accuracy(100.0, 0.0), 0.0);
+    }
+
+    #[test]
+    fn the_whole_game_lies_between_its_halves() {
+        let wins: Vec<f64> = (0..41).map(|i| if i % 9 == 4 { 25.0 } else { 55.0 }).collect();
+        let all = weigh(&wins, Color::White);
+        let part = |range: std::ops::Range<usize>| combine(all[range].iter().copied()).unwrap();
+        let (a, b, whole) = (part(0..20), part(20..40), part(0..40));
+        assert!(a.min(b) - 1.0 <= whole && whole <= a.max(b) + 1.0, "{a} {b} {whole}");
     }
 
     #[test]
