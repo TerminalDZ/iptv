@@ -1,7 +1,0 @@
-target/
-node_modules/
-dist/
-*.log
-.DS_Store
-apps/web/src/wasm/
-apps/web/public/data/content/
