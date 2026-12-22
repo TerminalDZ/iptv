@@ -30,6 +30,8 @@ const props = withDefaults(
     badge?: { square: string; svg: string } | null
     /** Emits every clicked square instead of moving pieces. */
     pickSquares?: boolean
+    /** Moves by square for boards without kings, instead of the legal ones. */
+    free?: Record<string, string[]>
     premoves?: boolean
     coordinates?: boolean
     /** Position text for screen readers; defaults to a generic label. */
@@ -86,7 +88,7 @@ function sync() {
     movable: {
       free: false,
       color: props.pickSquares ? undefined : (props.movable ?? undefined),
-      dests: new Map(mine ? (Object.entries(p.dests) as [Key, Key[]][]) : []),
+      dests: new Map(Object.entries(props.free ?? (mine ? p.dests : {})) as [Key, Key[]][]),
       showDests: settings.destinations,
     },
     premovable: { enabled: !!props.premoves },
@@ -143,7 +145,7 @@ onMounted(() => {
 onBeforeUnmount(() => api.value?.destroy())
 
 watch(
-  () => [props.fen, props.orientation, props.movable, props.lastMove, props.marks, props.pickSquares, props.coordinates,
+  () => [props.fen, props.orientation, props.movable, props.lastMove, props.marks, props.pickSquares, props.coordinates, props.free,
     settings.coordinates, settings.animation, settings.destinations],
   () => {
     promoting.value = null

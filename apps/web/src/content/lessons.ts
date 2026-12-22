@@ -11,14 +11,23 @@ export interface LessonInfo {
   steps: number
 }
 
+interface Marks {
+  /** `e2e4` or, with a colour, `r:e2e4`. */
+  arrows?: string[]
+  squares?: string[]
+  flip?: boolean
+}
+
+/** What `forge content` writes; the format is described in content/README.md. */
 export type LessonStep =
-  | { type: 'text'; fen: string; text: Localized; arrows?: string[]; squares?: string[]; flip?: boolean }
-  | { type: 'move'; fen: string; prompt: Localized; solution: string[]; alts?: string[]; hint?: Localized; success?: Localized; flip?: boolean }
-  | { type: 'quiz'; fen?: string; question: Localized; options: { text: Localized; correct?: boolean; why?: Localized }[]; arrows?: string[]; squares?: string[]; flip?: boolean }
-  | { type: 'squares'; fen: string; question: Localized; answer: string[]; why?: Localized; flip?: boolean }
-  | { type: 'demo'; fen: string; intro?: Localized; moves: { san: string; note?: Localized; arrows?: string[] }[]; flip?: boolean }
-  | { type: 'play'; fen: string; goal: 'win' | 'draw' | 'mate'; text: Localized; flip?: boolean }
-  | { type: 'practice'; theme: string[]; rating: number; count: number; text?: Localized }
+  | ({ type: 'text'; fen: string; text: Localized } & Marks)
+  | ({ type: 'move'; fen: string; prompt: Localized; solution: string[]; alts?: string[]; hint?: Localized; success: Localized; told?: boolean } & Marks)
+  | ({ type: 'quiz'; fen?: string; question: Localized; options: { text: Localized; correct: boolean; why?: Localized }[] } & Marks)
+  | ({ type: 'squares'; fen: string; question: Localized; answer: string[]; why?: Localized } & Marks)
+  | ({ type: 'collect'; fen: string; piece: string; targets: string[]; par: number; text: Localized } & Marks)
+  | ({ type: 'demo'; fen: string; intro?: Localized; moves: { uci: string; mark?: string; note?: Localized; arrows?: string[] }[] } & Marks)
+  | ({ type: 'play'; fen: string; goal: 'win' | 'draw' | 'mate'; text: Localized } & Marks)
+  | { type: 'practice'; themes: string[]; rating: number; count: number; text?: Localized }
 
 export interface Lesson extends Omit<LessonInfo, 'steps'> {
   steps: LessonStep[]
