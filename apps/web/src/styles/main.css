@@ -195,6 +195,15 @@ textarea.input { min-height: 130px; line-height: 1.5; resize: vertical; }
   .boardroom { grid-template-columns: minmax(0, 1fr); padding: 12px 12px 24px; gap: 14px; }
   .boardroom > :first-child { width: 100%; max-width: min(100%, calc(100dvh - 260px)); min-width: min(100%, 300px); margin-inline: auto; }
 }
+/* On a phone the board, the coach and the next action fit on one screen. */
+@media (max-width: 560px) {
+  .boardroom { gap: 8px; padding-top: 8px; }
+  .boardroom > aside { gap: 10px; }
+  .boardroom > aside h1 { font-size: 18px; }
+  .boardroom .says { gap: 8px; }
+  .boardroom .says > svg { width: 46px; height: auto; flex: none; }
+  .boardroom .bubble { font-size: 15px; line-height: 1.45; padding: 9px 13px; min-height: 0; margin-bottom: 4px; }
+}
 
 .bar { height: 9px; border-radius: 9px; background: var(--panel-3); overflow: hidden; }
 .bar > i { display: block; height: 100%; border-radius: 9px; background: var(--glaze); transition: width 0.4s ease; }

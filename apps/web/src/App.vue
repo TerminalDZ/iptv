@@ -66,7 +66,7 @@ watch(
       <span>{{ t('update.ready') }}</span>
       <button class="btn small primary" @click="applyUpdate">{{ t('update.apply') }}</button>
     </div>
-    <RouterView />
+    <RouterView :key="$route.path" />
   </main>
 
   <nav class="tabs" :aria-label="t('nav.main')">

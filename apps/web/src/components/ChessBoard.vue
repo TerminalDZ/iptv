@@ -81,7 +81,6 @@ function sync() {
     check: p?.check ?? false,
     lastMove: last ? [last.slice(0, 2) as Key, last.slice(2, 4) as Key] : [],
     coordinates: props.coordinates ?? settings.coordinates,
-    viewOnly: !props.movable && !props.pickSquares,
     animation: { enabled: settings.animation, duration: 180 },
     highlight: { custom: new Map(Object.entries(props.marks ?? {})) as Map<Key, string> },
     movable: {
@@ -154,11 +153,10 @@ watch(
   { deep: true },
 )
 watch(shapes, (s) => api.value?.setAutoShapes(s))
-watch(() => props.pickSquares, () => api.value?.redrawAll())
 </script>
 
 <template>
-  <div class="board-box">
+  <div class="board-box" :class="{ still: !movable && !pickSquares }">
     <div ref="el" class="cg-wrap" role="img" :aria-label="label ?? t('board.label', { fen })" />
     <div v-if="promoting" class="promo" role="dialog" :aria-label="t('board.promotion')" @click.self="cancelPromotion" @keydown.esc="cancelPromotion">
       <button v-for="(c, i) in choices" :key="c.role" :style="c.style" :autofocus="i === 0" :aria-label="t(`piece.${c.role}` as 'piece.q')" @click="done(promoting.from + promoting.to + c.role)">
@@ -171,6 +169,9 @@ watch(() => props.pickSquares, () => api.value?.redrawAll())
 
 <style scoped>
 .board-box { position: relative; width: 100%; aspect-ratio: 1; container-type: inline-size; touch-action: none; }
+/* A board nobody may move on lets a finger scroll the page. The library's own
+   view-only mode cannot be switched off once its events are bound. */
+.still { touch-action: auto; pointer-events: none; }
 .promo { position: absolute; inset: 0; z-index: 20; background: rgb(7 18 20 / 0.6); direction: ltr; border-radius: 6px; }
 .promo button { position: absolute; width: 12.5%; height: 12.5%; background: var(--ink); border-radius: 50%; padding: 1%; box-shadow: 0 2px 8px rgb(0 0 0 / 0.5); }
 [data-theme='light'] .promo button { background: #fff; }
