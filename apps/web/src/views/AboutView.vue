@@ -3,10 +3,10 @@ import { ChevronDown } from '@lucide/vue'
 import BrandMark from '@/components/BrandMark.vue'
 import CoachFigure from '@/components/CoachFigure.vue'
 import { t } from '@/i18n'
+import { REPOSITORY } from '@/lib/links'
 
 const faq = ['free', 'server', 'offline', 'level', 'master'] as const
 const keys = [[['←', '→'], 'arrows'], [['↑', '↓'], 'ends'], [['F'], 'flip']] as const
-const REPOSITORY = 'https://github.com/TerminalDZ/chess'
 const credits = [
   ['Stockfish', 'https://stockfishchess.org', 'GPL-3.0'], ['stockfish.js', 'https://github.com/nmrugg/stockfish.js', 'GPL-3.0'], ['Maia Chess', 'https://maiachess.com', 'GPL-3.0'],
   ['Lichess puzzles, openings and games', 'https://database.lichess.org', 'CC0-1.0'], ['Lichess broadcasts', 'https://huggingface.co/datasets/Lichess/tournament-chess-games', 'CC BY-SA 4.0'], ['chessground', 'https://github.com/lichess-org/chessground', 'GPL-3.0'],

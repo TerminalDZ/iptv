@@ -5,9 +5,10 @@ import ChessBoard from '@/components/ChessBoard.vue'
 import ModalBox from '@/components/ModalBox.vue'
 import ToggleRow from '@/components/ToggleRow.vue'
 import { eraseAll, exportAll, importAll } from '@/core/db'
-import { LOCALE_NAMES, LOCALES, number, t, tn } from '@/i18n'
+import { LOCALE_NAMES, LOCALES, number, t, tag, tn } from '@/i18n'
 import { dayKey } from '@/lib/days'
 import { download } from '@/lib/files'
+import { RELEASES } from '@/lib/links'
 import { install, isDesktop, offline } from '@/lib/offline'
 import { toast } from '@/lib/toast'
 import { useProfile } from '@/stores/profile'
@@ -16,15 +17,22 @@ import { BOARD_THEMES, PIECE_SETS, pieceUrl, useSettings } from '@/stores/settin
 const settings = useSettings()
 const profile = useProfile()
 const version = __APP_VERSION__
-const size = ref('…')
+const used = ref<number>()
+const size = computed(() => (used.value === undefined ? '…' : new Intl.NumberFormat(tag.value, { style: 'unit', unit: 'megabyte', maximumFractionDigits: 1 }).format(used.value / 1_048_576)))
 const erasing = ref(false)
 const restoring = ref<unknown>(null)
-const isApple = /iPhone|iPad|iPod/.test(navigator.userAgent)
+// An iPad introduces itself as a Mac, but no Mac has a touch screen.
+const isApple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)
+const isPhone = isApple || /Android/.test(navigator.userAgent)
 const depths = [[11, 'fast'], [14, 'normal'], [18, 'deep']] as const
 
 onMounted(async () => {
+  if (sessionStorage.getItem('restored')) {
+    sessionStorage.removeItem('restored')
+    toast(t('settings.imported'))
+  }
   const { usage = 0 } = (await navigator.storage?.estimate?.()) ?? {}
-  size.value = `${number(usage / 1_048_576, 1)} MB`
+  used.value = usage
 })
 const offlineText = computed(() => {
   if (offline.ready) return t('settings.offlineReady')
@@ -52,6 +60,7 @@ async function pickBackup(event: Event) {
 async function restore() {
   try {
     await importAll(restoring.value)
+    sessionStorage.setItem('restored', '1')
     location.reload()
   } catch {
     toast(t('settings.importBad'), true)
@@ -144,6 +153,7 @@ async function erase() {
             <p v-if="offline.installed">{{ t('settings.installed') }}</p>
             <button v-else-if="offline.prompt" class="btn primary" @click="install"><Download :size="19" />{{ t('settings.install') }}</button>
             <p v-else class="muted">{{ t(isApple ? 'settings.installIos' : 'settings.installOther') }}</p>
+            <p v-if="!isPhone" class="muted small"><a :href="RELEASES" target="_blank" rel="noopener">{{ t('settings.desktop') }}</a>: {{ t('settings.desktopNote') }}</p>
           </template>
           <div>
             <p class="row between"><b>{{ t('settings.offline') }}</b></p>

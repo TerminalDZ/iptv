@@ -72,6 +72,7 @@ test('a backup carries everything to an empty device', async ({ app, page }) => 
   await page.locator('input[type=file]').setInputFiles(file)
   await page.locator('dialog .btn.primary').click()
   await expect(page.locator('input[autocomplete=nickname]')).toHaveValue('Sami')
+  await expect(page.getByText(t('settings.imported'))).toBeVisible()
   await app.open('/')
   await expect(page.locator('.plan')).toContainText('Sami')
 })

@@ -158,7 +158,7 @@ export const app = {
   'settings.offlineProgress': ['Storing for offline use: {done} of {total} files', 'Enregistrement hors ligne : {done} fichiers sur {total}', 'جارٍ الحفظ للعمل دون إنترنت: {done} من {total} ملفًا'],
   'settings.offlineNone': ['This browser does not allow offline storage here.', "Ce navigateur n'autorise pas le stockage hors ligne ici.", 'هذا المتصفح لا يسمح بالتخزين دون إنترنت هنا.'],
   'settings.desktop': ['Desktop versions', 'Versions de bureau', 'نسخ الحاسوب'],
-  'settings.desktopNote': ['For Windows, macOS and Linux.', 'Pour Windows, macOS et Linux.', 'لأنظمة Windows و macOS و Linux.'],
+  'settings.desktopNote': ['Windows, macOS and Linux.', 'Windows, macOS et Linux.', 'Windows و macOS و Linux.'],
   'settings.version': ['Version {v}', 'Version {v}', 'الإصدار {v}'],
   'update.ready': ['A new version is ready.', 'Une nouvelle version est prête.', 'إصدار جديد جاهز.'],
   'update.apply': ['Update now', 'Mettre à jour', 'حدّث الآن'],

@@ -41,7 +41,6 @@ export const growth = {
   'dia.title': ['Your diagnosis', 'Votre diagnostic', 'تشخيصك'],
   'dia.sub': ['Measured over your own reviewed games: where points are lost, and what trains it.', 'Mesuré sur vos propres parties analysées : où les points se perdent, et comment y remédier.', 'مقاس من مبارياتك التي روجعت: أين تضيع النقاط، وما الذي يعالجها.'],
   'dia.empty': ['Bring in your games and I will find out what costs you the most.', 'Importez vos parties et je trouverai ce qui vous coûte le plus.', 'أحضر مبارياتك وسأعرف ما الذي يكلفك أكثر.'],
-  'dia.import': ['Bring in games', 'Importer des parties', 'استورد مباريات'],
   'dia.waiting': ['{n} game has not been analysed yet.|{n} games have not been analysed yet.', '{n} partie n’est pas encore analysée.|{n} parties ne sont pas encore analysées.', 'كل المباريات محللة.|مباراة واحدة لم تُحلَّل بعد.|مباراتان لم تُحلَّلا بعد.|{n} مباريات لم تُحلَّل بعد.|{n} مباراة لم تُحلَّل بعد.|{n} مباراة لم تُحلَّل بعد.'],
   'dia.analyse': ['Analyse {n} game|Analyse {n} games', 'Analyser {n} partie|Analyser {n} parties', 'حلّل|حلّل المباراة|حلّل المباراتين|حلّل {n} مباريات|حلّل {n} مباراة|حلّل {n} مباراة'],
   'dia.working': ['Game {n} of {total}', 'Partie {n} sur {total}', 'المباراة {n} من {total}'],
