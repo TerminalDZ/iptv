@@ -1,0 +1,16 @@
+[package]
+name = "forge"
+description = "Builds and verifies the data that ships with Firzan"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+firzan-core.workspace = true
+firzan-maia.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+flate2 = "1"
+rayon = "1"
