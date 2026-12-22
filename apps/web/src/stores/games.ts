@@ -63,6 +63,14 @@ export const useGames = defineStore('games', () => {
     list.value = list.value.map((g) => (g.id === game.id ? updated : g))
   }
 
+  /** Records which side the user played when the names did not tell. */
+  async function claim(game: SavedGame, mine: Color): Promise<SavedGame> {
+    const updated = { ...game, mine }
+    await db.put('games', updated)
+    list.value = list.value.map((g) => (g.id === game.id ? updated : g))
+    return updated
+  }
+
   const review = (id: string) => db.get<SavedReview>('kv', `review:${id}`)
 
   async function remove(ids: string[]) {
@@ -77,5 +85,5 @@ export const useGames = defineStore('games', () => {
   const get = (id: string) => list.value.find((g) => g.id === id)
   const mine = computed(() => list.value.filter((g) => g.mine))
 
-  return { list, mine, load, add, saveReview, review, remove, get }
+  return { list, mine, load, add, claim, saveReview, review, remove, get }
 })

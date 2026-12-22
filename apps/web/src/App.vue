@@ -91,8 +91,8 @@ watch(
 </template>
 
 <style scoped>
-.skip { position: fixed; z-index: 100; top: 8px; inset-inline-start: 8px; padding: 10px 16px; background: var(--ink); color: var(--bg); border-radius: 10px; transform: translateY(-200%); }
-.skip:focus { transform: none; }
+.skip { position: fixed; z-index: 100; top: 8px; inset-inline-start: 8px; padding: 10px 16px; background: var(--ink); color: var(--bg); border-radius: 10px; opacity: 0; pointer-events: none; }
+.skip:focus { opacity: 1; pointer-events: auto; }
 main { margin-inline-start: var(--nav); min-height: 100dvh; padding-bottom: var(--tabbar); outline: none; }
 .side { position: fixed; inset-block: 0; inset-inline-start: 0; width: var(--nav); display: flex; flex-direction: column; gap: 14px; padding: 18px 12px; overflow-y: auto; background: var(--bg-deep); scrollbar-width: thin; }
 .brand { display: flex; align-items: center; gap: 11px; padding: 2px 10px 8px; font: 800 25px/1.2 'Kufam Variable', var(--font); text-decoration: none; }

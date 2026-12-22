@@ -2,7 +2,7 @@ import { defineStore } from 'pinia'
 import { computed, ref } from 'vue'
 import { newCard, schedule } from '@/core/chess'
 import { db } from '@/core/db'
-import type { Card, ReviewGrade } from '@/core/types'
+import type { Card, Puzzle, ReviewGrade } from '@/core/types'
 import { nowDays } from '@/lib/days'
 
 /** Something to remember: a failed puzzle or a position of a repertoire. */
@@ -12,6 +12,8 @@ export interface StudyCard {
   card: Card
   /** Puzzle rating, needed to find its data shard. */
   rating?: number
+  /** Set for puzzles made from the user's own mistakes. */
+  own?: Puzzle
   /** Opening cards: the position, the move to find and the line it is from. */
   fen?: string
   answer?: string

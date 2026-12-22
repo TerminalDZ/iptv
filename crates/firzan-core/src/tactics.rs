@@ -207,7 +207,11 @@ pub fn tactics_of(pos: &Chess, m: Move) -> Vec<Tactic> {
         .collect();
     targets.sort_by_key(|(_, r)| -piece_value(*r));
     let heavy = targets.iter().filter(|(_, r)| *r != Role::Pawn).count();
-    if targets.len() >= 2 && heavy >= 1 && safe {
+    if heavy >= 2 && safe {
+        targets.retain(|(_, r)| *r != Role::Pawn);
+        push(Motif::Fork, targets);
+    } else if heavy == 1 && targets.len() >= 2 && safe {
+        targets.truncate(2);
         push(Motif::Fork, targets);
     }
 
