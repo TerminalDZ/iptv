@@ -1,0 +1,74 @@
+title.en: Signs after a move
+title.fr: Les signes après un coup
+title.ar: الرموز بعد النقلة
+goal.en: Read !, ?, !! and the signs that say who stands better.
+goal.fr: Lire !, ?, !! et les signes qui disent qui est mieux.
+goal.ar: أن تقرأ الرموز ! و? و!! والرموز التي تبيّن صاحب الأفضلية.
+skill: board_vision
+minutes: 6
+
+[text]
+fen: rnbqkbnr/pppp2pp/5p2/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3
+arrows: r:f7f6
+en: Books and apps judge a move with a sign written after it. **!** good move, **!!** brilliant and hard to see, **?** mistake, **??** blunder, **!?** interesting, **?!** doubtful. // Black has just played [[f6]], written **f6?**: it weakens the king and does not even protect e5.
+fr: Livres et applications jugent un coup par un signe placé après lui. **!** bon coup, **!!** brillant et difficile à voir, **?** faute, **??** gaffe, **!?** intéressant, **?!** douteux. // Les Noirs viennent de jouer [[f6]], noté **f6?** : ce coup affaiblit le roi et ne défend même pas e5.
+ar: تحكم الكتب والتطبيقات على النقلة برمز يُكتب بعدها. **!** نقلة جيدة، و**!!** رائعة وصعبة الرؤية، و**?** خطأ، و**??** خطأ فادح، و**!?** مثيرة للاهتمام، و**?!** مشكوك فيها. // لعب الأسود للتو [[f6]] وتُكتب **f6?**: فهي تضعف الملك ولا تحمي e5 حقًا.
+
+[demo]
+fen: start
+en: Watch the signs appear. Each one has a reason you can see on the board.
+fr: Regardez les signes apparaître. Chacun a une raison visible sur l'échiquier.
+ar: راقب ظهور الرموز. لكل رمز سبب تراه على الرقعة.
+> e4 e5 Nf3
+> f6? {r:h5e8} | One question mark. The pawn opens the diagonal to its own king. | Un point d'interrogation. Le pion ouvre la diagonale vers son propre roi. | علامة استفهام واحدة. فتح البيدق القطر نحو ملكه.
+> Nxe5! | One exclamation mark: the knight takes because the pawn on f6 dare not take back. | Un point d'exclamation : le cavalier prend, car le pion f6 n'ose pas reprendre. | علامة تعجب واحدة: يأخذ الحصان لأن البيدق f6 لا يجرؤ على الرد بالأخذ.
+> fxe5? | It took back anyway, a second mistake. | Il reprend quand même, seconde faute. | أخذ رغم ذلك، وهو خطأ ثانٍ.
+> Qh5+ Ke7 Qxe5+ | White wins the pawns back and hunts the king. That is what the signs were telling you. | Les Blancs récupèrent les pions et chassent le roi. Voilà ce que disaient les signes. | يستعيد الأبيض البيادق ويطارد الملك. هذا ما كانت الرموز تقوله لك.
+
+[quiz]
+en: A comment reads "18.[[Qxb7??]]". What does the writer think of the move?
+fr: Un commentaire indique « 18.[[Qxb7??]] ». Que pense l'auteur de ce coup ?
+ar: ورد في تعليق: «18.[[Qxb7??]]». ما رأي الكاتب في هذه النقلة؟
+- Brilliant, but hard to find | Brillant, mais difficile à trouver | رائعة لكن يصعب إيجادها
+? That would be **!!**. | Ce serait **!!**. | هذه تُكتب **!!**.
++ A blunder that throws the game away | Une gaffe qui gâche la partie | خطأ فادح يضيّع المباراة
+? Two question marks are the hardest verdict: a piece, or the game, is gone. | Deux points d'interrogation : le verdict le plus dur, une pièce ou la partie est perdue. | علامتا استفهام هما أقسى حكم: ضاعت قطعة أو ضاعت المباراة.
+- The writer is not sure what was played | L'auteur ne sait pas ce qui a été joué | الكاتب غير متأكد مما لُعب
+? Doubt about a move is written **?!**. | Le doute sur un coup se note **?!**. | الشك في النقلة يُكتب **?!**.
+
+[move]
+fen: 4r1k1/5ppp/1p6/p3N3/3PnQ2/6P1/5PKP/Bq6 w - - 0 2
+solution: Qxf7+ Kh8 Qxe8#
+en: The book says "White found **!!** here". Find the move that earned it, and finish the job.
+fr: Le livre dit : « les Blancs trouvent ici un coup **!!** ». Trouvez-le et concluez.
+ar: يقول الكتاب: «وجد الأبيض هنا نقلة **!!**». اعثر عليها وأكمل العمل.
+hint.en: The back rank is guarded by the rook alone. Which capture gives check on the way there?
+hint.fr: Seule la tour garde la dernière rangée. Quelle prise donne échec en chemin ?
+hint.ar: الرخ وحده يحرس الصف الأخير. أي أخذ يعطي كشًا في الطريق إليه؟
+success.en: [[Qxf7+]] drives the king into the corner and [[Qxe8#]] is mate. When you see **!!**, stop and look for the idea before reading on: that is how books make you stronger.
+success.fr: [[Qxf7+]] repousse le roi dans le coin et [[Qxe8#]] mate. Devant un **!!**, arrêtez-vous et cherchez l'idée avant de lire la suite : c'est ainsi que les livres font progresser.
+success.ar: النقلة [[Qxf7+]] تدفع الملك إلى الزاوية ثم [[Qxe8#]] مات. حين ترى **!!** توقف وابحث عن الفكرة قبل متابعة القراءة، فهكذا تجعلك الكتب أقوى.
+
+[text]
+fen: 6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1
+en: Other signs judge the whole position. **=** equal, **⩲** White is a little better, **±** clearly better, **+−** winning. For Black they are mirrored: **⩱**, **∓**, **−+**. And **∞** means unclear. // Here White has a rook and Black has none: **+−**.
+fr: D'autres signes jugent la position entière. **=** égalité, **⩲** les Blancs sont un peu mieux, **±** nettement mieux, **+−** gagnants. Pour les Noirs, on les retourne : **⩱**, **∓**, **−+**. Et **∞** veut dire peu clair. // Ici, les Blancs ont une tour et les Noirs aucune : **+−**.
+ar: رموز أخرى تحكم على الوضعية كلها. **=** تعادل في القوة، و**⩲** أفضلية بسيطة للأبيض، و**±** أفضلية واضحة، و**+−** الأبيض يفوز. وتنعكس للأسود: **⩱** و**∓** و**−+**. أما **∞** فتعني أن الوضعية غير واضحة. // هنا يملك الأبيض رخًا ولا رخ للأسود: **+−**.
+
+[quiz]
+fen: 3q2k1/5ppp/8/8/8/8/5PPP/6K1 w - - 0 1
+en: Which sign fits this position?
+fr: Quel signe convient à cette position ?
+ar: أي رمز يناسب هذه الوضعية؟
+- = | = | = تعادل
+? The pawns are equal, but look at the pieces. | Les pions sont égaux, mais regardez les pièces. | البيادق متساوية، لكن انظر إلى القطع.
+- +− | +− | +− للأبيض
+? The plus stands first when White is winning. | Le plus vient en premier quand les Blancs gagnent. | تأتي علامة الزائد أولًا حين يكون الأبيض هو الفائز.
++ −+ | −+ | −+ للأسود
+? Black has a queen for nothing. The plus stands on Black's side, the right one. | Les Noirs ont une dame pour rien. Le plus est du côté des Noirs, à droite. | للأسود وزير بلا مقابل. علامة الزائد في جهة الأسود، أي على اليمين.
+
+[text]
+fen: r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3
+en: When Firzan reviews your games it uses the same signs in colour: **!!** brilliant, **!** great, a star for the best move, **?!** inaccuracy, **?** mistake, **??** blunder, a book for known opening moves. // Read a sign as a question, not as a mark: why did this move deserve it?
+fr: Quand Firzan analyse vos parties, il emploie les mêmes signes en couleur : **!!** brillant, **!** très bon, une étoile pour le meilleur coup, **?!** imprécision, **?** erreur, **??** gaffe, un livre pour les coups d'ouverture connus. // Lisez un signe comme une question, pas comme une note : pourquoi ce coup l'a-t-il mérité ?
+ar: حين يراجع فرزان مبارياتك يستعمل الرموز نفسها ملوّنة: **!!** رائعة، و**!** ممتازة، ونجمة لأفضل نقلة، و**?!** غير دقيقة، و**?** خطأ، و**??** خطأ فادح، وكتاب لنقلات الافتتاح المعروفة. // اقرأ الرمز كسؤال لا كعلامة مدرسية: لماذا استحقته هذه النقلة؟

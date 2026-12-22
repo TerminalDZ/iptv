@@ -1,0 +1,104 @@
+title.en: Seeing the board in your head
+title.fr: Voir l'échiquier dans sa tête
+title.ar: رؤية الرقعة في ذهنك
+goal.en: Hold a position in your mind while the pieces move, and see where a line ends.
+goal.fr: Garder une position en tête pendant que les pièces bougent et voir où finit une variante.
+goal.ar: أن تحتفظ بالوضعية في ذهنك بينما تتحرك القطع وأن ترى أين ينتهي التفريع.
+skill: board_vision
+minutes: 15
+
+[demo]
+fen: 6rk/5Qpp/1R1p4/p4p2/P4q2/6RP/5PPK/4r3 w - - 1 2
+en: White mates in four. The secret of long lines is small: after **every** move say two things to yourself. Which square became empty? Which line opened?
+fr: Les Blancs matent en quatre coups. Le secret des longues variantes est simple : après **chaque** coup, dites-vous deux choses. Quelle case s'est vidée ? Quelle ligne s'est ouverte ?
+ar: الأبيض يعطي مات في أربع نقلات. سر التفريعات الطويلة بسيط: بعد **كل** نقلة قل لنفسك شيئين. أي مربع أصبح فارغًا؟ وأي خط انفتح؟
+> Qxg7+ Rxg7 {b:b6b8 b:b8h8} | The black rook left **g8**. So the eighth rank is empty, and the king on h8 has nobody beside him. | La tour noire a quitté **g8**. La huitième rangée est donc vide et le roi en h8 n'a plus personne à côté de lui. | غادر الرخ الأسود **g8**. الصف الثامن فارغ إذن، ولا أحد بجانب الملك في h8.
+> Rb8+ Re8 Rxe8+ | Black can only interpose, and the white rook takes whatever stands in its way. | Les Noirs ne peuvent que s'interposer, et la tour blanche prend tout ce qui lui barre la route. | لا يملك الأسود إلا وضع قطعة في الطريق، والرخ الأبيض يأخذ كل ما يعترضه.
+> Rg8 {g:g3g8 g:e8g8} | The other rook returns to g8. Do you still have the rook on **g3** in your picture? The g-file is open for it now. | L'autre tour revient en g8. Voyez-vous encore la tour **g3** dans votre image ? La colonne g lui est maintenant ouverte. | يعود الرخ الآخر إلى g8. هل ما زال الرخ في **g3** حاضرًا في صورتك؟ العمود g مفتوح أمامه الآن.
+> Rexg8# | Two rooks against one defender. Pieces that have not moved are the ones we forget most easily. | Deux tours contre un seul défenseur. Ce sont les pièces immobiles que l'on oublie le plus facilement. | رخان ضد مدافع واحد. القطع التي لم تتحرك هي أسهل ما ننساه.
+
+[squares]
+fen: 8/8/8/8/8/8/8/8 w - - 0 1
+answer: d2 e1 g1 h2 h4 g5 e5 d4
+en: The board is empty, but imagine a white knight on **f3**. Tap every square it attacks.
+fr: L'échiquier est vide, mais imaginez un cavalier blanc en **f3**. Touchez toutes les cases qu'il attaque.
+ar: الرقعة فارغة، لكن تخيل حصانًا أبيض في **f3**. المس كل المربعات التي يهاجمها.
+why.en: Eight squares, all dark, because f3 is light. Do this for a minute a day with other squares and the pictures will come by themselves.
+why.fr: Huit cases, toutes foncées, car f3 est claire. Faites-le une minute par jour avec d'autres cases et les images viendront toutes seules.
+why.ar: ثمانية مربعات كلها داكنة لأن f3 فاتح. كرر هذا دقيقة كل يوم مع مربعات أخرى وستأتي الصور وحدها.
+
+[squares]
+fen: 8/8/8/8/8/8/8/8 w - - 0 1
+answer: e4 h7
+en: Now imagine two pieces: a white bishop on **b1** and a white rook on **h4**. Tap the two squares that both of them attack.
+fr: Imaginez maintenant deux pièces : un fou blanc en **b1** et une tour blanche en **h4**. Touchez les deux cases qu'elles attaquent toutes les deux.
+ar: تخيل الآن قطعتين: فيلًا أبيض في **b1** ورخًا أبيض في **h4**. المس المربعين اللذين يهاجمهما الاثنان معًا.
+why.en: The diagonal of the bishop runs c2, d3, e4, f5, g6, h7. The rook meets it on e4 and on h7. Attacks on h7 are born exactly like this.
+why.fr: La diagonale du fou passe par c2, d3, e4, f5, g6, h7. La tour la croise en e4 et en h7. C'est exactement ainsi que naissent les attaques sur h7.
+why.ar: يمر قطر الفيل بالمربعات c2 وd3 وe4 وf5 وg6 وh7، ويلتقي به الرخ في e4 وفي h7. هكذا بالضبط تولد الهجمات على h7.
+
+[quiz]
+en: No board this time. Follow the moves in your head: [[1.e4]] [[1…e5]] [[2.Nf3]] [[2…Nc6]] [[3.Bc4]] [[3…Nd4]] [[4.Nxe5]] [[4…Qg5]]. Which two unprotected white targets does the black queen attack?
+fr: Cette fois, pas d'échiquier. Suivez les coups dans votre tête : [[1.e4]] [[1…e5]] [[2.Nf3]] [[2…Nc6]] [[3.Bc4]] [[3…Nd4]] [[4.Nxe5]] [[4…Qg5]]. Quelles sont les deux cibles blanches non protégées que la dame noire attaque ?
+ar: بلا رقعة هذه المرة. تابع النقلات في ذهنك: [[1.e4]] [[1…e5]] [[2.Nf3]] [[2…Nc6]] [[3.Bc4]] [[3…Nd4]] [[4.Nxe5]] [[4…Qg5]]. ما الهدفان الأبيضان غير المحميين اللذان يهاجمهما الوزير الأسود؟
++ The knight on e5 and the pawn on g2 | Le cavalier e5 et le pion g2 | الحصان في e5 والبيدق في g2
+? The bishop left f1 on move three, so nobody guards g2 any more. Old moves keep their consequences: keep them in your picture. | Le fou a quitté f1 au troisième coup : plus personne ne garde g2. Les coups anciens gardent leurs conséquences, ne les effacez pas de votre image. | غادر الفيل f1 في النقلة الثالثة فلم يعد أحد يحرس g2. للنقلات القديمة عواقب باقية، فلا تمحها من صورتك.
+- The knight on e5 and the bishop on c4 | Le cavalier e5 et le fou c4 | الحصان في e5 والفيل في c4
+? From g5 the queen sees along the fifth rank and up to e5. The bishop on c4 is on no line of hers. | De g5, la dame voit le long de la cinquième rangée jusqu'en e5. Le fou c4 n'est sur aucune de ses lignes. | يرى الوزير من g5 الصف الخامس حتى e5. أما الفيل في c4 فليس على أي خط من خطوطه.
+- The pawns on e4 and g2 | Les pions e4 et g2 | البيدقان في e4 وg2
+? The pawn on g2 is right, but e4 is not on a line from g5. | Le pion g2 est juste, mais e4 n'est pas sur une ligne partant de g5. | بيدق g2 صحيح، لكن e4 ليس على خط ينطلق من g5.
+
+[squares]
+fen: r4rk1/ppp2ppp/3p4/3N3R/4P1b1/8/PPP3P1/1K1R4 w - - 0 2
+answer: h6 h8
+en: Do not move anything. White plays [[Ne7+]] [[Kh8]] and then [[Rxh7+]] [[Kxh7]]. Tap the two squares the black king could now go to, if it were his turn.
+fr: Ne bougez rien. Les Blancs jouent [[Ne7+]] [[Kh8]], puis [[Rxh7+]] [[Kxh7]]. Touchez les deux cases où le roi noir pourrait alors aller si c'était à lui de jouer.
+ar: لا تحرك شيئًا. يلعب الأبيض [[Ne7+]] [[Kh8]] ثم [[Rxh7+]] [[Kxh7]]. المس المربعين اللذين يستطيع الملك الأسود الذهاب إليهما عندئذ لو كان الدور له.
+why.en: The knight on e7 takes g6 and g8 away. Both remaining squares lie on the h-file, so [[Rh1+]] mates: Black can only put the bishop in the way for one move.
+why.fr: Le cavalier e7 enlève g6 et g8. Les deux cases restantes sont sur la colonne h : [[Rh1+]] mate donc, le fou ne pouvant que s'interposer pour un coup.
+why.ar: الحصان في e7 يحرم الملك من g6 وg8. والمربعان الباقيان على العمود h، لذلك تقود [[Rh1+]] إلى المات، ولا يستطيع الأسود إلا وضع الفيل في الطريق لنقلة واحدة.
+
+[squares]
+fen: 2kr3r/Qqpb1p1p/3p1b2/1P1P1Pp1/8/3B4/1P4PP/R1B2RK1 b - - 0 1
+flip: yes
+answer: d4
+en: Black to move. Picture [[Qxa7]] and the recapture [[Rxa7]]. From which square does a black piece now attack two white pieces at once? Tap it.
+fr: Trait aux Noirs. Visualisez [[Qxa7]] et la reprise [[Rxa7]]. De quelle case une pièce noire attaque-t-elle alors deux pièces blanches à la fois ? Touchez-la.
+ar: الدور للأسود. تصور [[Qxa7]] ثم الاستعادة [[Rxa7]]. من أي مربع تهاجم قطعة سوداء الآن قطعتين بيضاوين معًا؟ المسه.
+why.en: The bishop check on d4 hits the king on g1 and the rook that has just arrived on a7. Always ask what the recapture has changed.
+why.fr: L'échec du fou en d4 touche le roi en g1 et la tour qui vient d'arriver en a7. Demandez-vous toujours ce que la reprise a changé.
+why.ar: كش الفيل في d4 يصيب الملك في g1 والرخ الذي وصل للتو إلى a7. اسأل دائمًا: ماذا غيّرت الاستعادة؟
+
+[move]
+fen: 2r3k1/p4pbp/6p1/4Pn2/1q3P2/5Q2/PBR3PP/2R3K1 b - - 0 1
+solution: Rxc2 Rxc2 Qe1+ Qf1 Qxf1+ Kxf1 Ne3+ Ke2 Nxc2
+en: Black wins a whole rook, but the point comes at the very end of five moves. Do not touch a piece before you have seen that last move.
+fr: Les Noirs gagnent une tour entière, mais l'idée n'apparaît qu'au bout de cinq coups. Ne touchez à rien avant d'avoir vu ce dernier coup.
+ar: يكسب الأسود رخًا كاملًا، لكن الفكرة تظهر في آخر خمس نقلات. لا تلمس قطعة قبل أن ترى النقلة الأخيرة.
+hint.en: Exchange everything that can be exchanged. Where do the white king and rook stand at the end, and which piece have you still got?
+hint.fr: Échangez tout ce qui peut l'être. Où se trouvent à la fin le roi et la tour blancs, et quelle pièce vous reste-t-il ?
+hint.ar: بادل كل ما يمكن تبادله. أين يقف الملك والرخ الأبيضان في النهاية، وأي قطعة بقيت لك؟
+success.en: King on f1, rook on c2, both reachable from e3. Forced exchanges are the easiest lines to calculate far ahead, because there is only one reply each time.
+success.fr: Roi en f1, tour en c2, tous deux accessibles depuis e3. Les échanges forcés sont les variantes les plus faciles à calculer loin : une seule réponse à chaque fois.
+success.ar: الملك في f1 والرخ في c2، وكلاهما في متناول الحصان من e3. التبادلات القسرية أسهل ما يُحسب بعيدًا، فلا يوجد في كل مرة إلا رد واحد.
+
+[move]
+fen: 5r1k/1p4p1/p2pBqQp/2pPp2P/3n3b/2N5/PP3PR1/3R1K2 b - - 1 1
+solution: Qxf2+ Rxf2 Rxf2+ Kg1 Nf3+ Kh1 Rh2#
+en: Your queen is attacked. Look four moves deep, square by square, and only then begin.
+fr: Votre dame est attaquée. Regardez quatre coups plus loin, case par case, et ne commencez qu'ensuite.
+ar: وزيرك مهاجَم. انظر أربع نقلات إلى الأمام مربعًا مربعًا، ثم ابدأ.
+hint.en: After the exchange on f2 the bishop on h4 protects your rook. Which piece joins in with check?
+hint.fr: Après l'échange en f2, le fou h4 protège votre tour. Quelle pièce se joint à l'attaque avec échec ?
+hint.ar: بعد التبادل في f2 يحمي الفيل في h4 رخك. أي قطعة تنضم إلى الهجوم مع كش؟
+success.en: Rook and knight build the final net: the knight on f3 guards g1 and protects the rook on h2. It is the Arabian mate, seen four moves in advance.
+success.fr: La tour et le cavalier tissent le filet final : le cavalier f3 contrôle g1 et protège la tour en h2. C'est le mat arabe, vu quatre coups à l'avance.
+success.ar: ينسج الرخ والحصان الشبكة الأخيرة: الحصان في f3 يحرس g1 ويحمي الرخ في h2. إنه المات العربي، رأيته قبل أربع نقلات.
+
+[practice]
+themes: mateIn3
+rating: 1500
+count: 5
+en: Five mates in three. Solve each one completely in your head before you play the first move.
+fr: Cinq mats en trois coups. Résolvez chacun entièrement de tête avant de jouer le premier coup.
+ar: خمس وضعيات مات في ثلاث نقلات. حل كل واحدة كاملة في ذهنك قبل أن تلعب النقلة الأولى.

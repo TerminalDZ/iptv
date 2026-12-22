@@ -1,0 +1,102 @@
+title.en: Check
+title.fr: L'échec
+title.ar: الكش
+goal.en: Notice a check at once and answer it by moving, blocking or capturing.
+goal.fr: Voir tout de suite un échec et y répondre : fuir, bloquer ou prendre.
+goal.ar: أن تلاحظ الكش فورًا وترد عليه: بتحريك الملك أو بسد الطريق أو بالأخذ.
+skill: board_vision
+minutes: 7
+
+[text]
+fen: 4k3/8/8/8/8/8/4R3/6K1 b - - 0 1
+arrows: r:e2e8
+en: When a king is attacked, it is in **check**. The rook looks up the open e-file at the black king. Black must answer now: a move that leaves the king attacked is not allowed.
+fr: Quand un roi est attaqué, il est en **échec**. La tour vise le roi noir sur la colonne e ouverte. Les Noirs doivent répondre tout de suite : un coup qui laisse le roi attaqué est interdit.
+ar: حين يُهاجَم الملك يكون في **كش**. الرخ ينظر إلى الملك الأسود على العمود e المفتوح. على الأسود أن يرد الآن: لا تجوز أي نقلة تترك الملك مهاجَمًا.
+
+[text]
+fen: 4r1k1/5ppp/8/1B6/8/8/5PPP/4K3 w - - 0 1
+arrows: r:e8e1 y:e1f1 b:b5e2 g:b5e8
+en: There are three ways out of check. **Move** the king, for example to f1. **Block** the line: the bishop goes to e2. **Capture** the attacker: the bishop takes on e8. Here the capture is best, because it wins the rook.
+fr: Il y a trois façons de parer un échec. **Bouger** le roi, par exemple en f1. **Bloquer** la ligne : le fou va en e2. **Prendre** l'attaquant : le fou prend en e8. Ici, la prise est la meilleure, car elle gagne la tour.
+ar: هناك ثلاث طرق للخروج من الكش. **تحريك** الملك، مثلًا إلى f1. **سد** الخط: يذهب الفيل إلى e2. **أخذ** المهاجم: يأخذ الفيل في e8. والأخذ هنا هو الأفضل لأنه يكسب الرخ.
+
+[move]
+fen: r4rk1/ppp2ppp/8/8/7q/5N2/PPP2PP1/R4R1K w - - 0 1
+solution: Nxh4
+en: Your king is in check from the queen. Find the best way out.
+fr: Votre roi est mis en échec par la dame. Trouvez la meilleure parade.
+ar: ملكك في كش من الوزير. ابحث عن أفضل مخرج.
+success.en: When you are in check, look first whether you can simply capture the attacker.
+success.fr: Quand vous êtes en échec, regardez d'abord si vous pouvez tout simplement prendre l'attaquant.
+success.ar: حين تكون في كش، انظر أولًا هل يمكنك ببساطة أن تأخذ المهاجم.
+
+[move]
+fen: 6k1/5ppp/8/8/8/8/3N1PPP/2r3K1 w - - 0 1
+solution: Nf1
+en: The rook attacks along the first rank. The king has no safe square and nobody can take the rook. What is left?
+fr: La tour attaque sur la première rangée. Le roi n'a aucune case sûre et personne ne peut prendre la tour. Que reste-t-il ?
+ar: الرخ يهاجم على الصف الأول. ليس للملك مربع آمن، ولا أحد يستطيع أخذ الرخ. ماذا بقي؟
+success.en: The knight steps into the line, and the king protects it there. Blocking works against rooks, bishops and queens that attack from a distance.
+success.fr: Le cavalier s'interpose, et le roi l'y protège. Bloquer marche contre les tours, les fous et les dames qui attaquent de loin.
+success.ar: دخل الحصان في الخط، والملك يحميه هناك. سد الطريق ينفع ضد الرخ والفيل والوزير حين يهاجمون من بعيد.
+
+[quiz]
+fen: 6k1/8/8/8/8/R4n2/8/6K1 w - - 0 1
+arrows: r:f3g1
+en: Now a knight gives check. Which of the three answers is impossible?
+fr: Cette fois, c'est un cavalier qui donne échec. Laquelle des trois parades est impossible ?
+ar: الآن الحصان هو من يعطي الكش. أي الردود الثلاثة مستحيل؟
++ Blocking | Bloquer | سد الطريق
+? A knight jumps, so there is no line to block. Capture it or move the king. | Un cavalier saute : il n'y a pas de ligne à bloquer. Prenez-le ou bougez le roi. | الحصان يقفز، فلا يوجد خط لتسدّه. خذه أو حرّك الملك.
+- Capturing the knight | Prendre le cavalier | أخذ الحصان
+? The rook on a3 can take it along the third rank. | La tour a3 peut le prendre sur la troisième rangée. | الرخ في a3 يستطيع أخذه على الصف الثالث.
+- Moving the king | Bouger le roi | تحريك الملك
+? The king has free squares, f2 for example. | Le roi a des cases libres, f2 par exemple. | للملك مربعات حرة، f2 مثلًا.
+
+[move]
+fen: 1b4k1/5ppp/8/8/8/8/5nP1/R6K w - - 0 1
+solution: Kg1
+en: Another knight check, and nobody can take the knight. Find the safe square for the king.
+fr: Encore un échec de cavalier, et personne ne peut le prendre. Trouvez la case sûre pour le roi.
+ar: كش آخر من حصان، ولا أحد يستطيع أخذه. ابحث عن المربع الآمن للملك.
+hint.en: Follow the long diagonal of the bishop on b8.
+hint.fr: Suivez la longue diagonale du fou b8.
+hint.ar: تتبّع القطر الطويل للفيل في b8.
+success.en: The bishop on b8 watches h2, so only g1 was safe. Before the king moves, check its new square as well.
+success.fr: Le fou b8 surveille h2 : seule g1 était sûre. Avant de bouger le roi, vérifiez aussi sa nouvelle case.
+success.ar: الفيل في b8 يراقب h2، فلم يكن آمنًا سوى g1. قبل أن تحرك الملك افحص مربعه الجديد أيضًا.
+
+[quiz]
+fen: 3qk3/8/8/8/1b6/8/8/3RK3 w - - 0 1
+arrows: r:b4e1
+en: The bishop on b4 gives check. At the same time your rook could take the queen on d8. May you do it now?
+fr: Le fou b4 donne échec. En même temps, votre tour pourrait prendre la dame en d8. En avez-vous le droit maintenant ?
+ar: الفيل في b4 يعطي كشًا. وفي الوقت نفسه يستطيع رخك أن يأخذ الوزير في d8. هل يجوز لك ذلك الآن؟
++ No, the check comes first | Non, l'échec d'abord | لا، الكش أولًا
+? Taking the queen would leave your king attacked. No prize is big enough to ignore a check. | Prendre la dame laisserait votre roi attaqué. Aucun gain ne permet d'ignorer un échec. | أخذ الوزير يترك ملكك مهاجَمًا. لا مكسب يسمح لك بتجاهل الكش.
+- Yes, a queen is worth it | Oui, une dame vaut la peine | نعم، فالوزير يستحق ذلك
+? The rules do not allow it: after your move your king may not stand in check. | La règle l'interdit : après votre coup, votre roi ne peut pas être en échec. | القواعد تمنع ذلك: لا يجوز أن يبقى ملكك في كش بعد نقلتك.
+
+[squares]
+fen: 8/8/4k3/8/8/8/6K1/R7 w - - 0 1
+answer: a6 e1
+en: Now you attack. From which two squares would the rook give check on its next move? Tap them.
+fr: À vous d'attaquer. Sur quelles deux cases la tour donnerait-elle échec au prochain coup ? Touchez-les.
+ar: الآن أنت المهاجم. من أي مربعين يعطي الرخ كشًا في نقلته التالية؟ المسهما.
+why.en: From a6 it attacks along the sixth rank, from e1 along the e-file. Look for the lines that lead to the king.
+why.fr: De a6, elle attaque sur la sixième rangée, de e1, sur la colonne e. Cherchez les lignes qui mènent au roi.
+why.ar: من a6 يهاجم على الصف السادس، ومن e1 على العمود e. ابحث عن الخطوط التي تؤدي إلى الملك.
+
+[move]
+fen: r5k1/ppp2ppp/8/2b5/8/3P4/PPP2qPP/RN3RK1 w - - 0 1
+solution: Rxf2
+en: The black queen stands right beside your king and gives check. Choose the right way to answer.
+fr: La dame noire est juste à côté de votre roi et donne échec. Choisissez la bonne réponse.
+ar: الوزير الأسود بجوار ملكك تمامًا ويعطي كشًا. اختر الرد الصحيح.
+hint.en: Look at the bishop on c5. May the king take?
+hint.fr: Regardez le fou c5. Le roi peut-il prendre ?
+hint.ar: انظر إلى الفيل في c5. هل يجوز للملك أن يأخذ؟
+success.en: The bishop on c5 protects the queen, so the king may not take her. The rook may. In check, look at all three answers before you choose.
+success.fr: Le fou c5 protège la dame : le roi n'a pas le droit de la prendre. La tour, si. En échec, passez les trois parades en revue avant de choisir.
+success.ar: الفيل في c5 يحمي الوزير، فلا يجوز للملك أن يأخذه. أما الرخ فيجوز له. عند الكش استعرض الردود الثلاثة قبل أن تختار.

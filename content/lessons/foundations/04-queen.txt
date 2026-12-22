@@ -1,0 +1,84 @@
+title.en: The queen
+title.fr: La dame
+title.ar: الوزير
+goal.en: Use the strongest piece on the board without putting it in danger.
+goal.fr: Utiliser la pièce la plus forte de l'échiquier sans la mettre en danger.
+goal.ar: أن تستعمل أقوى قطعة على الرقعة دون أن تعرّضها للخطر.
+skill: board_vision
+minutes: 5
+
+[text]
+fen: 8/8/8/8/3Q4/8/8/8 w - - 0 1
+arrows: g:d4d8 g:d4d1 g:d4a4 g:d4h4 g:d4a7 g:d4h8 g:d4a1 g:d4g1
+en: The queen is a rook and a bishop in one piece. She moves in straight lines and along diagonals, as far as she likes. From **d4** she reaches 27 squares, more than any other piece.
+fr: La dame réunit une tour et un fou. Elle se déplace en ligne droite et en diagonale, aussi loin qu'elle veut. De **d4**, elle atteint 27 cases, plus que toute autre pièce.
+ar: الوزير رخ وفيل في قطعة واحدة. يتحرك في خطوط مستقيمة وعلى الأقطار إلى أي مسافة. من **d4** يصل إلى 27 مربعًا، أكثر من أي قطعة أخرى.
+
+[collect]
+fen: 8/8/8/8/8/8/8/3Q4 w - - 0 1
+piece: d1
+targets: a3 d7 h3
+en: Three stars, and the queen can take one with every move. In which order?
+fr: Trois étoiles, et la dame peut en prendre une à chaque coup. Dans quel ordre ?
+ar: ثلاث نجوم، ويمكن للوزير أن يجمع نجمة في كل نقلة. بأي ترتيب؟
+
+[quiz]
+fen: 8/8/8/8/8/2Q5/8/8 w - - 0 1
+en: Which of these squares can the queen on c3 not reach in one move?
+fr: Laquelle de ces cases la dame en c3 ne peut-elle pas atteindre en un coup ?
+ar: أي مربع من هذه لا يصل إليه الوزير في c3 بنقلة واحدة؟
++ The square d5 | La case d5 | المربع d5
+? From c3 to d5 is a knight's jump. It is the only kind of move the queen does not have. | De c3 à d5, c'est un saut de cavalier. C'est le seul déplacement que la dame ne connaît pas. | من c3 إلى d5 قفزة حصان، وهي الحركة الوحيدة التي لا يملكها الوزير.
+- The square g7 | La case g7 | المربع g7
+? She gets there along the diagonal: d4, e5, f6, g7. | Elle y va par la diagonale : d4, e5, f6, g7. | يصل إليه على القطر: d4 ثم e5 ثم f6 ثم g7.
+- The square h3 | La case h3 | المربع h3
+? She gets there along the third rank. | Elle y va par la troisième rangée. | يصل إليه على الصف الثالث.
+
+[squares]
+fen: 8/8/8/3p4/6P1/7P/5PQ1/8 w - - 0 1
+answer: @moves g2
+en: This queen is hemmed in by her own pawns. Tap every square she can still go to, captures included.
+fr: Cette dame est gênée par ses propres pions. Touchez toutes les cases où elle peut encore aller, prises comprises.
+ar: هذا الوزير تضيّق عليه بيادقه. المس كل المربعات التي ما زال يستطيع الذهاب إليها، بما فيها الأخذ.
+why.en: Eight squares are left. The best road is the long diagonal, where she can even take the pawn on d5.
+why.fr: Il reste huit cases. La meilleure route est la grande diagonale, où elle peut même prendre le pion d5.
+why.ar: بقيت ثمانية مربعات. وأفضل طريق هو القطر الطويل، ففيه يمكنه حتى أخذ البيدق في d5.
+
+[collect]
+fen: 8/8/8/3P4/8/2P5/PP6/Q7 w - - 0 1
+piece: a1
+targets: h8 a8 d8
+en: The queen leaves the corner. Three stars wait on the last rank.
+fr: La dame sort de son coin. Trois étoiles l'attendent sur la dernière rangée.
+ar: يخرج الوزير من الزاوية. ثلاث نجوم تنتظره على الصف الأخير.
+
+[move]
+fen: r5k1/5ppp/4p3/3n3b/8/7P/5PP1/3Q2K1 w - - 0 1
+solution: Qxh5
+en: The queen can capture two black pieces. One of them is protected. Take the other.
+fr: La dame peut prendre deux pièces noires. L'une d'elles est protégée. Prenez l'autre.
+ar: يمكن للوزير أن يأخذ قطعتين سوداوين. إحداهما محمية. خذ الأخرى.
+hint.en: The pawn on e6 protects one of the two.
+hint.fr: Le pion e6 protège l'une des deux.
+hint.ar: البيدق في e6 يحمي إحداهما.
+success.en: The bishop on h5 stood alone. On d5 the pawn from e6 would have taken the queen back. Look for protectors before every capture.
+success.fr: Le fou en h5 était seul. En d5, le pion e6 aurait repris la dame. Cherchez les défenseurs avant chaque prise.
+success.ar: كان الفيل في h5 وحيدًا. أما في d5 فكان البيدق في e6 سيأخذ الوزير. ابحث عن الحماة قبل كل أخذ.
+
+[quiz]
+fen: 2b1k3/1p6/8/8/1Q6/8/8/4K3 w - - 0 1
+arrows: r:b4b7
+en: The queen could capture the pawn on b7. Is it a good idea?
+fr: La dame pourrait prendre le pion b7. Est-ce une bonne idée ?
+ar: يمكن للوزير أن يأخذ البيدق في b7. هل هي فكرة جيدة؟
++ No, the bishop would take the queen | Non, le fou prendrait la dame | لا، فالفيل سيأخذ الوزير
+? The bishop on c8 protects b7. A queen for a pawn is a terrible price. | Le fou c8 protège b7. Une dame pour un pion, le prix est bien trop élevé. | الفيل في c8 يحمي b7. وزير مقابل بيدق ثمن باهظ جدًا.
+- Yes, a pawn for free | Oui, un pion gratuit | نعم، بيدق مجاني
+? Look once more at c8: the bishop is waiting on the diagonal. | Regardez encore c8 : le fou attend sur la diagonale. | انظر مرة أخرى إلى c8: الفيل ينتظر على القطر.
+
+[text]
+fen: rnb1kbnr/ppp1pppp/8/3q4/8/2N5/PPPP1PPP/R1BQKBNR b KQkq - 1 3
+arrows: r:c3d5
+en: Because the queen is so strong, every enemy piece likes to attack her. Here Black brought her out early, and the white knight chases her while coming into play. Bring out other pieces first, and before each move ask: can anything take my queen there?
+fr: La dame est si forte que toutes les pièces adverses aiment l'attaquer. Ici, les Noirs l'ont sortie tôt, et le cavalier blanc la chasse tout en entrant en jeu. Sortez d'abord d'autres pièces et, avant chaque coup, demandez-vous : peut-on prendre ma dame là-bas ?
+ar: لأن الوزير بهذه القوة، تحب كل قطع الخصم أن تهاجمه. هنا أخرجه الأسود مبكرًا، فالحصان الأبيض يطرده وهو يدخل اللعب. أخرج قطعًا أخرى أولًا، وقبل كل نقلة اسأل: هل يمكن لشيء أن يأخذ وزيري هناك؟

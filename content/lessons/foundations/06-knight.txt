@@ -1,0 +1,91 @@
+title.en: The knight
+title.fr: Le cavalier
+title.ar: الحصان
+goal.en: Make the knight's jump without hesitation and use it to surprise the other pieces.
+goal.fr: Faire le saut du cavalier sans hésiter et surprendre les autres pièces.
+goal.ar: أن تؤدي قفزة الحصان دون تردد وتفاجئ بها القطع الأخرى.
+skill: board_vision
+minutes: 6
+
+[text]
+fen: 8/8/8/8/3N4/8/8/8 w - - 0 1
+arrows: g:d4b3 g:d4b5 g:d4c2 g:d4c6 g:d4e2 g:d4e6 g:d4f3 g:d4f5
+en: The knight moves in the shape of an **L**: two squares straight, then one to the side. From **d4** it reaches eight squares, and all of them are the same distance away.
+fr: Le cavalier se déplace en **L** : deux cases tout droit, puis une sur le côté. De **d4**, il atteint huit cases, toutes à la même distance.
+ar: يتحرك الحصان على شكل حرف **L**: مربعان في خط مستقيم ثم مربع إلى الجانب. من **d4** يصل إلى ثمانية مربعات، كلها على المسافة نفسها.
+
+[collect]
+fen: 8/8/8/8/8/8/8/1N6 w - - 0 1
+piece: b1
+targets: c3 d5 f6
+en: Three stars, three jumps.
+fr: Trois étoiles, trois sauts.
+ar: ثلاث نجوم وثلاث قفزات.
+
+[text]
+fen: start
+arrows: g:b1a3 g:b1c3 g:g1f3 g:g1h3
+en: The knight is the only piece that **jumps** over others. At the start of the game the rooks, bishops and queen are locked in behind the pawns. The knights can come out at once.
+fr: Le cavalier est la seule pièce qui **saute** par-dessus les autres. Au début de la partie, tours, fous et dame sont enfermés derrière les pions. Les cavaliers peuvent sortir tout de suite.
+ar: الحصان هو القطعة الوحيدة التي **تقفز** فوق غيرها. في بداية المباراة يكون الرخان والفيلان والوزير محبوسين خلف البيادق، أما الحصانان فيمكنهما الخروج فورًا.
+
+[squares]
+fen: 8/8/8/3p4/2P1P3/1PNP4/1PPP4/8 w - - 0 1
+answer: @moves c3
+en: The knight on c3 is surrounded. Tap every square it can go to, captures included.
+fr: Le cavalier en c3 est encerclé. Touchez toutes les cases où il peut aller, prises comprises.
+ar: الحصان في c3 محاط من كل جهة. المس كل المربعات التي يمكنه الذهاب إليها، بما فيها الأخذ.
+why.en: The wall of pawns does not stop a knight. Only e4 is closed, because its own pawn stands there. The enemy pawn on d5 may be taken.
+why.fr: Le mur de pions n'arrête pas un cavalier. Seule e4 est fermée, car son propre pion s'y trouve. Le pion adverse en d5 peut être pris.
+why.ar: جدار البيادق لا يوقف الحصان. المربع e4 وحده مغلق لأن بيدقه يقف فيه. أما بيدق الخصم في d5 فيمكن أخذه.
+
+[squares]
+fen: 8/8/8/8/8/8/8/7N w - - 0 1
+answer: @moves h1
+en: In the centre a knight reaches eight squares. How many does it reach from the corner? Tap them.
+fr: Au centre, un cavalier atteint huit cases. Combien en atteint-il depuis le coin ? Touchez-les.
+ar: يصل الحصان من المركز إلى ثمانية مربعات. فإلى كم مربع يصل من الزاوية؟ المسها.
+why.en: Only f2 and g3. A knight in the corner is a quarter of a knight, so bring yours towards the centre.
+why.fr: Seulement f2 et g3. Un cavalier dans le coin ne vaut qu'un quart de cavalier : amenez les vôtres vers le centre.
+why.ar: f2 وg3 فقط. الحصان في الزاوية ربع حصان، فقرّب حصانيك من المركز.
+
+[collect]
+fen: 8/8/8/8/4N3/8/8/8 w - - 0 1
+piece: e4
+targets: e5
+en: The star is right next to the knight. How many jumps do you need?
+fr: L'étoile est juste à côté du cavalier. Combien de sauts vous faut-il ?
+ar: النجمة ملاصقة للحصان. كم قفزة تحتاج إليها؟
+
+[quiz]
+fen: 8/8/8/8/8/8/8/6N1 w - - 0 1
+en: The knight leaves g1, a dark square, and jumps three times. What is the colour of the square it lands on?
+fr: Le cavalier quitte g1, une case foncée, et saute trois fois. De quelle couleur est la case où il arrive ?
+ar: يترك الحصان g1، وهو مربع داكن، ويقفز ثلاث مرات. ما لون المربع الذي يصل إليه؟
++ Light | Claire | فاتح
+? Every jump changes the colour: light, dark, light. This helps you see at a glance where a knight can go. | Chaque saut change la couleur : claire, foncée, claire. Cela aide à voir d'un coup d'œil où va un cavalier. | كل قفزة تغيّر اللون: فاتح ثم داكن ثم فاتح. وهذا يساعدك على أن ترى بلمحة أين يمكن أن يذهب الحصان.
+- Dark | Foncée | داكن
+? That is the colour after two jumps, or after any even number. | C'est la couleur après deux sauts, ou après tout nombre pair. | هذا هو اللون بعد قفزتين، أو بعد أي عدد زوجي.
+
+[move]
+fen: rnb1kbnr/pppp1ppp/8/4p1q1/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3
+solution: Nxg5
+en: The black queen has come out to g5. Do you see an answer?
+fr: La dame noire est sortie en g5. Voyez-vous une réponse ?
+ar: خرج الوزير الأسود إلى g5. هل ترى الرد؟
+hint.en: Look at the L shapes that start on f3.
+hint.fr: Regardez les L qui partent de f3.
+hint.ar: انظر إلى حركات L التي تبدأ من f3.
+success.en: The knight wins the queen. Its jumps are easy to overlook, so check them for both sides before every move.
+success.fr: Le cavalier gagne la dame. Ses sauts échappent facilement au regard : vérifiez-les pour les deux camps avant chaque coup.
+success.ar: كسب الحصان الوزير. من السهل أن تفوتك قفزاته، فراجعها للطرفين قبل كل نقلة.
+
+[squares]
+fen: 7q/8/8/8/8/8/8/8 w - - 0 1
+answer: f7 g6
+en: From which two squares would a white knight attack the queen on h8? Tap them.
+fr: De quelles deux cases un cavalier blanc attaquerait-il la dame en h8 ? Touchez-les.
+ar: من أي مربعين يهاجم حصان أبيض الوزير في h8؟ المسهما.
+why.en: From f7 or g6 the knight attacks the queen, and she cannot hit back, because no queen moves like a knight.
+why.fr: De f7 ou de g6, le cavalier attaque la dame, et elle ne peut pas riposter, car aucune dame ne se déplace comme un cavalier.
+why.ar: من f7 أو g6 يهاجم الحصان الوزير، ولا يستطيع الوزير الرد عليه، لأنه لا يتحرك حركة الحصان.
